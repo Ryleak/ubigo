@@ -233,3 +233,22 @@ export function evaluateAnomalyGate(input: AnomalyGateInput): AnomalyReport {
     markdownSummary: lines.join('\n'),
   };
 }
+
+/**
+ * Tek kaynağın bozulması (site yenilenmesi, boş sayfa) bütün akışı durdurmasın diye kaynak bazında
+ * karantina nedeni. Karantinadaki kaynağın yeni kayıtları alınmaz, eldeki kayıtları korunur ve
+ * kaynak `error` işaretlenir; günlük sağlık kontrolü bunu bildirir.
+ */
+export function sourceQuarantineReason(
+  run: SourceRunMetric,
+  maxFailureRatio = 0.3,
+): string | undefined {
+  if (run.status !== 'ok') return undefined;
+  if (run.rawCount >= 4 && run.skippedCount / run.rawCount > maxFailureRatio) {
+    return `Kayıtların ${run.skippedCount}/${run.rawCount} kadarı doğrulamadan geçmedi; kaynak karantinada.`;
+  }
+  if ((run.previousItemCount ?? 0) >= 5 && run.validCount === 0) {
+    return `Kaynak ${run.previousItemCount} kayıttan 0 kayda düştü; sayfa yapısı değişmiş olabilir.`;
+  }
+  return undefined;
+}

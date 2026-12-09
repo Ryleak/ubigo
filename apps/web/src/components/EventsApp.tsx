@@ -8,7 +8,7 @@ import {
   filterAndSortEvents,
   formatEventCountdownTr,
   formatEventDateParts,
-  formatEventDateRangeTr,
+  formatEventUntilTr,
   formatPriceRange,
   isEventNew,
   isEventNewlyAnnounced,
@@ -373,13 +373,16 @@ export default function EventsApp({
       ) : (
         <div ref={topRef} class="scroll-mt-24 space-y-8">
           <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {visible.map(({ event: ev, distanceKm }) => {
+            {visible.map(({ event: ev, distanceKm, displayDayKey }) => {
               const wx = getWeatherForEventHour(weather, ev.startsAt);
               const countdown = ev.allDay ? null : formatEventCountdownTr(ev.startsAt, now);
               const isNewlyAnn = isEventNewlyAnnounced(ev, now);
               const isNew = isEventNew(ev, now);
               const priceLabel = formatPriceRange(ev);
-              const dp = formatEventDateParts(ev.startsAt, ev.allDay);
+              const dp = formatEventDateParts(
+                displayDayKey ? `${displayDayKey}T12:00:00+03:00` : ev.startsAt,
+                ev.allDay,
+              );
               const primaryTicket = ev.tickets[0];
               const calItem = {
                 id: ev.id,
@@ -406,10 +409,8 @@ export default function EventsApp({
                     </div>
                     <div class="min-w-0 flex-1">
                       <p class="text-sm text-[var(--color-muted)]">
-                        {ev.allDay
-                          ? formatEventDateRangeTr(ev.startsAt, ev.endsAt)
-                          : `${dp.weekday} ${dp.time}`}
-                        , {EVENT_TYPE_LABELS[ev.eventType]}
+                        {ev.allDay ? formatEventUntilTr(ev.endsAt) : `${dp.weekday} ${dp.time}`},{' '}
+                        {EVENT_TYPE_LABELS[ev.eventType]}
                         {countdown ? (
                           <span class="text-[var(--color-accent-ink)]"> · {countdown}</span>
                         ) : null}

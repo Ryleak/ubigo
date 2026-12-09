@@ -90,3 +90,42 @@ export async function mergeAndWriteArchiveMonths(
     await writeFile(archiveFile, `${JSON.stringify(sorted, null, 2)}\n`, 'utf8');
   }
 }
+
+const WITHDRAWN_AFTER_MS = 4 * 24 * 60 * 60 * 1000;
+
+/**
+ * Kaynağı hâlâ okunduğu halde 4 gündür listesinde görünmeyen gelecek etkinlik iptal edilmiş sayılır:
+ * yayından çekilir, kayıt silinmeyip `stale` olarak aylık arşiv dosyasında kalır.
+ * Elle eklenen kayıtlara ve kaynağın listelediği son tarihten sonrasına dokunulmaz.
+ */
+export function splitWithdrawnEvents(
+  events: readonly UbigoEvent[],
+  sourceHorizon: ReadonlyMap<string, number>,
+  curatedIds: ReadonlySet<string>,
+  now: Date,
+): { kept: UbigoEvent[]; withdrawnByMonth: Map<string, UbigoEvent[]>; withdrawnCount: number } {
+  const nowMs = now.getTime();
+  const kept: UbigoEvent[] = [];
+  const withdrawnByMonth = new Map<string, UbigoEvent[]>();
+  let withdrawnCount = 0;
+
+  for (const ev of events) {
+    const startMs = Date.parse(ev.startsAt);
+    const withdrawn =
+      !ev.verified &&
+      !curatedIds.has(ev.id) &&
+      startMs > nowMs &&
+      nowMs - Date.parse(ev.lastSeen) > WITHDRAWN_AFTER_MS &&
+      ev.sources.every((s) => startMs <= (sourceHorizon.get(s.source) ?? 0));
+    if (!withdrawn) {
+      kept.push(ev);
+      continue;
+    }
+    const month = ev.startsAt.slice(0, 7);
+    const bucket = withdrawnByMonth.get(month) ?? [];
+    bucket.push({ ...ev, status: 'stale', updatedAt: now.toISOString() });
+    withdrawnByMonth.set(month, bucket);
+    withdrawnCount += 1;
+  }
+  return { kept, withdrawnByMonth, withdrawnCount };
+}

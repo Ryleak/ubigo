@@ -21,9 +21,37 @@ import {
   type PlanCatalog,
 } from './planner';
 
+// Canlı veri her gün değişir; senaryo için test gününe sabit bir Kızılay etkinliği eklenir.
+const sampleEvent = ankaraEvents.find((e) => !e.allDay && e.venue.geo);
+const fixedEvent = {
+  ...sampleEvent,
+  id: 'test-kizilay-konseri',
+  slug: 'test-kizilay-konseri',
+  name: 'Test Kızılay Konseri',
+  eventType: 'konser' as const,
+  startsAt: '2026-12-08T20:30:00+03:00',
+  endsAt: '2026-12-08T22:00:00+03:00',
+  sessions: [
+    {
+      startsAt: '2026-12-08T20:30:00+03:00',
+      endsAt: '2026-12-08T22:00:00+03:00',
+      soldOut: false,
+    },
+  ],
+  venue: {
+    name: 'Test Sahnesi',
+    district: 'Çankaya',
+    neighborhood: 'kizilay',
+    geo: { lat: 39.9208, lng: 32.8541 },
+  },
+  isFree: false,
+  priceMin: 200,
+  priceMax: 300,
+} as (typeof ankaraEvents)[number];
+
 const catalog: PlanCatalog = {
   places: ankaraPlaces.map(toPlanPlace),
-  events: ankaraEvents,
+  events: [...ankaraEvents, fixedEvent],
   movies: ankaraMovies,
   neighborhoods: ankaraNeighborhoods,
   weather: ankaraWeather,

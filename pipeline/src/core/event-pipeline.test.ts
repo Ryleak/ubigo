@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { runEventsPipeline } from '../cli/events-runner.js';
 import { evaluateEventAnomalyGate } from '../core/event-anomaly.js';
-import { partitionEventsForArchive } from '../core/event-archive.js';
+import { partitionEventsForArchive, splitWithdrawnEvents } from '../core/event-archive.js';
 import { dedupeEvents } from '../core/event-dedupe.js';
 import { EventSchema, isNewEntity, isNewlyAnnounced, type UbigoEvent } from '../schemas/index.js';
 
@@ -200,13 +200,25 @@ describe('Event Dedupe, Multi-Session/Ticketer Merge, Archiving & Anomaly Gate',
         city: 'ankara',
         fixturesDir: path.join(tmpDir, 'pipeline', 'fixtures', 'events-corrupt'),
       });
-      expect(outcome.exitCode).toBe(1);
-      expect(outcome.anomalyReport.passed).toBe(false);
+      // Bozuk kaynak karantinaya alınır: akış sürer, kaynağın hiçbir yeni kaydı yayına girmez.
+      expect(outcome.exitCode).toBe(0);
       const after = await readFile(
         path.join(tmpDir, 'data', 'ankara', 'events', 'current.json'),
         'utf8',
       );
-      expect(after).toBe(before);
+      const ids = (json: string) =>
+        new Set((JSON.parse(json) as { id: string }[]).map((x) => x.id));
+      const curated = await readFile(
+        path.join(tmpDir, 'data', 'ankara', 'events', 'curated.json'),
+        'utf8',
+      );
+      // Elle eklenen kayıtlar her çalışmada yeniden katılır; yalnız bozuk kaynaktan gelen aranır.
+      const beforeIds = new Set([...ids(before), ...ids(curated)]);
+      expect([...ids(after)].filter((id) => !beforeIds.has(id))).toEqual([]);
+      const meta = JSON.parse(
+        await readFile(path.join(tmpDir, 'data', 'ankara', 'meta.json'), 'utf8'),
+      ) as { sources: { name: string; status: string }[] };
+      expect(meta.sources.find((s) => s.name === 'devtiyatro')?.status).toBe('error');
     } finally {
       await rm(tmpDir, { recursive: true, force: true });
     }
@@ -242,5 +254,44 @@ describe('gün boyu kaydın saatli kayıtla birleşmesi', () => {
     expect(merged?.allDay).toBeUndefined();
     expect(merged?.sessions.map((s) => s.startsAt)).toEqual(['2026-12-15T20:30:00+03:00']);
     expect(merged?.startsAt).toBe('2026-12-15T20:30:00+03:00');
+  });
+});
+
+describe('kaynağından kaldırılan etkinlik', () => {
+  const now = new Date('2026-12-20T12:00:00+03:00');
+  const ev = (lastSeen: string) =>
+    makeEvent('ev-w', {
+      startsAt: '2026-12-25T20:00:00+03:00',
+      endsAt: '2026-12-25T22:00:00+03:00',
+      sessions: [{ startsAt: '2026-12-25T20:00:00+03:00', soldOut: false }],
+      verified: false,
+      lastSeen,
+    });
+  const horizonFor = (e: ReturnType<typeof ev>, iso: string) =>
+    new Map(e.sources.map((s) => [s.source, Date.parse(iso)]));
+
+  it('kaynak okunuyor ama 4 gündür listelemiyorsa yayından çekilir', () => {
+    const old = ev('2026-12-14T12:00:00+03:00');
+    const out = splitWithdrawnEvents(
+      [old],
+      horizonFor(old, '2027-01-10T20:00:00+03:00'),
+      new Set(),
+      now,
+    );
+    expect(out.kept).toHaveLength(0);
+    expect(out.withdrawnByMonth.get('2026-12')?.[0]?.status).toBe('stale');
+  });
+
+  it('kaynak okunamadıysa, liste o tarihe ulaşmıyorsa ya da yeni görüldüyse kalır', () => {
+    const old = ev('2026-12-14T12:00:00+03:00');
+    const fresh = ev('2026-12-19T12:00:00+03:00');
+    const far = horizonFor(old, '2027-01-10T20:00:00+03:00');
+    expect(splitWithdrawnEvents([old], new Map(), new Set(), now).kept).toHaveLength(1);
+    expect(
+      splitWithdrawnEvents([old], horizonFor(old, '2026-12-22T20:00:00+03:00'), new Set(), now)
+        .kept,
+    ).toHaveLength(1);
+    expect(splitWithdrawnEvents([fresh], far, new Set(), now).kept).toHaveLength(1);
+    expect(splitWithdrawnEvents([old], far, new Set([old.id]), now).kept).toHaveLength(1);
   });
 });

@@ -93,6 +93,11 @@ jobs:
             BODY="Ubigo sağlık kontrolü başarısız oldu."
           fi
           FULL_BODY="$(printf '%s\n\nÇalıştırma kaydı: %s\n' "$BODY" "$RUN_URL")"
-          gh issue create \
-            --title "[Sağlık] Kaynak güncelliği veya bağlantı kontrolü başarısız" \
-            --body "$FULL_BODY" || true
+          TITLE="[Sağlık] Kaynak güncelliği veya bağlantı kontrolü başarısız"
+          # Aynı uyarı zaten açıksa yenisini açma, altına ekle
+          OPEN="$(gh issue list --state open --limit 100 --json number,title --jq "map(select(.title == \"$TITLE\")) | .[0].number // empty")"
+          if [ -n "$OPEN" ]; then
+            gh issue comment "$OPEN" --body "$FULL_BODY" || true
+          else
+            gh issue create --title "$TITLE" --body "$FULL_BODY" || true
+          fi

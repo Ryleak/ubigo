@@ -5,6 +5,7 @@ import {
   buildSevenDayStrip,
   filterAndSortEvents,
   formatEventDateRangeTr,
+  formatEventUntilTr,
   formatPriceRange,
   isEventNewlyAnnounced,
   type EventItem,
@@ -175,5 +176,12 @@ describe('gün boyu (allDay) kayıtlar', () => {
     expect(formatEventDateRangeTr('2026-12-14T00:00:00+03:00', '2026-12-14T23:59:00+03:00')).toBe(
       '14 Ara · gün boyu',
     );
+  });
+});
+
+describe('gün boyu aralıklı etkinlik', () => {
+  it('bitiş gününü "Son gün" olarak yazar', () => {
+    expect(formatEventUntilTr('2026-12-20T23:59:00+03:00')).toBe('Son gün 20 Ara');
+    expect(formatEventUntilTr()).toBe('Gün boyu');
   });
 });

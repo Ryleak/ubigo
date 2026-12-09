@@ -1,11 +1,15 @@
 import { access, mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { resolveCityConfig } from '../cities/registry.js';
-import { createEventCollectorsForCity } from '../collectors/events/index.js';
+import { createEventCollectorsForCity, EVENT_SOURCE_CONFIGS } from '../collectors/events/index.js';
 import type { CollectorResult } from '../collectors/base.js';
-import type { SourceRunMetric } from '../core/anomaly.js';
+import { sourceQuarantineReason, type SourceRunMetric } from '../core/anomaly.js';
 import { evaluateEventAnomalyGate, type EventAnomalyReport } from '../core/event-anomaly.js';
-import { mergeAndWriteArchiveMonths, partitionEventsForArchive } from '../core/event-archive.js';
+import {
+  mergeAndWriteArchiveMonths,
+  partitionEventsForArchive,
+  splitWithdrawnEvents,
+} from '../core/event-archive.js';
 import { dedupeEvents } from '../core/event-dedupe.js';
 import { PoliteHttpClient } from '../core/http.js';
 import type { CityMeta, CitySourceMeta } from '../core/shard.js';
@@ -111,7 +115,8 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
   let mergedCount = baseMerged.mergedCount;
   let addedCount = baseMerged.addedCount;
 
-  const sourceRunMetrics: SourceRunMetric[] = [];
+  /** Bu çalışmada başarıyla okunan kaynak → listelediği en geç etkinlik zamanı. */
+  const sourceHorizon = new Map<string, number>();
   const sourceUpdates: CitySourceMeta[] = [];
 
   if (!options.curatedOnly) {
@@ -140,7 +145,7 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
         ...(prevMetaSrc?.lastModified ? { lastModified: prevMetaSrc.lastModified } : {}),
       });
 
-      sourceRunMetrics.push({
+      const run: SourceRunMetric = {
         source: res.source,
         status: res.status,
         rawCount: res.rawCount,
@@ -149,9 +154,28 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
         ...(prevMetaSrc?.itemCount !== undefined
           ? { previousItemCount: prevMetaSrc.itemCount }
           : {}),
-      });
+      };
+      const quarantine = sourceQuarantineReason(run);
 
-      if (res.status === 'ok') {
+      if (quarantine) {
+        console.warn(`::warning::[${res.source}] ${quarantine}`);
+        sourceUpdates.push({
+          name: res.source,
+          status: 'error',
+          lastFetchedAt: prevMetaSrc?.lastFetchedAt ?? res.fetchedAt,
+          itemCount: prevMetaSrc?.itemCount ?? 0,
+          error: quarantine,
+        });
+      } else if (res.status === 'ok') {
+        sourceHorizon.set(
+          res.source,
+          Math.max(
+            0,
+            ...res.items.map((e) =>
+              Math.max(...e.sessions.map((s) => Date.parse(s.startsAt)), Date.parse(e.startsAt)),
+            ),
+          ),
+        );
         const merged = dedupeEvents(workingEvents, res.items, nowIso);
         workingEvents = merged.events;
         allConflicts.push(...merged.conflicts);
@@ -190,11 +214,22 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
     }
   }
 
-  const partitioned = partitionEventsForArchive(workingEvents, now);
+  const { kept, withdrawnByMonth, withdrawnCount } = splitWithdrawnEvents(
+    workingEvents,
+    sourceHorizon,
+    new Set(curatedEvents.map((e) => e.id)),
+    now,
+  );
+  if (withdrawnCount > 0) {
+    console.log(`• Kaynağından kaldırılan ${withdrawnCount} etkinlik yayından çekildi.`);
+  }
+  const partitioned = partitionEventsForArchive(kept, now);
   const anomaly = evaluateEventAnomalyGate({
-    previousEvents: activePrev,
+    // Günü geçip arşive giden kayıtlar düşüş sayılmaz.
+    previousEvents: partitionEventsForArchive(activePrev, now).active,
     nextEvents: partitioned.active,
-    sourceRuns: sourceRunMetrics,
+    // Kaynak bazlı sorunlar yukarıda karantinaya alındı; kapı yalnız toplamı denetler.
+    sourceRuns: [],
   });
 
   if (!anomaly.passed) {
@@ -220,8 +255,12 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
   if (!options.dryRun) {
     await writeFile(currentEventsPath, `${JSON.stringify(partitioned.active, null, 2)}\n`, 'utf8');
     await mergeAndWriteArchiveMonths(cityDir, partitioned.archivedByMonth);
+    await mergeAndWriteArchiveMonths(cityDir, withdrawnByMonth);
 
     const sourceMap = new Map(prevMeta.sources.map((s) => [s.name, s]));
+    const disabledSources = new Set(
+      EVENT_SOURCE_CONFIGS.filter((c) => c.disabled).map((c) => c.name),
+    );
     for (const u of sourceUpdates) {
       sourceMap.set(u.name, u);
     }
@@ -232,7 +271,7 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
         ...prevMeta.counts,
         events: partitioned.active.length,
       },
-      sources: [...sourceMap.values()],
+      sources: [...sourceMap.values()].filter((s) => !disabledSources.has(s.name)),
     };
     await writeFile(metaPath, `${JSON.stringify(nextMeta, null, 2)}\n`, 'utf8');
 

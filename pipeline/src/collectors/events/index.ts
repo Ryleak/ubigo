@@ -41,7 +41,7 @@ export function createEventCollectorsForCity(
   bounds?: CityBounds,
 ): Collector<UbigoEvent>[] {
   return EVENT_SOURCE_CONFIGS.filter(
-    (config) => !config.cities || config.cities.includes(citySlug),
+    (config) => !config.disabled && (!config.cities || config.cities.includes(citySlug)),
   ).map((config) => {
     const resolvedUrl = config.cityUrls?.[citySlug] ?? config.sourceUrl;
     const resolvedConfig: EventSourceConfig =

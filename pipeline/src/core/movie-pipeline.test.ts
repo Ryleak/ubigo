@@ -216,13 +216,20 @@ describe('Movie Dedupe, Lifecycle & Cinema Anomaly Gate', () => {
         city: 'ankara',
         fixturesDir: path.join(tmpDir, 'pipeline', 'fixtures', 'movies-corrupt'),
       });
-      expect(outcome.exitCode).toBe(1);
-      expect(outcome.anomalyReport.passed).toBe(false);
+      // Bozuk kaynak karantinaya alınır: akış sürer, kaynağın hiçbir yeni kaydı yayına girmez.
+      expect(outcome.exitCode).toBe(0);
       const after = await readFile(
         path.join(tmpDir, 'data', 'ankara', 'movies', 'current.json'),
         'utf8',
       );
-      expect(after).toBe(before);
+      const ids = (json: string) =>
+        new Set((JSON.parse(json) as { id: string }[]).map((x) => x.id));
+      const beforeIds = ids(before);
+      expect([...ids(after)].filter((id) => !beforeIds.has(id))).toEqual([]);
+      const meta = JSON.parse(
+        await readFile(path.join(tmpDir, 'data', 'ankara', 'meta.json'), 'utf8'),
+      ) as { sources: { name: string; status: string }[] };
+      expect(meta.sources.find((s) => s.name === 'baskasinema')?.status).toBe('error');
     } finally {
       await rm(tmpDir, { recursive: true, force: true });
     }

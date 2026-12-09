@@ -185,3 +185,54 @@ export function extractErimtanCandidates(html: string, pageUrl: string): RawEven
   }
   return out;
 }
+
+// ---------------------------------------------------------------- Institut français Ankara
+
+/**
+ * `ifturquie.org/etkinlik/{slug}/` sayfası: `<h1><span>ad</span></h1>` ve
+ * `<div class="etkinlik_image_bottom_text"><strong>mekân</strong><br/>GG.AA.YYYY SS:DD<br/>[GG.AA.YYYY]`.
+ * Ankara sayfası başka şehirlerin etkinliklerine de bağlantı verir; mekânda Ankara'ya ait bir
+ * işaret yoksa kayıt alınmaz. Bitiş tarihi olanlar gün boyu aralık sayılır.
+ */
+const IFT_ANKARA_RE =
+  /ankara|çankaya|congresium|yıldız|kavaklıdere|doğan taşdelen|atatürk sanat merkezi|cermodern|cso ada/i;
+
+export function extractIfturquieCandidates(html: string): RawEventCandidate[] {
+  if (html.length > MAX_HTML_BYTES) return [];
+  const name = stripTags(/<h1\b[^>]*>([\s\S]{1,600}?)<\/h1>/i.exec(html)?.[1] ?? '');
+  const url =
+    /<link\b[^>]*rel=["']canonical["'][^>]*href=["'](https:\/\/www\.ifturquie\.org\/etkinlik\/[^"']{1,300})["']/i.exec(
+      html,
+    )?.[1];
+  const box =
+    /class=["']etkinlik_image_bottom_text["'][^>]*>\s*<strong>([\s\S]{1,300}?)<\/strong>\s*<br\s*\/?>\s*(\d{2})\.(\d{2})\.(\d{4}) (\d{2}):(\d{2})\s*<br\s*\/?>\s*(?:(\d{2})\.(\d{2})\.(\d{4}))?/i.exec(
+      html,
+    );
+  if (!name || !url || !box) return [];
+  const [, rawVenue = '', d, m, y, hh, mm, ed, em, ey] = box;
+  const place = stripTags(rawVenue);
+  if (!IFT_ANKARA_RE.test(place)) return [];
+  const day = `${y}-${m}-${d}`;
+  const endDay = ed ? `${ey}-${em}-${ed}` : undefined;
+  const isRange = endDay !== undefined && endDay > day;
+  const slug = url.replace(/\/$/, '').split('/').pop() ?? '';
+  return [
+    {
+      externalId: `ifturquie-${slug.slice(0, 80)}`,
+      name,
+      // Aralıklı kayıtlar sergi/fuar, tek günlükler gösteri ya da söyleşi
+      eventTypeHint: isRange ? `sergi ${name}` : name,
+      ...(isRange
+        ? {
+            startsAtRaw: `${day}T00:00:00+03:00`,
+            endsAtRaw: `${endDay}T23:59:00+03:00`,
+            allDay: true,
+          }
+        : { startsAtRaw: `${day}T${hh}:${mm}:00+03:00` }),
+      venueName: /^ankara$/i.test(place) ? 'Ankara' : (place.split(',')[0]?.trim() ?? place),
+      venueAddress: place,
+      venueCity: 'Ankara',
+      url,
+    },
+  ];
+}

@@ -1,4 +1,11 @@
+import { readdirSync, readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
+
+const ARCHIVE_DIR = 'data/ankara/events/archive';
+const archiveCount = readdirSync(ARCHIVE_DIR).reduce(
+  (n, f) => n + (JSON.parse(readFileSync(`${ARCHIVE_DIR}/${f}`, 'utf8')) as unknown[]).length,
+  0,
+);
 
 const PAGES = [
   { url: '/ankara/etkinlik/', nav: 'Etkinlik sayfaları' },
@@ -13,6 +20,7 @@ const PAGES = [
 
 for (const { url, nav } of PAGES) {
   test(`${url} sayfalanır, sayfa adreste saklanır, yatay taşma olmaz`, async ({ page }) => {
+    test.skip(url.endsWith('/arsiv/') && archiveCount <= 12, 'Arşiv tek sayfa');
     await page.goto(url, { waitUntil: 'networkidle' });
     const pager = page.getByRole('navigation', { name: nav, exact: true });
     const first = await page.locator('main article').first().innerText();

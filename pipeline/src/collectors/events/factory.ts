@@ -93,8 +93,9 @@ export function createEventCollector(
             headers: {
               Accept: 'text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8',
             },
-            ...(ctx.etag ? { etag: ctx.etag } : {}),
-            ...(ctx.lastModified ? { lastModified: ctx.lastModified } : {}),
+            // İndeks değişmese de izlenen sayfaların seansları değişebilir.
+            ...(ctx.etag && !config.followLinks ? { etag: ctx.etag } : {}),
+            ...(ctx.lastModified && !config.followLinks ? { lastModified: ctx.lastModified } : {}),
             allowedHosts: config.allowedHosts,
           });
 

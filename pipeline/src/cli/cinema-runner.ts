@@ -3,7 +3,7 @@ import path from 'node:path';
 import { resolveCityConfig } from '../cities/registry.js';
 import type { CollectorResult } from '../collectors/base.js';
 import { createAllMovieCollectors } from '../collectors/movies/index.js';
-import type { SourceRunMetric } from '../core/anomaly.js';
+import { sourceQuarantineReason, type SourceRunMetric } from '../core/anomaly.js';
 import { PoliteHttpClient } from '../core/http.js';
 import { evaluateMovieAnomalyGate, type MovieAnomalyReport } from '../core/movie-anomaly.js';
 import { dedupeMovies, reconcileMovieLifecycle } from '../core/movie-dedupe.js';
@@ -102,7 +102,6 @@ export async function runCinemaPipeline(options: RunCinemaOptions): Promise<RunC
   let mergedCount = baseMerged.mergedCount;
   let addedCount = baseMerged.addedCount;
 
-  const sourceRunMetrics: SourceRunMetric[] = [];
   const sourceUpdates: CitySourceMeta[] = [];
 
   if (!options.curatedOnly) {
@@ -137,7 +136,7 @@ export async function runCinemaPipeline(options: RunCinemaOptions): Promise<RunC
         ...(prevMetaSrc?.lastModified ? { lastModified: prevMetaSrc.lastModified } : {}),
       });
 
-      sourceRunMetrics.push({
+      const run: SourceRunMetric = {
         source: res.source,
         status: res.status,
         rawCount: res.rawCount,
@@ -146,9 +145,19 @@ export async function runCinemaPipeline(options: RunCinemaOptions): Promise<RunC
         ...(prevMetaSrc?.itemCount !== undefined
           ? { previousItemCount: prevMetaSrc.itemCount }
           : {}),
-      });
+      };
+      const quarantine = sourceQuarantineReason(run);
 
-      if (res.status === 'ok') {
+      if (quarantine) {
+        console.warn(`::warning::[${res.source}] ${quarantine}`);
+        sourceUpdates.push({
+          name: res.source,
+          status: 'error',
+          lastFetchedAt: prevMetaSrc?.lastFetchedAt ?? res.fetchedAt,
+          itemCount: prevMetaSrc?.itemCount ?? 0,
+          error: quarantine,
+        });
+      } else if (res.status === 'ok') {
         const merged = dedupeMovies(workingMovies, res.items, nowIso);
         workingMovies = merged.movies;
         allConflicts.push(...merged.conflicts);
@@ -197,9 +206,10 @@ export async function runCinemaPipeline(options: RunCinemaOptions): Promise<RunC
   const activeMovies = reconciled.filter((m) => m.status === 'active');
 
   const anomaly = evaluateMovieAnomalyGate({
-    previousMovies: activePrev,
+    // Vizyondan kalkanlar düşüş sayılmaz; kaynak bazlı sorunlar yukarıda karantinaya alındı.
+    previousMovies: reconcileMovieLifecycle(activePrev, now).filter((m) => m.status === 'active'),
     nextMovies: activeMovies,
-    sourceRuns: sourceRunMetrics,
+    sourceRuns: [],
   });
 
   if (!anomaly.passed) {

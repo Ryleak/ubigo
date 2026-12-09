@@ -15,14 +15,15 @@ permissions:
   contents: read
 
 concurrency:
-  group: data-${{ github.workflow }}
+  # Tüm veri akışları ana dala yazar: aynı anda yalnız biri çalışır
+  group: data-main
   cancel-in-progress: false
 
 jobs:
   collect:
     name: Collect Places (OSM) & Weather
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     permissions:
       contents: read
     steps:
@@ -116,7 +117,7 @@ jobs:
   commit:
     name: Commit Updated City Data
     needs: [collect, validate]
-    if: success() && inputs.dry_run != true
+    if: success() && inputs.dry_run != true && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -158,6 +159,8 @@ jobs:
           git add data/ pipeline/review/
           git commit -m "[data] Ankara mekan ve hava durumu güncellemesi"
           gh auth setup-git
+          # Akış çalışırken ana dala başka commit gelmişse üstüne taşı
+          git pull --rebase --autostash origin main
           git push origin HEAD:main
 
   report-failure:
@@ -198,9 +201,14 @@ jobs:
             BODY="Mekan pipeline doğrulama aşamasında durduruldu."
           fi
           FULL_BODY="$(printf '%s\n\nÇalıştırma kaydı: %s\n' "$BODY" "$RUN_URL")"
-          gh issue create \
-            --title "[Anomali] Mekan veri güncellemesi durduruldu" \
-            --body "$FULL_BODY" || true
+          TITLE="[Anomali] Mekan veri güncellemesi durduruldu"
+          # Aynı uyarı zaten açıksa yenisini açma, altına ekle
+          OPEN="$(gh issue list --state open --limit 100 --json number,title --jq "map(select(.title == \"$TITLE\")) | .[0].number // empty")"
+          if [ -n "$OPEN" ]; then
+            gh issue comment "$OPEN" --body "$FULL_BODY" || true
+          else
+            gh issue create --title "$TITLE" --body "$FULL_BODY" || true
+          fi
 
   deploy:
     name: Deploy Updated Site to Pages

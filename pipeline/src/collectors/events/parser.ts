@@ -18,6 +18,7 @@ import {
 } from './layouts.js';
 import {
   extractErimtanCandidates,
+  extractIfturquieCandidates,
   extractIfPerformanceCandidates,
   extractJollyJokerCandidates,
 } from './layouts-venues.js';
@@ -95,7 +96,8 @@ export type EventHtmlLayout =
   | 'bubilet-rsc'
   | 'jollyjoker-cards'
   | 'ifperformance-json'
-  | 'erimtan';
+  | 'erimtan'
+  | 'ifturquie';
 
 function extractLayoutCandidates(
   html: string,
@@ -122,6 +124,8 @@ function extractLayoutCandidates(
       return extractIfPerformanceCandidates(html);
     case 'erimtan':
       return extractErimtanCandidates(html, pageUrl);
+    case 'ifturquie':
+      return extractIfturquieCandidates(html);
     default:
       return [];
   }
@@ -252,8 +256,8 @@ const KNOWN_ANKARA_STAGES: KnownStage[] = [
     aliases: ['institut francais', 'fransiz kultur'],
     name: 'Institut français Ankara',
     district: 'Çankaya',
-    neighborhood: 'tunus-bestekar',
-    geo: { lat: 39.9065, lng: 32.8588 },
+    // Konrad Adenauer Cd. No 30, Yıldız (kurumun kendi etkinlik sayfası)
+    neighborhood: 'cankaya-yildiz',
   },
   {
     aliases: ['genclik parki', 'abb genclik parki', 'genclik parki buyuk sahne'],
@@ -856,7 +860,11 @@ function parseJsonLdNode(node: unknown, out: RawEventCandidate[]): void {
       : [getString(addrRec, 'streetAddress'), getString(addrRec, 'addressLocality')]
           .filter(Boolean)
           .join(', ');
-  const venueCity = getString(addrRec, 'addressLocality') ?? getString(addrRec, 'addressRegion');
+  // Türkiye'de addressLocality çoğu kez ilçedir ("Çankaya"); il addressRegion'da olur.
+  const venueCity =
+    [getString(addrRec, 'addressLocality'), getString(addrRec, 'addressRegion')]
+      .filter(Boolean)
+      .join(' ') || undefined;
 
   const offer = extractOfferData(rec['offers']);
   const explicitFree = rec['isAccessibleForFree'] === true || offer.isFree === true;

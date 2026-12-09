@@ -170,7 +170,10 @@ export function buildSevenDayStrip(events: readonly EventItem[], now = new Date(
 
     let count = 0;
     for (const ev of events) {
-      if (ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === dateKey)) {
+      if (
+        allDayCovers(ev, dateKey) ||
+        ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === dateKey)
+      ) {
         count += 1;
       }
     }
@@ -283,6 +286,13 @@ export function formatEventDateRangeTr(startIso: string, endIso?: string): strin
   return !b || a === b ? `${label(a)} · gün boyu` : `${label(a)} – ${label(b)}`;
 }
 
+/** Gün boyu kayıt kartında aralık yerine "Son gün 20 Ara" / "Gün boyu". */
+export function formatEventUntilTr(endIso?: string): string {
+  if (!endIso) return 'Gün boyu';
+  const k = getIstanbulDateKey(endIso);
+  return `Son gün ${Number(k.slice(8, 10))} ${TR_MONTHS_SHORT[Number(k.slice(5, 7)) - 1] ?? ''}`;
+}
+
 /** Gün boyu kaydın (sergi vb.) verilen gün anahtarını kapsayıp kapsamadığı. */
 function allDayCovers(ev: EventItem, dayKey: string): boolean {
   if (!ev.allDay) return false;
@@ -357,6 +367,38 @@ function eventMatchesTimeWindow(ev: EventItem, timeWindow: TimeWindowFilter, now
 export interface EventWithDistance {
   event: EventItem;
   distanceKm?: number;
+  /** Gün boyu aralıklı kayıtlar için kartta gösterilecek gün (YYYY-MM-DD, İstanbul). */
+  displayDayKey?: string;
+}
+
+/**
+ * Gün boyu aralıklı kayıt (sergi vb.) her güne ayrı düşer: bakılan pencerenin ilk kapsanan günü,
+ * "tüm tarihler"de bugün (henüz başlamadıysa başlangıç günü).
+ */
+function allDayDisplayKey(
+  ev: EventItem,
+  timeWindow: TimeWindowFilter,
+  now: Date,
+): string | undefined {
+  if (!ev.allDay) return undefined;
+  const todayKey = getIstanbulDateKey(now);
+  const tomorrowKey = addIstanbulDays(todayKey, 1);
+  let candidates: string[];
+  if (timeWindow === 'today') candidates = [todayKey];
+  else if (timeWindow === 'tomorrow') candidates = [tomorrowKey];
+  else if (timeWindow === 'weekend') candidates = [...getWeekendDateKeys(now)].sort();
+  else if (timeWindow.startsWith('day:')) candidates = [timeWindow.slice(4)];
+  else candidates = [];
+  const hit = candidates.find((k) => allDayCovers(ev, k));
+  if (hit) return hit;
+  const start = getIstanbulDateKey(ev.startsAt);
+  return start > todayKey ? start : todayKey;
+}
+
+function sortMs(r: EventWithDistance): number {
+  return r.displayDayKey
+    ? Date.parse(`${r.displayDayKey}T00:00:00+03:00`)
+    : Date.parse(r.event.startsAt);
 }
 
 export function filterAndSortEvents(
@@ -383,9 +425,11 @@ export function filterAndSortEvents(
     }
 
     const distanceKm = userGeo && ev.venue.geo ? haversineKm(userGeo, ev.venue.geo) : undefined;
+    const displayDayKey = allDayDisplayKey(ev, filters.timeWindow, now);
     matched.push({
       event: ev,
       ...(distanceKm !== undefined ? { distanceKm } : {}),
+      ...(displayDayKey ? { displayDayKey } : {}),
     });
   }
 
@@ -399,7 +443,7 @@ export function filterAndSortEvents(
       const pb = b.event.isFree ? 0 : (b.event.priceMin ?? 99999);
       if (pa !== pb) return pa - pb;
     }
-    return Date.parse(a.event.startsAt) - Date.parse(b.event.startsAt);
+    return sortMs(a) - sortMs(b);
   });
 
   return matched;

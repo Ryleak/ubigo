@@ -7,6 +7,8 @@ export interface EventSourceConfig {
   readonly sourceUrl: string;
   readonly cityUrls?: Readonly<Record<string, string>>;
   readonly cities?: readonly string[];
+  /** Kapalı kaynak: site artık erişilemiyor ya da kazımaya kapalı (neden `docs/SOURCES.md`). */
+  readonly disabled?: boolean;
   readonly allowedHosts: readonly string[];
   readonly disallowedPathPrefixes?: readonly string[];
   readonly ticketProviderLabel: string;
@@ -57,7 +59,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     rateLimitPerDay: 320,
     minDelayMs: 1500,
     defaultEventType: 'tiyatro',
-    expectedPeriodHours: 6,
+    expectedPeriodHours: 14,
   },
   {
     name: 'operabale',
@@ -76,7 +78,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     rateLimitPerDay: 24,
     minDelayMs: 1500,
     defaultEventType: 'opera-bale',
-    expectedPeriodHours: 6,
+    expectedPeriodHours: 14,
   },
   {
     name: 'csoada',
@@ -90,7 +92,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     rateLimitPerDay: 24,
     minDelayMs: 1500,
     defaultEventType: 'klasik-muzik',
-    expectedPeriodHours: 6,
+    expectedPeriodHours: 14,
   },
   {
     name: 'abb-kultur',
@@ -165,7 +167,14 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   {
     name: 'ifturquie',
     tier: 1,
-    sourceUrl: 'https://www.ifturquie.org/tr/etkinlikler/',
+    // Ankara sayfası güncel etkinlikleri listeler; tarih ve mekân etkinlik sayfasından okunur.
+    sourceUrl: 'https://www.ifturquie.org/ankara/',
+    cities: ['ankara'],
+    htmlLayout: 'ifturquie',
+    followLinks: {
+      pattern: String.raw`^https://www\.ifturquie\.org/etkinlik/[a-z0-9%-]+/$`,
+      max: 30,
+    },
     allowedHosts: ['ifturquie.org'],
     ticketProviderLabel: 'Institut français',
     license: 'Institut français Kamuya Açık Takvim',
@@ -179,11 +188,17 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   {
     name: 'dansara',
     tier: 2,
-    sourceUrl: 'https://dansara.app/ankara',
+    // Şehir sayfası gece bağlantılarını listeler; her gece sayfasında DanceEvent JSON-LD var.
+    sourceUrl: 'https://dansara.app/dans-gecesi/ankara',
     cityUrls: {
-      ankara: 'https://dansara.app/ankara',
-      istanbul: 'https://dansara.app/istanbul',
-      izmir: 'https://dansara.app/izmir',
+      ankara: 'https://dansara.app/dans-gecesi/ankara',
+      istanbul: 'https://dansara.app/dans-gecesi/istanbul',
+      izmir: 'https://dansara.app/dans-gecesi/izmir',
+    },
+    disallowedPathPrefixes: ['/admin', '/davet/'],
+    followLinks: {
+      pattern: String.raw`^https://dansara\.app/gece/[a-z0-9-]+$`,
+      max: 40,
     },
     allowedHosts: ['dansara.app'],
     ticketProviderLabel: 'Dansara',
@@ -220,6 +235,8 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   {
     name: 'spotla',
     tier: 2,
+    // Collector'a 403 dönüyor (2026-12-09).
+    disabled: true,
     sourceUrl: 'https://spotla.com.tr/ankara',
     allowedHosts: ['spotla.com.tr'],
     ticketProviderLabel: 'Spotla',
@@ -227,7 +244,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     rateLimitPerDay: 16,
     minDelayMs: 1500,
     defaultEventType: 'atolye',
-    expectedPeriodHours: 12,
+    expectedPeriodHours: 14,
   },
   {
     name: 'u-concert',
@@ -240,7 +257,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     rateLimitPerDay: 16,
     minDelayMs: 1500,
     defaultEventType: 'konser',
-    expectedPeriodHours: 6,
+    expectedPeriodHours: 14,
   },
   {
     name: 'bubilet',
@@ -255,11 +272,13 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     rateLimitPerDay: 24,
     minDelayMs: 1500,
     defaultEventType: 'konser',
-    expectedPeriodHours: 6,
+    expectedPeriodHours: 14,
   },
   {
     name: 'biletinial',
     tier: 2,
+    // Şehir sayfası kaldırıldı, 404'e yönleniyor (2026-12-09). Sinema seansları ayrı collector'da.
+    disabled: true,
     sourceUrl: 'https://biletinial.com/tr-tr/sehir/ankara',
     cityUrls: {
       ankara: 'https://biletinial.com/tr-tr/sehir/ankara',
@@ -273,11 +292,13 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     rateLimitPerDay: 24,
     minDelayMs: 1500,
     defaultEventType: 'tiyatro',
-    expectedPeriodHours: 6,
+    expectedPeriodHours: 14,
   },
   {
     name: 'mobilet',
     tier: 2,
+    // Şehir sayfası 404, şehir filtresi robots.txt ile yasak (2026-12-09).
+    disabled: true,
     sourceUrl: 'https://mobilet.com/tr/etkinlikler/ankara/',
     cityUrls: {
       ankara: 'https://mobilet.com/tr/etkinlikler/ankara/',
@@ -290,7 +311,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     rateLimitPerDay: 16,
     minDelayMs: 1500,
     defaultEventType: 'konser',
-    expectedPeriodHours: 6,
+    expectedPeriodHours: 14,
   },
   {
     name: 'biletmio',
@@ -302,7 +323,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     rateLimitPerDay: 16,
     minDelayMs: 1500,
     defaultEventType: 'konser',
-    expectedPeriodHours: 12,
+    expectedPeriodHours: 14,
   },
   // ================= Tier 2: Gece hayatı biletçisi (herkese açık JSON API) =================
   {
@@ -320,7 +341,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     rateLimitPerDay: 8,
     minDelayMs: 2000,
     defaultEventType: 'konser',
-    expectedPeriodHours: 12,
+    expectedPeriodHours: 14,
   },
   {
     name: 'ifperformance',
@@ -335,7 +356,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     rateLimitPerDay: 8,
     minDelayMs: 2000,
     defaultEventType: 'konser',
-    expectedPeriodHours: 12,
+    expectedPeriodHours: 14,
   },
   {
     name: 'erimtan',
@@ -383,7 +404,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     rateLimitPerDay: 8,
     minDelayMs: 2000,
     defaultEventType: 'konser',
-    expectedPeriodHours: 12,
+    expectedPeriodHours: 14,
     jsonEventPathPrefix: '/tr/event/',
   },
   // ================= Tier 1: Üniversite konser salonu (sunucu HTML) =================
