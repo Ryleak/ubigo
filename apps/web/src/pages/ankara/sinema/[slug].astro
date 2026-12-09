@@ -3,16 +3,11 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Badge from '../../../components/Badge.astro';
 import MovieDetailActions from '../../../components/MovieDetailActions';
 import MoviePoster from '../../../components/MoviePoster';
+import ShowtimeDayPicker, { type DayPickerShowtime } from '../../../components/ShowtimeDayPicker';
 import PlaceCard from '../../../components/PlaceCard.astro';
-import {
-  ankaraMovies,
-  getNearbyDiningForCinema,
-  type MovieItem,
-  type MovieShowtime,
-} from '../../../lib/data';
-import { formatEventDateTimeTr, getIstanbulDateKey } from '../../../lib/events';
+import { ankaraMovies, getNearbyDiningForCinema, type MovieItem } from '../../../lib/data';
+import { getIstanbulDateKey } from '../../../lib/events';
 import { formatDistance } from '../../../lib/geo';
-import { buildGoogleCalendarUrl } from '../../../lib/ics';
 import {
   LANGUAGE_LABELS,
   formatMovieReleaseDateTr,
@@ -51,16 +46,24 @@ const upcoming = isMovieUpcoming(movie, todayKey);
 const runtimeLabel = formatRuntimeTr(movie.runtimeMin);
 const reportUrl = buildReportFormUrl(`${movie.name} (/ankara/sinema/${movie.slug}/)`);
 
-// Group showtimes chronologically by cinema hall
-const showtimesByHall = new Map<string, { cinemaName: string; items: MovieShowtime[] }>();
-for (const st of movie.showtimes) {
-  const existing = showtimesByHall.get(st.cinemaId);
-  if (existing) {
-    existing.items.push(st);
-  } else {
-    showtimesByHall.set(st.cinemaId, { cinemaName: st.cinemaName, items: [st] });
-  }
-}
+// Gün seçici için düz seans listesi (salona göre gruplanır)
+const dayPickerShowtimes: DayPickerShowtime[] = [...movie.showtimes]
+  .sort((a, b) => a.startsAt.localeCompare(b.startsAt))
+  .map((st) => {
+    const hallInfo = getCinemaHallInfo(st.cinemaId);
+    return {
+      startsAt: st.startsAt,
+      groupKey: st.cinemaId,
+      groupTitle: st.cinemaName,
+      ...(hallInfo?.placeId ? { groupHref: `${base}/ankara/mekan/${hallInfo.placeId}/` } : {}),
+      ...(hallInfo
+        ? { groupSubtitle: `${hallInfo.neighborhoodLabel} · ${hallInfo.district}` }
+        : {}),
+      ...(hallInfo?.isIndependent ? { groupBadge: 'Bağımsız Sinema' } : {}),
+      detail: `${st.format} · ${LANGUAGE_LABELS[st.language] ?? st.language}`,
+      ...(isSafeHttpsUrl(st.ticketUrl) ? { ticketUrl: st.ticketUrl } : {}),
+    };
+  });
 
 const primaryCinemaId = movie.showtimes[0]?.cinemaId ?? 'buyulu-fener-sinemasi-kizilay';
 const primaryHall = getCinemaHallInfo(primaryCinemaId);
@@ -194,88 +197,7 @@ const primarySourceUrl = movie.sources.find((src) => isSafeHttpsUrl(src.url))?.u
             </p>
           </div>
         ) : (
-          <div class="space-y-4">
-            {[...showtimesByHall.entries()].map(([cinemaId, group]) => {
-              const hallInfo = getCinemaHallInfo(cinemaId);
-              return (
-                <div class="space-y-3 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface-alt)] p-4">
-                  <div class="flex flex-wrap items-center justify-between gap-2">
-                    <div>
-                      <h3 class="text-base font-semibold text-[var(--color-ink)]">
-                        {hallInfo?.placeId ? (
-                          <a
-                            href={`${base}/ankara/mekan/${hallInfo.placeId}/`}
-                            class="text-[var(--color-accent-ink)] hover:underline"
-                          >
-                            {group.cinemaName}
-                          </a>
-                        ) : (
-                          group.cinemaName
-                        )}
-                      </h3>
-                      {hallInfo && (
-                        <p class="text-xs text-[var(--color-muted)]">
-                          {hallInfo.neighborhoodLabel} · {hallInfo.district}
-                        </p>
-                      )}
-                    </div>
-                    {hallInfo?.isIndependent && <Badge variant="gem">Bağımsız Sinema</Badge>}
-                  </div>
-
-                  <ul class="space-y-2">
-                    {group.items.map((st) => {
-                      const safeTicketUrl = isSafeHttpsUrl(st.ticketUrl) ? st.ticketUrl : undefined;
-                      const gCalUrl = buildGoogleCalendarUrl({
-                        id: `${movie.id}-${st.cinemaId}`,
-                        name: `${movie.name} (${st.format})`,
-                        summary: movie.overview,
-                        startsAt: st.startsAt,
-                        venueName: st.cinemaName,
-                        district: 'Ankara',
-                        hall: st.format,
-                        ticketUrl: safeTicketUrl,
-                      });
-
-                      return (
-                        <li class="flex flex-col justify-between gap-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-3.5 py-2.5 sm:flex-row sm:items-center">
-                          <div class="flex flex-wrap items-center gap-2 text-xs">
-                            <span class="text-sm font-semibold text-[var(--color-ink)]">
-                              {formatEventDateTimeTr(st.startsAt)}
-                            </span>
-                            <Badge variant="accent">{st.format}</Badge>
-                            <Badge variant="neutral">
-                              {LANGUAGE_LABELS[st.language] ?? st.language}
-                            </Badge>
-                          </div>
-
-                          <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
-                            {safeTicketUrl && (
-                              <a
-                                href={safeTicketUrl}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="inline-flex min-h-10 items-center rounded-lg bg-[var(--color-accent)] px-3 text-[var(--color-on-accent)] hover:bg-[var(--color-accent-hover)]"
-                              >
-                                Bilet Al ↗
-                              </a>
-                            )}
-                            <a
-                              href={gCalUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              class="inline-flex min-h-10 items-center rounded-lg border border-[var(--color-border)] px-3 text-[var(--color-ink)] hover:border-[var(--color-ink)]"
-                            >
-                              Takvim ↗
-                            </a>
-                          </div>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </div>
-              );
-            })}
-          </div>
+          <ShowtimeDayPicker client:load label="Seans günü seç" showtimes={dayPickerShowtimes} />
         )}
       </section>
 

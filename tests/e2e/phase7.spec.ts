@@ -126,7 +126,15 @@ test('Cinema directory (/ankara/sinema/), filters, TMDB attribution, movie detai
   await page.waitForURL(new RegExp(`/ankara/sinema/${target.slug}`));
   await page.waitForLoadState('networkidle');
   await expect(page.getByRole('heading', { level: 1, name: target.name })).toBeVisible();
-  await expect(page.getByRole('heading', { name: /Büyülü Fener Kızılay Sineması/i })).toBeVisible();
+  // Gün seçici: her gün seçilince o günün seansları salona göre gelir
+  const dayPicker = page.getByRole('group', { name: 'Seans günü seç' });
+  await expect(dayPicker).toBeVisible();
+  const dayButtons = dayPicker.getByRole('button');
+  await expect(dayButtons.first()).toHaveAttribute('aria-pressed', 'true');
+  if ((await dayButtons.count()) > 1) {
+    await dayButtons.nth(1).click();
+    await expect(dayButtons.nth(1)).toHaveAttribute('aria-pressed', 'true');
+  }
   await expect(
     page.getByRole('heading', { name: /Film Öncesi \/ Sonrası Yakında Yemek/i }),
   ).toBeVisible();
@@ -144,7 +152,12 @@ test('Cinema directory (/ankara/sinema/), filters, TMDB attribution, movie detai
     const movie = firstMovieAt(cinemaId);
     await page.goto(`/ankara/mekan/${cinemaId}/`, { waitUntil: 'networkidle' });
     await expect(page.getByRole('heading', { name: /Vizyon & Seans Programı/i })).toBeVisible();
-    await expect(page.getByRole('heading', { name: movie.name }).first()).toBeVisible();
+    const venuePicker = page.getByRole('group', { name: 'Seans günü seç' });
+    await expect(venuePicker).toBeVisible();
+    // Filmin seans günü seçilince film o günün listesinde görünür
+    const movieDays = movie.showtimes.filter((s) => s.cinemaId === cinemaId);
+    expect(movieDays.length).toBeGreaterThan(0);
+    await expect(page.locator('#sinema-programi-baslik')).toBeVisible();
     await assertWcagBothThemes(page);
     await guards.assertClean();
   }

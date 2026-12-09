@@ -546,9 +546,12 @@ export default function ExploreApp({
         )}
       </section>
 
-      {/* Kategoriler — tek satır, yatay kaydırma */}
-      <section aria-label="Kategori filtreleri" class="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
-        <div class="flex gap-1">
+      {/* Kategoriler — mobilde tek satır yatay kaydırma, masaüstünde alt satıra sarar */}
+      <section
+        aria-label="Kategori filtreleri"
+        class="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:overflow-visible sm:px-0"
+      >
+        <div class="flex gap-1 sm:flex-wrap">
           <button
             type="button"
             aria-pressed={filters.category === 'tumu'}

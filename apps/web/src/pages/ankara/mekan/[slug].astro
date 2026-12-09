@@ -1,4 +1,5 @@
 ---
+import ShowtimeDayPicker, { type DayPickerShowtime } from '../../../components/ShowtimeDayPicker';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Badge from '../../../components/Badge.astro';
 import PlaceActions from '../../../components/PlaceActions';
@@ -75,6 +76,15 @@ const nearbyPlaces = ankaraPlaces
 
 const venueEvents = getEventsForVenue(place.id);
 const venueMovies = getMoviesForCinemaVenue(place.id);
+// Gün seçici için: seçilen günün seansları filme göre gruplanır.
+const venueDayPickerShowtimes: DayPickerShowtime[] = venueMovies.map(({ movie, showtime }) => ({
+  startsAt: showtime.startsAt,
+  groupKey: movie.slug,
+  groupTitle: movie.name,
+  groupHref: `${base}/ankara/sinema/${movie.slug}/`,
+  detail: `${showtime.format} · ${LANGUAGE_LABELS[showtime.language] ?? showtime.language}`,
+  ...(isSafeHttpsUrl(showtime.ticketUrl) ? { ticketUrl: showtime.ticketUrl } : {}),
+}));
 const headlineBadges = place.badges
   .filter((b) => b !== 'yeni')
   .map((b) => BADGE_LABELS[b])
@@ -344,47 +354,13 @@ const headlineBadges = place.badges
         >
           Vizyon &amp; Seans Programı
         </h2>
-        <ol class="mt-4 divide-y divide-[var(--color-border)]">
-          {venueMovies.map(({ movie, showtime }) => {
-            const d = formatEventDateParts(showtime.startsAt);
-            const safeTicketUrl = isSafeHttpsUrl(showtime.ticketUrl)
-              ? showtime.ticketUrl
-              : undefined;
-            return (
-              <li class="flex items-center gap-3 py-3">
-                <div class="flex w-12 shrink-0 flex-col items-center rounded-xl bg-[var(--color-surface-alt)] py-1.5">
-                  <span class="text-base leading-none font-semibold">{d.time}</span>
-                  <span class="mt-0.5 text-xs text-[var(--color-muted)]">
-                    {d.day} {d.month}
-                  </span>
-                </div>
-                <div class="min-w-0 flex-1">
-                  <h3 class="font-semibold">
-                    <a
-                      href={`${base}/ankara/sinema/${movie.slug}/`}
-                      class="block truncate py-0.5 hover:underline"
-                    >
-                      {movie.name}
-                    </a>
-                  </h3>
-                  <p class="text-sm text-[var(--color-muted)]">
-                    {showtime.format}, {LANGUAGE_LABELS[showtime.language] ?? showtime.language}
-                  </p>
-                </div>
-                {safeTicketUrl && (
-                  <a
-                    href={safeTicketUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-flex h-10 shrink-0 items-center rounded-xl border border-[var(--color-border)] px-3 text-sm font-medium hover:border-[var(--color-ink)]"
-                  >
-                    Bilet ↗
-                  </a>
-                )}
-              </li>
-            );
-          })}
-        </ol>
+        <div class="mt-4">
+          <ShowtimeDayPicker
+            client:load
+            label="Seans günü seç"
+            showtimes={venueDayPickerShowtimes}
+          />
+        </div>
       </section>
     )}
 

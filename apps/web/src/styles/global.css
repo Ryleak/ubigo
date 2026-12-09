@@ -167,6 +167,14 @@ html {
 .rail > * {
   scroll-snap-align: start;
 }
+/* Masaüstünde fare tekerleği yatay kaydırmaz: şerit alt satıra sarar, hiçbir çip gizli kalmaz. */
+@media (min-width: 640px) {
+  .rail {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    scroll-snap-type: none;
+  }
+}
 
 /* iOS'ta odaklanınca yakınlaştırmayı önlemek için form alanları en az 16px */
 input,
