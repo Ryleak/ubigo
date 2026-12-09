@@ -150,7 +150,13 @@ function compatibleEventType(a: EventType, b: EventType): boolean {
 }
 
 function mergeEventPair(existing: UbigoEvent, incoming: UbigoEvent, nowIso: string): UbigoEvent {
-  const sessions = mergeSessions(existing.sessions, incoming.sessions);
+  // Gün boyu (saatsiz) kayıt, aynı etkinliğin saatli kaydıyla birleşince saatli seanslar esas alınır;
+  // ikisi de gün boyuysa öyle kalır.
+  const timedOnly = Boolean(existing.allDay) !== Boolean(incoming.allDay);
+  const allDay = Boolean(existing.allDay) && Boolean(incoming.allDay);
+  const sessions = timedOnly
+    ? (existing.allDay ? incoming : existing).sessions
+    : mergeSessions(existing.sessions, incoming.sessions);
   const tickets = mergeTickets(existing.tickets, incoming.tickets);
   const sources = mergeSources(existing.sources, incoming.sources);
 
@@ -203,10 +209,16 @@ function mergeEventPair(existing: UbigoEvent, incoming: UbigoEvent, nowIso: stri
   const announcedAt = earliestIso(existing.announcedAt, incoming.announcedAt);
   const firstSeen = earliestIso(existing.firstSeen, incoming.firstSeen) ?? existing.firstSeen;
   const lastSeen = latestIso(existing.lastSeen, incoming.lastSeen);
-  const endsAt = lastSession?.endsAt ?? existing.endsAt ?? incoming.endsAt;
+  const endsAt = timedOnly
+    ? lastSession?.endsAt
+    : (lastSession?.endsAt ?? existing.endsAt ?? incoming.endsAt);
 
+  const existingRest: Partial<UbigoEvent> = { ...existing };
+  delete existingRest.allDay;
+  delete existingRest.endsAt;
   return EventSchema.parse({
-    ...existing,
+    ...existingRest,
+    ...(allDay ? { allDay: true } : {}),
     ...(summary ? { summary } : {}),
     startsAt: upcomingSession?.startsAt ?? existing.startsAt,
     ...(endsAt ? { endsAt } : {}),

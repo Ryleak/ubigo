@@ -28,6 +28,10 @@ export interface EventSourceConfig {
     readonly pattern: string;
     readonly max: number;
     readonly parseIndex?: boolean;
+    /** İzlenen sayfalar ayrı kayıt üretmez; yalnız indeks kayıtlarını (ör. saat) zenginleştirir. */
+    readonly enrichIndex?: boolean;
+    /** Bağlantıdan hemen önceki ~200 karakterde bulunması gereken işaret (ör. kart sınıfı). */
+    readonly requireContext?: string;
   };
 }
 
@@ -129,6 +133,13 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     cities: ['ankara'],
     sourceUrl: 'https://www.cermodern.org/etkinlikler',
     htmlLayout: 'cermodern-cards',
+    // Listede saat yok; tek günlük kartların saati detay sayfasındaki "Tarihi" satırından okunur.
+    followLinks: {
+      pattern: String.raw`^https://www\.cermodern\.org/[a-z0-9-]{2,120}$`,
+      max: 40,
+      enrichIndex: true,
+      requireContext: 'class="event-box"',
+    },
     allowedHosts: ['cermodern.org'],
     ticketProviderLabel: 'CerModern',
     license: 'CerModern etkinlik listesi (robots Allow /) — olgusal özet + bağlantı',
@@ -294,6 +305,66 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     expectedPeriodHours: 12,
   },
   // ================= Tier 2: Gece hayatı biletçisi (herkese açık JSON API) =================
+  {
+    name: 'jollyjoker',
+    tier: 2,
+    cities: ['ankara'],
+    // Ankara şubesinin kendi alt alanı; diğer şube alt alanları ve Ankara dışı mekânlar elenir.
+    sourceUrl: 'https://ankara.jollyjoker.com.tr/etkinlikler',
+    htmlLayout: 'jollyjoker-cards',
+    allowedHosts: ['ankara.jollyjoker.com.tr'],
+    disallowedPathPrefixes: ['/sepet', '/cuzdan', '/profilim', '/ara', '/api/'],
+    ticketProviderLabel: 'Jolly Joker',
+    license:
+      'Mekânın kendi etkinlik listesi (robots: hesap/sepet/api hariç açık) — olgusal özet + bağlantı',
+    rateLimitPerDay: 8,
+    minDelayMs: 2000,
+    defaultEventType: 'konser',
+    expectedPeriodHours: 12,
+  },
+  {
+    name: 'ifperformance',
+    tier: 2,
+    cities: ['ankara'],
+    // Sunucu yükündeki ilk 20 Ankara kaydı (Tunus + Tepe Prime); İstanbul şubesi elenir.
+    sourceUrl: 'https://www.ifperformance.com/etkinlikler/ankara',
+    htmlLayout: 'ifperformance-json',
+    allowedHosts: ['ifperformance.com'],
+    ticketProviderLabel: 'IF Performance',
+    license: 'Mekânın kendi etkinlik listesi (robots Allow /) — olgusal özet + bağlantı',
+    rateLimitPerDay: 8,
+    minDelayMs: 2000,
+    defaultEventType: 'konser',
+    expectedPeriodHours: 12,
+  },
+  {
+    name: 'erimtan',
+    tier: 1,
+    cities: ['ankara'],
+    sourceUrl: 'https://erimtanmuseum.org/tr/takvim',
+    htmlLayout: 'erimtan',
+    allowedHosts: ['erimtanmuseum.org'],
+    ticketProviderLabel: 'Erimtan Müzesi',
+    license: 'Müze takvimi (robots.txt yok/404) — olgusal özet + bağlantı',
+    rateLimitPerDay: 4,
+    minDelayMs: 2000,
+    defaultEventType: 'atolye',
+    expectedPeriodHours: 24,
+  },
+  {
+    name: 'erimtan-sergi',
+    tier: 1,
+    cities: ['ankara'],
+    sourceUrl: 'https://erimtanmuseum.org/tr/sureli-sergiler',
+    htmlLayout: 'erimtan',
+    allowedHosts: ['erimtanmuseum.org'],
+    ticketProviderLabel: 'Erimtan Müzesi',
+    license: 'Müze süreli sergiler sayfası — olgusal özet + bağlantı',
+    rateLimitPerDay: 4,
+    minDelayMs: 2000,
+    defaultEventType: 'sergi',
+    expectedPeriodHours: 24,
+  },
   {
     name: 'bugece',
     tier: 2,

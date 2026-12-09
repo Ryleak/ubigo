@@ -16,6 +16,11 @@ import {
   extractCsoCalendarCandidates,
   extractDobTemsilCandidates,
 } from './layouts.js';
+import {
+  extractErimtanCandidates,
+  extractIfPerformanceCandidates,
+  extractJollyJokerCandidates,
+} from './layouts-venues.js';
 import { extractJsonListCandidates } from './json-api.js';
 import {
   EventSchema,
@@ -45,6 +50,8 @@ export interface EventParserContext {
   jsonEventPathPrefix?: string;
   /** Kaynağa özgü sunucu HTML düzeni (ör. Bilkent'in `<div class="concert">` blokları). */
   htmlLayout?: EventHtmlLayout;
+  /** `followLinks.enrichIndex` ile alınan detay sayfaları (URL → belge). */
+  linkDocs?: ReadonlyMap<string, string>;
   /** Bu andan önce bitmiş kayıtlar atlanır (yalnız gelecek etkinlikler). */
   skipEndedBeforeIso?: string;
 }
@@ -85,17 +92,22 @@ export type EventHtmlLayout =
   | 'csoada-calendar'
   | 'abb-schedule'
   | 'dob-temsil'
-  | 'bubilet-rsc';
+  | 'bubilet-rsc'
+  | 'jollyjoker-cards'
+  | 'ifperformance-json'
+  | 'erimtan';
 
 function extractLayoutCandidates(
   html: string,
   layout: EventHtmlLayout | undefined,
+  linkDocs?: ReadonlyMap<string, string>,
+  pageUrl = '',
 ): RawEventCandidate[] {
   switch (layout) {
     case 'concert-blocks':
       return extractConcertBlockCandidates(html);
     case 'cermodern-cards':
-      return extractCermodernCandidates(html);
+      return extractCermodernCandidates(html, linkDocs);
     case 'csoada-calendar':
       return extractCsoCalendarCandidates(html);
     case 'abb-schedule':
@@ -104,6 +116,12 @@ function extractLayoutCandidates(
       return extractDobTemsilCandidates(html);
     case 'bubilet-rsc':
       return extractBubiletRscCandidates(html);
+    case 'jollyjoker-cards':
+      return extractJollyJokerCandidates(html);
+    case 'ifperformance-json':
+      return extractIfPerformanceCandidates(html);
+    case 'erimtan':
+      return extractErimtanCandidates(html, pageUrl);
     default:
       return [];
   }
@@ -141,6 +159,12 @@ interface KnownStage {
 }
 
 const KNOWN_ANKARA_STAGES: KnownStage[] = [
+  {
+    aliases: ['erimtan'],
+    name: 'Erimtan Arkeoloji ve Sanat Müzesi',
+    district: 'Altındağ',
+    neighborhood: 'ulus',
+  },
   {
     aliases: ['oda tiyatrosu'],
     name: 'Oda Tiyatrosu (Devlet Tiyatroları)',
@@ -1077,7 +1101,7 @@ export function parseEventDocument(html: string, ctx: EventParserContext): Event
   const jsonList = ctx.jsonEventPathPrefix
     ? extractJsonListCandidates(html, ctx.jsonEventPathPrefix)
     : [];
-  const layoutCards = extractLayoutCandidates(html, ctx.htmlLayout);
+  const layoutCards = extractLayoutCandidates(html, ctx.htmlLayout, ctx.linkDocs, ctx.sourceUrl);
   const rawCandidates =
     layoutCards.length > 0
       ? layoutCards

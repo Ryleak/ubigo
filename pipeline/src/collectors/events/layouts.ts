@@ -91,7 +91,33 @@ function safeHttpsHref(raw: string | undefined): string | undefined {
  * CerModern `/etkinlikler` (`event-box`) ve `/sergiler` (`exhibition-box`) kartları.
  * Listede saat yok; kayıt gün boyu (`allDay`) olarak işaretlenir, saat uydurulmaz.
  */
-export function extractCermodernCandidates(html: string): RawEventCandidate[] {
+/**
+ * CerModern detay sayfasındaki "Tarihi:" satırından saat okur ("15.12.2026 / 20.30",
+ * "14 Aralık / 20.00"). Satırdaki gün, kartın günüyle tutmazsa saat kullanılmaz.
+ */
+export function readCermodernDetailTime(detailHtml: string, dayKey: string): string | undefined {
+  const li = /<strong>\s*Tarihi\s*:?\s*<\/strong>([\s\S]{0,200}?)<\/li>/i.exec(detailHtml);
+  const text = stripTags(li?.[1] ?? '');
+  const time = /\/\s*(\d{1,2})[.:](\d{2})(?!\d)/.exec(text);
+  if (!time) return undefined;
+  const day = Number(dayKey.slice(8, 10));
+  const month = Number(dayKey.slice(5, 7));
+  const dmy = /(\d{1,2})\.(\d{1,2})\.(\d{4})/.exec(text);
+  const dm = /(\d{1,2})\s+([A-Za-zÇĞİÖŞÜçğıöşü]+)/.exec(text);
+  const sameDay = dmy
+    ? `${dmy[3]}-${pad2(dmy[2] ?? '')}-${pad2(dmy[1] ?? '')}` === dayKey
+    : dm
+      ? Number(dm[1]) === day && MONTHS[foldTr(dm[2] ?? '')] === month
+      : false;
+  const hh = Number(time[1]);
+  if (!sameDay || hh > 23) return undefined;
+  return `${dayKey}T${pad2(hh)}:${time[2]}:00+03:00`;
+}
+
+export function extractCermodernCandidates(
+  html: string,
+  detailDocs?: ReadonlyMap<string, string>,
+): RawEventCandidate[] {
   if (html.length > MAX_HTML_BYTES) return [];
   const parts = html.split(/<div\b[^>]*class=["'](?=(?:event|exhibition)-box["'])/i).slice(1);
   const out: RawEventCandidate[] = [];
@@ -113,13 +139,20 @@ export function extractCermodernCandidates(html: string): RawEventCandidate[] {
     if (!href || !name || !startKey || !endKey || endKey < startKey) continue;
     const slug = new URL(href).pathname.replace(/^\/+|\/+$/g, '').slice(0, 100);
 
+    const detail = !isExhibition && startKey === endKey ? detailDocs?.get(href) : undefined;
+    const timed = detail ? readCermodernDetailTime(detail, startKey) : undefined;
+
     out.push({
       externalId: `cermodern-${slug}`,
       name,
       eventTypeHint: isExhibition ? `sergi ${name}` : `${category} ${name}`,
-      startsAtRaw: `${startKey}T00:00:00+03:00`,
-      endsAtRaw: `${endKey}T23:59:00+03:00`,
-      allDay: true,
+      ...(timed
+        ? { startsAtRaw: timed }
+        : {
+            startsAtRaw: `${startKey}T00:00:00+03:00`,
+            endsAtRaw: `${endKey}T23:59:00+03:00`,
+            allDay: true,
+          }),
       venueName: 'CerModern',
       venueCity: 'Ankara',
       url: href,
@@ -149,7 +182,14 @@ export function extractCsoCalendarCandidates(html: string): RawEventCandidate[] 
     for (const item of list.slice(0, 40)) {
       if (!item || typeof item !== 'object') continue;
       const rec = item as Record<string, unknown>;
-      const name = typeof rec['title'] === 'string' ? stripTags(rec['title']) : '';
+      // Konuk topluluk eki ("… - Ankara DT", "… - Ankara DOB") ad değil; kaldırılınca aynı oyunun
+      // Devlet Tiyatroları / DOB kaydıyla tek kartta birleşir.
+      const title = typeof rec['title'] === 'string' ? stripTags(rec['title']) : '';
+      const company = /\s+[-–]\s+[A-Za-zÇĞİÖŞÜçğıöşü]+\s+(DT|DOB)$/u.exec(title);
+      const name = company ? title.slice(0, company.index) : title;
+      // Topluluk eki türü de söyler: DT → tiyatro, DOB → opera/bale.
+      const typeHint =
+        company?.[1] === 'DT' ? 'tiyatro' : company?.[1] === 'DOB' ? 'opera bale' : '';
       const url = safeHttpsHref(typeof rec['url'] === 'string' ? rec['url'] : undefined);
       const time =
         typeof rec['time'] === 'string' ? /^(\d{1,2})[:.](\d{2})$/.exec(rec['time'].trim()) : null;
@@ -162,7 +202,7 @@ export function extractCsoCalendarCandidates(html: string): RawEventCandidate[] 
       out.push({
         ...(idMatch ? { externalId: `csoada-${idMatch[2]}-${dayKey}` } : {}),
         name,
-        eventTypeHint: name,
+        eventTypeHint: `${typeHint} ${name}`,
         startsAtRaw,
         venueName: 'CSO Ada Ankara',
         venueCity: 'Ankara',
@@ -269,7 +309,7 @@ export function extractDobTemsilCandidates(doc: string): RawEventCandidate[] {
 // ---------------------------------------------------------------- Bubilet (Next.js RSC)
 
 /** Dengeli köşeli/süslü parantezle biten JSON dilimini döndürür (dizgi içi parantezleri atlar). */
-function sliceBalanced(s: string, start: number, maxLen = 2_000_000): string | undefined {
+export function sliceBalanced(s: string, start: number, maxLen = 2_000_000): string | undefined {
   const open = s[start];
   const close = open === '[' ? ']' : open === '{' ? '}' : undefined;
   if (!close) return undefined;

@@ -212,3 +212,35 @@ describe('Event Dedupe, Multi-Session/Ticketer Merge, Archiving & Anomaly Gate',
     }
   });
 });
+
+describe('gün boyu kaydın saatli kayıtla birleşmesi', () => {
+  it('saatsiz (allDay) oturumu atıp saatli oturumu esas alır', () => {
+    const allDayEv = makeEvent('ev-ad', {
+      allDay: true,
+      startsAt: '2026-12-15T00:00:00+03:00',
+      endsAt: '2026-12-15T23:59:00+03:00',
+      sessions: [
+        {
+          startsAt: '2026-12-15T00:00:00+03:00',
+          endsAt: '2026-12-15T23:59:00+03:00',
+          soldOut: false,
+        },
+      ],
+    });
+    const timedEv = makeEvent('ev-ad', {
+      startsAt: '2026-12-15T20:30:00+03:00',
+      sessions: [{ startsAt: '2026-12-15T20:30:00+03:00', soldOut: false }],
+    });
+    const { endsAt: _drop, ...timedNoEnd } = timedEv;
+    void _drop;
+    const out = dedupeEvents(
+      [allDayEv],
+      [EventSchema.parse(timedNoEnd)],
+      '2026-12-09T09:00:00.000Z',
+    );
+    const merged = out.events.find((e) => e.id === 'ev-ad');
+    expect(merged?.allDay).toBeUndefined();
+    expect(merged?.sessions.map((s) => s.startsAt)).toEqual(['2026-12-15T20:30:00+03:00']);
+    expect(merged?.startsAt).toBe('2026-12-15T20:30:00+03:00');
+  });
+});

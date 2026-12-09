@@ -23,6 +23,10 @@ export function extractFollowLinks(doc: string, config: EventSourceConfig): stri
   const seen = new Set<string>();
   const re = /(?:href=["']|<loc>\s*)([^"'<>\s]{1,400})/gi;
   for (const m of doc.matchAll(re)) {
+    if (follow.requireContext) {
+      const before = doc.slice(Math.max(0, (m.index ?? 0) - 200), m.index ?? 0);
+      if (!before.includes(follow.requireContext)) continue;
+    }
     let abs: URL;
     try {
       abs = new URL((m[1] ?? '').replace(/&amp;/g, '&'), config.sourceUrl);
@@ -159,16 +163,24 @@ export function createEventCollector(
       } satisfies Parameters<typeof parseEventDocument>[1];
 
       const docs: string[] = [];
+      const enrich = config.followLinks?.enrichIndex === true;
+      const linkDocs = new Map<string, string>();
+      const addLinkDoc = (url: string, doc: string): void => {
+        if (enrich) linkDocs.set(url, doc);
+        else docs.push(doc);
+      };
       // Fixture modunda izlenen sayfa fixture'ı verilmemişse fixture'ın kendisi ayrıştırılır.
       const fixtureOnly = options.fixtureHtml !== undefined && !options.fixtureLinkDocs;
-      if (!config.followLinks || config.followLinks.parseIndex || fixtureOnly) docs.push(html);
+      if (!config.followLinks || config.followLinks.parseIndex || enrich || fixtureOnly) {
+        docs.push(html);
+      }
       if (config.followLinks) {
         const links = extractFollowLinks(html, config);
         let failed = 0;
         for (const link of links) {
           if (options.fixtureHtml !== undefined) {
             const fx = options.fixtureLinkDocs?.[link];
-            if (fx) docs.push(fx);
+            if (fx) addLinkDoc(link, fx);
             continue;
           }
           try {
@@ -177,7 +189,7 @@ export function createEventCollector(
               headers: { Accept: 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8' },
               allowedHosts: config.allowedHosts,
             });
-            if (!res.notModified && res.data) docs.push(res.data);
+            if (!res.notModified && res.data) addLinkDoc(link, res.data);
           } catch (err: unknown) {
             failed += 1;
             warnings.push(
@@ -198,7 +210,10 @@ export function createEventCollector(
       let skippedCount = 0;
       const parseWarnings: string[] = [];
       for (const doc of docs) {
-        const one = parseEventDocument(doc, parserCtx);
+        const one = parseEventDocument(
+          doc,
+          linkDocs.size > 0 ? { ...parserCtx, linkDocs } : parserCtx,
+        );
         rawCount += one.rawCount;
         skippedCount += one.skippedCount;
         parseWarnings.push(...one.warnings);

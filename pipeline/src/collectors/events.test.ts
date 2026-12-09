@@ -118,8 +118,9 @@ describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', 
       neighborhoods,
     });
 
-    expect(res.rawCount).toBe(2);
-    expect(res.items).toHaveLength(2);
+    expect(res.rawCount).toBe(3);
+    expect(res.items).toHaveLength(3);
+    expect(res.items.find((e) => e.name === 'Gişe')?.eventType).toBe('tiyatro');
     const sym = res.items.find((e) => e.name.includes('Senfoni'));
     expect(sym?.name).toBe('CSO Haftalık Senfoni Konseri');
     expect(sym?.startsAt).toBe('2026-12-11T20:00:00+03:00');
@@ -348,14 +349,17 @@ describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', 
     expect(res.items.find((e) => e.name.startsWith('Gümüş'))?.eventType).toBe('cocuk');
   });
 
-  it('cermodern cards become all-day ranges without invented times', async () => {
+  it('cermodern: ranges stay all-day; single-day cards take the time from the detail page', async () => {
     const res = await collectFixture('cermodern');
     expect(res.items).toHaveLength(2);
     for (const ev of res.items) {
-      expect(ev.allDay).toBe(true);
       expect(ev.venue.placeId).toBe('cermodern-ankara');
       expect(ev.name).not.toContain('<');
     }
+    const concert = res.items.find((e) => e.name === 'Örnek Gitar Konseri');
+    expect(concert?.allDay).toBeUndefined();
+    expect(concert?.startsAt).toBe('2026-12-14T20:00:00+03:00');
+    expect(res.items.find((e) => e.name.startsWith('Çocuk'))?.allDay).toBe(true);
     const ws = res.items.find((e) => e.name.startsWith('Çocuk Atölyeleri'));
     expect(ws?.startsAt).toBe('2026-12-05T00:00:00+03:00');
     expect(ws?.endsAt).toBe('2026-12-29T23:59:00+03:00');
@@ -365,6 +369,57 @@ describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', 
     expect(ex.items).toHaveLength(1);
     expect(ex.items[0]?.eventType).toBe('sergi');
     expect(ex.items[0]?.endsAt).toBe('2026-12-20T23:59:00+03:00');
+  });
+});
+
+describe('tek mekânlı / çok şubeli kaynaklar', () => {
+  async function collectNamed(name: string) {
+    const cfg = getEventSourceConfig(name);
+    if (!cfg) throw new Error(`missing ${name} config`);
+    return createEventCollector(cfg, fixtureOptions(cfg)).collect({
+      city: 'ankara',
+      now: new Date('2026-12-08T09:30:00+03:00'),
+      http: new PoliteHttpClient(),
+      neighborhoods,
+    });
+  }
+
+  it('jollyjoker keeps only Ankara-branch cards, de-duplicates, and never invents a time', async () => {
+    const res = await collectNamed('jollyjoker');
+    expect(res.items.map((e) => e.name).sort()).toEqual(['Saatsiz Gece', 'Örnek Grup']);
+    const grp = res.items.find((e) => e.name === 'Örnek Grup');
+    expect(grp?.startsAt).toBe('2026-12-18T22:30:00+03:00');
+    expect(grp?.tickets[0]?.url).toBe(
+      'https://ankara.jollyjoker.com.tr/etkinlik/AB12C/ornek-grup/2026-12-18',
+    );
+    expect(res.items.find((e) => e.name === 'Saatsiz Gece')?.allDay).toBe(true);
+  });
+
+  it('ifperformance keeps Ankara branches (Tunus, Tepe Prime) and drops İstanbul / unsafe slugs', async () => {
+    const res = await collectNamed('ifperformance');
+    expect(res.items).toHaveLength(2);
+    const tunus = res.items.find((e) => e.name === 'Örnek Trio');
+    expect(tunus?.venue.neighborhood).toBe('tunus-bestekar');
+    expect(tunus?.tickets[0]?.url).toBe(
+      'https://www.ifperformance.com/etkinlik/1230/ornek-trio/4263',
+    );
+    const tepe = res.items.find((e) => e.name === 'Örnek Gece');
+    expect(tepe?.venue.name).toBe('IF Performance Tepe Prime');
+    expect(tepe?.venue.placeId).toBeUndefined();
+  });
+
+  it('erimtan merges same-day sessions, strips XSS, keeps exhibitions as all-day ranges', async () => {
+    const res = await collectNamed('erimtan');
+    expect(res.items).toHaveLength(2);
+    const ws = res.items.find((e) => e.name === 'Örnek Kolaj Atölyesi');
+    expect(ws?.sessions).toHaveLength(2);
+    expect(ws?.venue.neighborhood).toBe('ulus');
+    expect(res.items.find((e) => e.name.startsWith('Örnek İkili'))?.name).toBe('Örnek İkili');
+    const ex = await collectNamed('erimtan-sergi');
+    expect(ex.items).toHaveLength(1);
+    expect(ex.items[0]?.allDay).toBe(true);
+    expect(ex.items[0]?.eventType).toBe('sergi');
+    expect(ex.items[0]?.endsAt).toBe('2027-01-10T23:59:00+03:00');
   });
 });
 
