@@ -8,6 +8,39 @@ export interface EventCollectorOptions {
   fixtureHtml?: string;
   knownPlaces?: readonly Place[];
   bounds?: CityBounds;
+  /** Ağsız testler için `followLinks` hedeflerinin fixture içerikleri (URL → belge). */
+  fixtureLinkDocs?: Readonly<Record<string, string>>;
+}
+
+const MAX_FOLLOW_LINKS = 400;
+
+/** İndeks belgesinden (HTML / sitemap XML) izlenecek mutlak bağlantıları çıkarır. */
+export function extractFollowLinks(doc: string, config: EventSourceConfig): string[] {
+  const follow = config.followLinks;
+  if (!follow) return [];
+  const pattern = new RegExp(follow.pattern, 'i');
+  const out: string[] = [];
+  const seen = new Set<string>();
+  const re = /(?:href=["']|<loc>\s*)([^"'<>\s]{1,400})/gi;
+  for (const m of doc.matchAll(re)) {
+    let abs: URL;
+    try {
+      abs = new URL((m[1] ?? '').replace(/&amp;/g, '&'), config.sourceUrl);
+    } catch {
+      continue;
+    }
+    if (abs.protocol !== 'https:') continue;
+    const host = abs.hostname.toLowerCase();
+    if (!config.allowedHosts.some((h) => host === h || host.endsWith(`.${h}`))) continue;
+    if (config.disallowedPathPrefixes?.some((p) => abs.pathname.startsWith(p))) continue;
+    abs.hash = '';
+    const url = abs.toString();
+    if (url === config.sourceUrl || seen.has(url) || !pattern.test(url)) continue;
+    seen.add(url);
+    out.push(url);
+    if (out.length >= Math.min(follow.max, MAX_FOLLOW_LINKS)) break;
+  }
+  return out;
 }
 
 function assertAllowedCollectorTarget(config: EventSourceConfig): void {
@@ -105,7 +138,7 @@ export function createEventCollector(
         };
       }
 
-      const parsed = parseEventDocument(html, {
+      const parserCtx = {
         city: ctx.city,
         ...(options.bounds ? { bounds: options.bounds } : {}),
         sourceName: config.name,
@@ -118,11 +151,65 @@ export function createEventCollector(
         defaultEventType: config.defaultEventType,
         ...(config.defaultIsFree !== undefined ? { defaultIsFree: config.defaultIsFree } : {}),
         fetchedAtIso: fetchedAt,
+        skipEndedBeforeIso: fetchedAt,
         neighborhoods: ctx.neighborhoods,
         ...(options.knownPlaces ? { knownPlaces: options.knownPlaces } : {}),
         ...(config.jsonEventPathPrefix ? { jsonEventPathPrefix: config.jsonEventPathPrefix } : {}),
         ...(config.htmlLayout ? { htmlLayout: config.htmlLayout } : {}),
-      });
+      } satisfies Parameters<typeof parseEventDocument>[1];
+
+      const docs: string[] = [];
+      // Fixture modunda izlenen sayfa fixture'ı verilmemişse fixture'ın kendisi ayrıştırılır.
+      const fixtureOnly = options.fixtureHtml !== undefined && !options.fixtureLinkDocs;
+      if (!config.followLinks || config.followLinks.parseIndex || fixtureOnly) docs.push(html);
+      if (config.followLinks) {
+        const links = extractFollowLinks(html, config);
+        let failed = 0;
+        for (const link of links) {
+          if (options.fixtureHtml !== undefined) {
+            const fx = options.fixtureLinkDocs?.[link];
+            if (fx) docs.push(fx);
+            continue;
+          }
+          try {
+            const res = await ctx.http.requestText(link, {
+              method: 'GET',
+              headers: { Accept: 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8' },
+              allowedHosts: config.allowedHosts,
+            });
+            if (!res.notModified && res.data) docs.push(res.data);
+          } catch (err: unknown) {
+            failed += 1;
+            warnings.push(
+              `[${config.name}] Bağlantı alınamadı: ${link} (${err instanceof Error ? err.message : String(err)})`,
+            );
+            if (failed >= 5) {
+              warnings.push(
+                `[${config.name}] Tekrarlanan hatalar nedeniyle bağlantı izleme durduruldu.`,
+              );
+              break;
+            }
+          }
+        }
+      }
+
+      const byId = new Map<string, UbigoEvent>();
+      let rawCount = 0;
+      let skippedCount = 0;
+      const parseWarnings: string[] = [];
+      for (const doc of docs) {
+        const one = parseEventDocument(doc, parserCtx);
+        rawCount += one.rawCount;
+        skippedCount += one.skippedCount;
+        parseWarnings.push(...one.warnings);
+        for (const ev of one.events) if (!byId.has(ev.id)) byId.set(ev.id, ev);
+      }
+      const parsed = {
+        events: [...byId.values()],
+        rawCount,
+        skippedCount,
+        warnings: parseWarnings,
+      };
 
       return {
         source: config.name,

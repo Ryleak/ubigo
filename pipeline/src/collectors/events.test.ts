@@ -9,7 +9,9 @@ import {
   buildTier3AnkaraDeepLinks,
   createEventCollector,
   getEventSourceConfig,
+  type EventSourceConfig,
 } from './events/index.js';
+import { extractFollowLinks } from './events/factory.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '..', '..', '..');
@@ -33,16 +35,40 @@ function loadFixture(source: string): string {
   return readFileSync(existsSync(htmlPath) ? htmlPath : path.join(dir, `${source}.json`), 'utf8');
 }
 
+function loadOptionalFixture(file: string): string | undefined {
+  const p = path.join(repoRoot, 'pipeline', 'fixtures', 'events', file);
+  return existsSync(p) ? readFileSync(p, 'utf8') : undefined;
+}
+
+/**
+ * Bağlantı izleyen kaynaklarda indeks `{ad}-index.xml|html` (yoksa ana fixture), izlenen sayfalar
+ * `{ad}-link.html` (yoksa ana fixture) ile ağsız beslenir.
+ */
+function fixtureOptions(cfg: EventSourceConfig): {
+  fixtureHtml: string;
+  fixtureLinkDocs?: Record<string, string>;
+  knownPlaces: typeof knownPlaces;
+} {
+  const main = loadFixture(cfg.name);
+  if (!cfg.followLinks) return { fixtureHtml: main, knownPlaces };
+  const index =
+    loadOptionalFixture(`${cfg.name}-index.xml`) ??
+    loadOptionalFixture(`${cfg.name}-index.html`) ??
+    main;
+  const linkDoc = loadOptionalFixture(`${cfg.name}-link.html`) ?? main;
+  const fixtureLinkDocs = Object.fromEntries(
+    extractFollowLinks(index, cfg).map((u) => [u, linkDoc] as const),
+  );
+  return { fixtureHtml: index, fixtureLinkDocs, knownPlaces };
+}
+
 describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', () => {
   it('verifies every configured event collector parses its saved fixture cleanly without network access', async () => {
     const http = new PoliteHttpClient();
     const now = new Date('2026-12-08T09:30:00+03:00');
 
     for (const cfg of EVENT_SOURCE_CONFIGS) {
-      const collector = createEventCollector(cfg, {
-        fixtureHtml: loadFixture(cfg.name),
-        knownPlaces,
-      });
+      const collector = createEventCollector(cfg, fixtureOptions(cfg));
       const res = await collector.collect({
         city: 'ankara',
         now,
@@ -64,10 +90,7 @@ describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', 
     expect(cfg).toBeDefined();
     if (!cfg) return;
 
-    const collector = createEventCollector(cfg, {
-      fixtureHtml: loadFixture('devtiyatro'),
-      knownPlaces,
-    });
+    const collector = createEventCollector(cfg, fixtureOptions(cfg));
     const res = await collector.collect({
       city: 'ankara',
       now: new Date('2026-12-08T09:30:00+03:00'),
@@ -83,14 +106,11 @@ describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', 
     expect(madonna?.eventType).toBe('tiyatro');
   });
 
-  it('csoada strips <img onerror> XSS and links to cso-ada-ankara placeId', async () => {
+  it('csoada reads the data-events calendar, strips XSS and links to cso-ada-ankara placeId', async () => {
     const cfg = getEventSourceConfig('csoada');
     if (!cfg) throw new Error('missing csoada config');
 
-    const collector = createEventCollector(cfg, {
-      fixtureHtml: loadFixture('csoada'),
-      knownPlaces,
-    });
+    const collector = createEventCollector(cfg, fixtureOptions(cfg));
     const res = await collector.collect({
       city: 'ankara',
       now: new Date('2026-12-08T09:30:00+03:00'),
@@ -98,9 +118,12 @@ describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', 
       neighborhoods,
     });
 
+    expect(res.rawCount).toBe(2);
     expect(res.items).toHaveLength(2);
     const sym = res.items.find((e) => e.name.includes('Senfoni'));
     expect(sym?.name).toBe('CSO Haftalık Senfoni Konseri');
+    expect(sym?.startsAt).toBe('2026-12-11T20:00:00+03:00');
+    expect(sym?.tickets[0]?.url.startsWith('https://csoadaankara.gov.tr/')).toBe(true);
     expect(sym?.venue.placeId).toBe('cso-ada-ankara');
     expect(res.items.some((e) => e.eventType === 'cocuk')).toBe(true);
   });
@@ -120,10 +143,17 @@ describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', 
       neighborhoods,
     });
 
-    expect(res.rawCount).toBe(3);
-    expect(res.skippedCount).toBe(1);
+    expect(res.rawCount).toBe(2);
+    expect(res.skippedCount).toBe(0);
     expect(res.items).toHaveLength(2);
     expect(res.items.some((e) => e.name.includes('Zararlı'))).toBe(false);
+    const su = res.items.find((e) => e.name.startsWith('Stand Up'));
+    expect(su?.name).toBe('Stand Up Gecesi yeni');
+    expect(su?.eventType).toBe('stand-up');
+    const play = res.items.find((e) => e.name === 'Örnek Oyun');
+    expect(play?.sessions).toHaveLength(2);
+    expect(play?.priceMin).toBe(450);
+    expect(play?.tickets[0]?.url).toBe('https://www.bubilet.com.tr/ankara/etkinlik/ornek-oyun');
   });
 
   it('biletinial respects robots.txt by skipping /kino/ URLs and keeps valid events', async () => {
@@ -162,7 +192,7 @@ describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', 
       neighborhoods,
     });
     expect(spotlaRes.items).toHaveLength(1);
-    expect(spotlaRes.skippedCount).toBe(1);
+    expect(spotlaRes.skippedCount).toBe(0);
 
     const mobiletRes = await createEventCollector(mobiletCfg, {
       fixtureHtml: loadFixture('mobilet'),
@@ -174,7 +204,7 @@ describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', 
       neighborhoods,
     });
     expect(mobiletRes.items).toHaveLength(1);
-    expect(mobiletRes.skippedCount).toBe(1);
+    expect(mobiletRes.skippedCount).toBe(0);
   });
 
   it('bugece JSON list API: keeps Ankara events, strips XSS, drops unsafe slugs & other cities, hides undisclosed prices', async () => {
@@ -193,8 +223,8 @@ describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', 
     });
 
     expect(res.status).toBe('ok');
-    expect(res.rawCount).toBe(4);
-    expect(res.skippedCount).toBe(1);
+    expect(res.rawCount).toBe(3);
+    expect(res.skippedCount).toBe(0);
     expect(res.items).toHaveLength(3);
     for (const item of res.items) {
       expect(EventSchema.safeParse(item).success).toBe(true);
@@ -264,5 +294,114 @@ describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', 
     expect(deepLinks[1]?.url).toMatch(
       /^https:\/\/www\.passo\.com\.tr\/tr\/etkinlikler\?arama=Tarkan/,
     );
+  });
+
+  async function collectFixture(name: string) {
+    const cfg = getEventSourceConfig(name);
+    if (!cfg) throw new Error(`missing ${name} config`);
+    return createEventCollector(cfg, fixtureOptions(cfg)).collect({
+      city: 'ankara',
+      now: new Date('2026-12-08T09:30:00+03:00'),
+      http: new PoliteHttpClient(),
+      neighborhoods,
+    });
+  }
+
+  it('devtiyatro follows only /oyunlar/ sitemap links (no /api/, no foreign or javascript: URLs)', () => {
+    const cfg = getEventSourceConfig('devtiyatro');
+    if (!cfg) throw new Error('missing devtiyatro config');
+    const index = loadOptionalFixture('devtiyatro-index.xml') ?? '';
+    expect(extractFollowLinks(index, cfg)).toEqual([
+      'https://devtiyatro.gov.tr/oyunlar/kurk-mantolu-madonna',
+    ]);
+  });
+
+  it('operabale reads the DOB temsil JSON: sessions, stages, safe slugs and ticket links', async () => {
+    const res = await collectFixture('operabale');
+    expect(res.rawCount).toBe(2);
+    expect(res.items).toHaveLength(2);
+    const ballet = res.items.find((e) => e.name === 'Fındıkkıran');
+    expect(ballet?.eventType).toBe('opera-bale');
+    expect(ballet?.venue.placeId).toBeUndefined();
+    expect(ballet?.venue.neighborhood).toBe('ulus');
+    expect(ballet?.tickets[0]?.url).toBe(
+      'https://biletinial.com/opera-bale/findikkiran-ankara-dob',
+    );
+    const chamber = res.items.find((e) => e.name === 'Oda Müziği Konseri');
+    expect(chamber?.sessions).toHaveLength(2);
+    expect(chamber?.venue.name).toBe('CUMHURİYET MÜZESİ');
+    expect(chamber?.tickets[0]?.url).toBe(
+      'https://www.operabale.gov.tr/eser/oda-muzigi-konseri-9002',
+    );
+    expect(JSON.stringify(res.items)).not.toContain('Uzun program');
+  });
+
+  it('abb-kultur follows pagination on its own host and drops past or undated items', async () => {
+    const res = await collectFixture('abb-kultur');
+    expect(res.items.map((e) => e.name).sort()).toEqual([
+      'Gümüş Pullu Balık (Çocuk Oyunu)',
+      "Şefika Kutluer Kocatepe Kültür Merkezi'nde",
+    ]);
+    const kocatepe = res.items.find((e) => e.name.startsWith('Şefika'));
+    expect(kocatepe?.venue.name).toBe('Kocatepe Kültür Merkezi');
+    expect(kocatepe?.startsAt).toBe('2026-12-15T20:00:00+03:00');
+    expect(res.items.find((e) => e.name.startsWith('Gümüş'))?.eventType).toBe('cocuk');
+  });
+
+  it('cermodern cards become all-day ranges without invented times', async () => {
+    const res = await collectFixture('cermodern');
+    expect(res.items).toHaveLength(2);
+    for (const ev of res.items) {
+      expect(ev.allDay).toBe(true);
+      expect(ev.venue.placeId).toBe('cermodern-ankara');
+      expect(ev.name).not.toContain('<');
+    }
+    const ws = res.items.find((e) => e.name.startsWith('Çocuk Atölyeleri'));
+    expect(ws?.startsAt).toBe('2026-12-05T00:00:00+03:00');
+    expect(ws?.endsAt).toBe('2026-12-29T23:59:00+03:00');
+    expect(ws?.eventType).toBe('cocuk');
+
+    const ex = await collectFixture('cermodern-sergi');
+    expect(ex.items).toHaveLength(1);
+    expect(ex.items[0]?.eventType).toBe('sergi');
+    expect(ex.items[0]?.endsAt).toBe('2026-12-20T23:59:00+03:00');
+  });
+});
+
+describe('başka il adresli JSON-LD kayıtları', () => {
+  it('addressLocality başka bir il ise ad benzerliğiyle Ankara mekânına eşlemez', async () => {
+    const { parseEventDocument } = await import('./events/index.js');
+    const doc = `<script type="application/ld+json">${JSON.stringify([
+      {
+        '@type': 'TheaterEvent',
+        name: 'Uzak Oyun',
+        startDate: '2026-12-20T20:00:00+03:00',
+        url: 'https://devtiyatro.gov.tr/oyunlar/uzak-oyun',
+        location: {
+          name: 'ERZURUM DT SAHNESİ',
+          address: { addressLocality: 'Erzurum' },
+        },
+      },
+      {
+        '@type': 'TheaterEvent',
+        name: 'Yakın Oyun',
+        startDate: '2026-12-20T20:00:00+03:00',
+        url: 'https://devtiyatro.gov.tr/oyunlar/yakin-oyun',
+        location: { name: 'AKÜN SAHNESİ', address: { addressLocality: 'Ankara' } },
+      },
+    ])}</script>`;
+    const out = parseEventDocument(doc, {
+      city: 'ankara',
+      sourceName: 'devtiyatro',
+      sourceUrl: 'https://devtiyatro.gov.tr/plays-sitemap.xml',
+      allowedHosts: ['devtiyatro.gov.tr'],
+      ticketProviderLabel: 'Devlet Tiyatroları',
+      defaultEventType: 'tiyatro',
+      fetchedAtIso: '2026-12-09T09:00:00.000Z',
+      skipEndedBeforeIso: '2026-12-09T09:00:00.000Z',
+      neighborhoods,
+      knownPlaces,
+    });
+    expect(out.events.map((e) => e.name)).toEqual(['Yakın Oyun']);
   });
 });

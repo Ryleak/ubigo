@@ -110,7 +110,7 @@ function formatMonthTitle(monthKey: string): string {
                         <Badge variant="neutral">{formatPriceRange(ev)}</Badge>
                       </div>
                       <p class="text-xs font-semibold text-[var(--color-muted)]">
-                        {formatEventDateTimeTr(ev.startsAt)}
+                        {formatEventDateTimeTr(ev.startsAt, ev.allDay, ev.endsAt)}
                       </p>
                       <h3 class="text-base font-semibold text-[var(--color-ink)]">{ev.name}</h3>
                       {ev.summary && (

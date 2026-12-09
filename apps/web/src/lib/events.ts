@@ -41,6 +41,8 @@ export interface EventItem {
   summary?: string;
   startsAt: string;
   endsAt?: string;
+  /** Kaynak saat vermiyorsa (sergi, çok günlü atölye/pazar) true. */
+  allDay?: boolean;
   announcedAt?: string;
   sessions: EventSession[];
   venue: {
@@ -253,7 +255,10 @@ const TR_MONTHS_SHORT_PARTS = [
 const TR_WEEKDAYS_SHORT_PARTS = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
 
 /** Kartlardaki tarih bloğu için: gün, ay, haftanın günü ve saat (İstanbul saatiyle). */
-export function formatEventDateParts(iso: string): {
+export function formatEventDateParts(
+  iso: string,
+  allDay = false,
+): {
   day: number;
   month: string;
   weekday: string;
@@ -264,16 +269,44 @@ export function formatEventDateParts(iso: string): {
     day: Number(key.slice(8, 10)),
     month: TR_MONTHS_SHORT_PARTS[Number(key.slice(5, 7)) - 1] ?? '',
     weekday: TR_WEEKDAYS_SHORT_PARTS[getIstanbulWeekday(key)] ?? '',
-    time: getIstanbulTimeLabel(iso),
+    time: allDay ? '' : getIstanbulTimeLabel(iso),
   };
 }
 
-export function formatEventDateTimeTr(iso: string): string {
+/** Gün boyu / çok günlü kayıtlar için "5 Ara – 29 Ara" biçiminde tarih aralığı; saat yazılmaz. */
+export function formatEventDateRangeTr(startIso: string, endIso?: string): string {
+  const a = getIstanbulDateKey(startIso);
+  const b = endIso ? getIstanbulDateKey(endIso) : a;
+  const label = (k: string): string =>
+    `${Number(k.slice(8, 10))} ${TR_MONTHS_SHORT[Number(k.slice(5, 7)) - 1] ?? ''}`;
+  return !b || a === b ? `${label(a)} · gün boyu` : `${label(a)} – ${label(b)}`;
+}
+
+/** Gün boyu kaydın (sergi vb.) verilen gün anahtarını kapsayıp kapsamadığı. */
+function allDayCovers(ev: EventItem, dayKey: string): boolean {
+  if (!ev.allDay) return false;
+  const a = getIstanbulDateKey(ev.startsAt);
+  const b = ev.endsAt ? getIstanbulDateKey(ev.endsAt) : a;
+  return a <= dayKey && dayKey <= b;
+}
+
+/**
+ * Gün boyu kayıtlarda (kaynak saat vermez) saat uydurulmaz: "9 Ara Sal – 15 Mar · Gün boyu".
+ */
+export function formatEventDateTimeTr(iso: string, allDay = false, endsAtIso?: string): string {
   const dateKey = getIstanbulDateKey(iso);
   if (!dateKey) return '';
   const wd = TR_WEEKDAYS_SHORT[getIstanbulWeekday(dateKey)] ?? '';
   const day = Number(dateKey.slice(8, 10));
   const month = TR_MONTHS_SHORT[Number(dateKey.slice(5, 7)) - 1] ?? '';
+  if (allDay) {
+    const endKey = endsAtIso ? getIstanbulDateKey(endsAtIso) : '';
+    const range =
+      endKey && endKey !== dateKey
+        ? ` – ${Number(endKey.slice(8, 10))} ${TR_MONTHS_SHORT[Number(endKey.slice(5, 7)) - 1] ?? ''}`
+        : '';
+    return `${day} ${month} ${wd}${range} · Gün boyu`;
+  }
   const time = getIstanbulTimeLabel(iso);
   return `${day} ${month} ${wd} · ${time}`;
 }
@@ -295,6 +328,7 @@ function eventMatchesTimeWindow(ev: EventItem, timeWindow: TimeWindowFilter, now
   const tomorrowKey = addIstanbulDays(todayKey, 1);
 
   if (timeWindow === 'today') {
+    if (allDayCovers(ev, todayKey)) return true;
     return ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === todayKey);
   }
   if (timeWindow === 'tonight') {
@@ -303,14 +337,17 @@ function eventMatchesTimeWindow(ev: EventItem, timeWindow: TimeWindowFilter, now
     );
   }
   if (timeWindow === 'tomorrow') {
+    if (allDayCovers(ev, tomorrowKey)) return true;
     return ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === tomorrowKey);
   }
   if (timeWindow === 'weekend') {
     const wknd = getWeekendDateKeys(now);
+    if ([...wknd].some((k) => allDayCovers(ev, k))) return true;
     return ev.sessions.some((s) => wknd.has(getIstanbulDateKey(s.startsAt)));
   }
   if (timeWindow.startsWith('day:')) {
     const targetDay = timeWindow.slice(4);
+    if (allDayCovers(ev, targetDay)) return true;
     return ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === targetDay);
   }
   return true;

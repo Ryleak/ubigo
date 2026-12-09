@@ -1,3 +1,4 @@
+import type { EventHtmlLayout } from './parser.js';
 import type { EventType } from '../../schemas/index.js';
 
 export interface EventSourceConfig {
@@ -18,7 +19,16 @@ export interface EventSourceConfig {
   /** Kaynak HTML yerine herkese açık JSON liste API'si sunuyorsa etkinlik sayfası yol öneki. */
   readonly jsonEventPathPrefix?: string;
   /** Genel ayrıştırıcının tanımadığı, kaynağa özgü sunucu HTML düzeni. */
-  readonly htmlLayout?: 'concert-blocks';
+  readonly htmlLayout?: EventHtmlLayout;
+  /**
+   * İndeks sayfasından (liste / sitemap) eşleşen bağlantıları izleyip her birini ayrı belge olarak
+   * ayrıştırır. `pattern` mutlak URL'ye uygulanır; `max` istek tavanıdır.
+   */
+  readonly followLinks?: {
+    readonly pattern: string;
+    readonly max: number;
+    readonly parseIndex?: boolean;
+  };
 }
 
 export const DISALLOWED_SCRAPER_HOSTS = ['biletix.com', 'passo.com.tr'] as const;
@@ -28,16 +38,19 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   {
     name: 'devtiyatro',
     tier: 1,
-    sourceUrl: 'https://www.devtiyatro.gov.tr/DevletTiyatrolari/tr/sahne/ankara',
-    cityUrls: {
-      ankara: 'https://www.devtiyatro.gov.tr/DevletTiyatrolari/tr/sahne/ankara',
-      istanbul: 'https://www.devtiyatro.gov.tr/DevletTiyatrolari/tr/sahne/istanbul',
-      izmir: 'https://www.devtiyatro.gov.tr/DevletTiyatrolari/tr/sahne/izmir',
-    },
+    // Bölge sayfaları istemci tarafında /api/ (robots Disallow) üzerinden doluyor; oyun sayfaları
+    // seans başına schema.org TheaterEvent JSON-LD veriyor. Sitemap → oyun sayfaları.
+    sourceUrl: 'https://devtiyatro.gov.tr/plays-sitemap.xml',
+    cities: ['ankara'],
     allowedHosts: ['devtiyatro.gov.tr', 'biletinial.com'],
+    disallowedPathPrefixes: ['/api/'],
+    followLinks: {
+      pattern: String.raw`^https://devtiyatro\.gov\.tr/oyunlar/[a-z0-9-]+$`,
+      max: 300,
+    },
     ticketProviderLabel: 'Devlet Tiyatroları',
     license: 'Kamu Kültür Verisi (robots Allow /)',
-    rateLimitPerDay: 24,
+    rateLimitPerDay: 320,
     minDelayMs: 1500,
     defaultEventType: 'tiyatro',
     expectedPeriodHours: 6,
@@ -45,7 +58,14 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   {
     name: 'operabale',
     tier: 1,
-    sourceUrl: 'https://www.operabale.gov.tr/tr-tr/sayfalar/temsilprogrami.aspx',
+    // Sitenin kendi istemcisinin kullandığı herkese açık temsil listesi (müdürlük 1 = Ankara).
+    sourceUrl: 'https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/1',
+    cityUrls: {
+      ankara: 'https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/1',
+      istanbul: 'https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/2',
+      izmir: 'https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/3',
+    },
+    htmlLayout: 'dob-temsil',
     allowedHosts: ['operabale.gov.tr', 'biletinial.com'],
     ticketProviderLabel: 'Devlet Opera ve Balesi',
     license: 'Kamu Kültür Verisi (SSR)',
@@ -58,7 +78,8 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     name: 'csoada',
     tier: 1,
     cities: ['ankara'],
-    sourceUrl: 'https://csoadaankara.gov.tr/etkinlikler',
+    sourceUrl: 'https://csoadaankara.gov.tr/tr/Event',
+    htmlLayout: 'csoada-calendar',
     allowedHosts: ['csoadaankara.gov.tr', 'biletinial.com'],
     ticketProviderLabel: 'CSO Ada Ankara',
     license: 'Kamu Kültür Verisi (robots Allow /)',
@@ -71,7 +92,14 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     name: 'abb-kultur',
     tier: 1,
     cities: ['ankara'],
-    sourceUrl: 'https://kultursanat.ankara.bel.tr/etkinlikler',
+    sourceUrl: 'https://kultursanat.ankara.bel.tr/event',
+    htmlLayout: 'abb-schedule',
+    // Liste eskiden yeniye sıralı; gelecek etkinlikler son sayfalarda.
+    followLinks: {
+      pattern: String.raw`^https://kultursanat\.ankara\.bel\.tr/event\?page=\d{1,2}$`,
+      max: 12,
+      parseIndex: true,
+    },
     allowedHosts: ['kultursanat.ankara.bel.tr', 'ankara.bel.tr'],
     ticketProviderLabel: 'ABB Kültür Sanat',
     license: 'Ankara Büyükşehir Belediyesi Açık Kültür Takvimi',
@@ -99,12 +127,27 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     name: 'cermodern',
     tier: 1,
     cities: ['ankara'],
-    sourceUrl: 'https://www.cermodern.org/etkinlikler.html',
+    sourceUrl: 'https://www.cermodern.org/etkinlikler',
+    htmlLayout: 'cermodern-cards',
     allowedHosts: ['cermodern.org'],
     ticketProviderLabel: 'CerModern',
-    license: 'CerModern Kamuya Açık JSON-LD',
+    license: 'CerModern etkinlik listesi (robots Allow /) — olgusal özet + bağlantı',
     rateLimitPerDay: 12,
     minDelayMs: 1500,
+    defaultEventType: 'atolye',
+    expectedPeriodHours: 24,
+  },
+  {
+    name: 'cermodern-sergi',
+    tier: 1,
+    cities: ['ankara'],
+    sourceUrl: 'https://www.cermodern.org/sergiler?filter=current',
+    htmlLayout: 'cermodern-cards',
+    allowedHosts: ['cermodern.org'],
+    ticketProviderLabel: 'CerModern',
+    license: 'CerModern güncel sergiler (robots Allow /) — olgusal özet + bağlantı',
+    rateLimitPerDay: 4,
+    minDelayMs: 2000,
     defaultEventType: 'sergi',
     expectedPeriodHours: 24,
   },
@@ -178,7 +221,8 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   {
     name: 'u-concert',
     tier: 2,
-    sourceUrl: 'https://u-concert.com/ankara',
+    // Şehir yolu 404; ana sayfa tüm şehirlerin JSON-LD Event listesini veriyor, Ankara dışı elenir.
+    sourceUrl: 'https://u-concert.com/',
     allowedHosts: ['u-concert.com'],
     ticketProviderLabel: 'u-concert',
     license: 'Schema.org JSON-LD (olgusal özet + link)',
@@ -190,15 +234,13 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   {
     name: 'bubilet',
     tier: 2,
+    // JSON-LD yok; şehir sayfasının RSC yükündeki etkinlik listesi okunur (robots: /_next/ hariç Allow).
     sourceUrl: 'https://www.bubilet.com.tr/ankara',
-    cityUrls: {
-      ankara: 'https://www.bubilet.com.tr/ankara',
-      istanbul: 'https://www.bubilet.com.tr/istanbul',
-      izmir: 'https://www.bubilet.com.tr/izmir',
-    },
+    cities: ['ankara'],
+    htmlLayout: 'bubilet-rsc',
     allowedHosts: ['bubilet.com.tr'],
     ticketProviderLabel: 'Bubilet',
-    license: 'JSON-LD olgusal özet + doğrudan bilet linki',
+    license: 'Şehir sayfası olgusal özet (ad/tarih/salon/fiyat) + doğrudan bilet linki',
     rateLimitPerDay: 24,
     minDelayMs: 1500,
     defaultEventType: 'konser',

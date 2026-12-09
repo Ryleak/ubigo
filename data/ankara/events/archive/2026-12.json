@@ -1,10 +1,297 @@
 [
   {
+    "id": "sali-latin-dans-gecesi-salsa-bachata-alamut-cocktail-bar-fa7e20",
+    "city": "ankara",
+    "name": "Salı Latin Dans Gecesi (Salsa & Bachata)",
+    "slug": "sali-latin-dans-gecesi-salsa-bachata-alamut-cocktail-bar-fa7e20",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-alamut-sali",
+        "url": "https://dansara.app/ankara/alamut-sali-latin-gecesi",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "status": "past",
+    "tags": ["dans", "date-uygun", "gece-acik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "21:00 başlangıç seviyesi ücretsiz ısınma dersi ardından 01:00'e kadar sosyal dans.",
+    "startsAt": "2026-12-08T21:00:00+03:00",
+    "endsAt": "2026-12-09T01:00:00+03:00",
+    "announcedAt": "2026-12-07T12:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T21:00:00+03:00",
+        "endsAt": "2026-12-09T01:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Alamut Cocktail Bar",
+      "placeId": "alamut-cocktail-bar-latin-sali",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9104,
+        "lng": 32.8587
+      }
+    },
+    "isFree": false,
+    "priceMin": 180,
+    "priceMax": 180,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/ankara/alamut-sali-latin-gecesi",
+        "priceMin": 180,
+        "priceMax": 180,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ankara-acik-mikrofon-stand-up-gecesi-6-45-kaybedenler-kulubu-3be512",
+    "city": "ankara",
+    "name": "Ankara Açık Mikrofon Stand-Up Gecesi",
+    "slug": "ankara-acik-mikrofon-stand-up-gecesi-6-45-kaybedenler-kulubu-3be512",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bub-standup-645",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/acik-mikrofon-645",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "status": "past",
+    "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "summary": "6:45 sahnesinde yerel komedyenlerle kahkaha dolu salı akşamı.",
+    "startsAt": "2026-12-08T20:30:00+03:00",
+    "endsAt": "2026-12-08T22:30:00+03:00",
+    "announcedAt": "2026-12-07T18:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T20:30:00+03:00",
+        "endsAt": "2026-12-08T22:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "6:45 Kaybedenler Kulübü",
+      "placeId": "6-45-kk-ankara",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9096,
+        "lng": 32.8591
+      }
+    },
+    "isFree": false,
+    "priceMin": 220,
+    "priceMax": 220,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/acik-mikrofon-645",
+        "priceMin": 220,
+        "priceMax": 220,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "abb-kent-orkestrasi-kis-konseri-genclik-parki-kultur-merkezi-83956e",
+    "city": "ankara",
+    "name": "ABB Kent Orkestrası Kış Konseri",
+    "slug": "abb-kent-orkestrasi-kis-konseri-genclik-parki-kultur-merkezi-83956e",
+    "sources": [
+      {
+        "source": "abb-kultur",
+        "externalId": "abb-genclik-parki-konser",
+        "url": "https://kultursanat.ankara.bel.tr/etkinlik/kent-orkestrasi-kis",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "status": "past",
+    "tags": ["ekonomik", "canli-muzik", "date-uygun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "summary": "Ankara Büyükşehir Belediyesi Kent Orkestrası'ndan halka açık ücretsiz akşam konseri.",
+    "startsAt": "2026-12-08T19:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T19:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Gençlik Parkı Kültür Merkezi",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9368,
+        "lng": 32.8495
+      }
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "ABB Kültür Sanat",
+        "url": "https://kultursanat.ankara.bel.tr/etkinlik/kent-orkestrasi-kis",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "isik-ve-mekan-dijital-enstalasyon-cermodern-9a666f",
+    "city": "ankara",
+    "name": "Işık ve Mekan: Dijital Enstalasyon",
+    "slug": "isik-ve-mekan-dijital-enstalasyon-cermodern-9a666f",
+    "sources": [
+      {
+        "source": "cermodern",
+        "externalId": "cermodern-isik-ve-mekan",
+        "url": "https://www.cermodern.org/isik-ve-mekan.html",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "status": "past",
+    "tags": ["tek-basina", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "sergi",
+    "summary": "CerModern ana galeride ses ve ışık odaklı güncel sanat sergisi.",
+    "startsAt": "2026-12-08T11:00:00+03:00",
+    "endsAt": "2026-12-08T19:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T11:00:00+03:00",
+        "endsAt": "2026-12-08T19:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "CerModern",
+      "placeId": "cermodern-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9329,
+        "lng": 32.8492
+      }
+    },
+    "isFree": false,
+    "priceMin": 120,
+    "priceMax": 120,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CerModern",
+        "url": "https://www.cermodern.org/isik-ve-mekan.html",
+        "priceMin": 120,
+        "priceMax": 120,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ankara-modern-baski-sergisi-dogan-tasdelen-cagdas-sanatlar-merkezi-d6590f",
+    "city": "ankara",
+    "name": "Ankara Modern Baskı Sergisi",
+    "slug": "ankara-modern-baski-sergisi-dogan-tasdelen-cagdas-sanatlar-merkezi-d6590f",
+    "sources": [
+      {
+        "source": "cankaya-kultur",
+        "externalId": "cankaya-csm-sergi",
+        "url": "https://www.cankaya.bel.tr/kultur-sanat/ankara-baski-sergisi",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "status": "past",
+    "tags": ["ekonomik", "tek-basina", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "sergi",
+    "summary": "Çankaya Çağdaş Sanatlar Merkezi'nde yıl sonu özgün baskı sergisi.",
+    "startsAt": "2026-12-08T10:00:00+03:00",
+    "endsAt": "2026-12-08T19:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T10:00:00+03:00",
+        "endsAt": "2026-12-08T19:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Doğan Taşdelen Çağdaş Sanatlar Merkezi",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9041,
+        "lng": 32.8617
+      }
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Çankaya Kültür",
+        "url": "https://www.cankaya.bel.tr/kultur-sanat/ankara-baski-sergisi",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "if-akustik-gece-aralik-basi-2026",
     "city": "ankara",
-    "kind": "event",
     "name": "Birsen Tezer Akustik Konser",
     "slug": "if-akustik-gece-aralik-basi-2026",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "birsen-tezer-if-2026",
+        "url": "https://www.bubilet.com.tr/ankara",
+        "fetchedAt": "2026-12-04T12:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-11-28T12:00:00Z",
+    "lastSeen": "2026-12-05T19:00:00Z",
+    "updatedAt": "2026-12-06T00:11:00Z",
+    "status": "past",
+    "tags": ["canli-muzik", "date-uygun"],
+    "verified": true,
+    "kind": "event",
     "eventType": "konser",
     "summary": "IF Performance Hall Tunus sahnesinde Aralık başı özel konseri.",
     "startsAt": "2026-12-05T21:30:00+03:00",
@@ -21,7 +308,10 @@
       "placeId": "if-performance-hall-tunus",
       "district": "Çankaya",
       "neighborhood": "tunus-bestekar",
-      "geo": { "lat": 39.9102, "lng": 32.8584 }
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
     },
     "isFree": false,
     "priceMin": 500,
@@ -33,20 +323,6 @@
         "url": "https://www.bubilet.com.tr/ankara",
         "soldOut": true
       }
-    ],
-    "sources": [
-      {
-        "source": "bubilet",
-        "externalId": "birsen-tezer-if-2026",
-        "url": "https://www.bubilet.com.tr/ankara",
-        "fetchedAt": "2026-12-04T12:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-11-28T12:00:00Z",
-    "lastSeen": "2026-12-05T19:00:00Z",
-    "updatedAt": "2026-12-06T00:11:00Z",
-    "status": "past",
-    "tags": ["canli-muzik", "date-uygun"],
-    "verified": true
+    ]
   }
 ]

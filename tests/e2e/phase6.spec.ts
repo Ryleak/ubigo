@@ -72,7 +72,9 @@ test('Events directory, 7-day strip, time filters, weather, multi-ticketer card,
   // 1. /ankara/etkinlik/
   await page.goto('/ankara/etkinlik/', { waitUntil: 'networkidle' });
   await expect(page.getByRole('heading', { level: 1, name: 'Etkinlikler' })).toBeVisible();
-  await expect(page.getByRole('status')).toContainText('26 etkinlik listeleniyor');
+  await expect(page.getByRole('status')).toContainText(
+    `${cityCounts.events} etkinlik listeleniyor`,
+  );
 
   // Verify Kalben card merges both Bubilet & Biletinial ticket links on 1 card
   const kalbenCard = page.locator('article', { hasText: 'Kalben Akustik Konser' });
@@ -92,9 +94,7 @@ test('Events directory, 7-day strip, time filters, weather, multi-ticketer card,
 
   // Test time filters ("Bu akşam (18:00+)" -> "Bu hafta sonu")
   await page.getByRole('button', { name: 'Bu akşam (18:00+)' }).click();
-  await expect(
-    page.getByRole('heading', { name: 'ABB Kent Orkestrası Kış Konseri' }),
-  ).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Kürk Mantolu Madonna' }).first()).toBeVisible();
   await page.getByRole('button', { name: 'Bu hafta sonu' }).click();
   await expect(page.getByRole('heading', { name: 'Fındıkkıran Balesi' })).toBeVisible();
   await page.getByRole('button', { name: 'Filtreleri temizle' }).click();

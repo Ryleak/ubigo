@@ -8,6 +8,7 @@ import {
   filterAndSortEvents,
   formatEventCountdownTr,
   formatEventDateParts,
+  formatEventDateRangeTr,
   formatPriceRange,
   isEventNew,
   isEventNewlyAnnounced,
@@ -405,11 +406,11 @@ export default function EventsApp({ events, weather, neighborhoods, base }: Even
         <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
           {results.map(({ event: ev, distanceKm }) => {
             const wx = getWeatherForEventHour(weather, ev.startsAt);
-            const countdown = formatEventCountdownTr(ev.startsAt, now);
+            const countdown = ev.allDay ? null : formatEventCountdownTr(ev.startsAt, now);
             const isNewlyAnn = isEventNewlyAnnounced(ev, now);
             const isNew = isEventNew(ev, now);
             const priceLabel = formatPriceRange(ev);
-            const dp = formatEventDateParts(ev.startsAt);
+            const dp = formatEventDateParts(ev.startsAt, ev.allDay);
             const primaryTicket = ev.tickets[0];
             const calItem = {
               id: ev.id,
@@ -436,7 +437,10 @@ export default function EventsApp({ events, weather, neighborhoods, base }: Even
                   </div>
                   <div class="min-w-0 flex-1">
                     <p class="text-sm text-[var(--color-muted)]">
-                      {dp.weekday} {dp.time}, {EVENT_TYPE_LABELS[ev.eventType]}
+                      {ev.allDay
+                        ? formatEventDateRangeTr(ev.startsAt, ev.endsAt)
+                        : `${dp.weekday} ${dp.time}`}
+                      , {EVENT_TYPE_LABELS[ev.eventType]}
                       {countdown ? (
                         <span class="text-[var(--color-accent-ink)]"> · {countdown}</span>
                       ) : null}

@@ -99,7 +99,7 @@ export default function EventPosterShare({
       ctx.fillRect(72, y, 10, 152);
 
       const wx = getWeatherForEventHour(weather, ev.startsAt);
-      const timeLabel = formatEventDateTimeTr(ev.startsAt);
+      const timeLabel = formatEventDateTimeTr(ev.startsAt, ev.allDay, ev.endsAt);
       ctx.fillStyle = '#ffa078';
       ctx.font = 'bold 24px system-ui, sans-serif';
       ctx.fillText(
@@ -234,7 +234,8 @@ export default function EventPosterShare({
                     >
                       <div class="space-y-0.5">
                         <p class="text-xs font-semibold text-[var(--color-accent-ink)]">
-                          {formatEventDateTimeTr(ev.startsAt)} · {EVENT_TYPE_LABELS[ev.eventType]}
+                          {formatEventDateTimeTr(ev.startsAt, ev.allDay, ev.endsAt)} ·{' '}
+                          {EVENT_TYPE_LABELS[ev.eventType]}
                           {wx ? ` · ${wx.shortText}` : ''}
                         </p>
                         <p class="text-sm font-semibold text-[var(--color-ink)]">{ev.name}</p>

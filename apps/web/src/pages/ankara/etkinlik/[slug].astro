@@ -111,7 +111,8 @@ const passoSearchUrl = buildPassoAnkaraUrl(event.name);
       </h1>
 
       <p class="text-sm font-semibold text-[var(--color-accent-ink)] sm:text-base">
-        {formatEventDateTimeTr(event.startsAt)} · {event.venue.name} ({event.venue.district})
+        {formatEventDateTimeTr(event.startsAt, event.allDay, event.endsAt)} · {event.venue.name} (
+        {event.venue.district})
       </p>
 
       {event.summary && (
@@ -226,7 +227,7 @@ const passoSearchUrl = buildPassoAnkaraUrl(event.name);
                 <li class="flex flex-col justify-between gap-2 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface-alt)] px-4 py-3 sm:flex-row sm:items-center">
                   <div class="space-y-0.5">
                     <p class="text-sm font-semibold text-[var(--color-ink)]">
-                      {formatEventDateTimeTr(session.startsAt)}
+                      {formatEventDateTimeTr(session.startsAt, event.allDay, session.endsAt)}
                       {session.hall ? ` · ${session.hall}` : ''}
                     </p>
                     <div class="flex flex-wrap items-center gap-2 text-xs text-[var(--color-muted)]">

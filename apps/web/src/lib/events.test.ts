@@ -4,6 +4,7 @@ import {
   buildPassoAnkaraUrl,
   buildSevenDayStrip,
   filterAndSortEvents,
+  formatEventDateRangeTr,
   formatPriceRange,
   isEventNewlyAnnounced,
   type EventItem,
@@ -138,6 +139,41 @@ describe('Events Filter, 7-Day Strip, Badges & Deep Links', () => {
     expect(buildBiletixAnkaraUrl('CSO')).toBe('https://www.biletix.com/search/ANKARA/tr?q=CSO');
     expect(buildPassoAnkaraUrl('Konser')).toBe(
       'https://www.passo.com.tr/tr/etkinlikler?arama=Konser',
+    );
+  });
+});
+
+describe('gün boyu (allDay) kayıtlar', () => {
+  it('çok günlü sergiyi aralıktaki her gün için "bugün" filtresinde gösterir ve saat yazmaz', () => {
+    const ex = makeEvent('sergi', '2026-11-10T00:00:00+03:00', {
+      eventType: 'sergi',
+      allDay: true,
+      endsAt: '2026-12-20T23:59:00+03:00',
+      sessions: [
+        {
+          startsAt: '2026-11-10T00:00:00+03:00',
+          endsAt: '2026-12-20T23:59:00+03:00',
+          soldOut: false,
+        },
+      ],
+    });
+    const filters = {
+      timeWindow: 'today' as const,
+      eventType: 'tumu',
+      freeOnly: false,
+      newlyAnnouncedOnly: false,
+      neighborhood: 'tumu',
+      query: '',
+      sort: 'date' as const,
+    };
+    const now = new Date('2026-12-09T12:00:00+03:00');
+    expect(filterAndSortEvents([ex], filters, null, now)).toHaveLength(1);
+    expect(
+      filterAndSortEvents([ex], filters, null, new Date('2026-12-22T12:00:00+03:00')),
+    ).toHaveLength(0);
+    expect(formatEventDateRangeTr(ex.startsAt, ex.endsAt)).toBe('10 Kas – 20 Ara');
+    expect(formatEventDateRangeTr('2026-12-14T00:00:00+03:00', '2026-12-14T23:59:00+03:00')).toBe(
+      '14 Ara · gün boyu',
     );
   });
 });

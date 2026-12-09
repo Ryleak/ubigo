@@ -303,7 +303,7 @@ const headlineBadges = place.badges
         </h2>
         <ol class="mt-4 divide-y divide-[var(--color-border)]">
           {venueEvents.map((ev) => {
-            const d = formatEventDateParts(ev.startsAt);
+            const d = formatEventDateParts(ev.startsAt, ev.allDay);
             const firstTicket = ev.tickets[0];
             const safeTicketUrl =
               firstTicket && isSafeHttpsUrl(firstTicket.url) ? firstTicket.url : undefined;
@@ -323,7 +323,7 @@ const headlineBadges = place.badges
                     </a>
                   </h3>
                   <p class="text-sm text-[var(--color-muted)]">
-                    {d.weekday} {d.time}, {formatPriceRange(ev)}
+                    {d.weekday} {d.time || 'Gün boyu'}, {formatPriceRange(ev)}
                   </p>
                 </div>
                 {safeTicketUrl && (

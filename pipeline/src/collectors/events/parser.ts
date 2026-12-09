@@ -9,6 +9,13 @@ import { normalizedNameSimilarity } from '../../core/dedupe.js';
 import { normalizeTurkish, shortHash, slugifyTurkish } from '../../core/text-tr.js';
 import { sanitizeHttpsUrl, sanitizeText } from '../../sanitize.js';
 import { extractConcertBlockCandidates } from './concert-blocks.js';
+import {
+  extractAbbScheduleCandidates,
+  extractBubiletRscCandidates,
+  extractCermodernCandidates,
+  extractCsoCalendarCandidates,
+  extractDobTemsilCandidates,
+} from './layouts.js';
 import { extractJsonListCandidates } from './json-api.js';
 import {
   EventSchema,
@@ -37,7 +44,9 @@ export interface EventParserContext {
   /** JSON liste API'si kullanan kaynaklarda etkinlik sayfası yol öneki (ör. '/tr/event/'). */
   jsonEventPathPrefix?: string;
   /** Kaynağa özgü sunucu HTML düzeni (ör. Bilkent'in `<div class="concert">` blokları). */
-  htmlLayout?: 'concert-blocks';
+  htmlLayout?: EventHtmlLayout;
+  /** Bu andan önce bitmiş kayıtlar atlanır (yalnız gelecek etkinlikler). */
+  skipEndedBeforeIso?: string;
 }
 
 export interface RawEventCandidate {
@@ -66,6 +75,38 @@ export interface RawEventCandidate {
   cancelled?: boolean;
   url?: string;
   ticketUrl?: string;
+  /** Saat bilgisi olmayan (gün boyu / çok günlü) kayıt. */
+  allDay?: boolean;
+}
+
+export type EventHtmlLayout =
+  | 'concert-blocks'
+  | 'cermodern-cards'
+  | 'csoada-calendar'
+  | 'abb-schedule'
+  | 'dob-temsil'
+  | 'bubilet-rsc';
+
+function extractLayoutCandidates(
+  html: string,
+  layout: EventHtmlLayout | undefined,
+): RawEventCandidate[] {
+  switch (layout) {
+    case 'concert-blocks':
+      return extractConcertBlockCandidates(html);
+    case 'cermodern-cards':
+      return extractCermodernCandidates(html);
+    case 'csoada-calendar':
+      return extractCsoCalendarCandidates(html);
+    case 'abb-schedule':
+      return extractAbbScheduleCandidates(html);
+    case 'dob-temsil':
+      return extractDobTemsilCandidates(html);
+    case 'bubilet-rsc':
+      return extractBubiletRscCandidates(html);
+    default:
+      return [];
+  }
 }
 
 export interface EventParseOutcome {
@@ -95,11 +136,29 @@ interface KnownStage {
   name: string;
   district: string;
   neighborhood: string;
-  geo: Geo;
+  geo?: Geo;
   placeId?: string;
 }
 
 const KNOWN_ANKARA_STAGES: KnownStage[] = [
+  {
+    aliases: ['oda tiyatrosu'],
+    name: 'Oda Tiyatrosu (Devlet Tiyatroları)',
+    district: 'Altındağ',
+    neighborhood: 'ulus',
+  },
+  {
+    aliases: ['kocatepe kultur'],
+    name: 'Kocatepe Kültür Merkezi',
+    district: 'Çankaya',
+    neighborhood: 'kizilay',
+  },
+  {
+    aliases: ['cumhuriyet muzesi'],
+    name: 'Cumhuriyet Müzesi',
+    district: 'Altındağ',
+    neighborhood: 'ulus',
+  },
   {
     aliases: ['cso ada', 'cumhurbaskanligi senfoni', 'cso ada ankara', 'tarihi salon'],
     name: 'CSO Ada Ankara',
@@ -399,7 +458,11 @@ export function inferEventType(hint: string | undefined, fallback: EventType): E
   if (norm.includes('tiyatro') || norm.includes('theatreevent') || norm.includes('oyun')) {
     return 'tiyatro';
   }
-  if (norm.includes('sergi') || norm.includes('exhibition') || norm.includes('galeri')) {
+  if (
+    /\bsergi(?:si|ler|leri|sinde)?\b/.test(norm) ||
+    norm.includes('exhibition') ||
+    norm.includes('galeri')
+  ) {
     return 'sergi';
   }
   if (
@@ -515,6 +578,14 @@ function resolveAnkaraVenue(
 
   const combinedLocation = `${rawName} ${candidate.venueAddress ?? ''} ${candidate.venueCity ?? ''}`;
   if (isOtherCityLocation(combinedLocation, ctx.city)) return null;
+  // Kaynak şehri açıkça başka bir il olarak veriyorsa (ör. addressLocality "Erzurum") ad benzerliğiyle
+  // yerel bir mekâna eşlenmez.
+  if (
+    candidate.venueCity &&
+    !normalizeTurkish(candidate.venueCity).includes(normalizeTurkish(ctx.city))
+  ) {
+    return null;
+  }
 
   if (candidate.geo && !isWithinBounds(candidate.geo, ctx.bounds ?? ANKARA_BOUNDS)) return null;
 
@@ -529,7 +600,7 @@ function resolveAnkaraVenue(
           ...(stage.placeId ? { placeId: stage.placeId } : {}),
           district: stage.district,
           neighborhood: stage.neighborhood,
-          geo: candidate.geo ?? stage.geo,
+          ...((candidate.geo ?? stage.geo) ? { geo: candidate.geo ?? stage.geo } : {}),
         };
       }
     }
@@ -587,22 +658,12 @@ function resolveAnkaraVenue(
     }
   }
 
-  const fallbackNb = ctx.neighborhoods[0];
-  if (fallbackNb) {
-    return {
-      name: rawName,
-      district: fallbackNb.district,
-      neighborhood: fallbackNb.slug,
-      geo: fallbackNb.geo,
-    };
-  }
-
-  return {
-    name: rawName,
-    district: 'Merkez',
-    neighborhood: 'merkez',
-    geo: { lat: 39.9208, lng: 32.8541 },
-  };
+  // Konum çözülemedi: semt/koordinat uydurulmaz.
+  // Şehir açıkça yazmıyorsa (çok şehirli kaynaklar) kayıt bu şehre atfedilmez.
+  const cityNorm = normalizeTurkish(ctx.city);
+  const locNorm = normalizeTurkish(`${candidate.venueCity ?? ''} ${candidate.venueAddress ?? ''}`);
+  if (!locNorm.includes(cityNorm)) return null;
+  return { name: rawName, district: cityNorm === 'ankara' ? 'Ankara' : rawName };
 }
 
 function deriveEventTags(
@@ -1016,8 +1077,7 @@ export function parseEventDocument(html: string, ctx: EventParserContext): Event
   const jsonList = ctx.jsonEventPathPrefix
     ? extractJsonListCandidates(html, ctx.jsonEventPathPrefix)
     : [];
-  const layoutCards =
-    ctx.htmlLayout === 'concert-blocks' ? extractConcertBlockCandidates(html) : [];
+  const layoutCards = extractLayoutCandidates(html, ctx.htmlLayout);
   const rawCandidates =
     layoutCards.length > 0
       ? layoutCards
@@ -1030,6 +1090,7 @@ export function parseEventDocument(html: string, ctx: EventParserContext): Event
             : htmlCards;
 
   const events: UbigoEvent[] = [];
+  let outOfScopeCount = 0;
   let skippedCount = 0;
 
   for (const raw of rawCandidates) {
@@ -1058,9 +1119,25 @@ export function parseEventDocument(html: string, ctx: EventParserContext): Event
       continue;
     }
 
+    if (ctx.skipEndedBeforeIso) {
+      const lastRaw = [
+        raw.endsAtRaw,
+        ...(raw.sessionsRaw ?? []).map((x) => x.endsAtRaw ?? x.startsAtRaw),
+      ]
+        .map((x) => parseEventDateIso(x))
+        .filter((x): x is string => Boolean(x));
+      const lastMs = Math.max(Date.parse(startsAt), ...lastRaw.map((x) => Date.parse(x)));
+      if (lastMs < Date.parse(ctx.skipEndedBeforeIso)) {
+        // Kapsam dışı (bitmiş): doğrulama hatası sayılmaz.
+        outOfScopeCount += 1;
+        continue;
+      }
+    }
+
     const venue = resolveAnkaraVenue(raw, ctx);
     if (!venue) {
-      skippedCount += 1;
+      // Başka şehir / şehri belirsiz: kapsam dışı, doğrulama hatası sayılmaz.
+      outOfScopeCount += 1;
       continue;
     }
 
@@ -1120,6 +1197,7 @@ export function parseEventDocument(html: string, ctx: EventParserContext): Event
       ...(cleanSummary ? { summary: cleanSummary } : {}),
       startsAt: effectiveStart,
       ...(effectiveEnd ? { endsAt: effectiveEnd } : {}),
+      ...(raw.allDay ? { allDay: true } : {}),
       ...(announcedAt ? { announcedAt } : {}),
       sessions,
       venue,
@@ -1166,7 +1244,7 @@ export function parseEventDocument(html: string, ctx: EventParserContext): Event
 
   return {
     events,
-    rawCount: rawCandidates.length,
+    rawCount: rawCandidates.length - outOfScopeCount,
     skippedCount,
     warnings,
   };

@@ -78,7 +78,7 @@ const sessions = ankaraEvents
         </div>
         <ul class="mt-1 divide-y divide-[var(--color-border)]">
           {sessions.map(({ ev, startsAt, endsAt }) => {
-            const d = formatEventDateParts(startsAt);
+            const d = formatEventDateParts(startsAt, ev.allDay);
             return (
               <li data-event={ev.slug} data-until={endsAt ?? startsAt} hidden>
                 <a href={`${base}/ankara/etkinlik/${ev.slug}/`} class="group flex gap-4 py-3.5">
@@ -88,7 +88,8 @@ const sessions = ankaraEvents
                   </span>
                   <span class="min-w-0 flex-1">
                     <span class="block truncate text-xs text-[var(--color-muted)]">
-                      {d.weekday} {d.time}, {EVENT_TYPE_LABELS[ev.eventType] ?? ev.eventType}
+                      {d.weekday} {d.time || 'Gün boyu'},{' '}
+                      {EVENT_TYPE_LABELS[ev.eventType] ?? ev.eventType}
                     </span>
                     <span class="block truncate font-semibold group-hover:underline">
                       {ev.name}

@@ -40,6 +40,8 @@ export const EventSchema = BaseEntitySchema.extend({
   summary: SafeTextSchema(260).optional(),
   startsAt: IsoDateTimeSchema,
   endsAt: IsoDateTimeSchema.optional(),
+  /** Kaynak saat vermiyorsa (sergi, çok günlü atölye/pazar) true; saat uydurulmaz. */
+  allDay: z.boolean().optional(),
   announcedAt: IsoDateTimeSchema.optional(),
   sessions: z.array(EventSessionSchema).min(1).max(60),
   venue: z.object({
