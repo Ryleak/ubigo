@@ -22,7 +22,7 @@ En düşük riskli, en istikrarlı ve ücretsiz ana veri omurgası.
 |---|---|---|---|---|
 | **OpenStreetMap (Overpass API)** | Yeme-içme, kahve, bar/pub/club, aktivite, park, müze, `opening_hours` | Resmi açık API (ODbL, atıf zorunlu) | Overpass QL | Haftalık |
 | **TMDB API** | Vizyondaki & yakında filmler (`region=TR`), poster, süre, tür | Resmi ücretsiz API (atıf zorunlu) | REST JSON | Günlük |
-| **Open-Meteo API** | Ankara 7 günlük saatlik hava durumu (`weather.json`) | Resmi ücretsiz API (CC-BY 4.0, key yok). `api.open-meteo.com/robots.txt` artık `Disallow: /`; istemci bu kurala uyduğu için güncelleme durdu (2026-12-09) | REST JSON | 6 saatte 1 |
+| **MET Norway Locationforecast** | Ankara saatlik hava durumu (`weather.json`, ~8 gün) | Resmi ücretsiz API (CC-BY 4.0, key yok, atıf zorunlu); robots izinli. Open-Meteo `Disallow: /` koyduğu, MGM servisi isteği reddettiği için seçildi (2026-12-10). Yağış olasılığı vermez | REST JSON | 12 saatte 1 |
 | **Devlet Tiyatroları** (`devtiyatro.gov.tr`) | Ankara sahneleri, oyunlar, seanslar | `robots: Allow /`, `Disallow: /api/`. Eski `/DevletTiyatrolari/...` yolu 404; bölge sayfası seansları `/api/` üzerinden çekiyor (yasak). Oyun sayfaları seans başına **TheaterEvent JSON-LD** veriyor (2026-12-09) | `plays-sitemap.xml` → `/oyunlar/{slug}` JSON-LD (≤300 sayfa, günlük tavan 320) | Günlük |
 | **Devlet Opera ve Balesi** (`operabale.gov.tr`) | Ankara opera, bale, konser takvimi | `temsilprogrami.aspx` 404; site Next.js, temsil listesini herkese açık `apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/1` JSON'undan alıyor (API alt alanında robots.txt yok, 404) (2026-12-09) | JSON (ad, tarih/saat, sahne, bilet linki; program metni ve afiş alınmaz) | 6 saatte 1 |
 | **CSO Ada Ankara** (`csoadaankara.gov.tr`) | Klasik müzik, konser, çocuk etkinlikleri | `robots: Allow /`. `/etkinlikler` hata sayfasına yönleniyor; takvim `/tr/Event` sayfasında `data-date` + `data-events` (ad/saat/link) olarak duruyor (2026-12-09) | HTML takvim özniteliği | 6 saatte 1 |
@@ -147,7 +147,7 @@ Eski yapılandırmadaki `baskasinema.com/vizyondakiler/`, `buyulufener.com.tr/pr
 
 ## Faz 5–7 Collector Uygulama Öncelik Sırası
 
-1. **Faz 5 (Mekan & Hava Durumu):** `osm-overpass` + `open-meteo` + (ToS onayıyla `foursquare`) + editör seed verisi
+1. **Faz 5 (Mekan & Hava Durumu):** `osm-overpass` + `met-norway` + (ToS onayıyla `foursquare`) + editör seed verisi
 2. **Faz 6a (Kamu Kültür — Sıfır Risk):** `devtiyatro` (JSON-LD), `operabale`, `csoada`, `abb-kultur`, `cankaya-kultur`, `cermodern` (JSON-LD), `ifturquie`, `muze`
 3. **Faz 6b (Dans & Gece Hayatı):** `dansara` (JSON-LD), `mambo-dance` (JSON-LD), `bachatahub` (JSON-LD) + haftalık kürasyon (club/bar/canlı müzik)
 4. **Faz 6c (Bilet & Yerel Toplayıcılar):** `spotla` (JSON-LD), `u-concert` (JSON-LD), `bubilet` (JSON-LD/partner), `biletinial`, `mobilet`, `biletmio` — her biri için tek tek kontrat testi + anomali kapısı + dedupe

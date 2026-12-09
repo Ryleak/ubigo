@@ -37,7 +37,7 @@ Hiçbir kayıt kalıcı olarak silinmez; geçmiş korunur:
 6. **Neighborhood (`weather.ts`)**: Ankara'nın 25 ilçesini kapsayan 59 semt/ilçe merkezi ve komşuluk grafı.
    - Mekan shard'ları: `places/all.json` (kanonik, istemciye gitmez), `places/<semt>.json` + `categories/` + `index.json` (öne çıkan/kürasyon kayıtları), `places/explore/<kategori>-<n>.json` + `manifest.json` (OSM geniş kataloğu, kısa anahtarlı, ≤ 1500 kayıt/shard, istemcide tembel yüklenir; `/veri/<şehir>/kesif/*.json`).
    - Elle seçilmiş kaynaklar: `curated/places.json` ve `curated/places-*.json` birleştirilir; OSM ile eşleşince editoryal alanlar kürasyondan gelir.
-7. **WeatherForecast (`weather.ts`)**: Open-Meteo 7 günlük saatlik Ankara hava durumu (`data/ankara/weather.json`).
+7. **WeatherForecast (`weather.ts`)**: MET Norway yaklaşık 8 günlük saatlik Ankara hava durumu (`data/ankara/weather.json`).
 
 ---
 

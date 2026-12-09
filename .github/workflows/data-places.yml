@@ -55,7 +55,7 @@ jobs:
           FSQ_API_KEY: ${{ secrets.FSQ_API_KEY }}
         run: pnpm pipeline:places
 
-      - name: Update Open-Meteo 7-day weather forecast
+      - name: Update MET Norway weather forecast
         # Hava durumu alınamazsa asıl veri güncellemesi durmasın
         continue-on-error: true
         run: pnpm pipeline:weather

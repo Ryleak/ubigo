@@ -28,7 +28,7 @@ Sunucu ve veritabanı yok. Veriler depodaki JSON dosyalarında durur ve GitHub A
 - Mekânlar: OpenStreetMap ve elle derlenmiş listeler
 - Etkinlikler: resmi kurum ve bilet sitelerinin herkese açık sayfaları
 - Sinema: TMDB ve salonların kendi seans sayfaları
-- Hava durumu: Open-Meteo
+- Hava durumu: MET Norway (CC BY 4.0)
 
 Yalnız olgusal bilgi alınır (ad, tarih, saat, yer, bilet bağlantısı). Yorum, açıklama metni ya da görsel kopyalanmaz. Kaynak listesi ve kuralları: [docs/SOURCES.md](docs/SOURCES.md). Kaldırma talebi: [docs/TAKEDOWN.md](docs/TAKEDOWN.md).
 

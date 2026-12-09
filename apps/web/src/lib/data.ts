@@ -324,7 +324,7 @@ function loadCityBundle(config: CityConfig): CityBundle {
   const weather = findCityModule(weatherModules, slug) ?? {
     city: slug,
     fetchedAt: '2026-12-08T00:00:00.000Z',
-    source: 'open-meteo',
+    source: 'met-norway',
     hourly: [],
   };
   const meta = findCityModule(metaModules, slug) ?? {

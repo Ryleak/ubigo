@@ -25,7 +25,7 @@ const rootDir = path.resolve(__dirname, '..', '..', '..');
 
 const SOURCE_EXPECTED_PERIOD_HOURS: Record<string, number> = {
   'osm-overpass': 168, // weekly
-  'open-meteo': 14, // etkinlik akışıyla günde iki kez
+  'met-norway': 14, // etkinlik akışıyla günde iki kez
   foursquare: 168,
   tmdb: TMDB_EXPECTED_PERIOD_HOURS,
   ...Object.fromEntries(EVENT_SOURCE_CONFIGS.map((c) => [c.name, c.expectedPeriodHours])),

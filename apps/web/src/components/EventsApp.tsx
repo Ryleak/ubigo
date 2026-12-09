@@ -457,7 +457,11 @@ export default function EventsApp({
                     )}
                     {wx && (
                       <span
-                        title={`${wx.label} (${wx.precipitationProb}% yağış olasılığı)`}
+                        title={
+                          wx.precipitationProb === undefined
+                            ? wx.label
+                            : `${wx.label} (%${wx.precipitationProb} yağış olasılığı)`
+                        }
                         class={
                           wx.isRainWarning
                             ? 'text-[var(--color-new-ink)]'

@@ -52,7 +52,7 @@ jobs:
       - name: Run Ankara events collector & anomaly gate
         run: pnpm pipeline:events
 
-      - name: Update Open-Meteo 7-day weather forecast
+      - name: Update MET Norway weather forecast
         # Hava durumu alınamazsa asıl veri güncellemesi durmasın
         continue-on-error: true
         run: pnpm pipeline:weather

@@ -25,6 +25,20 @@ describe('Event Hour Weather Matching', () => {
     expect(rainyNight?.shortText).toContain('%75 yağış');
   });
 
+  it('yağış olasılığı vermeyen kaynakta oran yerine hava durumunu yazar', () => {
+    const snowy = getWeatherForEventHour(
+      {
+        ...sampleForecast,
+        source: 'met-norway',
+        hourly: [{ time: '2026-12-08T20:00:00+03:00', tempC: -1.2, weatherCode: 73 }],
+      },
+      '2026-12-08T20:00:00+03:00',
+    );
+    expect(snowy?.isRainWarning).toBe(true);
+    expect(snowy?.precipitationProb).toBeUndefined();
+    expect(snowy?.shortText).toBe('❄️ -1° · Karlı');
+  });
+
   it('returns null if event timestamp is outside +/- 90 min of forecast data', () => {
     expect(getWeatherForEventHour(sampleForecast, '2026-12-20T20:00:00+03:00')).toBeNull();
   });

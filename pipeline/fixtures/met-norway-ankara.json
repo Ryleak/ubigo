@@ -1,0 +1,10 @@
+{
+  "properties": {
+    "timeseries": [
+      { "time": "2026-12-08T06:00:00Z", "data": { "instant": { "details": { "air_temperature": -3.1 } }, "next_1_hours": { "summary": { "symbol_code": "partlycloudy_day" } } } },
+      { "time": "2026-12-08T07:00:00Z", "data": { "instant": { "details": { "air_temperature": -2 } }, "next_1_hours": { "summary": { "symbol_code": "fog" } } } },
+      { "time": "2026-12-08T08:00:00Z", "data": { "instant": { "details": { "air_temperature": 0 } }, "next_6_hours": { "summary": { "symbol_code": "lightsnow" } } } },
+      { "time": "2026-12-08T14:00:00Z", "data": { "instant": { "details": { "air_temperature": 6 } } } }
+    ]
+  }
+}

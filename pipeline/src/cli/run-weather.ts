@@ -2,7 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { resolveCityConfig } from '../cities/registry.js';
-import { createOpenMeteoCollector, type OpenMeteoRawResponse } from '../collectors/open-meteo.js';
+import { createMetNorwayCollector, type MetNorwayRawResponse } from '../collectors/met-norway.js';
 import { PoliteHttpClient } from '../core/http.js';
 import type { CityMeta } from '../core/shard.js';
 import { NeighborhoodListSchema, type CitySlug } from '../schemas/index.js';
@@ -31,10 +31,10 @@ async function main(): Promise<void> {
   const fixtureData = fixtureArg
     ? (JSON.parse(
         await readFile(path.resolve(rootDir, fixtureArg), 'utf8'),
-      ) as OpenMeteoRawResponse)
+      ) as MetNorwayRawResponse)
     : undefined;
 
-  const collector = createOpenMeteoCollector({
+  const collector = createMetNorwayCollector({
     center: cityConfig.center,
     ...(fixtureData ? { fixtureData } : {}),
   });
@@ -47,7 +47,7 @@ async function main(): Promise<void> {
   });
 
   if (res.status === 'error') {
-    console.error(`✗ Open-Meteo hatası: ${res.error}`);
+    console.error(`✗ Hava durumu hatası: ${res.error}`);
     process.exit(1);
   }
 
@@ -61,9 +61,11 @@ async function main(): Promise<void> {
 
     const metaPath = path.join(cityDir, 'meta.json');
     const prevMeta = JSON.parse(await readFile(metaPath, 'utf8')) as CityMeta;
-    const sources = prevMeta.sources.filter((s) => s.name !== 'open-meteo');
+    const sources = prevMeta.sources.filter(
+      (s) => s.name !== 'met-norway' && s.name !== 'open-meteo',
+    );
     sources.push({
-      name: 'open-meteo',
+      name: 'met-norway',
       status: res.status,
       lastFetchedAt: res.fetchedAt,
       itemCount: forecast.hourly.length,
@@ -78,6 +80,6 @@ async function main(): Promise<void> {
 }
 
 main().catch((err: unknown) => {
-  console.error('✗ Open-Meteo pipeline hatası:', err);
+  console.error('✗ Hava durumu pipeline hatası:', err);
   process.exit(1);
 });

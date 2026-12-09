@@ -1,7 +1,7 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-09T20:39:40.417Z",
+  "updatedAt": "2026-12-09T21:09:55.866Z",
   "counts": {
     "places": 4760,
     "activities": 265,
@@ -20,12 +20,6 @@
       "status": "ok",
       "lastFetchedAt": "2026-12-07T17:00:00Z",
       "itemCount": 119
-    },
-    {
-      "name": "open-meteo",
-      "status": "ok",
-      "lastFetchedAt": "2026-12-08T06:37:57.813Z",
-      "itemCount": 168
     },
     {
       "name": "devtiyatro",
@@ -211,6 +205,12 @@
       "status": "ok",
       "lastFetchedAt": "2026-12-09T20:39:40.417Z",
       "itemCount": 13
+    },
+    {
+      "name": "met-norway",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-09T21:09:55.866Z",
+      "itemCount": 200
     }
   ]
 }

@@ -15,7 +15,7 @@
     },
     "source": {
       "type": "string",
-      "const": "open-meteo"
+      "enum": ["met-norway", "open-meteo"]
     },
     "hourly": {
       "maxItems": 200,
@@ -44,7 +44,7 @@
             "maximum": 99
           }
         },
-        "required": ["time", "tempC", "precipitationProb", "weatherCode"],
+        "required": ["time", "tempC", "weatherCode"],
         "additionalProperties": false
       }
     }

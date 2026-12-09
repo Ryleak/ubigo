@@ -290,7 +290,9 @@ const passoSearchUrl = buildPassoAnkaraUrl(event.name);
                 Etkinlik Saati Hava Durumu
               </dt>
               <dd class="mt-0.5 text-[var(--color-ink)]">
-                {wx.icon} {wx.tempC}°C · {wx.label} (Yağış olasılığı: %{wx.precipitationProb})
+                {wx.icon} {wx.tempC}°C · {wx.label}
+                {wx.precipitationProb !== undefined &&
+                  ` (Yağış olasılığı: %${wx.precipitationProb})`}
               </dd>
             </div>
           )}
