@@ -1,5 +1,6 @@
 import { haversineKm, type Geo } from './geo';
 import { normalizeTurkish, tokenizeQuery } from './search';
+import { matchesNeighborhood } from './semt';
 
 export type EventType =
   | 'tiyatro'
@@ -372,9 +373,7 @@ export function filterAndSortEvents(
     if (filters.eventType !== 'tumu' && ev.eventType !== filters.eventType) continue;
     if (filters.freeOnly && !ev.isFree) continue;
     if (filters.newlyAnnouncedOnly && !isEventNewlyAnnounced(ev, now)) continue;
-    if (filters.neighborhood !== 'tumu' && ev.venue.neighborhood !== filters.neighborhood) {
-      continue;
-    }
+    if (!matchesNeighborhood(filters.neighborhood, ev.venue.neighborhood)) continue;
 
     if (tokens.length > 0) {
       const hay = normalizeTurkish(

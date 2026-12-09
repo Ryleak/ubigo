@@ -122,3 +122,14 @@ export function scoreSearchMatch(item: SearchableFields, tokens: string[]): numb
 
   return total;
 }
+
+/**
+ * Basit liste araması: tüm sorgu kelimeleri verilen alanların birleşiminde geçmeli
+ * (Türkçe harf ve büyük/küçük harf duyarsız). Boş sorgu her kaydı geçirir.
+ */
+export function matchesQuery(query: string, fields: readonly (string | undefined)[]): boolean {
+  const tokens = tokenizeQuery(query);
+  if (tokens.length === 0) return true;
+  const hay = normalizeTurkish(fields.filter(Boolean).join(' '));
+  return tokens.every((t) => hay.includes(t));
+}

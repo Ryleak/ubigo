@@ -1,6 +1,7 @@
 import type { ComponentType } from 'preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import BottomSheet from './BottomSheet';
+import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
 import Pagination from './Pagination';
 import type { PlacesMapProps } from './PlacesMap';
 import type { ExplorePlace, NeighborhoodItem } from '../lib/data';
@@ -15,6 +16,7 @@ import { BADGE_LABELS, CATEGORY_LABELS, MOOD_LABELS, formatPriceLevel } from '..
 import { readFavorites, toggleFavorite } from '../lib/favorites';
 import { formatDistance, type Geo } from '../lib/geo';
 import { clampPage, parsePageParam, totalPages } from '../lib/pagination';
+import { joinNeighborhoods, matchesNeighborhood, neighborhoodSlugs } from '../lib/semt';
 import {
   DEFAULT_FILTERS,
   DISTANCE_OPTIONS,
@@ -173,10 +175,17 @@ export default function ExploreApp({
   // Katalog shard'larını etkin süzgece göre tembel yükle (kategori ve semt seçimi daraltır).
   useEffect(() => {
     if (!hydrated || catalogManifest.shards.length === 0) return;
-    const wanted = selectShards(catalogManifest, {
-      ...(filters.category !== 'tumu' ? { categories: [filters.category] } : {}),
-      ...(filters.neighborhood !== 'tumu' ? { neighborhood: filters.neighborhood } : {}),
-    }).filter((s) => !loadedShards.has(s.file));
+    const categoryOpt = filters.category !== 'tumu' ? { categories: [filters.category] } : {};
+    const picked = neighborhoodSlugs(filters.neighborhood);
+    const candidates =
+      picked.length === 0
+        ? selectShards(catalogManifest, categoryOpt)
+        : picked.flatMap((slug) =>
+            selectShards(catalogManifest, { ...categoryOpt, neighborhood: slug }),
+          );
+    const wanted = [...new Map(candidates.map((s) => [s.file, s])).values()].filter(
+      (s) => !loadedShards.has(s.file),
+    );
     if (wanted.length === 0) return;
     let cancelled = false;
     setCatalogStatus('loading');
@@ -250,7 +259,7 @@ export default function ExploreApp({
     const counts = new Map<string, number>();
     for (const p of places) {
       if (filters.category !== 'tumu' && p.category !== filters.category) continue;
-      if (filters.neighborhood !== 'tumu' && p.neighborhood !== filters.neighborhood) continue;
+      if (!matchesNeighborhood(filters.neighborhood, p.neighborhood)) continue;
       for (const s of p.subcategories) {
         counts.set(s, (counts.get(s) ?? 0) + 1);
       }
@@ -379,13 +388,18 @@ export default function ExploreApp({
       onRemove: () => updateFilters((p) => ({ ...p, query: '' })),
     });
   }
-  if (filters.neighborhood !== 'tumu') {
-    const nName =
-      neighborhoods.find((n) => n.slug === filters.neighborhood)?.name ?? filters.neighborhood;
+  for (const slug of neighborhoodSlugs(filters.neighborhood)) {
+    const nName = neighborhoods.find((n) => n.slug === slug)?.name ?? slug;
     activeChips.push({
-      key: 'neighborhood',
+      key: `neighborhood-${slug}`,
       label: `Semt: ${nName}`,
-      onRemove: () => updateFilters((p) => ({ ...p, neighborhood: 'tumu' })),
+      onRemove: () =>
+        updateFilters((p) => ({
+          ...p,
+          neighborhood: joinNeighborhoods(
+            neighborhoodSlugs(p.neighborhood).filter((s) => s !== slug),
+          ),
+        })),
     });
   }
   if (filters.category !== 'tumu') {
@@ -487,25 +501,14 @@ export default function ExploreApp({
           </div>
 
           <div class="flex gap-2">
-            <label for="semt-secici" class="sr-only">
-              Semt seç
-            </label>
-            <select
+            <NeighborhoodMultiSelect
               id="semt-secici"
+              neighborhoods={neighborhoods}
               value={filters.neighborhood}
-              onChange={(e) => {
-                const slug = (e.currentTarget as HTMLSelectElement).value;
-                updateFilters((prev) => ({ ...prev, neighborhood: slug }));
-              }}
-              class="h-12 min-w-0 flex-1 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-3 text-sm text-[var(--color-ink)] sm:w-48 sm:flex-none"
-            >
-              <option value="tumu">Tüm semtler</option>
-              {neighborhoods.map((n) => (
-                <option key={n.slug} value={n.slug}>
-                  {n.name} ({neighborhoodCounts.get(n.slug) ?? 0})
-                </option>
-              ))}
-            </select>
+              onChange={(value) => updateFilters((prev) => ({ ...prev, neighborhood: value }))}
+              counts={neighborhoodCounts}
+              class="min-w-0 flex-1 sm:w-56 sm:flex-none"
+            />
 
             <button
               type="button"

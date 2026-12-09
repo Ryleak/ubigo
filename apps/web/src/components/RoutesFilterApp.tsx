@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { RouteItem } from '../lib/data';
+import { matchesQuery } from '../lib/search';
+import SearchField from './SearchField';
 import { TRAVEL_MODE_LABELS, formatDuration } from '../lib/labels';
 import {
   ROUTE_THEME_LABELS,
@@ -21,6 +23,7 @@ export default function RoutesFilterApp({ routes, base, city = 'ankara' }: Route
   const [theme, setTheme] = useState<'tumu' | RouteTheme>('tumu');
   const [mode, setMode] = useState<'tumu' | RouteTravelMode>('tumu');
   const [guestOnly, setGuestOnly] = useState(false);
+  const [query, setQuery] = useState('');
   const [hydrated, setHydrated] = useState(false);
 
   const availableThemes = useMemo(() => {
@@ -40,6 +43,7 @@ export default function RoutesFilterApp({ routes, base, city = 'ankara' }: Route
     const m = params.get('mod') ?? '';
     if (VALID_MODES.has(m)) setMode(m as RouteTravelMode);
     if (params.get('misafir') === '1') setGuestOnly(true);
+    setQuery((params.get('q') ?? '').replace(/[<>]/g, '').slice(0, 80));
     setHydrated(true);
   }, []);
 
@@ -49,31 +53,52 @@ export default function RoutesFilterApp({ routes, base, city = 'ankara' }: Route
     if (theme !== 'tumu') params.set('tema', theme);
     if (mode !== 'tumu') params.set('mod', mode);
     if (guestOnly) params.set('misafir', '1');
+    if (query.trim()) params.set('q', query.trim());
     const qs = params.toString();
     const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
     window.history.replaceState(null, '', nextUrl);
-  }, [theme, mode, guestOnly, hydrated]);
+  }, [theme, mode, guestOnly, query, hydrated]);
 
   const filtered = useMemo(() => {
     return routes.filter((r) => {
       if (theme !== 'tumu' && r.theme !== theme) return false;
       if (mode !== 'tumu' && r.mode !== mode) return false;
       if (guestOnly && !r.guestFriendly) return false;
+      if (
+        !matchesQuery(query, [
+          r.name,
+          r.subtitle,
+          ROUTE_THEME_LABELS[r.theme],
+          ...(r.tags ?? []),
+          ...r.stops.map((s) => s.name),
+        ])
+      ) {
+        return false;
+      }
       return true;
     });
-  }, [routes, theme, mode, guestOnly]);
+  }, [routes, theme, mode, guestOnly, query]);
 
   function resetFilters() {
     setTheme('tumu');
     setMode('tumu');
     setGuestOnly(false);
+    setQuery('');
   }
 
-  const hasActiveFilter = theme !== 'tumu' || mode !== 'tumu' || guestOnly;
+  const hasActiveFilter =
+    theme !== 'tumu' || mode !== 'tumu' || guestOnly || query.trim().length > 0;
 
   return (
     <div class="space-y-6">
       <section aria-label="Rota filtreleri" class="space-y-3">
+        <SearchField
+          id="rota-ara"
+          label="Rotalarda ara"
+          value={query}
+          onInput={setQuery}
+          placeholder="Rota, durak ya da semt ara (Ulus, Hamamönü…)"
+        />
         <div class="rail -mx-4 items-center gap-2 px-4 sm:mx-0 sm:px-0">
           <button
             type="button"

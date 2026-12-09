@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
 import Pagination from './Pagination';
+import SearchField from './SearchField';
 import type { ExplorePlace, NeighborhoodItem } from '../lib/data';
 import { clampPage, totalPages } from '../lib/pagination';
 import {
@@ -9,6 +11,8 @@ import {
   type CatalogManifest,
 } from '../lib/place-catalog';
 import { BADGE_LABELS, CATEGORY_LABELS, formatPriceLevel } from '../lib/labels';
+import { scoreSearchMatch, tokenizeQuery } from '../lib/search';
+import { matchesNeighborhood, parseNeighborhoodParam } from '../lib/semt';
 
 export interface FilterGroupOption {
   key: string;
@@ -25,6 +29,8 @@ export interface PlaceGridFilterAppProps {
   options: readonly FilterGroupOption[];
   showQuickToggles?: boolean;
   showRainyToggle?: boolean;
+  /** Arama kutusunun ipucu metni. */
+  searchPlaceholder?: string;
   /** Verilirse bu kategorilerin OSM katalog shard'ları istemcide tembel yüklenir. */
   catalogManifest?: CatalogManifest;
   catalogCategories?: readonly string[];
@@ -83,6 +89,7 @@ export default function PlaceGridFilterApp({
   catalogManifest,
   catalogCategories,
   neighborhoods = [],
+  searchPlaceholder = 'Ad, tür ya da semt ara',
 }: PlaceGridFilterAppProps) {
   const [catalogPlaces, setCatalogPlaces] = useState<ExplorePlace[]>([]);
   const [catalogStatus, setCatalogStatus] = useState<'idle' | 'loading' | 'error'>('idle');
@@ -135,7 +142,14 @@ export default function PlaceGridFilterApp({
   const [freeOnly, setFreeOnly] = useState(false);
   const [guestOnly, setGuestOnly] = useState(false);
   const [rainyOnly, setRainyOnly] = useState(false);
+  const [query, setQuery] = useState('');
+  const [neighborhood, setNeighborhood] = useState('tumu');
   const [hydrated, setHydrated] = useState(false);
+  const neighborhoodCounts = useMemo(() => {
+    const map = new Map<string, number>();
+    for (const p of places) map.set(p.neighborhood, (map.get(p.neighborhood) ?? 0) + 1);
+    return map;
+  }, [places]);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -145,8 +159,12 @@ export default function PlaceGridFilterApp({
     if (params.get('ucretsiz') === '1') setFreeOnly(true);
     if (params.get('misafir') === '1') setGuestOnly(true);
     if (params.get('yagmurlu') === '1') setRainyOnly(true);
+    setQuery((params.get('q') ?? '').replace(/[<>]/g, '').slice(0, 80));
+    setNeighborhood(
+      parseNeighborhoodParam(params.get('semt') ?? '', new Set(neighborhoods.map((n) => n.slug))),
+    );
     setHydrated(true);
-  }, [filterBy, validOptionKeys]);
+  }, [filterBy, validOptionKeys, neighborhoods]);
 
   useEffect(() => {
     if (!hydrated) return;
@@ -156,14 +174,24 @@ export default function PlaceGridFilterApp({
     if (freeOnly) params.set('ucretsiz', '1');
     if (guestOnly) params.set('misafir', '1');
     if (rainyOnly) params.set('yagmurlu', '1');
+    if (query.trim()) params.set('q', query.trim());
+    if (neighborhood !== 'tumu') params.set('semt', neighborhood);
     const qs = params.toString();
     const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
     window.history.replaceState(null, '', nextUrl);
-  }, [selected, freeOnly, guestOnly, rainyOnly, filterBy, hydrated]);
+  }, [selected, freeOnly, guestOnly, rainyOnly, query, neighborhood, filterBy, hydrated]);
 
   const filtered = useMemo(() => {
+    const tokens = tokenizeQuery(query);
+    const searchScore = new Map<ExplorePlace, number>();
     return [...places]
       .filter((place) => {
+        if (!matchesNeighborhood(neighborhood, place.neighborhood)) return false;
+        if (tokens.length > 0) {
+          const s = scoreSearchMatch(place, tokens);
+          if (s === 0) return false;
+          searchScore.set(place, s);
+        }
         if (selected !== 'tumu') {
           if (filterBy === 'category' && place.category !== selected) return false;
           if (
@@ -178,21 +206,29 @@ export default function PlaceGridFilterApp({
         if (rainyOnly && !place.tags.includes('yagmurlu-gun')) return false;
         return true;
       })
-      .sort((a, b) => b.score - a.score);
-  }, [places, selected, freeOnly, guestOnly, rainyOnly, filterBy, options]);
+      .sort((a, b) => (searchScore.get(b) ?? 0) - (searchScore.get(a) ?? 0) || b.score - a.score);
+  }, [places, selected, freeOnly, guestOnly, rainyOnly, query, neighborhood, filterBy, options]);
 
   function resetFilters() {
     setSelected('tumu');
     setFreeOnly(false);
     setGuestOnly(false);
     setRainyOnly(false);
+    setQuery('');
+    setNeighborhood('tumu');
   }
 
-  const hasFilter = selected !== 'tumu' || freeOnly || guestOnly || rainyOnly;
+  const hasFilter =
+    selected !== 'tumu' ||
+    freeOnly ||
+    guestOnly ||
+    rainyOnly ||
+    query.trim().length > 0 ||
+    neighborhood !== 'tumu';
 
   useEffect(() => {
     setPage(1);
-  }, [selected, freeOnly, guestOnly, rainyOnly]);
+  }, [selected, freeOnly, guestOnly, rainyOnly, query, neighborhood]);
 
   const pages = totalPages(filtered.length, PAGE_SIZE);
   const currentPage = clampPage(page, pages);
@@ -206,6 +242,26 @@ export default function PlaceGridFilterApp({
   return (
     <div class="space-y-6">
       <section aria-label="Liste filtreleri" class="space-y-3">
+        <div class="flex flex-col gap-2 sm:flex-row">
+          <SearchField
+            id="liste-ara"
+            label="Bu listede ara"
+            value={query}
+            onInput={setQuery}
+            placeholder={searchPlaceholder}
+            class="flex-1"
+          />
+          {neighborhoods.length > 0 && (
+            <NeighborhoodMultiSelect
+              id="liste-semt"
+              neighborhoods={neighborhoods}
+              value={neighborhood}
+              onChange={setNeighborhood}
+              counts={neighborhoodCounts}
+              class="sm:w-56"
+            />
+          )}
+        </div>
         <div class="rail -mx-4 items-center gap-2 px-4 sm:mx-0 sm:px-0">
           <button
             type="button"

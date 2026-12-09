@@ -2,7 +2,9 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { DaytripItem, DaytripSeason } from '../lib/data';
 import { SEASON_LABELS } from '../lib/labels';
 import { buildDirectionsLinks } from '../lib/geo';
+import { matchesQuery } from '../lib/search';
 import { isSafeHttpsUrl } from '../lib/site';
+import SearchField from './SearchField';
 import {
   CAMP_DOG_LABELS,
   CAMP_FEE_LABELS,
@@ -53,6 +55,7 @@ export default function DaytripsFilterApp({
 }: DaytripsFilterAppProps) {
   const [filter, setFilter] = useState<DaytripFilterState>(DEFAULT_DAYTRIP_FILTER);
   const [sortBy, setSortBy] = useState<DaytripSort>('distance');
+  const [query, setQuery] = useState('');
   const [hydrated, setHydrated] = useState(false);
 
   const update = (patch: Partial<DaytripFilterState>) => setFilter((f) => ({ ...f, ...patch }));
@@ -64,15 +67,22 @@ export default function DaytripsFilterApp({
     );
     setFilter(state);
     setSortBy(s);
+    setQuery(
+      (new URLSearchParams(window.location.search).get('q') ?? '')
+        .replace(/[<>]/g, '')
+        .slice(0, 80),
+    );
     setHydrated(true);
   }, []);
 
   useEffect(() => {
     if (!hydrated) return;
-    const qs = buildDaytripQuery(filter, sortBy);
+    const params = new URLSearchParams(buildDaytripQuery(filter, sortBy));
+    if (query.trim()) params.set('q', query.trim());
+    const qs = params.toString();
     const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
     window.history.replaceState(null, '', nextUrl);
-  }, [filter, sortBy, hydrated]);
+  }, [filter, sortBy, query, hydrated]);
 
   const campTrips = useMemo(() => daytrips.filter((t) => t.camp), [daytrips]);
   const campTypeCounts = useMemo(() => countCampTypes(campTrips), [campTrips]);
@@ -81,22 +91,43 @@ export default function DaytripsFilterApp({
     [campTrips],
   );
   const filtered = useMemo(
-    () => filterDaytrips(daytrips, filter, sortBy),
-    [daytrips, filter, sortBy],
+    () =>
+      filterDaytrips(daytrips, filter, sortBy).filter((t) =>
+        matchesQuery(query, [
+          t.name,
+          t.region,
+          t.summary,
+          ...t.whatToDo,
+          ...t.whatToEat,
+          ...(t.tags ?? []),
+        ]),
+      ),
+    [daytrips, filter, sortBy, query],
   );
 
   function resetFilters() {
     setFilter(DEFAULT_DAYTRIP_FILTER);
     setSortBy('distance');
+    setQuery('');
   }
 
   const hasFilter =
-    filter.season !== 'tumu' || filter.distance !== 'tumu' || filter.mode !== 'tumu';
+    filter.season !== 'tumu' ||
+    filter.distance !== 'tumu' ||
+    filter.mode !== 'tumu' ||
+    query.trim().length > 0;
   const isCamp = filter.mode === 'kamp';
 
   return (
     <div class="space-y-6">
       <section aria-label="Günübirlik filtreleri" class="space-y-3">
+        <SearchField
+          id="gunubirlik-ara"
+          label="Günübirlik yerlerde ara"
+          value={query}
+          onInput={setQuery}
+          placeholder="Yer, ilçe ya da etkinlik ara (göl, kamp, termal…)"
+        />
         <div class="rail -mx-4 items-center gap-2 px-4 sm:mx-0 sm:px-0">
           <span class="mr-1 text-sm font-medium text-[var(--color-muted)]">Tür:</span>
           <button

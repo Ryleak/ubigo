@@ -3,6 +3,7 @@ import { BADGE_LABELS, CATEGORY_LABELS, MOOD_LABELS, isPlaceNew } from './labels
 import { ANKARA_CENTER, haversineKm, type Geo } from './geo';
 import { isPlaceOpenNow, type OpenStatus } from './opening-hours';
 import { normalizeTurkish, scoreSearchMatch, tokenizeQuery, type SearchableFields } from './search';
+import { matchesNeighborhood, neighborhoodSlugs, parseNeighborhoodParam } from './semt';
 
 export type SortMode = 'akilli' | 'mesafe' | 'yeni';
 export type PriceLevel = 1 | 2 | 3 | 4;
@@ -71,8 +72,22 @@ export function resolveReferenceLocation(
     };
   }
 
-  if (neighborhoodSlug !== 'tumu') {
-    const found = neighborhoods.find((n) => n.slug === neighborhoodSlug);
+  const picked = neighborhoodSlugs(neighborhoodSlug)
+    .map((slug) => neighborhoods.find((n) => n.slug === slug))
+    .filter((n): n is NeighborhoodItem => n !== undefined);
+  if (picked.length > 1) {
+    // Birden çok semt: mesafe seçili semt merkezlerinin ortalamasından ölçülür.
+    const lat = picked.reduce((sum, n) => sum + n.geo.lat, 0) / picked.length;
+    const lng = picked.reduce((sum, n) => sum + n.geo.lng, 0) / picked.length;
+    return {
+      geo: { lat, lng },
+      label: `${picked.length} semtin ortası`,
+      isGps: false,
+      isNeighborhood: true,
+    };
+  }
+  if (picked.length === 1) {
+    const found = picked[0];
     if (found) {
       return {
         geo: found.geo,
@@ -136,7 +151,7 @@ export function filterAndSortPlaces(
 
   for (const place of places) {
     if (filters.category !== 'tumu' && place.category !== filters.category) continue;
-    if (filters.neighborhood !== 'tumu' && place.neighborhood !== filters.neighborhood) continue;
+    if (!matchesNeighborhood(filters.neighborhood, place.neighborhood)) continue;
 
     if (
       filters.subcategory &&
@@ -266,10 +281,7 @@ export function parseFiltersFromSearch(
     next.category = catRaw;
   }
 
-  const semtRaw = params.get('semt') ?? '';
-  if (semtRaw && validNeighborhoods.has(semtRaw)) {
-    next.neighborhood = semtRaw;
-  }
+  next.neighborhood = parseNeighborhoodParam(params.get('semt') ?? '', validNeighborhoods);
 
   const subRaw = params.get('alttur') ?? '';
   if (subRaw) {

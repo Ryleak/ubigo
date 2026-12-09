@@ -19,7 +19,9 @@ import { formatDistance, type Geo } from '../lib/geo';
 import { downloadIcsFile } from '../lib/ics';
 import { isSafeHttpsUrl } from '../lib/site';
 import { getWeatherForEventHour, type WeatherForecastData } from '../lib/weather';
+import { neighborhoodSlugs, parseNeighborhoodParam } from '../lib/semt';
 import EventPosterShare from './EventPosterShare';
+import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
 
 export interface EventsAppProps {
   events: readonly EventItem[];
@@ -34,6 +36,14 @@ export default function EventsApp({ events, weather, neighborhoods, base }: Even
   const [freeOnly, setFreeOnly] = useState(false);
   const [newlyAnnouncedOnly, setNewlyAnnouncedOnly] = useState(false);
   const [neighborhood, setNeighborhood] = useState('tumu');
+  const neighborhoodCounts = useMemo(() => {
+    const map = new Map<string, number>();
+    for (const ev of events) {
+      const slug = ev.venue.neighborhood;
+      if (slug) map.set(slug, (map.get(slug) ?? 0) + 1);
+    }
+    return map;
+  }, [events]);
   const [query, setQuery] = useState('');
   const [sort, setSort] = useState<'date' | 'distance' | 'price'>('date');
   const [gpsGeo, setGpsGeo] = useState<Geo | null>(null);
@@ -56,8 +66,9 @@ export default function EventsApp({ events, weather, neighborhoods, base }: Even
     if (tur && tur in EVENT_TYPE_LABELS) setEventType(tur);
     if (params.get('ucretsiz') === '1') setFreeOnly(true);
     if (params.get('yeni') === '1') setNewlyAnnouncedOnly(true);
-    const semt = params.get('semt');
-    if (semt && neighborhoods.some((n) => n.slug === semt)) setNeighborhood(semt);
+    setNeighborhood(
+      parseNeighborhoodParam(params.get('semt') ?? '', new Set(neighborhoods.map((n) => n.slug))),
+    );
     const q = params.get('q');
     if (q) setQuery(q.slice(0, 80));
     setHydrated(true);
@@ -79,8 +90,9 @@ export default function EventsApp({ events, weather, neighborhoods, base }: Even
 
   const userGeo = useMemo<Geo | null>(() => {
     if (gpsGeo) return gpsGeo;
-    if (neighborhood !== 'tumu') {
-      return neighborhoods.find((n) => n.slug === neighborhood)?.geo ?? null;
+    const picked = neighborhoodSlugs(neighborhood);
+    if (picked.length === 1) {
+      return neighborhoods.find((n) => n.slug === picked[0])?.geo ?? null;
     }
     return null;
   }, [gpsGeo, neighborhood, neighborhoods]);
@@ -191,22 +203,14 @@ export default function EventsApp({ events, weather, neighborhoods, base }: Even
           />
         </div>
         <div class="flex gap-2">
-          <label for="etkinlik-semt" class="sr-only">
-            Semt seç
-          </label>
-          <select
+          <NeighborhoodMultiSelect
             id="etkinlik-semt"
+            neighborhoods={neighborhoods}
             value={neighborhood}
-            onChange={(e) => setNeighborhood((e.target as HTMLSelectElement).value)}
-            class="h-12 min-w-0 flex-1 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-3 text-sm text-[var(--color-ink)] sm:w-48 sm:flex-none"
-          >
-            <option value="tumu">Tüm semtler</option>
-            {neighborhoods.map((n) => (
-              <option key={n.slug} value={n.slug}>
-                {n.name}
-              </option>
-            ))}
-          </select>
+            onChange={setNeighborhood}
+            counts={neighborhoodCounts}
+            class="min-w-0 flex-1 sm:w-56 sm:flex-none"
+          />
           <button
             type="button"
             onClick={requestGps}
