@@ -83,6 +83,17 @@ export const CinemaFestivalSchema = z
     cinemaIds: z.array(SlugSchema).max(12).default([]),
     summary: SafeTextSchema(300),
     isFree: z.boolean().optional(),
+    /** Resmi gösterim programı (yalnız olgusal alanlar). */
+    program: z
+      .array(
+        z.object({
+          startsAt: IsoDateTimeSchema,
+          title: SafeTextSchema(140),
+          runtimeMin: z.number().int().positive().max(600).optional(),
+        }),
+      )
+      .max(200)
+      .optional(),
     website: SafeHttpsUrlSchema(),
     programUrl: SafeHttpsUrlSchema().optional(),
     status: CinemaFestivalStatusSchema,

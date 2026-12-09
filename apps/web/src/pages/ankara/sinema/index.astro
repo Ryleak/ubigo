@@ -1,20 +1,17 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
+import FestivalRail from '../../../components/FestivalRail.astro';
 import MoviesApp from '../../../components/MoviesApp';
 import { ankaraMeta, ankaraMovies } from '../../../lib/data';
 import { getSuggestFormUrl } from '../../../lib/site';
 import { getIstanbulDateKey } from '../../../lib/events';
-import {
-  FESTIVAL_STATUS_LABELS,
-  ankaraFestivals,
-  formatFestivalDateRange,
-  getSortedFestivals,
-} from '../../../lib/cinema-festivals';
+import { ankaraFestivals, getSortedFestivals } from '../../../lib/cinema-festivals';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const suggestMovieUrl = getSuggestFormUrl();
-const festivals = getSortedFestivals(ankaraFestivals, getIstanbulDateKey(new Date()));
+const todayKey = getIstanbulDateKey(new Date());
+const festivals = getSortedFestivals(ankaraFestivals, todayKey);
 ---
 
 <BaseLayout
@@ -43,57 +40,7 @@ const festivals = getSortedFestivals(ankaraFestivals, getIstanbulDateKey(new Dat
       <MoviesApp client:load builtAt={new Date().toISOString()} movies={ankaraMovies} base={base} />
     </div>
 
-    <section aria-labelledby="festivaller-baslik" class="space-y-4">
-      <div class="flex flex-wrap items-baseline justify-between gap-2">
-        <h2 id="festivaller-baslik" class="text-xl font-semibold tracking-tight sm:text-2xl">
-          Festivaller ve film günleri
-        </h2>
-        <span class="text-xs text-[var(--color-muted)]">
-          Tarihler resmi duyurulardan; program için festival sayfasına bakın
-        </span>
-      </div>
-      <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {festivals.map((festival) => (
-          <li class="flex flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4">
-            <p class="text-xs font-semibold tracking-wide text-[var(--color-accent-ink)] uppercase">
-              {FESTIVAL_STATUS_LABELS[festival.status]}
-              {festival.isFree ? ' · Ücretsiz' : ''}
-            </p>
-            <h3 class="mt-1 text-lg leading-snug font-semibold text-[var(--color-ink)]">
-              {festival.edition ? `${festival.edition}. ` : ''}
-              {festival.name}
-            </h3>
-            <p class="text-sm font-medium text-[var(--color-ink)]">
-              {formatFestivalDateRange(festival)}
-            </p>
-            {festival.venues.length > 0 && (
-              <p class="text-sm text-[var(--color-muted)]">{festival.venues.join(', ')}</p>
-            )}
-            <p class="mt-2 text-sm text-[var(--color-muted)]">{festival.summary}</p>
-            <div class="mt-auto flex flex-wrap gap-3 pt-3 text-sm font-semibold">
-              {festival.programUrl && (
-                <a
-                  href={festival.programUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex min-h-10 items-center text-[var(--color-accent-ink)] underline underline-offset-2"
-                >
-                  Program ↗
-                </a>
-              )}
-              <a
-                href={festival.website}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex min-h-10 items-center text-[var(--color-accent-ink)] underline underline-offset-2"
-              >
-                Festival sayfası ↗
-              </a>
-            </div>
-          </li>
-        ))}
-      </ul>
-    </section>
+    <FestivalRail festivals={festivals} movies={ankaraMovies} todayKey={todayKey} base={base} />
 
     <footer
       aria-label="Sinema veri kaynakları ve TMDB atfı"
