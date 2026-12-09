@@ -1,0 +1,330 @@
+{
+  "defaultCity": "ankara",
+  "cities": [
+    {
+      "slug": "ankara",
+      "name": "Ankara",
+      "tagline": "nerede yesek, ne yapsak",
+      "heroLead": "Ayrancı’da taş fırın pideden Tunus’ta Latin dans gecelerine, laser tag’den Devlet Tiyatroları’na, Kızılcahamam kaçamaklarından misafir rotalarına kadar Ankara’nın tüm rehberi.",
+      "center": { "lat": 39.9208, "lng": 32.8541 },
+      "bounds": { "minLat": 39.55, "maxLat": 40.25, "minLng": 32.35, "maxLng": 33.25 },
+      "biletixRegion": "ANKARA",
+      "routesFile": "ankara-routes.json",
+      "cinemaHalls": [
+        {
+          "cinemaId": "buyulu-fener-sinemasi-kizilay",
+          "name": "Büyülü Fener Sineması (Kızılay)",
+          "district": "Çankaya",
+          "neighborhood": "kizilay",
+          "neighborhoodLabel": "Kızılay",
+          "placeId": "buyulu-fener-sinemasi-kizilay",
+          "isIndependent": true,
+          "website": "https://www.buyulufener.com.tr/"
+        },
+        {
+          "cinemaId": "buyulu-fener-bahcelievler",
+          "name": "Büyülü Fener Sineması (Bahçelievler)",
+          "district": "Çankaya",
+          "neighborhood": "bahcelievler",
+          "neighborhoodLabel": "Bahçelievler",
+          "isIndependent": true,
+          "website": "https://www.buyulufener.com.tr/"
+        },
+        {
+          "cinemaId": "kizilirmak-sinemasi",
+          "name": "Kült Kavaklıdere Sineması",
+          "district": "Çankaya",
+          "neighborhood": "tunali-kavaklidere",
+          "neighborhoodLabel": "Tunalı / Kavaklıdere",
+          "placeId": "kizilirmak-sinemasi",
+          "isIndependent": true,
+          "website": "https://www.kultkavaklidere.org/"
+        },
+        {
+          "cinemaId": "paribu-cineverse-ankamall",
+          "name": "Paribu Cineverse ANKAmall",
+          "district": "Yenimahalle",
+          "neighborhood": "ulus",
+          "neighborhoodLabel": "Akköprü / Ulus",
+          "isIndependent": false,
+          "website": "https://www.paribucineverse.com/"
+        },
+        {
+          "cinemaId": "paribu-cineverse-panora",
+          "name": "Paribu Cineverse Panora",
+          "district": "Çankaya",
+          "neighborhood": "oran",
+          "neighborhoodLabel": "Oran",
+          "isIndependent": false,
+          "website": "https://www.paribucineverse.com/"
+        },
+        {
+          "cinemaId": "paribu-cineverse-armada",
+          "name": "Paribu Cineverse Armada",
+          "district": "Çankaya",
+          "neighborhood": "balgat",
+          "neighborhoodLabel": "Söğütözü / Balgat",
+          "isIndependent": false,
+          "website": "https://www.paribucineverse.com/"
+        },
+        {
+          "cinemaId": "cinemapink-cepa",
+          "name": "Paribu Cineverse Cepa",
+          "district": "Çankaya",
+          "neighborhood": "balgat",
+          "neighborhoodLabel": "Balgat / Eskişehir Yolu",
+          "isIndependent": false,
+          "website": "https://www.paribucineverse.com/"
+        },
+        {
+          "cinemaId": "cinemapink-365",
+          "name": "Cinemapink 365 AVM",
+          "district": "Çankaya",
+          "neighborhood": "ayranci",
+          "neighborhoodLabel": "Ayrancı / Birlik",
+          "isIndependent": false,
+          "website": "https://www.cinemapinkbymaximum.com.tr/"
+        }
+      ],
+      "mapDecorations": {
+        "waterBodies": [
+          {
+            "id": "mogan-golu",
+            "points": [
+              [39.786, 32.785],
+              [39.776, 32.792],
+              [39.761, 32.796],
+              [39.754, 32.789],
+              [39.765, 32.779],
+              [39.78, 32.779]
+            ]
+          },
+          {
+            "id": "eymir-golu",
+            "points": [
+              [39.832, 32.82],
+              [39.826, 32.838],
+              [39.818, 32.852],
+              [39.814, 32.848],
+              [39.821, 32.831],
+              [39.828, 32.815]
+            ]
+          }
+        ],
+        "arterials": [
+          {
+            "id": "eskisehir-yolu",
+            "points": [
+              [39.9208, 32.8541],
+              [39.911, 32.811],
+              [39.898, 32.748],
+              [39.888, 32.68]
+            ]
+          },
+          {
+            "id": "istanbul-yolu",
+            "points": [
+              [39.9412, 32.8548],
+              [39.956, 32.801],
+              [39.969, 32.735],
+              [39.974, 32.675]
+            ]
+          },
+          {
+            "id": "konya-yolu",
+            "points": [
+              [39.935, 32.833],
+              [39.904, 32.818],
+              [39.855, 32.825],
+              [39.792, 32.806]
+            ]
+          },
+          {
+            "id": "ataturk-bulvari",
+            "points": [
+              [39.943, 32.855],
+              [39.9208, 32.8541],
+              [39.9046, 32.8606],
+              [39.89, 32.864]
+            ]
+          }
+        ]
+      },
+      "enabled": true
+    },
+    {
+      "slug": "istanbul",
+      "name": "İstanbul",
+      "tagline": "nerede yesek, ne yapsak",
+      "heroLead": "Kadıköy çarşısından Karaköy kahvecilerine, Galata caz sahnelerinden Boğaz yürüyüşlerine, Atlas 1948’den Adalar günübirlik rotalarına kadar İstanbul rehberi.",
+      "center": { "lat": 41.0082, "lng": 28.9784 },
+      "bounds": { "minLat": 40.78, "maxLat": 41.32, "minLng": 28.45, "maxLng": 29.48 },
+      "biletixRegion": "ISTANBUL",
+      "routesFile": "istanbul-routes.json",
+      "cinemaHalls": [
+        {
+          "cinemaId": "atlas-1948-sinemasi",
+          "name": "Atlas 1948 Sineması",
+          "district": "Beyoğlu",
+          "neighborhood": "beyoglu-istiklal",
+          "neighborhoodLabel": "Beyoğlu / İstiklal",
+          "placeId": "atlas-1948-sinemasi",
+          "isIndependent": true,
+          "website": "https://www.atlassinemasi.com/"
+        },
+        {
+          "cinemaId": "kadikoy-sinemasi",
+          "name": "Kadıköy Sineması",
+          "district": "Kadıköy",
+          "neighborhood": "kadikoy",
+          "neighborhoodLabel": "Kadıköy / Bahariye",
+          "placeId": "kadikoy-sinemasi",
+          "isIndependent": true,
+          "website": "https://www.kadikoysinemasi.com/"
+        },
+        {
+          "cinemaId": "beyoglu-sinemasi",
+          "name": "Beyoğlu Sineması",
+          "district": "Beyoğlu",
+          "neighborhood": "beyoglu-istiklal",
+          "neighborhoodLabel": "Beyoğlu / İstiklal",
+          "placeId": "beyoglu-sinemasi",
+          "isIndependent": true,
+          "website": "https://www.baskasinema.com/"
+        },
+        {
+          "cinemaId": "paribu-cineverse-kanyon",
+          "name": "Paribu Cineverse Kanyon",
+          "district": "Şişli",
+          "neighborhood": "nisantasi",
+          "neighborhoodLabel": "Levent / Nişantaşı",
+          "isIndependent": false,
+          "website": "https://www.paribucineverse.com/"
+        }
+      ],
+      "mapDecorations": {
+        "waterBodies": [
+          {
+            "id": "bogaz-halic",
+            "points": [
+              [41.075, 29.048],
+              [41.042, 29.012],
+              [41.018, 28.992],
+              [41.028, 28.948],
+              [41.015, 28.972],
+              [40.988, 29.015],
+              [41.015, 29.025],
+              [41.055, 29.062]
+            ]
+          }
+        ],
+        "arterials": [
+          {
+            "id": "istiklal-galata-hatti",
+            "points": [
+              [41.0369, 28.985],
+              [41.0256, 28.9741],
+              [41.0201, 28.9737],
+              [41.0082, 28.9784]
+            ]
+          },
+          {
+            "id": "kadikoy-bagdat-hatti",
+            "points": [
+              [40.9906, 29.0235],
+              [40.9801, 29.0291],
+              [40.9665, 29.0652],
+              [40.958, 29.085]
+            ]
+          }
+        ]
+      },
+      "enabled": false
+    },
+    {
+      "slug": "izmir",
+      "name": "İzmir",
+      "tagline": "nerede yesek, ne yapsak",
+      "heroLead": "Alsancak gevrek-boyoz duraklarından Bostanlı gün batımına, Tarihi Asansör’den İZDSO konserlerine, Karaca Sineması’ndan Efes & Urla kaçamaklarına kadar İzmir rehberi.",
+      "center": { "lat": 38.4237, "lng": 27.1428 },
+      "bounds": { "minLat": 38.28, "maxLat": 38.58, "minLng": 26.92, "maxLng": 27.34 },
+      "biletixRegion": "IZMIR",
+      "routesFile": "izmir-routes.json",
+      "cinemaHalls": [
+        {
+          "cinemaId": "karaca-sinemasi-alsancak",
+          "name": "Karaca Sineması",
+          "district": "Konak",
+          "neighborhood": "alsancak",
+          "neighborhoodLabel": "Alsancak",
+          "placeId": "karaca-sinemasi-alsancak",
+          "isIndependent": true,
+          "website": "https://www.karacakulturmerkezi.com/"
+        },
+        {
+          "cinemaId": "ift-izmir-sinema",
+          "name": "Institut français İzmir Sineması",
+          "district": "Konak",
+          "neighborhood": "alsancak",
+          "neighborhoodLabel": "Alsancak",
+          "placeId": "ift-izmir-sinema",
+          "isIndependent": true,
+          "website": "https://www.ifturquie.org/"
+        },
+        {
+          "cinemaId": "paribu-cineverse-mavibahce",
+          "name": "Paribu Cineverse Mavibahçe",
+          "district": "Karşıyaka",
+          "neighborhood": "bostanli",
+          "neighborhoodLabel": "Bostanlı / Mavişehir",
+          "isIndependent": false,
+          "website": "https://www.paribucineverse.com/"
+        },
+        {
+          "cinemaId": "cinemapink-konak-pier",
+          "name": "Cinemapink Konak Pier",
+          "district": "Konak",
+          "neighborhood": "konak-kemeralti",
+          "neighborhoodLabel": "Konak / Pier",
+          "isIndependent": false,
+          "website": "https://www.cinemapinkbymaximum.com.tr/"
+        }
+      ],
+      "mapDecorations": {
+        "waterBodies": [
+          {
+            "id": "izmir-korfezi",
+            "points": [
+              [38.458, 27.065],
+              [38.462, 27.145],
+              [38.445, 27.168],
+              [38.425, 27.132],
+              [38.408, 27.075],
+              [38.435, 27.05]
+            ]
+          }
+        ],
+        "arterials": [
+          {
+            "id": "kordon-konak-hatti",
+            "points": [
+              [38.441, 27.142],
+              [38.429, 27.136],
+              [38.419, 27.128],
+              [38.404, 27.114]
+            ]
+          },
+          {
+            "id": "karsiyaka-bostanli-sahil",
+            "points": [
+              [38.455, 27.12],
+              [38.456, 27.098],
+              [38.462, 27.082]
+            ]
+          }
+        ]
+      },
+      "enabled": false
+    }
+  ]
+}

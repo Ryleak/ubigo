@@ -1,0 +1,11 @@
+{
+  "version": 0.6,
+  "generator": "Corrupt empty/broken Overpass fixture for anomaly gate testing",
+  "elements": [
+    { "type": "node", "id": 1, "lat": 39.92, "lon": 32.85, "tags": { "amenity": "cafe" } },
+    { "type": "node", "id": 2, "lat": 39.92, "lon": 32.85, "tags": { "amenity": "restaurant" } },
+    { "type": "node", "id": 3, "lat": 39.92, "lon": 32.85, "tags": { "amenity": "bar" } },
+    { "type": "node", "id": 4, "lat": 39.92, "lon": 32.85, "tags": { "amenity": "cafe" } },
+    { "type": "node", "id": 5, "lat": 39.92, "lon": 32.85, "tags": { "amenity": "cafe" } }
+  ]
+}

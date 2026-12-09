@@ -1,0 +1,634 @@
+[
+  {
+    "id": "konakbay-ciborek-manti-balgat",
+    "city": "ankara",
+    "name": "Konakbay Çibörek & Mantı",
+    "slug": "konakbay-ciborek-manti-balgat",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-ev#konakbay-ciborek-manti-balgat",
+        "url": "https://yemek.com/ankara-ev-yemegi-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-manti#konakbay-ciborek-manti-balgat",
+        "url": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/11787074260",
+        "url": "https://www.openstreetmap.org/node/11787074260",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11787074260",
+        "url": "https://www.openstreetmap.org/node/11787074260",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["aile-dostu", "gizli-cevher", "alkolsuz", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Tatar Mutfağı", "Mantı", "Çibörek"],
+    "summary": "Balgat’ta Kırım Tatar mutfağından çibörek ve el yapımı mantı; zeytinyağlılarıyla da övülüyor.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Süleyman Hacıabdullahoğlu Caddesi No:43, Nasuh Akar Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90578,
+      "lng": 32.82149
+    },
+    "priceLevel": 2,
+    "score": 97,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Konakbay%20%C3%87ib%C3%B6rek%20%26%20Mant%C4%B1%20Nasuh%20Akar%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "muslum-kebap-balgat",
+    "city": "ankara",
+    "name": "Müslüm Kebap",
+    "slug": "muslum-kebap-balgat",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-kebap#muslum-kebap-balgat",
+        "url": "https://eksisozluk.com/ankaradaki-en-iyi-kebapci--5309154",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kebap#muslum-kebap-balgat",
+        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "mg-kebap#muslum-kebap-balgat",
+        "url": "https://www.milligazete.com.tr/ankaradaki-en-iyi-10-kebapci",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4436250464",
+        "url": "https://www.openstreetmap.org/node/4436250464",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4436250464",
+        "url": "https://www.openstreetmap.org/node/4436250464",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "misafir-icin"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Kebap", "Ciğer"],
+    "summary": "Çukurambar’da Adana, Urfa ve baharatlı ciğeriyle forumlarda adı sık geçen kebapçı.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Muhsin Yazıcıoğlu Caddesi, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90421,
+      "lng": 32.80977
+    },
+    "priceLevel": 3,
+    "score": 95,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=M%C3%BCsl%C3%BCm%20Kebap%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "duveroglu-kebap-balgat",
+    "city": "ankara",
+    "name": "Düveroğlu Kebap",
+    "slug": "duveroglu-kebap-balgat",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "duveroglu-kebap-balgat",
+        "url": "https://www.google.com/maps/search/?api=1&query=D%C3%BCvero%C4%9Flu%20Kebap%20Balgat%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "aile-dostu", "misafir-icin", "alkolsuz", "otopark"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Lahmacun", "Kebap", "Pide"],
+    "summary": "Ankara’nın efsane Antep lahmacunu, fıstıklı kebabı ve taş fırın pideleri.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Ehlibeyt Mah. Ceyhun Atuf Kansu Cad. Balgat, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9041,
+      "lng": 32.8184
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 11:00-22:30",
+    "score": 94,
+    "badges": ["editor-secimi", "mahalle-favorisi", "yeni"],
+    "features": {
+      "parking": true,
+      "kids": true,
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%C3%BCvero%C4%9Flu%20Kebap%20Balgat%20Ankara"
+    }
+  },
+  {
+    "id": "pecenek-doner-balgat",
+    "city": "ankara",
+    "name": "Peçenek Döner",
+    "slug": "pecenek-doner-balgat",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "pecenek-doner-balgat",
+        "url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%A7enek%20D%C3%B6ner%20Balgat%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "aile-dostu", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Döner", "Ankara Klasiği"],
+    "summary": "Odun ateşinde ince yaprak Ankara döneri; öğlen yoğunluğundan önce gitmek şart.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Nasuh Akar Mah. Balgat, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9082,
+      "lng": 32.8191
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 11:00-21:00",
+    "score": 93,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pe%C3%A7enek%20D%C3%B6ner%20Balgat%20Ankara"
+    }
+  },
+  {
+    "id": "masabasi-kebapcisi-balgat",
+    "city": "ankara",
+    "name": "Masabaşı Kebapçısı",
+    "slug": "masabasi-kebapcisi-balgat",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "masabasi-kebapcisi-balgat",
+        "url": "https://www.google.com/maps/search/?api=1&query=Masaba%C5%9F%C4%B1%20Kebap%C3%A7%C4%B1s%C4%B1%20Balgat%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "aile-dostu", "misafir-icin", "otopark"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Kebap", "Ocakbaşı", "Lahmacun"],
+    "summary": "Balgat klasiği: zırh kıyması Adana, çıtır lahmacun ve zengin meze ikramları.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Ziyabey Cad. Balgat, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9062,
+      "lng": 32.8152
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 11:30-23:00",
+    "score": 91,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {
+      "parking": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Masaba%C5%9F%C4%B1%20Kebap%C3%A7%C4%B1s%C4%B1%20Balgat%20Ankara"
+    }
+  },
+  {
+    "id": "ankara-laser-tag-arena",
+    "city": "ankara",
+    "name": "Ankara Laser Tag Arena",
+    "slug": "ankara-laser-tag-arena",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ankara-laser-tag-arena",
+        "url": "https://www.google.com/maps/search/?api=1&query=Ankara%20Laser%20Tag%20Arena%20Balgat%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "date-uygun", "yagmurlu-gun"],
+    "verified": true,
+    "kind": "activity",
+    "category": "aktivite",
+    "subcategories": ["Laser Tag", "Grup Oyunu"],
+    "summary": "Neon ışıklı çok katlı labirent arenada arkadaş grubu veya eğlenceli date kapışması.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Balgat / Çankaya, Ankara",
+    "geo": {
+      "lat": 39.9052,
+      "lng": 32.8141
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 12:00-23:00",
+    "score": 89,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {
+      "parking": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ankara%20Laser%20Tag%20Arena%20Balgat%20Ankara"
+    }
+  },
+  {
+    "id": "dayi-kunefe-ve-katmer-balgat",
+    "city": "ankara",
+    "name": "Dayı Künefe ve Katmer",
+    "slug": "dayi-kunefe-ve-katmer-balgat",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-katmer#dayi-kunefe-ve-katmer-balgat",
+        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kunefe#dayi-kunefe-ve-katmer-balgat",
+        "url": "https://yemek.com/ankarada-en-iyi-kunefe-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Künefe", "Katmer"],
+    "summary": "Balgat’ta künefe ve katmer listelerinde iki kez anılan tatlıcı.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Ziyabey Caddesi No:45, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91031,
+      "lng": 32.82036
+    },
+    "priceLevel": 2,
+    "score": 88,
+    "badges": ["topluluk-onerisi"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Day%C4%B1%20K%C3%BCnefe%20ve%20Katmer%20Balgat%20Ankara"
+    }
+  },
+  {
+    "id": "cennetkusu-cukurambar-balgat",
+    "city": "ankara",
+    "name": "Cennetkuşu Çukurambar",
+    "slug": "cennetkusu-cukurambar-balgat",
+    "sources": [
+      {
+        "source": "gezgin-yorumlari",
+        "externalId": "wl-me#cennetkusu-cukurambar-balgat",
+        "url": "https://wanderlog.com/list/geoCategory/763580/best-middle-eastern-foods-and-restaurants-in-ankara",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/9443897632",
+        "url": "https://www.openstreetmap.org/node/9443897632",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/9443897632",
+        "url": "https://www.openstreetmap.org/node/9443897632",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "aile-dostu", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Lahmacun", "Kebap"],
+    "summary": "Çukurambar’da ince lahmacunu için gezgin yorumlarında öne çıkan kebapçı.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "1443. Cadde No:53, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89864,
+      "lng": 32.81166
+    },
+    "priceLevel": 2,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cennetku%C5%9Fu%20%C3%87ukurambar%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "cezzar-steakhouse-balgat",
+    "city": "ankara",
+    "name": "Cezzar Steakhouse",
+    "slug": "cezzar-steakhouse-balgat",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#cezzar-steakhouse-balgat",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/14380927805",
+        "url": "https://www.openstreetmap.org/node/14380927805",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14380927805",
+        "url": "https://www.openstreetmap.org/node/14380927805",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Et", "Steakhouse"],
+    "summary": "Et restoranı listelerinde öne çıkan steakhouse.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Erol Yaşar Türkalp Caddesi, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90086,
+      "lng": 32.80918
+    },
+    "priceLevel": 4,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cezzar%20Steakhouse%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "fess-burger-balgat",
+    "city": "ankara",
+    "name": "FeSS Burger",
+    "slug": "fess-burger-balgat",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#fess-burger-balgat",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/14171050101",
+        "url": "https://www.openstreetmap.org/node/14171050101",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14171050101",
+        "url": "https://www.openstreetmap.org/node/14171050101",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["ekonomik", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Burger"],
+    "summary": "Balgat’ta burger listelerinde anılan mahalle burgercisi.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "1387. Cadde, Oğuzlar Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90003,
+      "lng": 32.81817
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 10:33-22:33",
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "wifi": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=FeSS%20Burger%20O%C4%9Fuzlar%20Mahallesi%20Ankara",
+      "instagram": "https://www.instagram.com/fessburger"
+    }
+  },
+  {
+    "id": "ye-an-balgat",
+    "city": "ankara",
+    "name": "YE-AN",
+    "slug": "ye-an-balgat",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-yemek#ye-an-balgat",
+        "url": "https://eksisozluk.com/ankaranin-en-iyi-yemek-mekanlari--2963033",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/854423333",
+        "url": "https://www.openstreetmap.org/node/854423333",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/854423333",
+        "url": "https://www.openstreetmap.org/node/854423333",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["aile-dostu", "alkolsuz", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Kayseri Pidesi", "Pide"],
+    "summary": "Balgat’ta Kayseri usulü pidesiyle forumlarda önerilen pideci.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Ceyhun Atuf Kansu Caddesi, Oğuzlar Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90051,
+      "lng": 32.81743
+    },
+    "priceLevel": 2,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=YE-AN%20O%C4%9Fuzlar%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "bayram-usta-yaprak-kebap-balgat",
+    "city": "ankara",
+    "name": "Bayram Usta Yaprak Kebap",
+    "slug": "bayram-usta-yaprak-kebap-balgat",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kebap#bayram-usta-yaprak-kebap-balgat",
+        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["ekonomik", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Yaprak Döner", "Kebap"],
+    "summary": "Çukurambar’da yaprak kebap ve döner için önerilen usta dükkanı.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "1450. Sokak No:1, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89956,
+      "lng": 32.81195
+    },
+    "priceLevel": 2,
+    "score": 81,
+    "badges": ["topluluk-onerisi"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bayram%20Usta%20Yaprak%20Kebap%20Balgat%20Ankara"
+    }
+  },
+  {
+    "id": "meshur-kebapci-cahit-usta-balgat",
+    "city": "ankara",
+    "name": "Meşhur Kebapçı Cahit Usta",
+    "slug": "meshur-kebapci-cahit-usta-balgat",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kebap#meshur-kebapci-cahit-usta-balgat",
+        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["aile-dostu", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Kebap"],
+    "summary": "Balgat’ta etin pişirilişiyle övülen, aile ortamına uygun klasik kebapçı.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "1376. Sokak No:5, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9007,
+      "lng": 32.8161
+    },
+    "priceLevel": 2,
+    "score": 81,
+    "badges": ["topluluk-onerisi"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20Kebap%C3%A7%C4%B1%20Cahit%20Usta%20Balgat%20Ankara"
+    }
+  }
+]

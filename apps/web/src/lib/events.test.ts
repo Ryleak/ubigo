@@ -1,0 +1,143 @@
+import { describe, expect, it } from 'vitest';
+import {
+  buildBiletixAnkaraUrl,
+  buildPassoAnkaraUrl,
+  buildSevenDayStrip,
+  filterAndSortEvents,
+  formatPriceRange,
+  isEventNewlyAnnounced,
+  type EventItem,
+} from './events';
+
+function makeEvent(id: string, startsAt: string, overrides: Partial<EventItem> = {}): EventItem {
+  return {
+    id,
+    city: 'ankara',
+    kind: 'event',
+    name: `Etkinlik ${id}`,
+    slug: id,
+    eventType: 'konser',
+    startsAt,
+    sessions: [{ startsAt, soldOut: false }],
+    venue: {
+      name: 'IF Performance Hall',
+      placeId: 'if-performance-hall-tunus',
+      district: 'Çankaya',
+      neighborhood: 'tunus-bestekar',
+      geo: { lat: 39.9102, lng: 32.8584 },
+    },
+    isFree: false,
+    priceMin: 200,
+    priceMax: 450,
+    currency: 'TRY',
+    tickets: [{ provider: 'Bubilet', url: 'https://www.bubilet.com.tr/ankara' }],
+    sources: [
+      {
+        source: 'bubilet',
+        externalId: id,
+        url: 'https://www.bubilet.com.tr/ankara',
+        fetchedAt: '2026-12-08T08:00:00Z',
+      },
+    ],
+    firstSeen: '2026-12-08T08:00:00Z',
+    lastSeen: '2026-12-08T08:00:00Z',
+    updatedAt: '2026-12-08T08:00:00Z',
+    status: 'active',
+    tags: [],
+    verified: false,
+    ...overrides,
+  };
+}
+
+describe('Events Filter, 7-Day Strip, Badges & Deep Links', () => {
+  const now = new Date('2026-12-08T10:00:00+03:00'); // Tuesday
+  const events: EventItem[] = [
+    makeEvent('day-matinee', '2026-12-08T13:00:00+03:00', {
+      isFree: true,
+      priceMin: 0,
+      priceMax: 0,
+    }),
+    makeEvent('tonight-jazz', '2026-12-08T20:30:00+03:00', {
+      name: 'Çankaya Akşam Cazı',
+      announcedAt: '2026-12-07T18:00:00+03:00',
+    }),
+    makeEvent('tomorrow-play', '2026-12-09T20:00:00+03:00', { eventType: 'tiyatro' }),
+    makeEvent('weekend-dance', '2026-12-12T22:00:00+03:00', { eventType: 'dans-gecesi' }),
+  ];
+
+  it('builds a 7-day horizontal strip with accurate Istanbul-timezone session counts', () => {
+    const strip = buildSevenDayStrip(events, now);
+    expect(strip).toHaveLength(7);
+    expect(strip[0]?.dateKey).toBe('2026-12-08');
+    expect(strip[0]?.count).toBe(2);
+    expect(strip[1]?.dateKey).toBe('2026-12-09');
+    expect(strip[1]?.count).toBe(1);
+    expect(strip[4]?.dateKey).toBe('2026-12-12');
+    expect(strip[4]?.isWeekend).toBe(true);
+    expect(strip[4]?.count).toBe(1);
+  });
+
+  it('filters tonight (18:00+), tomorrow, weekend, free, and Turkish normalized search', () => {
+    const tonight = filterAndSortEvents(
+      events,
+      {
+        timeWindow: 'tonight',
+        eventType: 'tumu',
+        freeOnly: false,
+        newlyAnnouncedOnly: false,
+        neighborhood: 'tumu',
+        query: '',
+        sort: 'date',
+      },
+      null,
+      now,
+    );
+    expect(tonight.map((r) => r.event.id)).toEqual(['tonight-jazz']);
+
+    const asciiSearch = filterAndSortEvents(
+      events,
+      {
+        timeWindow: 'all',
+        eventType: 'tumu',
+        freeOnly: false,
+        newlyAnnouncedOnly: false,
+        neighborhood: 'tumu',
+        query: 'cankaya cazi',
+        sort: 'date',
+      },
+      null,
+      now,
+    );
+    expect(asciiSearch.map((r) => r.event.id)).toEqual(['tonight-jazz']);
+
+    const weekend = filterAndSortEvents(
+      events,
+      {
+        timeWindow: 'weekend',
+        eventType: 'tumu',
+        freeOnly: false,
+        newlyAnnouncedOnly: false,
+        neighborhood: 'tumu',
+        query: '',
+        sort: 'date',
+      },
+      null,
+      now,
+    );
+    expect(weekend.map((r) => r.event.id)).toEqual(['weekend-dance']);
+  });
+
+  it('formats price range, 48h newly announced badge, and Tier 3 deep links', () => {
+    expect(formatPriceRange({ isFree: true })).toBe('Ücretsiz');
+    expect(formatPriceRange({ isFree: false, priceMin: 250, priceMax: 850 })).toBe('250 – 850 ₺');
+    const announcedEv = events[1];
+    expect(announcedEv).toBeDefined();
+    if (announcedEv) {
+      expect(isEventNewlyAnnounced(announcedEv, now)).toBe(true);
+    }
+    expect(buildBiletixAnkaraUrl('CSO')).toBe('https://www.biletix.com/search/ANKARA/tr?q=CSO');
+    expect(buildPassoAnkaraUrl('Konser')).toBe(
+      'https://www.passo.com.tr/tr/etkinlikler?arama=Konser',
+    );
+  });
+});

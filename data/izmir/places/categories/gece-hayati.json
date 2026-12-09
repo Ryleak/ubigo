@@ -1,0 +1,131 @@
+[
+  {
+    "id": "bios-bar-alsancak",
+    "city": "izmir",
+    "name": "Bios Bar & Canlı Sahne",
+    "slug": "bios-bar-alsancak",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izmir-bios-bar-alsancak",
+        "url": "https://www.google.com/maps/search/?api=1&query=Bios%20Bar%20%26%20Canl%C4%B1%20Sahne%20Konak",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["canli-muzik", "grup-uygun", "gece-acik", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Canlı Müzik", "Rock Bar"],
+    "summary": "Gazi Kadınlar Sokağı’nda yıllardır canlı akustik ve rock gruplarını ağırlayan Alsancak klasiği.",
+    "district": "Konak",
+    "neighborhood": "alsancak",
+    "neighborhoodLabel": "Alsancak",
+    "address": "1453 Sok. No:18, Alsancak/Konak/İzmir",
+    "geo": {
+      "lat": 38.4375,
+      "lng": 27.1438
+    },
+    "priceLevel": 2,
+    "openingHours": "Tu-Su 19:00-03:00",
+    "score": 88,
+    "badges": [],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bios%20Bar%20%26%20Canl%C4%B1%20Sahne%20Alsancak"
+    }
+  },
+  {
+    "id": "la-puerta-alsancak-dans",
+    "city": "izmir",
+    "name": "La Puerta Salsa & Sosyal Dans Gecesi",
+    "slug": "la-puerta-alsancak-dans",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izmir-la-puerta-alsancak-dans",
+        "url": "https://www.google.com/maps/search/?api=1&query=La%20Puerta%20Salsa%20%26%20Sosyal%20Dans%20Gecesi%20Konak",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["dans", "date-uygun", "grup-uygun", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Dans Geceleri", "Salsa & Bachata"],
+    "summary": "Alsancak’ta Perşembe ve Cumartesi geceleri başlangıç dersi sonrası sosyal salsa ve bachata.",
+    "district": "Konak",
+    "neighborhood": "alsancak",
+    "neighborhoodLabel": "Alsancak",
+    "address": "1469 Sok. No:24, Alsancak/Konak/İzmir",
+    "geo": {
+      "lat": 38.4369,
+      "lng": 27.1457
+    },
+    "priceLevel": 2,
+    "openingHours": "Tu-Su 19:30-02:00",
+    "score": 87,
+    "badges": ["gizli-cevher"],
+    "features": {
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=La%20Puerta%20Salsa%20%26%20Sosyal%20Dans%20Gecesi%20Alsancak"
+    }
+  },
+  {
+    "id": "bostanli-craft-house",
+    "city": "izmir",
+    "name": "Bostanlı Craft & Taproom",
+    "slug": "bostanli-craft-house",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izmir-bostanli-craft-house",
+        "url": "https://www.google.com/maps/search/?api=1&query=Bostanl%C4%B1%20Craft%20%26%20Taproom%20Kar%C5%9F%C4%B1yaka",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["grup-uygun", "bahce-teras", "alkollu", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub & Bira", "Craft Bira"],
+    "summary": "Bostanlı’nın akşam kalabalığında fıçı biralar ve rahat sokak masaları.",
+    "district": "Karşıyaka",
+    "neighborhood": "bostanli",
+    "neighborhoodLabel": "Bostanlı",
+    "address": "Şehitler Bulvarı No:34, Bostanlı/Karşıyaka/İzmir",
+    "geo": {
+      "lat": 38.4581,
+      "lng": 27.0981
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 15:00-02:00",
+    "score": 86,
+    "badges": [],
+    "features": {
+      "outdoor": true,
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bostanl%C4%B1%20Craft%20%26%20Taproom%20Bostanl%C4%B1"
+    }
+  }
+]

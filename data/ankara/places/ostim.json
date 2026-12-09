@@ -1,0 +1,108 @@
+[
+  {
+    "id": "kadir-dayi-piknik-ostim",
+    "city": "ankara",
+    "name": "Kadir Dayı Piknik",
+    "slug": "kadir-dayi-piknik-ostim",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-doner#kadir-dayi-piknik-ostim",
+        "url": "https://eksisozluk.com/ankarada-guzel-doner-yenebilecek-yerler--5414539",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/14285291925",
+        "url": "https://www.openstreetmap.org/node/14285291925",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14285291925",
+        "url": "https://www.openstreetmap.org/node/14285291925",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina", "gizli-cevher", "alkolsuz", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Döner", "Piknik"],
+    "summary": "Ostim tarafında sanayi esnafının döner adresi; forumlarda Ankara döneri için anılıyor.",
+    "district": "Yenimahalle",
+    "neighborhood": "ostim",
+    "neighborhoodLabel": "Ostim / İvedik",
+    "address": "100. Yıl Bulvarı, Ostim OSB Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.97597,
+      "lng": 32.74462
+    },
+    "priceLevel": 1,
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kadir%20Day%C4%B1%20Piknik%20Ostim%20OSB%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "tarihi-han-borekcisi-ostim",
+    "city": "ankara",
+    "name": "Tarihi Han Börekçisi",
+    "slug": "tarihi-han-borekcisi-ostim",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-batikent-k#tarihi-han-borekcisi-ostim",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "way/1484020244",
+        "url": "https://www.openstreetmap.org/way/1484020244",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/1484020244",
+        "url": "https://www.openstreetmap.org/way/1484020244",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina", "gizli-cevher", "alkolsuz", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Börek", "Kahvaltı"],
+    "summary": "Ostim’de su böreği ve kıymalı börekleriyle sanayi esnafının sabah durağı.",
+    "district": "Yenimahalle",
+    "neighborhood": "ostim",
+    "neighborhoodLabel": "Ostim / İvedik",
+    "address": "100. Yıl Bulvarı, Ostim OSB Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.96591,
+      "lng": 32.74748
+    },
+    "priceLevel": 1,
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Han%20B%C3%B6rek%C3%A7isi%20Ostim%20OSB%20Mahallesi%20Ankara"
+    }
+  }
+]

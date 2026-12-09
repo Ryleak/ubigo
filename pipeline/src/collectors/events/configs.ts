@@ -1,0 +1,291 @@
+import type { EventType } from '../../schemas/index.js';
+
+export interface EventSourceConfig {
+  readonly name: string;
+  readonly tier: 1 | 2;
+  readonly sourceUrl: string;
+  readonly cityUrls?: Readonly<Record<string, string>>;
+  readonly cities?: readonly string[];
+  readonly allowedHosts: readonly string[];
+  readonly disallowedPathPrefixes?: readonly string[];
+  readonly ticketProviderLabel: string;
+  readonly license: string;
+  readonly rateLimitPerDay: number;
+  readonly minDelayMs: number;
+  readonly defaultEventType: EventType;
+  readonly defaultIsFree?: boolean;
+  readonly expectedPeriodHours: number;
+  /** Kaynak HTML yerine herkese açık JSON liste API'si sunuyorsa etkinlik sayfası yol öneki. */
+  readonly jsonEventPathPrefix?: string;
+  /** Genel ayrıştırıcının tanımadığı, kaynağa özgü sunucu HTML düzeni. */
+  readonly htmlLayout?: 'concert-blocks';
+}
+
+export const DISALLOWED_SCRAPER_HOSTS = ['biletix.com', 'passo.com.tr'] as const;
+
+export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
+  // ================= Tier 1: Resmi & Kamu Kültür =================
+  {
+    name: 'devtiyatro',
+    tier: 1,
+    sourceUrl: 'https://www.devtiyatro.gov.tr/DevletTiyatrolari/tr/sahne/ankara',
+    cityUrls: {
+      ankara: 'https://www.devtiyatro.gov.tr/DevletTiyatrolari/tr/sahne/ankara',
+      istanbul: 'https://www.devtiyatro.gov.tr/DevletTiyatrolari/tr/sahne/istanbul',
+      izmir: 'https://www.devtiyatro.gov.tr/DevletTiyatrolari/tr/sahne/izmir',
+    },
+    allowedHosts: ['devtiyatro.gov.tr', 'biletinial.com'],
+    ticketProviderLabel: 'Devlet Tiyatroları',
+    license: 'Kamu Kültür Verisi (robots Allow /)',
+    rateLimitPerDay: 24,
+    minDelayMs: 1500,
+    defaultEventType: 'tiyatro',
+    expectedPeriodHours: 6,
+  },
+  {
+    name: 'operabale',
+    tier: 1,
+    sourceUrl: 'https://www.operabale.gov.tr/tr-tr/sayfalar/temsilprogrami.aspx',
+    allowedHosts: ['operabale.gov.tr', 'biletinial.com'],
+    ticketProviderLabel: 'Devlet Opera ve Balesi',
+    license: 'Kamu Kültür Verisi (SSR)',
+    rateLimitPerDay: 24,
+    minDelayMs: 1500,
+    defaultEventType: 'opera-bale',
+    expectedPeriodHours: 6,
+  },
+  {
+    name: 'csoada',
+    tier: 1,
+    cities: ['ankara'],
+    sourceUrl: 'https://csoadaankara.gov.tr/etkinlikler',
+    allowedHosts: ['csoadaankara.gov.tr', 'biletinial.com'],
+    ticketProviderLabel: 'CSO Ada Ankara',
+    license: 'Kamu Kültür Verisi (robots Allow /)',
+    rateLimitPerDay: 24,
+    minDelayMs: 1500,
+    defaultEventType: 'klasik-muzik',
+    expectedPeriodHours: 6,
+  },
+  {
+    name: 'abb-kultur',
+    tier: 1,
+    cities: ['ankara'],
+    sourceUrl: 'https://kultursanat.ankara.bel.tr/etkinlikler',
+    allowedHosts: ['kultursanat.ankara.bel.tr', 'ankara.bel.tr'],
+    ticketProviderLabel: 'ABB Kültür Sanat',
+    license: 'Ankara Büyükşehir Belediyesi Açık Kültür Takvimi',
+    rateLimitPerDay: 12,
+    minDelayMs: 1500,
+    defaultEventType: 'tiyatro',
+    defaultIsFree: true,
+    expectedPeriodHours: 24,
+  },
+  {
+    name: 'cankaya-kultur',
+    tier: 1,
+    cities: ['ankara'],
+    sourceUrl: 'https://www.cankaya.bel.tr/kultur-sanat',
+    allowedHosts: ['cankaya.bel.tr'],
+    ticketProviderLabel: 'Çankaya Kültür',
+    license: 'Çankaya Belediyesi Kültür Sanat Takvimi',
+    rateLimitPerDay: 12,
+    minDelayMs: 1500,
+    defaultEventType: 'sergi',
+    defaultIsFree: true,
+    expectedPeriodHours: 24,
+  },
+  {
+    name: 'cermodern',
+    tier: 1,
+    cities: ['ankara'],
+    sourceUrl: 'https://www.cermodern.org/etkinlikler.html',
+    allowedHosts: ['cermodern.org'],
+    ticketProviderLabel: 'CerModern',
+    license: 'CerModern Kamuya Açık JSON-LD',
+    rateLimitPerDay: 12,
+    minDelayMs: 1500,
+    defaultEventType: 'sergi',
+    expectedPeriodHours: 24,
+  },
+  {
+    name: 'ifturquie',
+    tier: 1,
+    sourceUrl: 'https://www.ifturquie.org/tr/etkinlikler/',
+    allowedHosts: ['ifturquie.org'],
+    ticketProviderLabel: 'Institut français',
+    license: 'Institut français Kamuya Açık Takvim',
+    rateLimitPerDay: 12,
+    minDelayMs: 1500,
+    defaultEventType: 'soylesi',
+    expectedPeriodHours: 24,
+  },
+
+  // ================= Tier 2: Dans & İzinli Bilet Kaynakları =================
+  {
+    name: 'dansara',
+    tier: 2,
+    sourceUrl: 'https://dansara.app/ankara',
+    cityUrls: {
+      ankara: 'https://dansara.app/ankara',
+      istanbul: 'https://dansara.app/istanbul',
+      izmir: 'https://dansara.app/izmir',
+    },
+    allowedHosts: ['dansara.app'],
+    ticketProviderLabel: 'Dansara',
+    license: 'Schema.org JSON-LD (robots Allow /)',
+    rateLimitPerDay: 12,
+    minDelayMs: 1500,
+    defaultEventType: 'dans-gecesi',
+    expectedPeriodHours: 24,
+  },
+  {
+    name: 'mambo-dance',
+    tier: 2,
+    sourceUrl: 'https://mambo.dance/ankara/',
+    allowedHosts: ['mambo.dance'],
+    ticketProviderLabel: 'MAMBO Dance',
+    license: 'Schema.org JSON-LD',
+    rateLimitPerDay: 12,
+    minDelayMs: 1500,
+    defaultEventType: 'dans-gecesi',
+    expectedPeriodHours: 24,
+  },
+  {
+    name: 'bachatahub',
+    tier: 2,
+    sourceUrl: 'https://www.bachatahub.com/en/turkey/ankara',
+    allowedHosts: ['bachatahub.com'],
+    ticketProviderLabel: 'BachataHub',
+    license: 'Schema.org JSON-LD (robots Allow /)',
+    rateLimitPerDay: 12,
+    minDelayMs: 1500,
+    defaultEventType: 'dans-gecesi',
+    expectedPeriodHours: 24,
+  },
+  {
+    name: 'spotla',
+    tier: 2,
+    sourceUrl: 'https://spotla.com.tr/ankara',
+    allowedHosts: ['spotla.com.tr'],
+    ticketProviderLabel: 'Spotla',
+    license: 'Schema.org JSON-LD (robots Allow /)',
+    rateLimitPerDay: 16,
+    minDelayMs: 1500,
+    defaultEventType: 'atolye',
+    expectedPeriodHours: 12,
+  },
+  {
+    name: 'u-concert',
+    tier: 2,
+    sourceUrl: 'https://u-concert.com/ankara',
+    allowedHosts: ['u-concert.com'],
+    ticketProviderLabel: 'u-concert',
+    license: 'Schema.org JSON-LD (olgusal özet + link)',
+    rateLimitPerDay: 16,
+    minDelayMs: 1500,
+    defaultEventType: 'konser',
+    expectedPeriodHours: 6,
+  },
+  {
+    name: 'bubilet',
+    tier: 2,
+    sourceUrl: 'https://www.bubilet.com.tr/ankara',
+    cityUrls: {
+      ankara: 'https://www.bubilet.com.tr/ankara',
+      istanbul: 'https://www.bubilet.com.tr/istanbul',
+      izmir: 'https://www.bubilet.com.tr/izmir',
+    },
+    allowedHosts: ['bubilet.com.tr'],
+    ticketProviderLabel: 'Bubilet',
+    license: 'JSON-LD olgusal özet + doğrudan bilet linki',
+    rateLimitPerDay: 24,
+    minDelayMs: 1500,
+    defaultEventType: 'konser',
+    expectedPeriodHours: 6,
+  },
+  {
+    name: 'biletinial',
+    tier: 2,
+    sourceUrl: 'https://biletinial.com/tr-tr/sehir/ankara',
+    cityUrls: {
+      ankara: 'https://biletinial.com/tr-tr/sehir/ankara',
+      istanbul: 'https://biletinial.com/tr-tr/sehir/istanbul',
+      izmir: 'https://biletinial.com/tr-tr/sehir/izmir',
+    },
+    allowedHosts: ['biletinial.com'],
+    disallowedPathPrefixes: ['/kino/', '/tr-tr/kino/'],
+    ticketProviderLabel: 'Biletinial',
+    license: 'SSR olgusal özet (/kino/ hariç robots uyumlu)',
+    rateLimitPerDay: 24,
+    minDelayMs: 1500,
+    defaultEventType: 'tiyatro',
+    expectedPeriodHours: 6,
+  },
+  {
+    name: 'mobilet',
+    tier: 2,
+    sourceUrl: 'https://mobilet.com/tr/etkinlikler/ankara/',
+    cityUrls: {
+      ankara: 'https://mobilet.com/tr/etkinlikler/ankara/',
+      istanbul: 'https://mobilet.com/tr/etkinlikler/istanbul/',
+      izmir: 'https://mobilet.com/tr/etkinlikler/izmir/',
+    },
+    allowedHosts: ['mobilet.com'],
+    ticketProviderLabel: 'Mobilet',
+    license: 'Next.js SSR / Sitemap olgusal özet',
+    rateLimitPerDay: 16,
+    minDelayMs: 1500,
+    defaultEventType: 'konser',
+    expectedPeriodHours: 6,
+  },
+  {
+    name: 'biletmio',
+    tier: 2,
+    sourceUrl: 'https://biletmio.com/ankara',
+    allowedHosts: ['biletmio.com'],
+    ticketProviderLabel: 'Biletmio',
+    license: 'SSR olgusal özet + doğrudan bilet linki',
+    rateLimitPerDay: 16,
+    minDelayMs: 1500,
+    defaultEventType: 'konser',
+    expectedPeriodHours: 12,
+  },
+  // ================= Tier 2: Gece hayatı biletçisi (herkese açık JSON API) =================
+  {
+    name: 'bugece',
+    tier: 2,
+    cities: ['ankara', 'istanbul', 'izmir'],
+    sourceUrl: 'https://bugece.co/api/list?city=ankara&pageSize=48',
+    cityUrls: {
+      ankara: 'https://bugece.co/api/list?city=ankara&pageSize=48',
+      istanbul: 'https://bugece.co/api/list?city=istanbul&pageSize=48',
+      izmir: 'https://bugece.co/api/list?city=izmir&pageSize=48',
+    },
+    allowedHosts: ['bugece.co'],
+    disallowedPathPrefixes: ['/ticket/', '/pay/', '/embed/'],
+    ticketProviderLabel: 'BUGECE',
+    license:
+      "Herkese açık okuma API'si (OpenAPI; robots Allow /api/list) — olgusal özet + bilet linki",
+    rateLimitPerDay: 8,
+    minDelayMs: 2000,
+    defaultEventType: 'konser',
+    expectedPeriodHours: 12,
+    jsonEventPathPrefix: '/tr/event/',
+  },
+  // ================= Tier 1: Üniversite konser salonu (sunucu HTML) =================
+  {
+    name: 'bilkent-ticket',
+    tier: 1,
+    cities: ['ankara'],
+    sourceUrl: 'https://ticket.bilkent.edu.tr/live',
+    allowedHosts: ['ticket.bilkent.edu.tr'],
+    ticketProviderLabel: 'Bilkent Bilet',
+    license: 'Kurumsal konser takvimi (robots boş Disallow) — olgusal özet + bilet linki',
+    rateLimitPerDay: 4,
+    minDelayMs: 2000,
+    defaultEventType: 'klasik-muzik',
+    expectedPeriodHours: 24,
+    htmlLayout: 'concert-blocks',
+  },
+];

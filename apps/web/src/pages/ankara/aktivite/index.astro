@@ -1,0 +1,125 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import PlaceGridFilterApp, { type FilterGroupOption } from '../../../components/PlaceGridFilterApp';
+import {
+  ankaraCatalogManifest,
+  ankaraNeighborhoods,
+  ankaraPlaces,
+  toExplorePlace,
+} from '../../../lib/data';
+import { slimManifest } from '../../../lib/place-catalog';
+import { getSuggestFormUrl } from '../../../lib/site';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const activities = ankaraPlaces
+  .filter((p) => p.kind === 'activity' || p.category === 'aktivite')
+  .map(toExplorePlace);
+const catalogManifest = slimManifest(ankaraCatalogManifest);
+const totalCount = Math.max(
+  activities.length,
+  ankaraCatalogManifest.countsByCategory['aktivite'] ?? 0,
+);
+
+// Sayılar istemcide (katalog yüklendikçe) hesaplanır; boş gruplar gizlenir.
+const options: FilterGroupOption[] = [
+  {
+    key: 'kutu-vr',
+    label: 'Kutu Oyunu, VR & Oyun Salonu',
+    keywords: ['kutu oyunu', 'frp', 'vr', 'sanal', 'simülasyon', 'oyun salonu'],
+  },
+  {
+    key: 'kacis-laser',
+    label: 'Kaçış Odası, Laser Tag & Paintball',
+    keywords: ['kaçış', 'laser', 'paintball', 'atıcılık', 'okçuluk'],
+  },
+  {
+    key: 'bowling-karting',
+    label: 'Bowling, Bilardo & Karting',
+    keywords: ['bowling', 'bilardo', 'go-kart', 'karting'],
+  },
+  {
+    key: 'aile-eglence',
+    label: 'Lunapark, Hayvanat Bahçesi & Trambolin',
+    keywords: ['lunapark', 'tema park', 'hayvanat', 'akvaryum', 'trambolin', 'mini golf'],
+  },
+  {
+    key: 'tirmanis-buz-doga',
+    label: 'Tırmanış, Buz Pateni, Binicilik & Golf',
+    keywords: ['tırmanış', 'buz pateni', 'paten', 'kano', 'bisiklet', 'binicilik', 'golf'],
+  },
+  {
+    key: 'su-havuz',
+    label: 'Havuz, Su Parkı & Hamam',
+    keywords: ['havuz', 'su parkı', 'hamam', 'sauna'],
+  },
+  {
+    key: 'spor',
+    label: 'Spor Salonu & Spor Merkezi',
+    keywords: [
+      'spor salonu',
+      'spor merkezi',
+      'yoga',
+      'pilates',
+      'crossfit',
+      'boks',
+      'dövüş',
+      'tenis',
+      'futbol',
+      'basketbol',
+      'voleybol',
+    ],
+  },
+  {
+    key: 'atolye-sanat',
+    label: 'Seramik, Dans & Atölyeler',
+    keywords: ['seramik', 'çömlek', 'atölye', 'dans'],
+  },
+].map((o) => ({ ...o, count: 0 }));
+
+const suggestUrl = getSuggestFormUrl();
+---
+
+<BaseLayout
+  title="Ankara Aktivite & Deneyim Rehberi — Ubigo"
+  description="Ankara'nın tüm ilçelerinde kaçış odası, bowling, karting, tırmanış, buz pateni, havuz, lunapark, hayvanat bahçesi, spor salonu ve atölyeler."
+  activeNav="aktivite"
+  canonicalPath="/ankara/aktivite/"
+  ogImage="og/aktivite.png"
+>
+  <div class="space-y-6">
+    <PageHeader
+      title="Aktiviteler"
+      lede={`Ankara genelinde ${totalCount.toLocaleString('tr-TR')} aktivite: kaçış odası, bowling, tırmanış, havuz, atölyeler ve daha fazlası.`}
+    >
+      <a
+        href={`${base}/ankara/kesfet/?kategori=aktivite`}
+        class="font-medium text-[var(--color-accent-ink)] hover:underline underline-offset-4"
+      >
+        Haritada gör
+      </a>
+      {suggestUrl && (
+        <a
+          href={suggestUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-[var(--color-muted)] hover:text-[var(--color-ink)]"
+        >
+          Aktivite öner ↗
+        </a>
+      )}
+    </PageHeader>
+
+    <PlaceGridFilterApp
+      client:load
+      places={activities}
+      base={base}
+      filterBy="subcategoryGroup"
+      options={options}
+      showRainyToggle={true}
+      catalogManifest={catalogManifest}
+      catalogCategories={['aktivite']}
+      neighborhoods={ankaraNeighborhoods}
+    />
+  </div>
+</BaseLayout>

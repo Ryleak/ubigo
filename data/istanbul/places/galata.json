@@ -1,0 +1,86 @@
+[
+  {
+    "id": "nardis-jazz-club-galata",
+    "city": "istanbul",
+    "name": "Nardis Jazz Club",
+    "slug": "nardis-jazz-club-galata",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-nardis-jazz-club-galata",
+        "url": "https://www.google.com/maps/search/?api=1&query=Nardis%20Jazz%20Club%20Beyo%C4%9Flu",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["canli-muzik", "romantik", "date-uygun", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Canlı Müzik", "Caz Kulübü"],
+    "summary": "Galata Kulesi dibinde her akşam canlı caz konserleri sunan köklü akustik sahne.",
+    "district": "Beyoğlu",
+    "neighborhood": "galata",
+    "neighborhoodLabel": "Galata & Şişhane",
+    "address": "Bereketzade Mah. Galata Kulesi Sok. No:8, Beyoğlu/İstanbul",
+    "geo": {
+      "lat": 41.0252,
+      "lng": 28.9744
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Sa 20:00-01:30",
+    "score": 95,
+    "badges": ["editor-secimi"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nardis%20Jazz%20Club%20Galata%20%26%20%C5%9Ei%C5%9Fhane",
+      "website": "https://www.nardisjazz.com/"
+    }
+  },
+  {
+    "id": "galata-kulesi",
+    "city": "istanbul",
+    "name": "Galata Kulesi",
+    "slug": "galata-kulesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-galata-kulesi",
+        "url": "https://www.google.com/maps/search/?api=1&query=Galata%20Kulesi%20Beyo%C4%9Flu",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["manzarali", "misafir-icin", "aile-dostu"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Tarihi Yapı", "Manzara"],
+    "summary": "Haliç ve Tarihi Yarımada’yı 360 derece gören 14. yüzyıl Ceneviz kulesi.",
+    "district": "Beyoğlu",
+    "neighborhood": "galata",
+    "neighborhoodLabel": "Galata & Şişhane",
+    "address": "Bereketzade Mah., Beyoğlu/İstanbul",
+    "geo": {
+      "lat": 41.0256,
+      "lng": 28.9741
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 08:30-23:00",
+    "score": 94,
+    "badges": ["editor-secimi"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Galata%20Kulesi%20Galata%20%26%20%C5%9Ei%C5%9Fhane"
+    }
+  }
+]

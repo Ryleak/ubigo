@@ -1,0 +1,298 @@
+---
+import '@fontsource-variable/jost';
+import '../styles/global.css';
+import BottomNav from '../components/BottomNav.astro';
+import CitySelector from '../components/CitySelector';
+import ThemeToggle from '../components/ThemeToggle';
+import { getCitySummaries } from '../lib/data';
+import { buildCanonicalUrl } from '../lib/seo';
+import { getSuggestFormUrl } from '../lib/site';
+
+export interface Props {
+  title: string;
+  description?: string;
+  city?: string;
+  cityName?: string;
+  activeNav?:
+    | 'ana'
+    | 'kesfet'
+    | 'etkinlik'
+    | 'aktivite'
+    | 'sinema'
+    | 'plan'
+    | 'gezilecek'
+    | 'gizli'
+    | 'rotalar'
+    | 'gunubirlik'
+    | 'semtler'
+    | 'favoriler';
+  canonicalPath?: string;
+  ogImage?: string;
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+  jsonLd?: unknown;
+}
+
+const {
+  title,
+  description,
+  city = 'ankara',
+  cityName = 'Ankara',
+  activeNav = 'kesfet',
+  canonicalPath,
+  ogImage = `og/${city}.png`,
+  ogType = 'website',
+  noindex = false,
+  jsonLd,
+} = Astro.props;
+
+const resolvedDescription =
+  description ??
+  `Ubigo ${cityName} — Yemek, kahve, gece hayatı, dans, etkinlik, aktivite, sinema ve hazır rotalar. Sıfır reklam, sıfır üyelik.`;
+
+if (jsonLd !== undefined) {
+  Astro.locals.jsonLd = jsonLd;
+}
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.replace(/\/$/, '');
+const siteOrigin = (Astro.site?.toString() ?? 'https://ubigo.github.io').replace(/\/$/, '');
+const normalizedUrlPath =
+  base && Astro.url.pathname.startsWith(base)
+    ? Astro.url.pathname.slice(base.length) || '/'
+    : Astro.url.pathname || '/';
+const canonicalUrl = buildCanonicalUrl(siteOrigin, rawBase, canonicalPath ?? normalizedUrlPath);
+const ogImageUrl = buildCanonicalUrl(siteOrigin, rawBase, `/${ogImage.replace(/^\//, '')}`);
+const cityOptions = getCitySummaries().map((c) => ({
+  slug: c.slug,
+  name: c.name,
+  totalVenues: c.totalVenues,
+}));
+
+const primaryNav = [
+  { id: 'kesfet', label: 'Keşfet', href: `${base}/${city}/kesfet/` },
+  { id: 'etkinlik', label: 'Etkinlik', href: `${base}/${city}/etkinlik/` },
+  { id: 'plan', label: 'Plan Yap', href: `${base}/${city}/plan/` },
+  { id: 'rotalar', label: 'Rotalar', href: `${base}/${city}/rotalar/` },
+] as const;
+const moreNav = [
+  { id: 'aktivite', label: 'Aktiviteler', href: `${base}/${city}/aktivite/` },
+  { id: 'sinema', label: 'Sinema', href: `${base}/${city}/sinema/` },
+  { id: 'gezilecek', label: 'Gezilecek', href: `${base}/${city}/gezilecek/` },
+  { id: 'gizli', label: 'Gizli Cevherler', href: `${base}/${city}/gizli-cevherler/` },
+  { id: 'gunubirlik', label: 'Günübirlik', href: `${base}/${city}/gunubirlik/` },
+] as const;
+const moreActive = moreNav.some((item) => item.id === activeNav);
+const suggestFormUrl = getSuggestFormUrl();
+---
+
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="description" content={resolvedDescription} />
+    <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f0f0f" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="manifest" href={`${base}/manifest.webmanifest`} />
+    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+    <link rel="apple-touch-icon" href={`${base}/icons/apple-touch-icon.png`} />
+    <link rel="alternate" type="application/rss+xml" title="Ubigo RSS" href={`${base}/rss.xml`} />
+    <link
+      rel="alternate"
+      type="application/atom+xml"
+      title="Ubigo Atom"
+      href={`${base}/atom.xml`}
+    />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content="Ubigo" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={resolvedDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={title} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={resolvedDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <title>{title}</title>
+  </head>
+  <body class="min-h-screen pb-[calc(4rem+env(safe-area-inset-bottom))] antialiased selection:bg-[var(--color-accent-soft)] lg:pb-0">
+    <a
+      href="#icerik"
+      class="no-print sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-[var(--color-accent)] focus:px-4 focus:py-2 focus:text-[var(--color-on-accent)]"
+    >
+      İçeriğe atla
+    </a>
+
+    <header class="no-print sticky top-0 z-40 border-b border-[var(--color-border)] bg-[var(--color-canvas)]">
+      <div class="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:h-16 sm:px-6">
+        <div class="flex items-center gap-3">
+          <a
+            href={`${base}/${city}/`}
+            class="flex items-center gap-2 text-lg font-semibold tracking-tight"
+          >
+            <span
+              class="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-[var(--color-accent)] text-xs font-bold text-[var(--color-on-accent)]"
+              aria-hidden="true"
+            >
+              U
+            </span>
+            <span>Ubigo</span>
+          </a>
+          {cityOptions.length > 1 && (
+            <CitySelector client:idle cities={cityOptions} currentCity={city} base={base} />
+          )}
+        </div>
+
+        <div class="flex items-center gap-1">
+          <nav aria-label="Ana menü" class="hidden items-center text-sm whitespace-nowrap lg:flex">
+            {[...primaryNav, ...moreNav].map((item) => {
+              const isCurrent = item.id === activeNav;
+              return (
+                <a
+                  href={item.href}
+                  aria-current={isCurrent ? 'page' : undefined}
+                  class={`rounded-lg px-2 py-2 xl:px-2.5 ${
+                    isCurrent
+                      ? 'font-medium text-[var(--color-ink)]'
+                      : 'text-[var(--color-muted)] hover:text-[var(--color-ink)]'
+                  }`}
+                >
+                  {item.label}
+                </a>
+              );
+            })}
+            {suggestFormUrl && (
+              <a
+                href={suggestFormUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="rounded-lg px-2 py-2 font-medium text-[var(--color-accent-ink)] hover:underline xl:px-2.5"
+              >
+                Öneri ↗
+              </a>
+            )}
+          </nav>
+
+          <details class="nav-more relative lg:hidden" data-nav-more>
+            <summary
+              class={`flex cursor-pointer list-none items-center gap-1 rounded-lg px-3 py-2 text-sm ${
+                moreActive
+                  ? 'font-medium text-[var(--color-ink)]'
+                  : 'text-[var(--color-muted)] hover:text-[var(--color-ink)]'
+              }`}
+            >
+              <span>Menü</span>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 20 20"
+                class="h-4 w-4"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </summary>
+            <ul class="absolute right-0 z-50 mt-2 w-52 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-1.5 shadow-lg">
+              {moreNav.map((item) => (
+                <li>
+                  <a
+                    href={item.href}
+                    aria-current={item.id === activeNav ? 'page' : undefined}
+                    class={`block rounded-lg px-3 py-2 text-sm hover:bg-[var(--color-surface-alt)] ${
+                      item.id === activeNav
+                        ? 'font-medium text-[var(--color-ink)]'
+                        : 'text-[var(--color-muted)]'
+                    }`}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+              {suggestFormUrl && (
+                <li class="mt-1 border-t border-[var(--color-border)] pt-1">
+                  <a
+                    href={suggestFormUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="block rounded-lg px-3 py-2 text-sm font-medium text-[var(--color-accent-ink)] hover:bg-[var(--color-surface-alt)]"
+                  >
+                    Öneri gönder ↗
+                  </a>
+                </li>
+              )}
+            </ul>
+          </details>
+
+          <a
+            href={`${base}/${city}/favoriler/`}
+            aria-label="Favoriler"
+            title="Favoriler"
+            aria-current={activeNav === 'favoriler' ? 'page' : undefined}
+            class="hidden h-10 w-10 items-center justify-center rounded-lg text-[var(--color-muted)] hover:bg-[var(--color-surface-alt)] hover:text-[var(--color-ink)] lg:inline-flex"
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 20 20"
+              class="h-5 w-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+            >
+              <path
+                d="M10 17s-6.5-3.9-6.5-8.6A3.6 3.6 0 0 1 10 6.1a3.6 3.6 0 0 1 6.5 2.3C16.5 13.1 10 17 10 17Z"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+          <ThemeToggle client:idle />
+        </div>
+      </div>
+    </header>
+
+    <main id="icerik" class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-10">
+      <slot />
+    </main>
+
+    <footer class="no-print mt-16 border-t border-[var(--color-border)]">
+      <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-xs text-[var(--color-muted)] sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <p>Ubigo · {cityName} · Reklamsız, üyeliksiz, çerezsiz.</p>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href={`${base}/rss.xml`} class="hover:text-[var(--color-ink)]">
+            RSS
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      import { registerServiceWorker } from '../lib/pwa';
+
+      registerServiceWorker(import.meta.env.BASE_URL);
+
+      // "Daha fazla" menüsünü dışarı tıklayınca ya da Esc ile kapat
+      const more = document.querySelector<HTMLDetailsElement>('[data-nav-more]');
+      if (more) {
+        document.addEventListener('click', (e) => {
+          if (more.open && !more.contains(e.target as Node)) more.open = false;
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && more.open) {
+            more.open = false;
+            more.querySelector('summary')?.focus();
+          }
+        });
+      }
+    </script>
+
+    <BottomNav city={city} active={activeNav} />
+  </body>
+</html>

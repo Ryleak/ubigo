@@ -1,0 +1,560 @@
+[
+  {
+    "id": "anitkabir",
+    "city": "ankara",
+    "name": "Anıtkabir",
+    "slug": "anitkabir",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "anitkabir",
+        "url": "https://www.google.com/maps/search/?api=1&query=An%C4%B1tkabir%20Bah%C3%A7elievler%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/34668145",
+        "url": "https://www.openstreetmap.org/node/34668145",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "relation/15087280",
+        "url": "https://www.openstreetmap.org/relation/15087280",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "aile-dostu", "tek-basina", "manzarali"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Anıt", "Müze", "Tarihi Yapı"],
+    "summary": "Gazi Mustafa Kemal Atatürk’ün ebedi istirahatgahı, Aslanlı Yol ve Kurtuluş Savaşı Müzesi.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Yücetepe Mah. Akdeniz Cad. Çankaya/Ankara",
+    "geo": {
+      "lat": 39.925,
+      "lng": 32.8369
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 09:00-17:00",
+    "score": 99,
+    "badges": ["editor-secimi", "ucretsiz", "yeni"],
+    "features": {
+      "outdoor": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=An%C4%B1tkabir%20Bah%C3%A7elievler%20Ankara"
+    }
+  },
+  {
+    "id": "anadolu-medeniyetleri-muzesi",
+    "city": "ankara",
+    "name": "Anadolu Medeniyetleri Müzesi",
+    "slug": "anadolu-medeniyetleri-muzesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "anadolu-medeniyetleri-muzesi",
+        "url": "https://www.google.com/maps/search/?api=1&query=Anadolu%20Medeniyetleri%20M%C3%BCzesi%20Ulus%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/363095473",
+        "url": "https://www.openstreetmap.org/way/363095473",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "yagmurlu-gun", "aile-dostu", "tek-basina"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Müze", "Arkeoloji"],
+    "summary": "Avrupa’da Yılın Müzesi ödüllü; Hitit, Frig, Urartu ve Çatalhöyük hazineleri.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Gözcü Sok. No:2 Ulus, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9382,
+      "lng": 32.8619
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 08:30-17:30",
+    "score": 98,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Anadolu%20Medeniyetleri%20M%C3%BCzesi%20Ulus%20Ankara"
+    }
+  },
+  {
+    "id": "erimtan-arkeoloji-sanat-muzesi",
+    "city": "ankara",
+    "name": "Erimtan Arkeoloji ve Sanat Müzesi",
+    "slug": "erimtan-arkeoloji-sanat-muzesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "erimtan-arkeoloji-sanat-muzesi",
+        "url": "https://www.google.com/maps/search/?api=1&query=Erimtan%20Arkeoloji%20ve%20Sanat%20M%C3%BCzesi%20Ulus%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/871035195",
+        "url": "https://www.openstreetmap.org/way/871035195",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "date-uygun", "yagmurlu-gun", "canli-muzik"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Müze", "Sergi", "Konser"],
+    "summary": "Kale kapısında çağdaş müzecilik, antik cam koleksiyonu ve Salı akşamı oda müziği konserleri.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Kale Mah. Gözcü Sok. No:10, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9377,
+      "lng": 32.8632
+    },
+    "priceLevel": 2,
+    "openingHours": "Tu-Su 10:00-17:00",
+    "score": 95,
+    "badges": ["editor-secimi", "gizli-cevher", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Erimtan%20Arkeoloji%20ve%20Sanat%20M%C3%BCzesi%20Ulus%20Ankara",
+      "website": "https://erimtanmuseum.org/tr"
+    }
+  },
+  {
+    "id": "devlet-resim-heykel-muzesi",
+    "city": "ankara",
+    "name": "Ankara Devlet Resim ve Heykel Müzesi",
+    "slug": "devlet-resim-heykel-muzesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "devlet-resim-heykel-muzesi",
+        "url": "https://www.google.com/maps/search/?api=1&query=Ankara%20Devlet%20Resim%20ve%20Heykel%20M%C3%BCzesi%20Ulus%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/318274938",
+        "url": "https://www.openstreetmap.org/way/318274938",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "date-uygun", "yagmurlu-gun", "tek-basina"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Müze", "Sanat Galerisi", "Tarihi Yapı"],
+    "summary": "Arif Hikmet Koyunoğlu’nun büyüleyici Türk Ocağı binasında Türk resim sanatının başyapıtları.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Talatpaşa Bulvarı, Namazgah Tepesi, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9333,
+      "lng": 32.8551
+    },
+    "priceLevel": 1,
+    "openingHours": "Tu-Su 09:00-17:30",
+    "score": 94,
+    "badges": ["editor-secimi", "gizli-cevher", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ankara%20Devlet%20Resim%20ve%20Heykel%20M%C3%BCzesi%20Ulus%20Ankara"
+    }
+  },
+  {
+    "id": "ayranci-antika-pazari",
+    "city": "ankara",
+    "name": "Ayrancı Antika Pazarı (Her Ayın İlk Pazarı)",
+    "slug": "ayranci-antika-pazari",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ayranci-antika-pazari",
+        "url": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Antika%20Pazar%C4%B1%20(Her%20Ay%C4%B1n%20%C4%B0lk%20Pazar%C4%B1)%20Ayranc%C4%B1%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "gizli-cevher", "ekonomik", "tek-basina"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Antika Pazarı", "Bit Pazarı"],
+    "summary": "Her ayın ilk Pazar günü plak, retro kamera, porselen ve el işi hazine avı.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Ayrancı Kapalı Pazar Yeri, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9008,
+      "lng": 32.8518
+    },
+    "priceLevel": 1,
+    "editorNote": "Sadece her ayın ilk Pazar günü kurulur; sabah 10:00 öncesi en iyi parçalar bulunur.",
+    "score": 94,
+    "badges": ["editor-secimi", "gizli-cevher", "ucretsiz", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Antika%20Pazar%C4%B1%20(Her%20Ay%C4%B1n%20%C4%B0lk%20Pazar%C4%B1)%20Ayranc%C4%B1%20Ankara"
+    }
+  },
+  {
+    "id": "cengelhan-rahmi-koc-muzesi",
+    "city": "ankara",
+    "name": "Çengelhan Rahmi M. Koç Müzesi",
+    "slug": "cengelhan-rahmi-koc-muzesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "cengelhan-rahmi-koc-muzesi",
+        "url": "https://www.google.com/maps/search/?api=1&query=%C3%87engelhan%20Rahmi%20M.%20Ko%C3%A7%20M%C3%BCzesi%20Ulus%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "aile-dostu", "yagmurlu-gun"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Müze", "Tarihi Yapı"],
+    "summary": "1522 tarihli kervansarayda klasik otomobiller, bilim aletleri, denizcilik ve şık avlu kafesi.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Depo Sok. No:1 Kale, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9378,
+      "lng": 32.8638
+    },
+    "priceLevel": 2,
+    "openingHours": "Tu-Su 09:30-17:00",
+    "score": 94,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87engelhan%20Rahmi%20M.%20Ko%C3%A7%20M%C3%BCzesi%20Ulus%20Ankara"
+    }
+  },
+  {
+    "id": "arslanhane-camii-unesco",
+    "city": "ankara",
+    "name": "Arslanhane (Ahi Şerafettin) Camii",
+    "slug": "arslanhane-camii-unesco",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "arslanhane-camii-unesco",
+        "url": "https://www.google.com/maps/search/?api=1&query=Arslanhane%20(Ahi%20%C5%9Eerafettin)%20Camii%20Ulus%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "gizli-cevher", "tek-basina"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["UNESCO Mirası", "Tarihi Yapı"],
+    "summary": "1290 tarihli 24 ahşap direkli Selçuklu şaheseri — UNESCO Dünya Mirası listesinde gizli hazine.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Samanpazarı, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9367,
+      "lng": 32.8655
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 08:00-19:00",
+    "score": 93,
+    "badges": ["gizli-cevher", "ucretsiz", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Arslanhane%20(Ahi%20%C5%9Eerafettin)%20Camii%20Ulus%20Ankara"
+    }
+  },
+  {
+    "id": "segmenler-parki",
+    "city": "ankara",
+    "name": "Seğmenler Parkı",
+    "slug": "segmenler-parki",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "segmenler-parki",
+        "url": "https://www.google.com/maps/search/?api=1&query=Se%C4%9Fmenler%20Park%C4%B1%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "relation/15262208",
+        "url": "https://www.openstreetmap.org/relation/15262208",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "grup-uygun", "ekonomik", "evcil-hayvan", "bahce-teras", "aile-dostu"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Park", "Piknik", "Gün Batımı"],
+    "summary": "Çimenlerde termos kahve, köpek gezdirenler, müzik yapanlar ve Çankaya’nın nefes alanı.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Atatürk Bulvarı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8968,
+      "lng": 32.8594
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 00:00-24:00",
+    "score": 93,
+    "badges": ["editor-secimi", "ucretsiz", "yeni"],
+    "features": {
+      "outdoor": true,
+      "kids": true,
+      "pets": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Se%C4%9Fmenler%20Park%C4%B1%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "kugulu-park",
+    "city": "ankara",
+    "name": "Kuğulu Park",
+    "slug": "kugulu-park",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "kugulu-park",
+        "url": "https://www.google.com/maps/search/?api=1&query=Ku%C4%9Fulu%20Park%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/10126955",
+        "url": "https://www.openstreetmap.org/way/10126955",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "date-uygun", "ekonomik", "aile-dostu"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Park", "Buluşma Noktası"],
+    "summary": "Tunalı’nın simgesi kuğular, ördekler ve kahve alıp bankta dinlenmelik şehir kalbi.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Tunalı Hilmi & Atatürk Bulvarı kesişimi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9016,
+      "lng": 32.8602
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 00:00-24:00",
+    "score": 92,
+    "badges": ["editor-secimi", "ucretsiz", "yeni"],
+    "features": {
+      "outdoor": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ku%C4%9Fulu%20Park%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "ulucanlar-cezaevi-muzesi",
+    "city": "ankara",
+    "name": "Ulucanlar Cezaevi Müzesi",
+    "slug": "ulucanlar-cezaevi-muzesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ulucanlar-cezaevi-muzesi",
+        "url": "https://www.google.com/maps/search/?api=1&query=Ulucanlar%20Cezaevi%20M%C3%BCzesi%20Hamam%C3%B6n%C3%BC%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/420319692",
+        "url": "https://www.openstreetmap.org/way/420319692",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "tek-basina", "yagmurlu-gun"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Müze", "Tarihi Yapı"],
+    "summary": "Yakın siyasi ve edebiyat tarihine tanıklık eden koğuşlar ve etkileyici atmosfer.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Ulucanlar Cad. Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9351,
+      "lng": 32.8742
+    },
+    "priceLevel": 1,
+    "openingHours": "Tu-Su 10:00-17:00",
+    "score": 92,
+    "badges": ["editor-secimi", "gizli-cevher", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ulucanlar%20Cezaevi%20M%C3%BCzesi%20Hamam%C3%B6n%C3%BC%20Ankara",
+      "website": "https://www.ulucanlarcezaevimuzesi.com/"
+    }
+  },
+  {
+    "id": "augustus-tapinagi-roma-hamami",
+    "city": "ankara",
+    "name": "Augustus Tapınağı & Roma Hamamı",
+    "slug": "augustus-tapinagi-roma-hamami",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "augustus-tapinagi-roma-hamami",
+        "url": "https://www.google.com/maps/search/?api=1&query=Augustus%20Tap%C4%B1na%C4%9F%C4%B1%20%26%20Roma%20Hamam%C4%B1%20Ulus%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/469691342",
+        "url": "https://www.openstreetmap.org/way/469691342",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "gizli-cevher", "tek-basina"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Antik Kalıntı", "Tarihi Yapı"],
+    "summary": "İmparator Augustus’un dünyadaki en eksiksiz Latince yazıtının (Res Gestae) bulunduğu 2000 yıllık miras.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Hacı Bayram, Ulus, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9442,
+      "lng": 32.8579
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 09:00-18:00",
+    "score": 91,
+    "badges": ["gizli-cevher", "ucretsiz", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Augustus%20Tap%C4%B1na%C4%9F%C4%B1%20%26%20Roma%20Hamam%C4%B1%20Ulus%20Ankara"
+    }
+  },
+  {
+    "id": "botanik-parki-atakule",
+    "city": "ankara",
+    "name": "Botanik Parkı & Atakule Terası",
+    "slug": "botanik-parki-atakule",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "botanik-parki-atakule",
+        "url": "https://www.google.com/maps/search/?api=1&query=Botanik%20Park%C4%B1%20%26%20Atakule%20Teras%C4%B1%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/10132501",
+        "url": "https://www.openstreetmap.org/way/10132501",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["romantik", "date-uygun", "manzarali", "ekonomik", "gece-acik", "aile-dostu"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Park", "Manzara", "Gün Batımı"],
+    "summary": "Çankaya yamacında gül bahçeleri, sessiz yürüyüş patikaları ve Atakule silueti.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Çankaya Cad. Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8879,
+      "lng": 32.8568
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 07:00-23:00",
+    "score": 91,
+    "badges": ["gizli-cevher", "ucretsiz", "yeni"],
+    "features": {
+      "outdoor": true,
+      "kids": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Botanik%20Park%C4%B1%20%26%20Atakule%20Teras%C4%B1%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    }
+  }
+]

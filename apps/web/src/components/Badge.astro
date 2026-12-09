@@ -1,0 +1,22 @@
+---
+export interface Props {
+  variant?: 'accent' | 'gem' | 'new' | 'free' | 'neutral';
+  class?: string;
+}
+
+const { variant = 'neutral', class: className = '' } = Astro.props;
+
+const styles: Record<NonNullable<Props['variant']>, string> = {
+  accent: 'bg-[var(--color-accent-soft)] text-[var(--color-accent-ink)]',
+  gem: 'bg-[var(--color-gem-soft)] text-[var(--color-gem-ink)]',
+  new: 'bg-[var(--color-new-soft)] text-[var(--color-new-ink)]',
+  free: 'bg-[var(--color-free-soft)] text-[var(--color-free-ink)]',
+  neutral: 'bg-[var(--color-surface-alt)] text-[var(--color-muted)]',
+};
+---
+
+<span
+  class={`inline-flex items-center rounded-md px-2 py-0.5 text-xs font-medium ${styles[variant]} ${className}`}
+>
+  <slot />
+</span>

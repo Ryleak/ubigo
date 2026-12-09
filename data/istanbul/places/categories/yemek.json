@@ -1,0 +1,297 @@
+[
+  {
+    "id": "ciya-sofrasi-kadikoy",
+    "city": "istanbul",
+    "name": "Çiya Sofrası",
+    "slug": "ciya-sofrasi-kadikoy",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-ciya-sofrasi-kadikoy",
+        "url": "https://www.google.com/maps/search/?api=1&query=%C3%87iya%20Sofras%C4%B1%20Kad%C4%B1k%C3%B6y",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["misafir-icin", "aile-dostu", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Anadolu Mutfağı", "Ev Yemeği", "Kebap"],
+    "summary": "Anadolu ve Mezopotamya mutfağından unutulmuş tarifler, zeytinyağlılar ve yöresel kebaplar.",
+    "district": "Kadıköy",
+    "neighborhood": "kadikoy",
+    "neighborhoodLabel": "Kadıköy Çarşı & Bahariye",
+    "address": "Güneşlibahçe Sok. No:43, Kadıköy/İstanbul",
+    "geo": {
+      "lat": 40.9892,
+      "lng": 29.0247
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 11:00-22:30",
+    "editorNote": "Kadıköy Çarşı içinde Anadolu lezzetlerini tek sofrada toplar; misafir ağırlamak için birebir.",
+    "score": 96,
+    "badges": ["editor-secimi"],
+    "features": {
+      "kids": true,
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87iya%20Sofras%C4%B1%20Kad%C4%B1k%C3%B6y%20%C3%87ar%C5%9F%C4%B1%20%26%20Bahariye",
+      "website": "https://www.ciya.com.tr/"
+    }
+  },
+  {
+    "id": "karakoy-gulluoglu",
+    "city": "istanbul",
+    "name": "Karaköy Güllüoğlu",
+    "slug": "karakoy-gulluoglu",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-karakoy-gulluoglu",
+        "url": "https://www.google.com/maps/search/?api=1&query=Karak%C3%B6y%20G%C3%BCll%C3%BCo%C4%9Flu%20Beyo%C4%9Flu",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["misafir-icin", "aile-dostu", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Tatlı", "Baklava"],
+    "summary": "1843’ten gelen Antep fıstıklı baklava, şöbiyet ve fırından taze su böreği.",
+    "district": "Beyoğlu",
+    "neighborhood": "karakoy",
+    "neighborhoodLabel": "Karaköy",
+    "address": "Rıhtım Cad. Katlı Otopark Altı No:3, Karaköy/Beyoğlu/İstanbul",
+    "geo": {
+      "lat": 41.0221,
+      "lng": 28.9781
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 07:00-00:00",
+    "score": 94,
+    "badges": ["editor-secimi"],
+    "features": {
+      "kids": true,
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Karak%C3%B6y%20G%C3%BCll%C3%BCo%C4%9Flu%20Karak%C3%B6y"
+    }
+  },
+  {
+    "id": "karadeniz-doner-besiktas",
+    "city": "istanbul",
+    "name": "Karadeniz Döner Asım Usta",
+    "slug": "karadeniz-doner-besiktas",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-karadeniz-doner-besiktas",
+        "url": "https://www.google.com/maps/search/?api=1&query=Karadeniz%20D%C3%B6ner%20As%C4%B1m%20Usta%20Be%C5%9Fikta%C5%9F",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Döner", "Sokak Lezzeti"],
+    "summary": "Beşiktaş Çarşı’da odun ateşinde pişen, öğleden sonra tükenen meşhur yaprak döner.",
+    "district": "Beşiktaş",
+    "neighborhood": "besiktas",
+    "neighborhoodLabel": "Beşiktaş Çarşı",
+    "address": "Mumcu Bakkal Sok. No:6, Beşiktaş/İstanbul",
+    "geo": {
+      "lat": 41.0436,
+      "lng": 29.0056
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 10:30-16:30",
+    "editorNote": "Öğle saatinde sıra uzar ama hızlı akar; bitmeden gitmekte fayda var.",
+    "score": 92,
+    "badges": ["mahalle-favorisi"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Karadeniz%20D%C3%B6ner%20As%C4%B1m%20Usta%20Be%C5%9Fikta%C5%9F%20%C3%87ar%C5%9F%C4%B1"
+    }
+  },
+  {
+    "id": "kalkanoglu-pilavcisi-beyoglu",
+    "city": "istanbul",
+    "name": "Tarihi Kalkanoğlu Pilavcısı",
+    "slug": "kalkanoglu-pilavcisi-beyoglu",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-kalkanoglu-pilavcisi-beyoglu",
+        "url": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Kalkano%C4%9Flu%20Pilavc%C4%B1s%C4%B1%20Beyo%C4%9Flu",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Esnaf Lokantası", "Pilav"],
+    "summary": "1856’dan bu yana kemik suyu ve tereyağıyla pişen kavurmalı-kuru fasulyeli pilav.",
+    "district": "Beyoğlu",
+    "neighborhood": "beyoglu-istiklal",
+    "neighborhoodLabel": "Beyoğlu / İstiklal",
+    "address": "Süleyman Nazif Sok. No:11, Beyoğlu/İstanbul",
+    "geo": {
+      "lat": 41.0332,
+      "lng": 28.9776
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Sa 11:30-20:30",
+    "score": 91,
+    "badges": ["gizli-cevher", "mahalle-favorisi"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Kalkano%C4%9Flu%20Pilavc%C4%B1s%C4%B1%20Beyo%C4%9Flu%20%2F%20%C4%B0stiklal"
+    }
+  },
+  {
+    "id": "kuzguncuk-ismet-baba",
+    "city": "istanbul",
+    "name": "İsmet Baba Balık Lokantası",
+    "slug": "kuzguncuk-ismet-baba",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-kuzguncuk-ismet-baba",
+        "url": "https://www.google.com/maps/search/?api=1&query=%C4%B0smet%20Baba%20Bal%C4%B1k%20Lokantas%C4%B1%20%C3%9Csk%C3%BCdar",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["manzarali", "date-uygun", "alkollu", "misafir-icin"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Balık", "Meyhane"],
+    "summary": "Kuzguncuk iskelesi yanında 1951’den kalma Boğaz manzaralı mevsim balığı ve mezeler.",
+    "district": "Üsküdar",
+    "neighborhood": "uskudar",
+    "neighborhoodLabel": "Üsküdar & Kuzguncuk",
+    "address": "İcadiye Cad. No:8, Kuzguncuk/Üsküdar/İstanbul",
+    "geo": {
+      "lat": 41.0348,
+      "lng": 29.0294
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 12:00-23:30",
+    "score": 90,
+    "badges": ["editor-secimi", "gizli-cevher"],
+    "features": {
+      "outdoor": true,
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0smet%20Baba%20Bal%C4%B1k%20Lokantas%C4%B1%20%C3%9Csk%C3%BCdar%20%26%20Kuzguncuk"
+    }
+  },
+  {
+    "id": "bursa-kebapcisi-kadikoy-pide",
+    "city": "istanbul",
+    "name": "Halil Lahmacun",
+    "slug": "bursa-kebapcisi-kadikoy-pide",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-bursa-kebapcisi-kadikoy-pide",
+        "url": "https://www.google.com/maps/search/?api=1&query=Halil%20Lahmacun%20Kad%C4%B1k%C3%B6y",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["ekonomik", "grup-uygun", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Lahmacun", "Pide"],
+    "summary": "Güneşlibahçe’de çıtır hamurlu, sade ve otantik fırın lahmacunuyla yarım asırlık durak.",
+    "district": "Kadıköy",
+    "neighborhood": "kadikoy",
+    "neighborhoodLabel": "Kadıköy Çarşı & Bahariye",
+    "address": "Güneşlibahçe Sok. No:26, Kadıköy/İstanbul",
+    "geo": {
+      "lat": 40.9896,
+      "lng": 29.0251
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 11:00-22:00",
+    "score": 89,
+    "badges": ["gizli-cevher"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Halil%20Lahmacun%20Kad%C4%B1k%C3%B6y%20%C3%87ar%C5%9F%C4%B1%20%26%20Bahariye"
+    }
+  },
+  {
+    "id": "besiktas-cakmak-kahvalti",
+    "city": "istanbul",
+    "name": "Çakmak Kahvaltı Salonu",
+    "slug": "besiktas-cakmak-kahvalti",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-besiktas-cakmak-kahvalti",
+        "url": "https://www.google.com/maps/search/?api=1&query=%C3%87akmak%20Kahvalt%C4%B1%20Salonu%20Be%C5%9Fikta%C5%9F",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["grup-uygun", "aile-dostu", "ekonomik"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Kahvaltı", "Brunch"],
+    "summary": "Beşiktaş Kahvaltıcılar Sokağı’nda bal-kaymak, menemen ve taze pişiyle klasik sabah durağı.",
+    "district": "Beşiktaş",
+    "neighborhood": "besiktas",
+    "neighborhoodLabel": "Beşiktaş Çarşı",
+    "address": "Çelebi Oğlu Sok. No:8, Beşiktaş/İstanbul",
+    "geo": {
+      "lat": 41.0442,
+      "lng": 29.0052
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 07:30-16:00",
+    "score": 87,
+    "badges": ["mahalle-favorisi"],
+    "features": {
+      "outdoor": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87akmak%20Kahvalt%C4%B1%20Salonu%20Be%C5%9Fikta%C5%9F%20%C3%87ar%C5%9F%C4%B1"
+    }
+  }
+]

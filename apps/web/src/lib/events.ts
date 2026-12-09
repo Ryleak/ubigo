@@ -1,0 +1,406 @@
+import { haversineKm, type Geo } from './geo';
+import { normalizeTurkish, tokenizeQuery } from './search';
+
+export type EventType =
+  | 'tiyatro'
+  | 'opera-bale'
+  | 'klasik-muzik'
+  | 'konser'
+  | 'stand-up'
+  | 'festival'
+  | 'sergi'
+  | 'atolye'
+  | 'dans-gecesi'
+  | 'soylesi'
+  | 'spor'
+  | 'cocuk';
+
+export interface EventTicketLink {
+  provider: string;
+  url: string;
+  priceMin?: number;
+  priceMax?: number;
+  soldOut?: boolean;
+  lowStock?: boolean;
+}
+
+export interface EventSession {
+  startsAt: string;
+  endsAt?: string;
+  hall?: string;
+  soldOut?: boolean;
+}
+
+export interface EventItem {
+  id: string;
+  city: string;
+  kind: 'event';
+  name: string;
+  slug: string;
+  eventType: EventType;
+  summary?: string;
+  startsAt: string;
+  endsAt?: string;
+  announcedAt?: string;
+  sessions: EventSession[];
+  venue: {
+    name: string;
+    placeId?: string;
+    district: string;
+    neighborhood?: string;
+    geo?: Geo;
+  };
+  isFree: boolean;
+  priceMin?: number;
+  priceMax?: number;
+  currency: 'TRY';
+  lowStock?: boolean;
+  tickets: EventTicketLink[];
+  sources: Array<{
+    source: string;
+    externalId: string;
+    url: string;
+    fetchedAt: string;
+  }>;
+  firstSeen: string;
+  lastSeen: string;
+  updatedAt: string;
+  status: 'active' | 'closed' | 'past' | 'cancelled' | 'stale';
+  tags: string[];
+  verified: boolean;
+}
+
+export const EVENT_TYPE_LABELS: Record<EventType, string> = {
+  tiyatro: 'Tiyatro',
+  'opera-bale': 'Opera & Bale',
+  'klasik-muzik': 'Klasik Müzik',
+  konser: 'Konser',
+  'stand-up': 'Stand-Up',
+  festival: 'Festival',
+  sergi: 'Sergi',
+  atolye: 'Atölye',
+  'dans-gecesi': 'Dans Gecesi',
+  soylesi: 'Söyleşi',
+  spor: 'Spor',
+  cocuk: 'Çocuk',
+};
+
+const TR_WEEKDAYS_SHORT = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'] as const;
+const TR_MONTHS_SHORT = [
+  'Oca',
+  'Şub',
+  'Mar',
+  'Nis',
+  'May',
+  'Haz',
+  'Tem',
+  'Ağu',
+  'Eyl',
+  'Eki',
+  'Kas',
+  'Ara',
+] as const;
+
+const ISTANBUL_OFFSET_MS = 3 * 60 * 60 * 1000;
+
+function toIstanbulShiftedDate(input: Date | string): Date | null {
+  const ms = typeof input === 'string' ? Date.parse(input) : input.getTime();
+  if (Number.isNaN(ms)) return null;
+  return new Date(ms + ISTANBUL_OFFSET_MS);
+}
+
+/** Returns `YYYY-MM-DD` in `Europe/Istanbul` (UTC+3). */
+export function getIstanbulDateKey(input: Date | string): string {
+  const shifted = toIstanbulShiftedDate(input);
+  if (!shifted) return '';
+  return shifted.toISOString().slice(0, 10);
+}
+
+/** Returns local hour (0..23) in `Europe/Istanbul` (UTC+3). */
+export function getIstanbulHour(input: Date | string): number {
+  const shifted = toIstanbulShiftedDate(input);
+  if (!shifted) return 0;
+  return shifted.getUTCHours();
+}
+
+/** Returns `HH:MM` in `Europe/Istanbul` (UTC+3). */
+export function getIstanbulTimeLabel(input: Date | string): string {
+  const shifted = toIstanbulShiftedDate(input);
+  if (!shifted) return '';
+  const hh = String(shifted.getUTCHours()).padStart(2, '0');
+  const mm = String(shifted.getUTCMinutes()).padStart(2, '0');
+  return `${hh}:${mm}`;
+}
+
+export function addIstanbulDays(dateKey: string, days: number): string {
+  const ms = Date.parse(`${dateKey}T12:00:00Z`);
+  if (Number.isNaN(ms)) return dateKey;
+  return new Date(ms + days * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+}
+
+export function getIstanbulWeekday(dateKey: string): number {
+  const ms = Date.parse(`${dateKey}T12:00:00Z`);
+  if (Number.isNaN(ms)) return 0;
+  return new Date(ms).getUTCDay();
+}
+
+export interface DayStripItem {
+  dateKey: string;
+  weekdayShort: string;
+  dayNum: string;
+  monthShort: string;
+  isToday: boolean;
+  isWeekend: boolean;
+  count: number;
+}
+
+/** Builds a 7-day horizontal date strip with per-day session counts in Istanbul time. */
+export function buildSevenDayStrip(events: readonly EventItem[], now = new Date()): DayStripItem[] {
+  const todayKey = getIstanbulDateKey(now);
+  const days: DayStripItem[] = [];
+
+  for (let i = 0; i < 7; i += 1) {
+    const dateKey = addIstanbulDays(todayKey, i);
+    const weekdayIdx = getIstanbulWeekday(dateKey);
+    const monthIdx = Number(dateKey.slice(5, 7)) - 1;
+    const dayNum = String(Number(dateKey.slice(8, 10)));
+
+    let count = 0;
+    for (const ev of events) {
+      if (ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === dateKey)) {
+        count += 1;
+      }
+    }
+
+    days.push({
+      dateKey,
+      weekdayShort: TR_WEEKDAYS_SHORT[weekdayIdx] ?? '',
+      dayNum,
+      monthShort: TR_MONTHS_SHORT[monthIdx] ?? '',
+      isToday: i === 0,
+      isWeekend: weekdayIdx === 0 || weekdayIdx === 6,
+      count,
+    });
+  }
+  return days;
+}
+
+export function getWeekendDateKeys(now = new Date()): Set<string> {
+  const todayKey = getIstanbulDateKey(now);
+  const wd = getIstanbulWeekday(todayKey);
+  if (wd === 6) {
+    return new Set([todayKey, addIstanbulDays(todayKey, 1)]);
+  }
+  if (wd === 0) {
+    return new Set([todayKey]);
+  }
+  const daysToSat = 6 - wd;
+  return new Set([addIstanbulDays(todayKey, daysToSat), addIstanbulDays(todayKey, daysToSat + 1)]);
+}
+
+export type TimeWindowFilter =
+  'all' | 'today' | 'tonight' | 'tomorrow' | 'weekend' | `day:${string}`;
+
+export interface EventFilterState {
+  timeWindow: TimeWindowFilter;
+  eventType: string;
+  freeOnly: boolean;
+  newlyAnnouncedOnly: boolean;
+  neighborhood: string;
+  query: string;
+  sort: 'date' | 'distance' | 'price';
+}
+
+export function isEventNewlyAnnounced(ev: EventItem, now = new Date()): boolean {
+  if (!ev.announcedAt) return false;
+  const ms = Date.parse(ev.announcedAt);
+  if (Number.isNaN(ms)) return false;
+  const diff = now.getTime() - ms;
+  return diff >= 0 && diff <= 48 * 60 * 60 * 1000;
+}
+
+export function isEventNew(ev: EventItem, now = new Date()): boolean {
+  const ms = Date.parse(ev.firstSeen);
+  if (Number.isNaN(ms)) return false;
+  const diff = now.getTime() - ms;
+  return diff >= 0 && diff <= 7 * 24 * 60 * 60 * 1000;
+}
+
+export function formatPriceRange(ev: Pick<EventItem, 'isFree' | 'priceMin' | 'priceMax'>): string {
+  if (ev.isFree) return 'Ücretsiz';
+  if (ev.priceMin !== undefined && ev.priceMax !== undefined && ev.priceMax > ev.priceMin) {
+    return `${ev.priceMin} – ${ev.priceMax} ₺`;
+  }
+  if (ev.priceMin !== undefined && ev.priceMin > 0) return `${ev.priceMin} ₺`;
+  if (ev.priceMax !== undefined && ev.priceMax > 0) return `${ev.priceMax} ₺`;
+  return 'Bilet Bilgisi';
+}
+
+const TR_MONTHS_SHORT_PARTS = [
+  'Oca',
+  'Şub',
+  'Mar',
+  'Nis',
+  'May',
+  'Haz',
+  'Tem',
+  'Ağu',
+  'Eyl',
+  'Eki',
+  'Kas',
+  'Ara',
+];
+const TR_WEEKDAYS_SHORT_PARTS = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
+
+/** Kartlardaki tarih bloğu için: gün, ay, haftanın günü ve saat (İstanbul saatiyle). */
+export function formatEventDateParts(iso: string): {
+  day: number;
+  month: string;
+  weekday: string;
+  time: string;
+} {
+  const key = getIstanbulDateKey(iso);
+  return {
+    day: Number(key.slice(8, 10)),
+    month: TR_MONTHS_SHORT_PARTS[Number(key.slice(5, 7)) - 1] ?? '',
+    weekday: TR_WEEKDAYS_SHORT_PARTS[getIstanbulWeekday(key)] ?? '',
+    time: getIstanbulTimeLabel(iso),
+  };
+}
+
+export function formatEventDateTimeTr(iso: string): string {
+  const dateKey = getIstanbulDateKey(iso);
+  if (!dateKey) return '';
+  const wd = TR_WEEKDAYS_SHORT[getIstanbulWeekday(dateKey)] ?? '';
+  const day = Number(dateKey.slice(8, 10));
+  const month = TR_MONTHS_SHORT[Number(dateKey.slice(5, 7)) - 1] ?? '';
+  const time = getIstanbulTimeLabel(iso);
+  return `${day} ${month} ${wd} · ${time}`;
+}
+
+export function formatEventCountdownTr(startsAtIso: string, now = new Date()): string | null {
+  const startMs = Date.parse(startsAtIso);
+  if (Number.isNaN(startMs)) return null;
+  const diffMs = startMs - now.getTime();
+  if (diffMs <= 0 || diffMs > 24 * 60 * 60 * 1000) return null;
+  const mins = Math.round(diffMs / 60_000);
+  if (mins < 60) return `${mins} dk kaldı`;
+  const hours = Math.floor(mins / 60);
+  return `${hours} saat kaldı`;
+}
+
+function eventMatchesTimeWindow(ev: EventItem, timeWindow: TimeWindowFilter, now: Date): boolean {
+  if (timeWindow === 'all') return true;
+  const todayKey = getIstanbulDateKey(now);
+  const tomorrowKey = addIstanbulDays(todayKey, 1);
+
+  if (timeWindow === 'today') {
+    return ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === todayKey);
+  }
+  if (timeWindow === 'tonight') {
+    return ev.sessions.some(
+      (s) => getIstanbulDateKey(s.startsAt) === todayKey && getIstanbulHour(s.startsAt) >= 18,
+    );
+  }
+  if (timeWindow === 'tomorrow') {
+    return ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === tomorrowKey);
+  }
+  if (timeWindow === 'weekend') {
+    const wknd = getWeekendDateKeys(now);
+    return ev.sessions.some((s) => wknd.has(getIstanbulDateKey(s.startsAt)));
+  }
+  if (timeWindow.startsWith('day:')) {
+    const targetDay = timeWindow.slice(4);
+    return ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === targetDay);
+  }
+  return true;
+}
+
+export interface EventWithDistance {
+  event: EventItem;
+  distanceKm?: number;
+}
+
+export function filterAndSortEvents(
+  events: readonly EventItem[],
+  filters: EventFilterState,
+  userGeo: Geo | null,
+  now = new Date(),
+): EventWithDistance[] {
+  const tokens = tokenizeQuery(filters.query);
+
+  const matched: EventWithDistance[] = [];
+  for (const ev of events) {
+    if (!eventMatchesTimeWindow(ev, filters.timeWindow, now)) continue;
+    if (filters.eventType !== 'tumu' && ev.eventType !== filters.eventType) continue;
+    if (filters.freeOnly && !ev.isFree) continue;
+    if (filters.newlyAnnouncedOnly && !isEventNewlyAnnounced(ev, now)) continue;
+    if (filters.neighborhood !== 'tumu' && ev.venue.neighborhood !== filters.neighborhood) {
+      continue;
+    }
+
+    if (tokens.length > 0) {
+      const hay = normalizeTurkish(
+        `${ev.name} ${ev.summary ?? ''} ${ev.venue.name} ${ev.venue.district} ${EVENT_TYPE_LABELS[ev.eventType]} ${ev.tags.join(' ')}`,
+      );
+      if (!tokens.every((t) => hay.includes(t))) continue;
+    }
+
+    const distanceKm = userGeo && ev.venue.geo ? haversineKm(userGeo, ev.venue.geo) : undefined;
+    matched.push({
+      event: ev,
+      ...(distanceKm !== undefined ? { distanceKm } : {}),
+    });
+  }
+
+  matched.sort((a, b) => {
+    if (filters.sort === 'distance') {
+      const da = a.distanceKm ?? 9999;
+      const db = b.distanceKm ?? 9999;
+      if (da !== db) return da - db;
+    } else if (filters.sort === 'price') {
+      const pa = a.event.isFree ? 0 : (a.event.priceMin ?? 99999);
+      const pb = b.event.isFree ? 0 : (b.event.priceMin ?? 99999);
+      if (pa !== pb) return pa - pb;
+    }
+    return Date.parse(a.event.startsAt) - Date.parse(b.event.startsAt);
+  });
+
+  return matched;
+}
+
+/** Tier 3 login-free search deep links (never scraped). */
+export function buildBiletixCityUrl(region = 'ANKARA', query?: string): string {
+  const safeRegion = /^[A-Z0-9_]+$/.test(region) ? region : 'ANKARA';
+  const trimmed = query?.trim() ?? '';
+  return trimmed
+    ? `https://www.biletix.com/search/${safeRegion}/tr?q=${encodeURIComponent(trimmed.slice(0, 80))}`
+    : `https://www.biletix.com/search/${safeRegion}/tr`;
+}
+
+export function buildBiletixAnkaraUrl(query?: string): string {
+  return buildBiletixCityUrl('ANKARA', query);
+}
+
+export function buildPassoAnkaraUrl(query?: string): string {
+  const trimmed = query?.trim() ?? '';
+  return trimmed
+    ? `https://www.passo.com.tr/tr/etkinlikler?arama=${encodeURIComponent(trimmed.slice(0, 80))}`
+    : 'https://www.passo.com.tr/tr/etkinlikler';
+}
+
+export function buildWhatsAppPosterText(
+  title: string,
+  events: readonly EventItem[],
+  pageUrl: string,
+  cityName = 'Ankara',
+): string {
+  const lines = [`🎭 *${title}* — Ubigo ${cityName}`, ''];
+  for (const ev of events.slice(0, 8)) {
+    lines.push(
+      `• ${formatEventDateTimeTr(ev.startsAt)} — ${ev.name} (${ev.venue.name}, ${formatPriceRange(ev)})`,
+    );
+  }
+  lines.push('', `Detaylar ve bilet linkleri: ${pageUrl}`);
+  return lines.join('\n');
+}

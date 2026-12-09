@@ -1,0 +1,52 @@
+[
+  {
+    "id": "if-akustik-gece-aralik-basi-2026",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Birsen Tezer Akustik Konser",
+    "slug": "if-akustik-gece-aralik-basi-2026",
+    "eventType": "konser",
+    "summary": "IF Performance Hall Tunus sahnesinde Aralık başı özel konseri.",
+    "startsAt": "2026-12-05T21:30:00+03:00",
+    "endsAt": "2026-12-05T23:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-05T21:30:00+03:00",
+        "endsAt": "2026-12-05T23:30:00+03:00",
+        "soldOut": true
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": { "lat": 39.9102, "lng": 32.8584 }
+    },
+    "isFree": false,
+    "priceMin": 500,
+    "priceMax": 750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara",
+        "soldOut": true
+      }
+    ],
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "birsen-tezer-if-2026",
+        "url": "https://www.bubilet.com.tr/ankara",
+        "fetchedAt": "2026-12-04T12:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-11-28T12:00:00Z",
+    "lastSeen": "2026-12-05T19:00:00Z",
+    "updatedAt": "2026-12-06T00:11:00Z",
+    "status": "past",
+    "tags": ["canli-muzik", "date-uygun"],
+    "verified": true
+  }
+]

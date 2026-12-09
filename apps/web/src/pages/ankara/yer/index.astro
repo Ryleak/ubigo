@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CatalogPlaceDetail from '../../../components/CatalogPlaceDetail';
+import { ankaraCatalogManifest, ankaraNeighborhoods } from '../../../lib/data';
+import { slimManifest } from '../../../lib/place-catalog';
+import { buildReportFormUrl } from '../../../lib/site';
+
+// OSM geniş kataloğundaki binlerce kayıt için tek statik sayfa; kayıt `?id=` ile istemcide yüklenir.
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const manifest = slimManifest(ankaraCatalogManifest);
+const reportFormUrl = buildReportFormUrl('Ankara katalog mekanı (/ankara/yer/)');
+---
+
+<BaseLayout
+  title="Mekan — Ubigo Ankara"
+  description="Ankara'daki mekan, aktivite ya da gezilecek yerin adresi, çalışma saatleri ve yol tarifi."
+  activeNav="kesfet"
+  canonicalPath="/ankara/yer/"
+  noindex={true}
+>
+  <CatalogPlaceDetail
+    client:load
+    manifest={manifest}
+    neighborhoods={ankaraNeighborhoods}
+    base={base}
+    city="ankara"
+    cityName="Ankara"
+    {...(reportFormUrl ? { reportFormUrl } : {})}
+  />
+</BaseLayout>

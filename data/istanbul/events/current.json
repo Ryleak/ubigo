@@ -1,0 +1,351 @@
+[
+  {
+    "id": "istanbul-modern-kis-sergisi-istanbul-modern-karakoy",
+    "city": "istanbul",
+    "name": "Yüzen Adalar: Çağdaş Koleksiyon Sergisi",
+    "slug": "istanbul-modern-kis-sergisi-istanbul-modern-karakoy",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-ev-modern-sergi",
+        "url": "https://www.istanbulmodern.org/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["yagmurlu-gun", "date-uygun", "misafir-icin"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "sergi",
+    "summary": "İstanbul Modern kalıcı koleksiyonundan ışık, mekan ve deniz temalı yeni kürasyon.",
+    "startsAt": "2026-12-08T10:00:00+03:00",
+    "endsAt": "2026-12-08T18:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T10:00:00+03:00",
+        "endsAt": "2026-12-08T18:00:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-10T10:00:00+03:00",
+        "endsAt": "2026-12-10T20:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "İstanbul Modern Sanat Müzesi",
+      "placeId": "istanbul-modern-karakoy",
+      "district": "Beyoğlu",
+      "neighborhood": "karakoy",
+      "geo": {
+        "lat": 41.0262,
+        "lng": 28.9833
+      }
+    },
+    "isFree": false,
+    "priceMin": 180,
+    "priceMax": 350,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "İstanbul Modern",
+        "url": "https://www.istanbulmodern.org/",
+        "priceMin": 180,
+        "priceMax": 350,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "nardis-quartet-canli-caz-galata",
+    "city": "istanbul",
+    "name": "Galata Akşamları: Nardis Caz Quartet",
+    "slug": "nardis-quartet-canli-caz-galata",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-ev-nardis",
+        "url": "https://www.nardisjazz.com/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["canli-muzik", "romantik", "date-uygun"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "summary": "İstanbul caz sahnesinden ustalarla 2 setlik akustik caz performansı.",
+    "startsAt": "2026-12-08T21:30:00+03:00",
+    "endsAt": "2026-12-08T23:45:00+03:00",
+    "announcedAt": "2026-12-08T08:00:00.000Z",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T21:30:00+03:00",
+        "endsAt": "2026-12-08T23:45:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Nardis Jazz Club",
+      "placeId": "nardis-jazz-club-galata",
+      "district": "Beyoğlu",
+      "neighborhood": "galata",
+      "geo": {
+        "lat": 41.0252,
+        "lng": 28.9744
+      }
+    },
+    "isFree": false,
+    "priceMin": 450,
+    "priceMax": 650,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Nardis Jazz",
+        "url": "https://www.nardisjazz.com/",
+        "priceMin": 450,
+        "priceMax": 650,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kadikoy-sahne-indie-konser",
+    "city": "istanbul",
+    "name": "KadıköySahne Alternatif Kış Konseri",
+    "slug": "kadikoy-sahne-indie-konser",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-ev-kadikoysahne",
+        "url": "https://www.kadikoysahne.com/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["canli-muzik", "grup-uygun", "gece-acik"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "konser",
+    "summary": "Anadolu yakasında yüksek enerjili indie rock ve synth-pop akşamı.",
+    "startsAt": "2026-12-11T21:00:00+03:00",
+    "endsAt": "2026-12-11T23:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T21:00:00+03:00",
+        "endsAt": "2026-12-11T23:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "KadıköySahne",
+      "placeId": "kadikoy-sahne",
+      "district": "Kadıköy",
+      "neighborhood": "kadikoy",
+      "geo": {
+        "lat": 40.9885,
+        "lng": 29.0273
+      }
+    },
+    "isFree": false,
+    "priceMin": 320,
+    "priceMax": 480,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/",
+        "priceMin": 320,
+        "priceMax": 480,
+        "soldOut": false
+      },
+      {
+        "provider": "KadıköySahne",
+        "url": "https://www.kadikoysahne.com/",
+        "priceMin": 340,
+        "priceMax": 480,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "beyoglu-cumartesi-latin-dans-gecesi",
+    "city": "istanbul",
+    "name": "Cumartesi Salsa & Bachata Sosyal Gecesi",
+    "slug": "beyoglu-cumartesi-latin-dans-gecesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-ev-dans",
+        "url": "https://www.biletinial.com/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["dans", "grup-uygun", "date-uygun"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "20:30 ücretsiz başlangıç workshop’u ardından 21:30’dan itibaren sosyal dans pisti.",
+    "startsAt": "2026-12-12T20:30:00+03:00",
+    "endsAt": "2026-12-13T01:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T20:30:00+03:00",
+        "endsAt": "2026-12-13T01:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Taksim Latin Dans Stüdyosu & Sosyal Gece",
+      "placeId": "beyoglu-salsa-latin-geceleri",
+      "district": "Beyoğlu",
+      "neighborhood": "beyoglu-istiklal",
+      "geo": {
+        "lat": 41.0339,
+        "lng": 28.9835
+      }
+    },
+    "isFree": false,
+    "priceMin": 200,
+    "priceMax": 250,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Kapıda / Stüdyo",
+        "url": "https://www.biletinial.com/",
+        "priceMin": 200,
+        "priceMax": 250,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "moda-hafta-sonu-seramik-atolyesi",
+    "city": "istanbul",
+    "name": "Moda’da Başlangıç Torna & Seramik Atölyesi",
+    "slug": "moda-hafta-sonu-seramik-atolyesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-ev-seramik",
+        "url": "https://www.mobilet.com/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["date-uygun", "yagmurlu-gun", "tek-basina"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "atolye",
+    "summary": "2,5 saatlik malzeme dahil seramik kupa ve kase şekillendirme deneyimi.",
+    "startsAt": "2026-12-12T14:00:00+03:00",
+    "endsAt": "2026-12-12T16:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T14:00:00+03:00",
+        "endsAt": "2026-12-12T16:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Moda Çamuru Seramik Atölyesi",
+      "placeId": "moda-seramik-atolyesi",
+      "district": "Kadıköy",
+      "neighborhood": "moda",
+      "geo": {
+        "lat": 40.9814,
+        "lng": 29.0279
+      }
+    },
+    "isFree": false,
+    "priceMin": 650,
+    "priceMax": 650,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Atölye Kayıt",
+        "url": "https://www.mobilet.com/",
+        "priceMin": 650,
+        "priceMax": 650,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "istanbul-dt-bir-delinin-hatira-defteri",
+    "city": "istanbul",
+    "name": "İstanbul Devlet Tiyatrosu: Bir Delinin Hatıra Defteri",
+    "slug": "istanbul-dt-bir-delinin-hatira-defteri",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-ev-dt-delinin-hatira",
+        "url": "https://www.devtiyatro.gov.tr/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["ekonomik", "yagmurlu-gun", "tek-basina"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Gogol’ün klasikleşmiş tek kişilik oyununda çarpıcı sahneleme.",
+    "startsAt": "2026-12-09T20:00:00+03:00",
+    "endsAt": "2026-12-09T21:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:00:00+03:00",
+        "endsAt": "2026-12-09T21:30:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-13T18:00:00+03:00",
+        "endsAt": "2026-12-13T19:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Mecidiyeköy Büyük Sahne",
+      "district": "Şişli",
+      "neighborhood": "nisantasi",
+      "geo": {
+        "lat": 41.0662,
+        "lng": 28.9963
+      }
+    },
+    "isFree": false,
+    "priceMin": 70,
+    "priceMax": 120,
+    "currency": "TRY",
+    "lowStock": true,
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://www.devtiyatro.gov.tr/",
+        "priceMin": 70,
+        "priceMax": 120,
+        "soldOut": false,
+        "lowStock": true
+      }
+    ]
+  }
+]

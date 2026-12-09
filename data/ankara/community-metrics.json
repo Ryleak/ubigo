@@ -1,0 +1,22 @@
+{
+  "city": "ankara",
+  "updatedAt": "2026-12-08T07:36:01.542Z",
+  "slaTargetHours": 48,
+  "summary": {
+    "totalSubmissions": 0,
+    "pendingCount": 0,
+    "approvedCount": 0,
+    "publishedCount": 0,
+    "rejectedSpamCount": 0,
+    "avgHoursToPublish": null,
+    "medianHoursToPublish": null,
+    "slaCompliancePercent": null
+  },
+  "spamBreakdown": {
+    "xssOrHtml": 0,
+    "unsafeUrl": 0,
+    "advertisementSpam": 0,
+    "duplicateOrIncomplete": 0
+  },
+  "records": []
+}

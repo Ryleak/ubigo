@@ -1,0 +1,883 @@
+[
+  {
+    "id": "ankara-kis-caz-festivali-cso-2026",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Ankara Kış Caz Festivali — Açılış Gecesi",
+    "slug": "ankara-kis-caz-festivali-cso-2026",
+    "eventType": "festival",
+    "summary": "CSO Ada Ankara Mavi Salon'da yerli ve uluslararası caz üçlüleriyle kış festivali açılışı.",
+    "startsAt": "2026-12-13T20:00:00+03:00",
+    "endsAt": "2026-12-13T23:00:00+03:00",
+    "announcedAt": "2026-12-07T16:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T20:00:00+03:00",
+        "endsAt": "2026-12-13T23:00:00+03:00",
+        "hall": "Mavi Salon",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "priceMin": 320,
+    "priceMax": 680,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/etkinlikler",
+        "priceMin": 320,
+        "priceMax": 680,
+        "soldOut": false
+      },
+      {
+        "provider": "Biletinial",
+        "url": "https://biletinial.com/tr-tr/muzik/ankara-kis-caz-festivali",
+        "priceMin": 350,
+        "priceMax": 700,
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ankara-kis-caz-festivali-2026",
+        "url": "https://csoadaankara.gov.tr/etkinlikler",
+        "fetchedAt": "2026-12-08T08:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T16:00:00Z",
+    "lastSeen": "2026-12-08T08:00:00Z",
+    "updatedAt": "2026-12-08T08:00:00Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun", "romantik", "misafir-icin"],
+    "verified": true
+  },
+  {
+    "id": "eymir-golu-kis-kosusu-2026",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Eymir Gölü 10K Kış Koşusu & Yürüyüş Buluşması",
+    "slug": "eymir-golu-kis-kosusu-2026",
+    "eventType": "spor",
+    "summary": "Araçsız göl çevresi parkurunda amatör koşu grupları ve açık hava yürüyüş etkinliği.",
+    "startsAt": "2026-12-13T09:30:00+03:00",
+    "endsAt": "2026-12-13T12:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T09:30:00+03:00",
+        "endsAt": "2026-12-13T12:00:00+03:00",
+        "hall": "Gölbaşı Orman Girişi",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Eymir Gölü Bisiklet & Kano Turu",
+      "placeId": "eymir-bisiklet-kano-kiralama",
+      "district": "Gölbaşı",
+      "neighborhood": "golbasi",
+      "geo": {
+        "lat": 39.8259,
+        "lng": 32.8289
+      }
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Ücretsiz Katılım",
+        "url": "https://kultursanat.ankara.bel.tr/etkinlikler",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "eymir-kis-kosusu-2026",
+        "url": "https://kultursanat.ankara.bel.tr/etkinlikler",
+        "fetchedAt": "2026-12-08T08:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-01T10:00:00Z",
+    "lastSeen": "2026-12-08T08:00:00Z",
+    "updatedAt": "2026-12-08T08:00:00Z",
+    "status": "active",
+    "tags": ["ekonomik", "grup-uygun", "aile-dostu", "manzarali"],
+    "verified": true
+  },
+  {
+    "id": "da-vinci-kutu-oyunu-turnuvasi-2026",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Hafta Sonu Catan & Strateji Kutu Oyunu Buluşması",
+    "slug": "da-vinci-kutu-oyunu-turnuvasi-2026",
+    "eventType": "atolye",
+    "summary": "Bahçelievler Da Vinci Kutu Oyunu Kafesi'nde yeni başlayanlara da açık masa oyunu buluşması.",
+    "startsAt": "2026-12-10T19:00:00+03:00",
+    "endsAt": "2026-12-10T22:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T19:00:00+03:00",
+        "endsAt": "2026-12-10T22:30:00+03:00",
+        "hall": "Üst Kat Masaları",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-14T19:00:00+03:00",
+        "endsAt": "2026-12-14T22:30:00+03:00",
+        "hall": "Üst Kat Masaları",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Da Vinci Kutu Oyunu Kafesi",
+      "placeId": "da-vinci-board-game-cafe-bahcelievler",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9189,
+        "lng": 32.8261
+      }
+    },
+    "isFree": false,
+    "priceMin": 150,
+    "priceMax": 150,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Spotla",
+        "url": "https://spotla.com.tr/ankara",
+        "priceMin": 150,
+        "priceMax": 150,
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "da-vinci-catan-2026",
+        "url": "https://spotla.com.tr/ankara",
+        "fetchedAt": "2026-12-08T08:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-11-28T10:00:00Z",
+    "lastSeen": "2026-12-08T08:00:00Z",
+    "updatedAt": "2026-12-08T08:00:00Z",
+    "status": "active",
+    "tags": ["grup-uygun", "yagmurlu-gun", "ekonomik"],
+    "verified": true
+  },
+  {
+    "id": "pixel-modular-ensemble-2026-12-11",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Pixel Presents: İstanbul Modular Ensemble",
+    "slug": "pixel-modular-ensemble-2026-12-11",
+    "eventType": "konser",
+    "summary": "Modüler synth canlı performansı ve house/ambient DJ setlerinin aynı gecede buluştuğu elektronik müzik gecesi.",
+    "startsAt": "2026-12-11T23:00:00+03:00",
+    "endsAt": "2026-12-12T05:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T23:00:00+03:00",
+        "endsAt": "2026-12-12T05:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Pixel Ankara",
+      "placeId": "pixel-ankara-teras-club",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9061,
+        "lng": 32.857
+      }
+    },
+    "isFree": false,
+    "priceMin": 300,
+    "priceMax": 450,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/pixel-presents-istanbul-modular-ensemble-12-11-26--8bafb468",
+        "priceMin": 300,
+        "priceMax": 450,
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "pixel-presents-istanbul-modular-ensemble-12-11-26--8bafb468",
+        "url": "https://bugece.co/tr/event/pixel-presents-istanbul-modular-ensemble-12-11-26--8bafb468",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T09:00:00Z",
+    "status": "active",
+    "tags": ["gece-acik", "dans", "alkollu", "grup-uygun"],
+    "verified": true
+  },
+  {
+    "id": "kite-luciid-2026-12-12",
+    "city": "ankara",
+    "kind": "event",
+    "name": "No More Silence Presents: LUCIID",
+    "slug": "kite-luciid-2026-12-12",
+    "eventType": "konser",
+    "summary": "Hard techno ve schranz odaklı, konuk DJ ve yerel destek isimleriyle sabaha kadar süren kulüp gecesi.",
+    "startsAt": "2026-12-12T23:00:00+03:00",
+    "endsAt": "2026-12-13T05:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T23:00:00+03:00",
+        "endsAt": "2026-12-13T05:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Kite Ankara",
+      "placeId": "kite-ankara-club",
+      "district": "Çankaya",
+      "neighborhood": "ayranci",
+      "geo": {
+        "lat": 39.8988,
+        "lng": 32.8537
+      }
+    },
+    "isFree": false,
+    "priceMin": 969,
+    "priceMax": 1200,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/no-more-silence-presents-luciid-ankara-12-12-26--41e9b532",
+        "priceMin": 969,
+        "priceMax": 1200,
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "no-more-silence-presents-luciid-ankara-12-12-26--41e9b532",
+        "url": "https://bugece.co/tr/event/no-more-silence-presents-luciid-ankara-12-12-26--41e9b532",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T09:00:00Z",
+    "status": "active",
+    "tags": ["gece-acik", "dans", "alkollu", "grup-uygun"],
+    "verified": true
+  },
+  {
+    "id": "pixel-312-invites-art-2026-12-12",
+    "city": "ankara",
+    "kind": "event",
+    "name": "312 Invites: Art 14.3 Showcase",
+    "slug": "pixel-312-invites-art-2026-12-12",
+    "eventType": "konser",
+    "summary": "Ankara merkezli bir parti serisinin konuk DJ ağırladığı, sert techno ağırlıklı vitrin gecesi.",
+    "startsAt": "2026-12-12T23:00:00+03:00",
+    "endsAt": "2026-12-13T05:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T23:00:00+03:00",
+        "endsAt": "2026-12-13T05:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Pixel Ankara",
+      "placeId": "pixel-ankara-teras-club",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9061,
+        "lng": 32.857
+      }
+    },
+    "isFree": false,
+    "priceMin": 800,
+    "priceMax": 1200,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/312-invites-art-143-showcase-12-12-26--96295218",
+        "priceMin": 800,
+        "priceMax": 1200,
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "312-invites-art-143-showcase-12-12-26--96295218",
+        "url": "https://bugece.co/tr/event/312-invites-art-143-showcase-12-12-26--96295218",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T09:00:00Z",
+    "status": "active",
+    "tags": ["gece-acik", "dans", "alkollu", "grup-uygun"],
+    "verified": true
+  },
+  {
+    "id": "pixel-berlin-frequency-2026-12-18",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Berlin Frequency",
+    "slug": "pixel-berlin-frequency-2026-12-18",
+    "eventType": "konser",
+    "summary": "Berlin kulüp sahnesinden esinlenen techno setleriyle uygun fiyatlı hafta sonu öncesi gecesi.",
+    "startsAt": "2026-12-18T23:00:00+03:00",
+    "endsAt": "2026-12-19T05:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T23:00:00+03:00",
+        "endsAt": "2026-12-19T05:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Pixel Ankara",
+      "placeId": "pixel-ankara-teras-club",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9061,
+        "lng": 32.857
+      }
+    },
+    "isFree": false,
+    "priceMin": 250,
+    "priceMax": 250,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/berlin-frequency-12-18-26--8e25cc1d",
+        "priceMin": 250,
+        "priceMax": 250,
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "berlin-frequency-12-18-26--8e25cc1d",
+        "url": "https://bugece.co/tr/event/berlin-frequency-12-18-26--8e25cc1d",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T09:00:00Z",
+    "status": "active",
+    "tags": ["gece-acik", "dans", "alkollu", "grup-uygun"],
+    "verified": true
+  },
+  {
+    "id": "kite-basswell-2026-12-19",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Basswell — Kite Ankara",
+    "slug": "kite-basswell-2026-12-19",
+    "eventType": "konser",
+    "summary": "Hard techno sahnesinin tanınan isimlerinden birinin solo setiyle cumartesi gecesi.",
+    "startsAt": "2026-12-19T23:00:00+03:00",
+    "endsAt": "2026-12-20T05:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T23:00:00+03:00",
+        "endsAt": "2026-12-20T05:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Kite Ankara",
+      "placeId": "kite-ankara-club",
+      "district": "Çankaya",
+      "neighborhood": "ayranci",
+      "geo": {
+        "lat": 39.8988,
+        "lng": 32.8537
+      }
+    },
+    "isFree": false,
+    "priceMin": 650,
+    "priceMax": 650,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/basswell-kite-ankara-12-19-26--a115ebc6",
+        "priceMin": 650,
+        "priceMax": 650,
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "basswell-kite-ankara-12-19-26--a115ebc6",
+        "url": "https://bugece.co/tr/event/basswell-kite-ankara-12-19-26--a115ebc6",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T09:00:00Z",
+    "status": "active",
+    "tags": ["gece-acik", "dans", "alkollu", "grup-uygun"],
+    "verified": true
+  },
+  {
+    "id": "pixel-jayron-2026-12-26",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Jayron Ankara",
+    "slug": "pixel-jayron-2026-12-26",
+    "eventType": "konser",
+    "summary": "Konuk DJ ve yerel destek setleriyle yılın son cumartesisine denk gelen techno gecesi.",
+    "startsAt": "2026-12-26T23:00:00+03:00",
+    "endsAt": "2026-12-27T04:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T23:00:00+03:00",
+        "endsAt": "2026-12-27T04:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Pixel Ankara",
+      "placeId": "pixel-ankara-teras-club",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9061,
+        "lng": 32.857
+      }
+    },
+    "isFree": false,
+    "priceMin": 850,
+    "priceMax": 1150,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4",
+        "priceMin": 850,
+        "priceMax": 1150,
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "jayron-ankara-12-26-26--244285e4",
+        "url": "https://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T09:00:00Z",
+    "status": "active",
+    "tags": ["gece-acik", "dans", "alkollu", "grup-uygun"],
+    "verified": true
+  },
+  {
+    "id": "backyard-secrets-undercatt-yilbasi-2026",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Undercatt — Yılbaşı Gecesi",
+    "slug": "backyard-secrets-undercatt-yilbasi-2026",
+    "eventType": "konser",
+    "summary": "Melodik house ve indie elektronik setleriyle Kavaklıdere’de yeni yıla girilen kutlama gecesi.",
+    "startsAt": "2026-12-31T21:00:00+03:00",
+    "endsAt": "2027-01-01T05:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T21:00:00+03:00",
+        "endsAt": "2027-01-01T05:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Backyard Secrets",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9075,
+        "lng": 32.8601
+      }
+    },
+    "isFree": false,
+    "priceMin": 700,
+    "priceMax": 950,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/undercatt-new-years-eve-12-31-26--63b5622e",
+        "priceMin": 700,
+        "priceMax": 950,
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "undercatt-new-years-eve-12-31-26--63b5622e",
+        "url": "https://bugece.co/tr/event/undercatt-new-years-eve-12-31-26--63b5622e",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T09:00:00Z",
+    "status": "active",
+    "tags": ["gece-acik", "dans", "alkollu", "grup-uygun"],
+    "verified": true
+  },
+  {
+    "id": "kite-kaai-2027-01-15",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Rift & Crow Present: KAAI",
+    "slug": "kite-kaai-2027-01-15",
+    "eventType": "konser",
+    "summary": "Hard techno çizgisindeki konuk DJ ile ocak ayının ilk büyük kulüp gecelerinden biri.",
+    "startsAt": "2027-01-15T22:00:00+03:00",
+    "endsAt": "2027-01-16T05:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-15T22:00:00+03:00",
+        "endsAt": "2027-01-16T05:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Kite Ankara",
+      "placeId": "kite-ankara-club",
+      "district": "Çankaya",
+      "neighborhood": "ayranci",
+      "geo": {
+        "lat": 39.8988,
+        "lng": 32.8537
+      }
+    },
+    "isFree": false,
+    "priceMin": 400,
+    "priceMax": 700,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/afterphase-and-crow-present-kaai-01-15-27--352d657e",
+        "priceMin": 400,
+        "priceMax": 700,
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "afterphase-and-crow-present-kaai-01-15-27--352d657e",
+        "url": "https://bugece.co/tr/event/afterphase-and-crow-present-kaai-01-15-27--352d657e",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T09:00:00Z",
+    "status": "active",
+    "tags": ["gece-acik", "dans", "alkollu", "grup-uygun"],
+    "verified": true
+  },
+  {
+    "id": "bilkent-musica-antiqua-pera-2026-12-16",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Musica Antiqua Pera — Bilkent Müzik Günleri XI",
+    "slug": "bilkent-musica-antiqua-pera-2026-12-16",
+    "eventType": "klasik-muzik",
+    "summary": "Erken dönem ve barok repertuvara odaklanan topluluğun Bilkent Müzik Günleri kapsamındaki konseri.",
+    "startsAt": "2026-12-16T20:00:00+03:00",
+    "endsAt": "2026-12-16T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "endsAt": "2026-12-16T22:00:00+03:00",
+        "hall": "Ana Salon",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Bilkent Konser Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bilkent",
+      "geo": {
+        "lat": 39.8682,
+        "lng": 32.7488
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bilkent Bilet",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3587",
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "bilkent-ticket",
+        "externalId": "3587",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3587",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-09T12:00:00Z",
+    "updatedAt": "2026-12-09T12:00:00Z",
+    "status": "active",
+    "tags": ["date-uygun", "misafir-icin", "alkolsuz"],
+    "verified": true
+  },
+  {
+    "id": "bso-rachmaninoff-schumann-2026-12-19",
+    "city": "ankara",
+    "kind": "event",
+    "name": "BSO: Rachmaninoff & Schumann",
+    "slug": "bso-rachmaninoff-schumann-2026-12-19",
+    "eventType": "klasik-muzik",
+    "summary": "Bilkent Senfoni Orkestrası’nın Rachmaninoff 2. Piyano Konçertosu ve Schumann 3. Senfoni’yi seslendirdiği sezon konseri.",
+    "startsAt": "2026-12-19T20:00:00+03:00",
+    "endsAt": "2026-12-19T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T20:00:00+03:00",
+        "endsAt": "2026-12-19T22:00:00+03:00",
+        "hall": "Ana Salon",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Bilkent Konser Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bilkent",
+      "geo": {
+        "lat": 39.8682,
+        "lng": 32.7488
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bilkent Bilet",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3374",
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "bilkent-ticket",
+        "externalId": "3374",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3374",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-09T12:00:00Z",
+    "updatedAt": "2026-12-09T12:00:00Z",
+    "status": "active",
+    "tags": ["date-uygun", "misafir-icin", "alkolsuz"],
+    "verified": true
+  },
+  {
+    "id": "bilkent-lagom-quartet-yilbasi-2026-12-25",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Yeni Yıl Konseri: Lagom Quartet — Bilkent Müzik Günleri XI",
+    "slug": "bilkent-lagom-quartet-yilbasi-2026-12-25",
+    "eventType": "klasik-muzik",
+    "summary": "Yaylı dörtlüsü formatında yeni yıl temalı oda müziği akşamı.",
+    "startsAt": "2026-12-25T20:00:00+03:00",
+    "endsAt": "2026-12-25T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T20:00:00+03:00",
+        "endsAt": "2026-12-25T22:00:00+03:00",
+        "hall": "Ana Salon",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Bilkent Konser Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bilkent",
+      "geo": {
+        "lat": 39.8682,
+        "lng": 32.7488
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bilkent Bilet",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3626",
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "bilkent-ticket",
+        "externalId": "3626",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3626",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-09T12:00:00Z",
+    "updatedAt": "2026-12-09T12:00:00Z",
+    "status": "active",
+    "tags": ["date-uygun", "misafir-icin", "alkolsuz"],
+    "verified": true
+  },
+  {
+    "id": "bilkent-yeni-yil-konserleri-2026",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Bilkent Yeni Yıl Konserleri",
+    "slug": "bilkent-yeni-yil-konserleri-2026",
+    "eventType": "klasik-muzik",
+    "summary": "Bilkent Konser Salonu’nun iki akşam üst üste düzenlediği geleneksel yeni yıl konserleri; program salonun sitesinde duyuruluyor.",
+    "startsAt": "2026-12-28T20:00:00+03:00",
+    "endsAt": "2026-12-29T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-28T20:00:00+03:00",
+        "endsAt": "2026-12-28T22:00:00+03:00",
+        "hall": "Ana Salon",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-29T20:00:00+03:00",
+        "endsAt": "2026-12-29T22:00:00+03:00",
+        "hall": "Ana Salon",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Bilkent Konser Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bilkent",
+      "geo": {
+        "lat": 39.8682,
+        "lng": 32.7488
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bilkent Bilet",
+        "url": "https://ticket.bilkent.edu.tr/live",
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "bilkent-ticket",
+        "externalId": "live",
+        "url": "https://ticket.bilkent.edu.tr/live",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-09T12:00:00Z",
+    "updatedAt": "2026-12-09T12:00:00Z",
+    "status": "active",
+    "tags": ["aile-dostu", "misafir-icin", "alkolsuz"],
+    "verified": true
+  },
+  {
+    "id": "kuzey-masali-kis-festivali-2026",
+    "city": "ankara",
+    "kind": "event",
+    "name": "Kuzey Masalı Kış Festivali",
+    "slug": "kuzey-masali-kis-festivali-2026",
+    "eventType": "festival",
+    "summary": "Congresium’da on gün süren kış festivali: buz pateni pisti, ahşap evlerden kış çarşısı, çocuk alanları ve sahne gösterileri.",
+    "startsAt": "2026-12-18T11:00:00+03:00",
+    "endsAt": "2026-12-27T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T11:00:00+03:00",
+        "endsAt": "2026-12-27T22:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "ATO Congresium",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9095,
+        "lng": 32.7865
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Kuzey Masalı",
+        "url": "https://kuzeymasaliankara.com/bilet",
+        "soldOut": false
+      }
+    ],
+    "sources": [
+      {
+        "source": "kuzeymasaliankara",
+        "externalId": "bilet",
+        "url": "https://kuzeymasaliankara.com/bilet",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-09T12:00:00Z",
+    "updatedAt": "2026-12-09T12:00:00Z",
+    "status": "active",
+    "tags": ["aile-dostu", "grup-uygun", "yagmurlu-gun"],
+    "verified": true
+  }
+]

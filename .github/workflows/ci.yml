@@ -1,0 +1,75 @@
+name: CI & Quality Gates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Lint, Typecheck, Unit, Audit & Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+          cache: 'pnpm'
+
+      - name: Install dependencies (frozen lockfile)
+        run: pnpm install --frozen-lockfile
+
+      - name: Security audit (high+)
+        run: pnpm audit --audit-level=high
+
+      - name: ESLint security & code rules
+        run: pnpm lint
+
+      - name: Prettier format check
+        run: pnpm format:check
+
+      - name: TypeScript & Astro typecheck
+        run: pnpm typecheck
+
+      - name: Validate city JSON data against Zod schemas
+        run: pnpm data:validate
+
+      - name: Vitest unit & XSS sanitizer tests
+        run: pnpm test
+
+      - name: Build static site
+        run: pnpm build
+
+      - name: Verify performance & shard gzip budgets
+        run: pnpm perf:budget
+
+      - name: Verify CSP, HTML & workflow security gates
+        run: pnpm security:verify
+
+      - name: Install Playwright Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: E2E CSP & WCAG 2.2 AA accessibility tests
+        run: pnpm test:e2e

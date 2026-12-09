@@ -1,0 +1,84 @@
+[
+  {
+    "id": "karaca-sinemasi-alsancak",
+    "city": "izmir",
+    "name": "Karaca Sineması & Kültür Merkezi",
+    "slug": "karaca-sinemasi-alsancak",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izmir-karaca-sinemasi-alsancak",
+        "url": "https://www.google.com/maps/search/?api=1&query=Karaca%20Sinemas%C4%B1%20%26%20K%C3%BClt%C3%BCr%20Merkezi%20Konak",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["yagmurlu-gun", "date-uygun", "tek-basina"],
+    "verified": true,
+    "kind": "place",
+    "category": "sinema",
+    "subcategories": ["Bağımsız Sinema", "Tarihi Salon"],
+    "summary": "İzmir’in köklü bağımsız sinema ve tiyatro sahnesi; Başka Sinema ve festival seçkileri.",
+    "district": "Konak",
+    "neighborhood": "alsancak",
+    "neighborhoodLabel": "Alsancak",
+    "address": "1379 Sok. No:57, Alsancak/Konak/İzmir",
+    "geo": {
+      "lat": 38.4342,
+      "lng": 27.1431
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 11:00-22:30",
+    "score": 94,
+    "badges": ["editor-secimi", "mahalle-favorisi"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Karaca%20Sinemas%C4%B1%20%26%20K%C3%BClt%C3%BCr%20Merkezi%20Alsancak",
+      "website": "https://www.karacakulturmerkezi.com/"
+    }
+  },
+  {
+    "id": "ift-izmir-sinema",
+    "city": "izmir",
+    "name": "Institut français İzmir (Fransız Kültür)",
+    "slug": "ift-izmir-sinema",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izmir-ift-izmir-sinema",
+        "url": "https://www.google.com/maps/search/?api=1&query=Institut%20fran%C3%A7ais%20%C4%B0zmir%20(Frans%C4%B1z%20K%C3%BClt%C3%BCr)%20Konak",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["yagmurlu-gun", "ekonomik", "tek-basina"],
+    "verified": true,
+    "kind": "place",
+    "category": "sinema",
+    "subcategories": ["Bağımsız Sinema", "Kültür Merkezi"],
+    "summary": "Cumhuriyet Bulvarı’nda orijinal dilde bağımsız film gösterimleri, sergiler ve söyleşiler.",
+    "district": "Konak",
+    "neighborhood": "alsancak",
+    "neighborhoodLabel": "Alsancak",
+    "address": "Cumhuriyet Bulvarı No:152, Alsancak/Konak/İzmir",
+    "geo": {
+      "lat": 38.4297,
+      "lng": 27.1372
+    },
+    "priceLevel": 1,
+    "openingHours": "Tu-Sa 10:00-21:00",
+    "score": 91,
+    "badges": ["gizli-cevher"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Institut%20fran%C3%A7ais%20%C4%B0zmir%20(Frans%C4%B1z%20K%C3%BClt%C3%BCr)%20Alsancak",
+      "website": "https://www.ifturquie.org/"
+    }
+  }
+]

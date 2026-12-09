@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ExploreApp from '../../../components/ExploreApp';
+import {
+  ankaraCatalogManifest,
+  ankaraNeighborhoods,
+  ankaraPlaces,
+  toExplorePlace,
+} from '../../../lib/data';
+import { slimManifest } from '../../../lib/place-catalog';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const explorePlaces = ankaraPlaces.map(toExplorePlace);
+const catalogManifest = slimManifest(ankaraCatalogManifest);
+const totalCount = Math.max(catalogManifest.total, explorePlaces.length);
+---
+
+<BaseLayout
+  title="Ankara Mekan & Aktivite Keşfi — Ubigo"
+  description="Ankara’da semt, mesafe, fiyat, açık/kapalı durumu ve ruh haline göre anlık mekan ve aktivite keşfi."
+  activeNav="kesfet"
+  canonicalPath="/ankara/kesfet/"
+  ogImage="og/kesfet.png"
+>
+  <div class="space-y-6">
+    <header>
+      <h1 class="text-3xl font-semibold tracking-tight sm:text-4xl">Keşfet</h1>
+      <p class="mt-1 text-sm text-[var(--color-muted)] sm:text-base">
+        Ankara'nın tüm ilçelerinde {totalCount.toLocaleString('tr-TR')} yemek, kahve, gece, aktivite
+        ve gezilecek yer.
+      </p>
+    </header>
+
+    <ExploreApp
+      client:load
+      places={explorePlaces}
+      neighborhoods={ankaraNeighborhoods}
+      base={base}
+      city="ankara"
+      catalogManifest={catalogManifest}
+    />
+  </div>
+</BaseLayout>

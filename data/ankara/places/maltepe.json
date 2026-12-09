@@ -1,0 +1,181 @@
+[
+  {
+    "id": "cigerci-aydin-maltepe",
+    "city": "ankara",
+    "name": "Ciğerci Aydın",
+    "slug": "cigerci-aydin-maltepe",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-kebap#cigerci-aydin-maltepe",
+        "url": "https://eksisozluk.com/ankaradaki-en-iyi-kebapci--5309154",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/9695697217",
+        "url": "https://www.openstreetmap.org/node/9695697217",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/9695697217",
+        "url": "https://www.openstreetmap.org/node/9695697217",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina", "gizli-cevher", "alkolsuz", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Ciğer", "Mersin Usulü"],
+    "summary": "Maltepe’de Mersin usulü ciğeriyle fiyat-lezzet dengesi en çok övülen ciğerci.",
+    "district": "Çankaya",
+    "neighborhood": "maltepe",
+    "neighborhoodLabel": "Maltepe",
+    "address": "Gazi Mustafa Kemal Bulvarı, Eti Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.93258,
+      "lng": 32.84271
+    },
+    "priceLevel": 1,
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ci%C4%9Ferci%20Ayd%C4%B1n%20Eti%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "hill-151-altinel",
+    "city": "ankara",
+    "name": "Hill 151 (Altınel Ankara)",
+    "slug": "hill-151-altinel",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/305072554",
+        "url": "https://www.openstreetmap.org/node/305072554",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["aile-dostu", "misafir-icin", "bahce-teras"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Otel Restoranı", "Brunch", "Türk Mutfağı"],
+    "summary": "Altınel otelinin bahçeli restoranı; hafta sonu geniş açık büfe brunch ve Türk mutfağı akşam yemekleri.",
+    "district": "Çankaya",
+    "neighborhood": "maltepe",
+    "neighborhoodLabel": "Maltepe",
+    "address": "Gazi Mustafa Kemal Blv. No:151, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.93398,
+      "lng": 32.83847
+    },
+    "priceLevel": 3,
+    "score": 87,
+    "badges": ["topluluk-onerisi"],
+    "features": {
+      "outdoor": true,
+      "parking": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hill%20151%20(Alt%C4%B1nel%20Ankara)%20Maltepe%20Ankara"
+    }
+  },
+  {
+    "id": "ayazaga-corbacisi-maltepe",
+    "city": "ankara",
+    "name": "Ayazağa Çorbacısı",
+    "slug": "ayazaga-corbacisi-maltepe",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-corba#ayazaga-corbacisi-maltepe",
+        "url": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["gece-acik", "ekonomik", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Çorba", "Kelle Paça"],
+    "summary": "Maltepe’de kelle paçadan yayla çorbasına geniş çorba yelpazesi.",
+    "district": "Çankaya",
+    "neighborhood": "maltepe",
+    "neighborhoodLabel": "Maltepe",
+    "address": "Gençlik Caddesi No:95, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92491,
+      "lng": 32.84189
+    },
+    "priceLevel": 1,
+    "score": 81,
+    "badges": ["topluluk-onerisi"],
+    "features": {
+      "alcohol": false,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayaza%C4%9Fa%20%C3%87orbac%C4%B1s%C4%B1%20Maltepe%20Ankara"
+    }
+  },
+  {
+    "id": "kokorecci-haci-anittepe-maltepe",
+    "city": "ankara",
+    "name": "Kokoreççi Hacı Anıttepe",
+    "slug": "kokorecci-haci-anittepe-maltepe",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kokorec#kokorecci-haci-anittepe-maltepe",
+        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["gece-acik", "ekonomik", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Kokoreç"],
+    "summary": "Anıttepe’de kokoreç listelerinin başında anılan, gece de açık kokoreççi.",
+    "district": "Çankaya",
+    "neighborhood": "maltepe",
+    "neighborhoodLabel": "Maltepe",
+    "address": "Gençlik Caddesi No:101, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92831,
+      "lng": 32.83967
+    },
+    "priceLevel": 1,
+    "score": 81,
+    "badges": ["topluluk-onerisi"],
+    "features": {
+      "alcohol": false,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kokore%C3%A7%C3%A7i%20Hac%C4%B1%20An%C4%B1ttepe%20Maltepe%20Ankara"
+    }
+  }
+]

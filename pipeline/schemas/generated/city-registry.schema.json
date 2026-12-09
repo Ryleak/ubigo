@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "defaultCity": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 120,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "cities": {
+      "minItems": 1,
+      "maxItems": 81,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 120,
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {},
+          "tagline": {},
+          "heroLead": {},
+          "center": {
+            "type": "object",
+            "properties": {
+              "lat": {
+                "type": "number",
+                "minimum": 35.8,
+                "maximum": 42.2
+              },
+              "lng": {
+                "type": "number",
+                "minimum": 25.6,
+                "maximum": 44.9
+              }
+            },
+            "required": ["lat", "lng"],
+            "additionalProperties": false
+          },
+          "bounds": {
+            "type": "object",
+            "properties": {
+              "minLat": {
+                "type": "number",
+                "minimum": 35.8,
+                "maximum": 42.2
+              },
+              "maxLat": {
+                "type": "number",
+                "minimum": 35.8,
+                "maximum": 42.2
+              },
+              "minLng": {
+                "type": "number",
+                "minimum": 25.6,
+                "maximum": 44.9
+              },
+              "maxLng": {
+                "type": "number",
+                "minimum": 25.6,
+                "maximum": 44.9
+              }
+            },
+            "required": ["minLat", "maxLat", "minLng", "maxLng"],
+            "additionalProperties": false
+          },
+          "biletixRegion": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 40,
+            "pattern": "^[A-Z0-9_]+$"
+          },
+          "routesFile": {},
+          "cinemaHalls": {
+            "default": [],
+            "maxItems": 40,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "cinemaId": {
+                  "type": "string",
+                  "minLength": 2,
+                  "maxLength": 120,
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "name": {},
+                "district": {},
+                "neighborhood": {
+                  "type": "string",
+                  "minLength": 2,
+                  "maxLength": 120,
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "neighborhoodLabel": {},
+                "placeId": {
+                  "type": "string",
+                  "minLength": 2,
+                  "maxLength": 120,
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "isIndependent": {
+                  "type": "boolean"
+                },
+                "website": {}
+              },
+              "required": [
+                "cinemaId",
+                "name",
+                "district",
+                "neighborhood",
+                "neighborhoodLabel",
+                "isIndependent",
+                "website"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "mapDecorations": {
+            "type": "object",
+            "properties": {
+              "waterBodies": {
+                "default": [],
+                "maxItems": 12,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 2,
+                      "maxLength": 120,
+                      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                    },
+                    "points": {
+                      "minItems": 3,
+                      "maxItems": 40,
+                      "type": "array",
+                      "items": {
+                        "type": "array",
+                        "prefixItems": [
+                          {
+                            "type": "number",
+                            "minimum": 35.8,
+                            "maximum": 42.2
+                          },
+                          {
+                            "type": "number",
+                            "minimum": 25.6,
+                            "maximum": 44.9
+                          }
+                        ],
+                        "items": false,
+                        "minItems": 2,
+                        "maxItems": 2
+                      }
+                    }
+                  },
+                  "required": ["id", "points"],
+                  "additionalProperties": false
+                }
+              },
+              "arterials": {
+                "default": [],
+                "maxItems": 16,
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 2,
+                      "maxLength": 120,
+                      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                    },
+                    "points": {
+                      "minItems": 2,
+                      "maxItems": 20,
+                      "type": "array",
+                      "items": {
+                        "type": "array",
+                        "prefixItems": [
+                          {
+                            "type": "number",
+                            "minimum": 35.8,
+                            "maximum": 42.2
+                          },
+                          {
+                            "type": "number",
+                            "minimum": 25.6,
+                            "maximum": 44.9
+                          }
+                        ],
+                        "items": false,
+                        "minItems": 2,
+                        "maxItems": 2
+                      }
+                    }
+                  },
+                  "required": ["id", "points"],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": ["waterBodies", "arterials"],
+            "additionalProperties": false
+          },
+          "enabled": {
+            "default": true,
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "slug",
+          "name",
+          "tagline",
+          "heroLead",
+          "center",
+          "bounds",
+          "biletixRegion",
+          "cinemaHalls",
+          "enabled"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["defaultCity", "cities"],
+  "additionalProperties": false
+}

@@ -1,0 +1,142 @@
+# Ubigo — Faz 0 Veri Kaynakları İncelemesi (`docs/SOURCES.md`)
+
+> Tarih: 2026-12-07 · Şehir: **Ankara**  
+> Yöntem: Aday sitelerin `robots.txt`, sitemap, SSR HTML, Schema.org JSON-LD (`application/ld+json`), API ve ToS durumları nazik HTTP kontrolleriyle doğrulandı (hiçbir anti-bot/WAF/CAPTCHA aşılmadı).
+
+---
+
+## Temel Çekim İlkeleri (Hukuki & Teknik)
+
+1. **Sadece olgusal (factual) veri:** Etkinlik/mekan adı, tarih/saat, mekan/konum, kategori, fiyat aralığı ve kaynak linki çekilir. **Kullanıcı yorumları, telifli uzun inceleme metinleri ve üçüncü parti görseller kopyalanmaz** (TMDB gibi açık lisanslı poster API'leri hariç).
+2. **`robots.txt` ve nazik tarama:** `Disallow` edilen hiçbir yola istek atılmaz. Kimliği açık `User-Agent`, istekler arası 1–2 sn gecikme + jitter, eşzamanlılık ≤ 2, `ETag`/`If-Modified-Since` ve kaynak başına günlük istek tavanı zorunludur.
+3. **Kaynak atfı ve derin link:** Her kayıt orijinal kaynağına/bilet sayfasına doğrudan, üyeliksiz link verir (`rel="noopener noreferrer"`).
+4. **Kaldırma talebi:** Herhangi bir site sahibi verisinin listelenmesini istemezse ilgili collector kapatılır (`docs/TAKEDOWN.md`).
+
+---
+
+## 🟢 Tier 1 — Resmi API, Açık Veri & Kamu Kurumları (Öncelikli Otomatik Çekim)
+
+En düşük riskli, en istikrarlı ve ücretsiz ana veri omurgası.
+
+| Kaynak | Kapsam | Teknik Durum (Doğrulandı) | Yöntem | Periyot |
+|---|---|---|---|---|
+| **OpenStreetMap (Overpass API)** | Yeme-içme, kahve, bar/pub/club, aktivite, park, müze, `opening_hours` | Resmi açık API (ODbL, atıf zorunlu) | Overpass QL | Haftalık |
+| **TMDB API** | Vizyondaki & yakında filmler (`region=TR`), poster, süre, tür | Resmi ücretsiz API (atıf zorunlu) | REST JSON | Günlük |
+| **Open-Meteo API** | Ankara 7 günlük saatlik hava durumu (`weather.json`) | Resmi ücretsiz API (CC-BY 4.0, key yok) | REST JSON | 6 saatte 1 |
+| **Devlet Tiyatroları** (`devtiyatro.gov.tr`) | Ankara sahneleri, oyunlar, seanslar | `robots: Allow /`, `sitemap.xml`, **JSON-LD var** (200) | JSON-LD + HTML | 6 saatte 1 |
+| **Devlet Opera ve Balesi** (`operabale.gov.tr`) | Ankara opera, bale, konser takvimi | Next/Nuxt SSR (200) | SSR JSON/HTML | 6 saatte 1 |
+| **CSO Ada Ankara** (`csoadaankara.gov.tr`) | Klasik müzik, konser, çocuk etkinlikleri | `robots: Allow /`, `sitemap.xml`, SSR 314 KB (200) | HTML + Sitemap | 6 saatte 1 |
+| **ABB Kültür Sanat** (`kultursanat.ankara.bel.tr`) | Belediye ücretsiz konser, tiyatro, sergi | `robots: Disallow:` (açık), SSR 145 KB (200) | HTML | Günlük |
+| **Çankaya Bld. Kültür** (`cankaya.bel.tr/kultur-sanat`) | Çankaya kültür merkezleri, sergiler, atölyeler | `robots: Disallow:` (açık), SSR 509 KB (200) | HTML | Günlük |
+| **CerModern** (`cermodern.org`) | Sergi, açık hava sineması, atölye, konser | `robots: Allow /`, `sitemap.xml`, **JSON-LD var** (200) | JSON-LD + HTML | Günlük |
+| **Başka Sinema** (`baskasinema.com`) | Bağımsız/sanat filmleri (Büyülü Fener vb.) | `robots: Allow /`, `sitemap.xml`, **JSON-LD var** (200) | JSON-LD + HTML | Günlük |
+| **Institut français** (`ifturquie.org`) | Ankara Fransız Kültür sinema, sergi, söyleşi | `robots: Allow /`, SSR 90 KB (200) | HTML | Günlük |
+| **Türkiye Müzeleri** (`muze.gov.tr`) | Müze saatleri, giriş ücretleri, kapalı günler | `robots: Allow /`, `sitemap.xml` (200) | HTML + Sitemap | Aylık |
+| **Kültür Portalı** (`kulturportali.gov.tr`) | Tarihi yerler, Devlet Resim ve Heykel Müzesi, yöresel | Kamu portalı, `robots` genel açık (200) | Kürasyon + HTML | Aylık |
+| **GoTürkiye** (`goturkiye.com`) | Ankara rota & gezilecek yer ilhamı | `robots` genel açık (200) | Editör referansı | Manuel |
+| **Eventbrite API** | Tech, workshop, topluluk buluşmaları | Resmi API | REST JSON | Günlük |
+| **Foursquare Places API** | Mekan kategori & popülerlik sinyali | Opsiyonel modül (`pipeline/src/collectors/foursquare.ts`); kamusal git reposunda kalıcı saklama ToS kısıtı nedeniyle varsayılan olarak **kapalı** (`UBIGO_ENABLE_FOURSQUARE=1` + `FSQ_API_KEY` gerektirir; yorum metni çekilmez) | REST JSON | Opsiyonel / Haftalık |
+
+---
+
+## 🟡 Tier 2 — İzinli Web / JSON-LD / Dans & Bilet Kaynakları (Dikkatli Çekim + ToS Teyidi)
+
+Teknik olarak temiz (`HTTP 200`, çoğu **Schema.org JSON-LD** yayınlıyor ve `robots.txt` genel listeleme sayfalarına izin veriyor). Yalnızca olgusal etkinlik listesi (ad, tarih, mekan, fiyat, link) alınır; partner/affiliate feed varsa ona geçilir.
+
+| Kaynak | Kapsam | Teknik Durum (Doğrulandı) | Strateji |
+|---|---|---|---|
+| **Dansara** (`dansara.app`) | Ankara salsa/bachata/tango/kizomba geceleri | `robots: Allow /`, `sitemap.xml`, **JSON-LD var** (200) | JSON-LD çek + direkt link |
+| **MAMBO Dance** (`mambo.dance/ankara/`) | Ankara Latin dans geceleri & workshoplar | SSR 197 KB, **JSON-LD var** (200) | JSON-LD çek + direkt link |
+| **BachataHub** (`bachatahub.com/en/turkey/ankara`) | Ankara bachata/salsa etkinlikleri | `robots: Allow /`, **JSON-LD var** (200) | JSON-LD çek + direkt link |
+| **Trio Dans / Latino Dans / ankaradansgeceleri.com** | Haftalık düzenli sosyal dans programları | `robots: Allow /` (200) | Haftalık kontrol / kürasyon + link |
+| **Spotla** (`spotla.com.tr`) | Yerel kültür/sanat/atölye etkinlikleri | `robots: Allow /`, `sitemap-events.xml`, **JSON-LD var** (200) | JSON-LD / Sitemap |
+| **Event.University** (`event.university`) | Üniversite, konser, gençlik etkinlikleri | `robots: Allow /`, `sitemap.xml` (200) | Sitemap / HTML |
+| **u-concert** (`u-concert.com`) | Ankara senfonik/tribute büyük konserler | `robots` etkinliklere açık, **JSON-LD var** (200) | JSON-LD + direkt bilet linki |
+| **Bubilet** (`bubilet.com.tr/ankara`) | Konser, tiyatro, stand-up, festival | `robots` `/ankara` açık, 607 KB, **JSON-LD var** (200) | Önce partner/affiliate başvurusu; sadece JSON-LD olgusal özet + bilet linki |
+| **Biletinial** (`biletinial.com/tr-tr/sehir/ankara`) | Tiyatro, konser, opera, sinema | `robots` `/sehir/ankara` açık (not: `/kino/` yasak), SSR 45 KB (200) | Önce partner/affiliate; `/kino/` hariç olgusal özet + bilet linki |
+| **Mobilet** (`mobilet.com`) | Konser, DJ/club, elektronik müzik, festival | `robots: Allow /` (query param filtreleri Disallow), `sitemap.xml`, Next.js (200) | Sitemap tabanlı olgusal özet + bilet linki |
+| **Biletmio** (`biletmio.com`) | Konser, gece hayatı/club, etkinlik | `robots: Allow /`, SSR 1.55 MB (200) | ToS teyidi + olgusal özet + bilet linki |
+| **BUGECE** (`bugece.co`) | Ankara kulüp/elektronik müzik geceleri, konser, festival (Kite, Pixel vb.) | `robots: Allow /` + açıkça `Allow: /api/list`, `/api/event`, `/api/feeds`; herkese açık OpenAPI (`/api/openapi.json`, "public read APIs"); etkinlik sayfalarında `MusicEvent` JSON-LD (2026-12-09 doğrulandı) | `bugece` collector: `/api/list?city=ankara` JSON'u; yalnız ad, tarih, mekan, başlangıç fiyatı + `/tr/event/{slug}` bilet linki. `/ticket/`, `/pay/`, `/embed/`, checkout yasak yollar kullanılmaz. Günlük 8 istek |
+| **Bilkent Bilet** (`ticket.bilkent.edu.tr/live`) | Bilkent Konser Salonu: BSO sezonu, Bilkent Müzik Günleri, yeni yıl konserleri | `robots`: boş `Disallow` (tümü açık); sunucu HTML `<div class="concert">` blokları, JSON-LD yok (2026-12-09 doğrulandı) | `bilkent-ticket` collector (`htmlLayout: 'concert-blocks'`): yalnız ad, salon, tarih + `/bilet/{id}` linki; program metni alınmaz. Günlük 4 istek |
+| **Biletino** (`biletino.com`) | Bağımsız konser, atölye, parti | `robots`: yalnız hesap/arama yolları yasak; Ankara şehir sayfası 200 ama JSON-LD/SSR verisi yok | Collector yok (ayrıştırılabilir yapı yok); kürasyon + direkt link |
+| **etkinlik.io** (`etkinlik.io`) | Şehir etkinlik toplayıcısı | `robots: Allow /` (bilet yönlendirme yolları yasak); veriyi başka biletçilerden derliyor | Collector yok: birincil kaynak değil, ikincil toplayıcı; kaynak biletçiler tercih edilir |
+
+**Sosyal medya keşif notu (2026-12-09):** Instagram'dan veri alınmaz; en fazla ad öğrenilir, bilgi biletçinin/mekânın kendi sayfasından ya da OSM'den doğrulanır. Ankara kulüp gecelerinin önemli bir kısmı yukarıdaki BUGECE'de listeleniyor; Bubilet (`/ankara` 403) ve Biletinial (302) basit istemciye kapalı yanıt verdiği için yalnız mevcut collector'larla izlenir.
+
+---
+
+## 🔗 Tier 3 — Otomatik Kazıma YASAK / ToS Engelli (Sadece Derin Link veya Editör Kürasyonu)
+
+Bu sitelerden **asla** otomatik kazıma yapılmaz. Kullanıcıya fayda sağlayanlarda temiz dış bağlantı ("Google'da Gör", "Parkuru Komoot'ta Aç" vb.) verilir.
+
+| Kaynak | Neden Kazıma Yok? | Ubigo'da Nasıl Kullanılır? |
+|---|---|---|
+| **Biletix** (`biletix.com`) | Ticketmaster/Biletix ToS otomatik kazımayı kısıtlar (JSON-LD olsa da hukuki risk yüksek) | Affiliate/resmi feed onayı yoksa **direkt Ankara etkinlik sayfasına link** |
+| **Passo** (`passo.com.tr`) | Sıkı ToS (spor/konser biletleme) | Resmi iş birliği yoksa **direkt link** |
+| **Google Maps / Google Travel** | ToS: veri/puan/yorum kalıcı saklama & kazıma kesin yasak | Her mekan/rota kartında **"Google'da Gör"** ve **"Yol Tarifi"** linki |
+| **Instagram / TikTok** | ToS kesin yasak + anti-bot | Kazıma YOK. Gizli cevherler **kullanıcı öneri kuyruğu (Issue Forms) + editör seçimi** ile |
+| **Tripadvisor / Yelp / Zomato** | Yorum/puan kazıma ToS yasak (Zomato TR aktif değil) | Kullanılmaz / isteğe bağlı dış link |
+| **Yemeksepeti / GetirYemek** | Paket servis odaklı + sıkı ToS/anti-bot | Kapsam dışı (Ubigo dışarı çıkma/mekan keşfi odaklı) |
+| **Meetup** | Resmi API ücretli (Pro) | Topluluk etkinlikleri için manuel kürasyon / dış link |
+| **Komoot / Wikiloc / AllTrails** | ToS kazıma yasak | Doğa yürüyüşü/günübirlik kartlarında **"Parkuru gör"** dış linki + kendi GPX/rota verimiz |
+| **Rome2Rio** | Ulaşım planlayıcı, API ücretli | Günübirlik kaçamak kartlarında **"Nasıl gidilir?"** dış linki |
+| **Michelin Guide** | Telifli rehber (ayrıca Ankara şu an listede yok) | İleride şehir genişleyince sadece "Michelin Rehberi'nde" rozeti + resmi link |
+| **Lonely Planet** | Telifli editöryal içerik | Kullanılmaz |
+| **Ankara TV** (`ankara.tv.tr`) | Haber/yayın sitesi, yapısal etkinlik verisi yok | Sadece editör takibi |
+
+---
+
+## ⚪ Tier 4 — Kapsam Dışı (v1'de Kullanılmayacak)
+
+Ubigo'nun odağı **şehir içi mekan, yeme-içme, gece hayatı, kültür-sanat, aktivite, sinema ve günübirlik keşif**. Aşağıdakiler otel/uçak/otobüs ajansı veya Türkiye kapsamı zayıf rezervasyon siteleri:
+- **Otel & Tur Ajansları:** `Jolly Tur`, `Etstur`, `Tatilbudur`, `Tatilsepeti`
+- **Otobüs / Uçak Bileti:** `Obilet`, `Biletall`, `Bilet.com` *(sadece günübirlik/hafta sonu şehir dışı kaçamaklarda isteğe bağlı dış link)*
+- **Yurt Dışı Restoran Rezervasyonu:** `OpenTable`, `TheFork` *(Ankara envanteri pratikte yok)*
+
+---
+
+## 🎬 Sinema Kaynakları — Salonlar, Seanslar, Festivaller (denetim: 2026-12-09)
+
+Kural: yalnızca olgusal alanlar (film adı, özgün ad, tür, süre, vizyon tarihi, salon, seans saati, bilet bağlantısı) alınır. Dağıtımcı/salon özet metinleri ve afişleri saklanmaz (afiş yalnızca `image.tmdb.org`). Salon rehberi `data/ankara/movies/halls.json`, festivaller `data/ankara/movies/festivals.json`.
+
+### Otomatik çekilenler (collector + ağsız fikstür testi)
+
+| Kaynak | Sayfa | robots.txt / koşullar | Biçim | Kapsam |
+|---|---|---|---|---|
+| **Başka Sinema** (`baskasinema`) | `baskasinema.com/filmler?tab=vizyonda` → `/filmler/{slug}` (en çok 25) | `Disallow: /admin, /api, /dcp-indirme`; geri kalanı açık | `Movie` + `ScreeningEvent` JSON-LD (`workPresented` → `@id`) | Ankara seansları (Büyülü Fener, Arcadium, Gordion, Panora…); yalnız Ankara seansı olan filmler alınır |
+| **Büyülü Fener** (`buyulu-fener`) | `buyulufener.com.tr/sinema/buyulu-fener-kizilay-sinemasi` + `/buyulu-fener-bahcelievler` | `Allow: /`. Sayfada `noindex, nofollow` meta var: arama dizini değil; günde 1–2 istek, yalnız olgusal seans | Next.js sunucu yükünde `seances` dizisi | Kızılay salonunun tüm seansları (ana akım filmler dahil). Bahçelievler sayfası seansları tarayıcıda yüklüyor, şu an boş dönüyor |
+| **Kült Kavaklıdere** (`kult-kizilirmak`) | `etkinlik.kultkavaklidere.org/takvim` | `Allow: /` | SSR kartlar (`<h3>`, `<time dateTime>`, mekan, kategori); yalnız "Sinema" | Kavaklıdere salonu + Kült Teras gösterimleri. **biletinial `/kino/` engeli bu kaynakla kapandı** |
+| **Paribu Cineverse** (`paribu-cineverse`) | `paribucineverse.com/vizyondakiler` | `Disallow: /biletleme/, /en/ticketing/`; geri kalanı açık | `WebPage > mainEntity > ItemList > Movie` JSON-LD | Ulusal vizyon listesi (Ankara'da 9 salon). Salon seansları tarayıcıda yükleniyor → salon sayfasına bağlantı |
+| **TMDB** (`tmdb`) | API | Resmi API, atıf zorunlu | JSON | `TMDB_API_KEY` yoksa atlanır |
+
+Eski yapılandırmadaki `baskasinema.com/vizyondakiler/`, `buyulufener.com.tr/program`, `kultkavaklidere.org/program`, `paribucineverse.com/ankara-sinemalari` ve `cinemapink.com.tr/ankara` adresleri 404 / çözümsüz olduğu için kaldırıldı.
+
+### Bağlantı + elle izleme (otomatik çekim yok)
+
+| Kaynak | Durum | Karar |
+|---|---|---|
+| Cinemapink (`cinemapinkbymaximum.com.tr`; 365 AVM, Forum Ankara) | robots.txt 404; seanslar tarayıcıda (Angular) yükleniyor | Salon sayfasına bağlantı |
+| WorldCineZone (`worldcinezone.com.tr`; Gordion AVM) | `Allow: /`; veri tarayıcıda yükleniyor | Bağlantı; Başka Sinema filmlerinin Gordion seansları JSON-LD'den gelir |
+| Cinefora Keçiören (`cinefora.com.tr`) | `Allow: /`; tek sayfa uygulaması | Bağlantı |
+| Prestige (Kentpark, Subayevleri Vega, Nata Vega), A City Cinevizyon, Bilkent Cinederin, Avşar Optimum, Göksu Sinemax, D Vizyon Polatlı | Doğrulanmış resmi seans sayfası bulunamadı | Rehberde listelenir; varsa Beyazperde salon sayfasına bağlantı |
+| Beyazperde (`beyazperde.com`) | robots.txt genel yolları açık; ticari toplayıcı | **Kazıma yok**; yalnızca salon doğrulaması ve kullanıcıya bağlantı |
+| biletinial `/tr-tr/sinema/{film}` | `*` için yalnız `/kino/` ve `WebLogin` yasak | Başka Sinema JSON-LD'deki bilet bağlantısı olarak kullanılır; `/kino/` bağlantıları atılır |
+| CerModern, Institut français Ankara | Etkinlik collector'larıyla izleniyor | Rehberde kültür mekânı olarak |
+
+### Festivaller ve film günleri
+
+| Festival | Dönem | 2026–27 durumu | Kaynak |
+|---|---|---|---|
+| 16. AB İnsan Hakları Film Günleri | Aralık | 9–13 Aralık 2026, Kült Kavaklıdere, ücretsiz (seanslar Kült takviminden geliyor) | eeas.europa.eu (Türkiye Delegasyonu sayfası + gösterim programı PDF) |
+| Ankara Film Festivali (37.) | Kasım | 12–20 Kasım 2026, Büyülü Fener Kızılay; sona erdi | filmfestankara.org.tr |
+| 30. Uçan Süpürge Uluslararası Kadın Filmleri Festivali | Mayıs–Haziran | 4–11 Mayıs 2027 (başvuru 1 Ocak 2027'ye kadar) | ucansupurge.org.tr |
+| Gezici Festival (Festival on Wheels) | Aralık başı (önceki yıllar) | 2026 tarihi doğrulanamadı; `festivalonwheels.org` alan adı artık festivale ait değil → **bağlantı verilmez** | — |
+| ODTÜ Film Festivali, Ankara öğrenci/kısa film festivalleri, Avrupa Sinema Günleri (2026'da Ankara yok), Goethe/Cervantes film haftaları | — | Resmi 2026–27 tarihi bulunamadı; eklenmedi | — |
+
+## Faz 5–7 Collector Uygulama Öncelik Sırası
+
+1. **Faz 5 (Mekan & Hava Durumu):** `osm-overpass` + `open-meteo` + (ToS onayıyla `foursquare`) + editör seed verisi
+2. **Faz 6a (Kamu Kültür — Sıfır Risk):** `devtiyatro` (JSON-LD), `operabale`, `csoada`, `abb-kultur`, `cankaya-kultur`, `cermodern` (JSON-LD), `ifturquie`, `muze`
+3. **Faz 6b (Dans & Gece Hayatı):** `dansara` (JSON-LD), `mambo-dance` (JSON-LD), `bachatahub` (JSON-LD) + haftalık kürasyon (club/bar/canlı müzik)
+4. **Faz 6c (Bilet & Yerel Toplayıcılar):** `spotla` (JSON-LD), `u-concert` (JSON-LD), `bubilet` (JSON-LD/partner), `biletinial`, `mobilet`, `biletmio` — her biri için tek tek kontrat testi + anomali kapısı + dedupe
+5. **Faz 7 (Sinema):** `tmdb` (API) + `baskasinema` (JSON-LD) + salon kürasyonu

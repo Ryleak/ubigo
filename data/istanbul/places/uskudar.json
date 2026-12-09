@@ -1,0 +1,88 @@
+[
+  {
+    "id": "nail-kitabevi-kuzguncuk",
+    "city": "istanbul",
+    "name": "Nail Kitabevi & Kafe",
+    "slug": "nail-kitabevi-kuzguncuk",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-nail-kitabevi-kuzguncuk",
+        "url": "https://www.google.com/maps/search/?api=1&query=Nail%20Kitabevi%20%26%20Kafe%20%C3%9Csk%C3%BCdar",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["sessiz-calisma", "tek-basina", "yagmurlu-gun"],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": ["Kitap Kafe", "Kahve"],
+    "summary": "Kuzguncuk’ta iki katlı ahşap binada kitap kokusu eşliğinde sessiz kahve ve çalışma alanı.",
+    "district": "Üsküdar",
+    "neighborhood": "uskudar",
+    "neighborhoodLabel": "Üsküdar & Kuzguncuk",
+    "address": "İcadiye Cad. No:32, Kuzguncuk/Üsküdar/İstanbul",
+    "geo": {
+      "lat": 41.0352,
+      "lng": 29.0314
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 09:00-21:30",
+    "score": 91,
+    "badges": ["gizli-cevher"],
+    "features": {
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nail%20Kitabevi%20%26%20Kafe%20%C3%9Csk%C3%BCdar%20%26%20Kuzguncuk"
+    }
+  },
+  {
+    "id": "kuzguncuk-ismet-baba",
+    "city": "istanbul",
+    "name": "İsmet Baba Balık Lokantası",
+    "slug": "kuzguncuk-ismet-baba",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-kuzguncuk-ismet-baba",
+        "url": "https://www.google.com/maps/search/?api=1&query=%C4%B0smet%20Baba%20Bal%C4%B1k%20Lokantas%C4%B1%20%C3%9Csk%C3%BCdar",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["manzarali", "date-uygun", "alkollu", "misafir-icin"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Balık", "Meyhane"],
+    "summary": "Kuzguncuk iskelesi yanında 1951’den kalma Boğaz manzaralı mevsim balığı ve mezeler.",
+    "district": "Üsküdar",
+    "neighborhood": "uskudar",
+    "neighborhoodLabel": "Üsküdar & Kuzguncuk",
+    "address": "İcadiye Cad. No:8, Kuzguncuk/Üsküdar/İstanbul",
+    "geo": {
+      "lat": 41.0348,
+      "lng": 29.0294
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 12:00-23:30",
+    "score": 90,
+    "badges": ["editor-secimi", "gizli-cevher"],
+    "features": {
+      "outdoor": true,
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0smet%20Baba%20Bal%C4%B1k%20Lokantas%C4%B1%20%C3%9Csk%C3%BCdar%20%26%20Kuzguncuk"
+    }
+  }
+]

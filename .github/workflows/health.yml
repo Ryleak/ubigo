@@ -1,0 +1,98 @@
+name: Data Pipeline — Health & Freshness Check
+
+on:
+  schedule:
+    - cron: '37 4 * * *' # Her gün 07:37 TR (UTC+3)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: health-${{ github.workflow }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Check Source Freshness, Budgets & Links
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Validate JSON data
+        run: pnpm data:validate
+
+      - name: Run pipeline health & link check
+        run: pnpm pipeline:health -- --check-links
+
+      - name: Upload health report
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: health-report
+          path: pipeline/review/health-report.md
+          if-no-files-found: warn
+
+  report-issue:
+    name: Open Issue on Stale Source or Broken Links
+    needs: check
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Download health report
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        continue-on-error: true
+        with:
+          name: health-report
+
+      - name: Create health alert issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -f "health-report.md" ]; then
+            BODY="$(cat "health-report.md")"
+          else
+            BODY="Ubigo sağlık kontrolü başarısız oldu."
+          fi
+          FULL_BODY="$(printf '%s\n\nÇalıştırma kaydı: %s\n' "$BODY" "$RUN_URL")"
+          gh issue create \
+            --title "[Sağlık] Kaynak güncelliği veya bağlantı kontrolü başarısız" \
+            --body "$FULL_BODY" || true

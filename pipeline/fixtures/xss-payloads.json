@@ -1,0 +1,58 @@
+{
+  "textVectors": [
+    {
+      "label": "inline script tag",
+      "input": "Güzel Pideci<script>alert(document.cookie)</script> Ayrancı",
+      "mustNotContain": ["<", ">", "script", "alert"],
+      "mustContain": "Güzel Pideci"
+    },
+    {
+      "label": "img onerror break-out",
+      "input": "\"><img src=x onerror=alert(1)>Meşhur Lahmacun",
+      "mustNotContain": ["<", ">", "onerror", "img"],
+      "mustContain": "Meşhur Lahmacun"
+    },
+    {
+      "label": "nested script obfuscation",
+      "input": "Kafe<scr<script>ipt>fetch('https://evil.test')</script> Tunalı",
+      "mustNotContain": ["<", ">", "script", "fetch"],
+      "mustContain": "Kafe"
+    },
+    {
+      "label": "entity-encoded script tag",
+      "input": "&lt;script&gt;alert(1)&lt;/script&gt;Bahçeli Kahve",
+      "mustNotContain": ["<", ">", "script", "alert"],
+      "mustContain": "Bahçeli Kahve"
+    },
+    {
+      "label": "svg onload vector",
+      "input": "<svg/onload=alert('xss')>Atakule Seyir",
+      "mustNotContain": ["<", ">", "svg", "onload"],
+      "mustContain": "Atakule Seyir"
+    },
+    {
+      "label": "unclosed iframe payload",
+      "input": "Bistro Ankara<iframe src=\"https://evil.example\">",
+      "mustNotContain": ["<", ">", "iframe"],
+      "mustContain": "Bistro Ankara"
+    },
+    {
+      "label": "control char smuggling",
+      "input": "CSO\u0000 Ada\u0007 \u001b[31mKonser",
+      "mustNotContain": ["\u0000", "\u0007", "\u001b"],
+      "mustContain": "CSO Ada"
+    }
+  ],
+  "unsafeUrls": [
+    "javascript:alert(1)",
+    "JAVA\tSCRIPT:alert(1)",
+    "&#106;avascript:alert(1)",
+    "data:text/html,<script>alert(1)</script>",
+    "vbscript:msgbox(1)",
+    "http://insecure.example.com/menu",
+    "https://user:pass@evil.example.com/",
+    "https://localhost:3000/internal",
+    "https://evil-google.com/maps",
+    "file:///etc/passwd"
+  ]
+}

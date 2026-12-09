@@ -1,0 +1,214 @@
+import { cp, mkdtemp, readFile, rm } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { describe, expect, it } from 'vitest';
+import { runEventsPipeline } from '../cli/events-runner.js';
+import { evaluateEventAnomalyGate } from '../core/event-anomaly.js';
+import { partitionEventsForArchive } from '../core/event-archive.js';
+import { dedupeEvents } from '../core/event-dedupe.js';
+import { EventSchema, isNewEntity, isNewlyAnnounced, type UbigoEvent } from '../schemas/index.js';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const repoRoot = path.resolve(__dirname, '..', '..', '..');
+
+function makeEvent(id: string, overrides: Partial<UbigoEvent> = {}): UbigoEvent {
+  return EventSchema.parse({
+    id,
+    city: 'ankara',
+    kind: 'event',
+    name: `Etkinlik ${id}`,
+    slug: id,
+    eventType: 'konser',
+    summary: 'Ankara konser gecesi.',
+    startsAt: '2026-12-11T21:00:00+03:00',
+    endsAt: '2026-12-11T23:00:00+03:00',
+    sessions: [
+      {
+        startsAt: '2026-12-11T21:00:00+03:00',
+        endsAt: '2026-12-11T23:00:00+03:00',
+        soldOut: false,
+      },
+    ],
+    venue: {
+      name: 'IF Performance Hall',
+      placeId: 'if-performance-hall-tunus',
+      district: 'Çankaya',
+      neighborhood: 'tunus-bestekar',
+      geo: { lat: 39.9102, lng: 32.8584 },
+    },
+    isFree: false,
+    priceMin: 350,
+    priceMax: 600,
+    currency: 'TRY',
+    tickets: [
+      {
+        provider: 'Bubilet',
+        url: 'https://www.bubilet.com.tr/ankara/etkinlik/test',
+        priceMin: 350,
+        priceMax: 600,
+        soldOut: false,
+      },
+    ],
+    sources: [
+      {
+        source: 'bubilet',
+        externalId: id,
+        url: 'https://www.bubilet.com.tr/ankara/etkinlik/test',
+        fetchedAt: '2026-12-08T08:00:00Z',
+      },
+    ],
+    firstSeen: '2026-12-08T08:00:00Z',
+    lastSeen: '2026-12-08T08:00:00Z',
+    updatedAt: '2026-12-08T08:00:00Z',
+    status: 'active',
+    tags: ['canli-muzik'],
+    verified: false,
+    ...overrides,
+  });
+}
+
+describe('Event Dedupe, Multi-Session/Ticketer Merge, Archiving & Anomaly Gate', () => {
+  it('merges multi-ticketer and multi-session occurrences into a single UbigoEvent card', () => {
+    const bubiletEv = makeEvent('kalben-bub', {
+      name: 'Kalben Akustik Konser',
+      priceMin: 400,
+      priceMax: 700,
+      tickets: [
+        {
+          provider: 'Bubilet',
+          url: 'https://www.bubilet.com.tr/ankara/etkinlik/kalben',
+          priceMin: 400,
+          priceMax: 700,
+          soldOut: false,
+        },
+      ],
+    });
+    const biletinialEv = makeEvent('kalben-bin', {
+      name: 'Kalben Akustik Konser',
+      startsAt: '2026-12-12T21:00:00+03:00',
+      sessions: [{ startsAt: '2026-12-12T21:00:00+03:00', soldOut: false }],
+      priceMin: 420,
+      priceMax: 850,
+      lowStock: true,
+      tickets: [
+        {
+          provider: 'Biletinial',
+          url: 'https://biletinial.com/tr-tr/muzik/kalben',
+          priceMin: 420,
+          priceMax: 850,
+          soldOut: false,
+          lowStock: true,
+        },
+      ],
+      sources: [
+        {
+          source: 'biletinial',
+          externalId: 'kalben-bin',
+          url: 'https://biletinial.com/tr-tr/muzik/kalben',
+          fetchedAt: '2026-12-08T09:00:00Z',
+        },
+      ],
+    });
+
+    const merged = dedupeEvents([bubiletEv], [biletinialEv], '2026-12-08T09:00:00Z');
+    expect(merged.events).toHaveLength(1);
+    const card = merged.events[0];
+    expect(card?.tickets).toHaveLength(2);
+    expect(card?.sessions).toHaveLength(2);
+    expect(card?.priceMin).toBe(400);
+    expect(card?.priceMax).toBe(850);
+    expect(card?.lowStock).toBe(true);
+  });
+
+  it('archives only when all sessions are past and advances startsAt to next upcoming session', () => {
+    const multiSessionActive = makeEvent('multi-active', {
+      startsAt: '2026-12-07T20:00:00+03:00',
+      sessions: [
+        {
+          startsAt: '2026-12-07T20:00:00+03:00',
+          endsAt: '2026-12-07T22:00:00+03:00',
+          soldOut: true,
+        },
+        {
+          startsAt: '2026-12-10T20:00:00+03:00',
+          endsAt: '2026-12-10T22:00:00+03:00',
+          soldOut: false,
+        },
+      ],
+    });
+    const completelyPast = makeEvent('past-ev', {
+      startsAt: '2026-12-05T20:00:00+03:00',
+      endsAt: '2026-12-05T22:00:00+03:00',
+      sessions: [
+        {
+          startsAt: '2026-12-05T20:00:00+03:00',
+          endsAt: '2026-12-05T22:00:00+03:00',
+          soldOut: false,
+        },
+      ],
+    });
+
+    const res = partitionEventsForArchive(
+      [multiSessionActive, completelyPast],
+      new Date('2026-12-08T10:00:00+03:00'),
+    );
+    expect(res.active).toHaveLength(1);
+    expect(res.active[0]?.startsAt).toBe('2026-12-10T20:00:00+03:00');
+    expect(res.archivedCount).toBe(1);
+    expect(res.archivedByMonth.get('2026-12')?.[0]?.status).toBe('past');
+  });
+
+  it('evaluates 7-day NEW and 48-hour Newly Announced badges accurately', () => {
+    const now = new Date('2026-12-08T12:00:00+03:00');
+    expect(isNewEntity('2026-12-03T12:00:00+03:00', now)).toBe(true);
+    expect(isNewEntity('2026-11-29T12:00:00+03:00', now)).toBe(false);
+    expect(isNewlyAnnounced('2026-12-07T18:00:00+03:00', now)).toBe(true);
+    expect(isNewlyAnnounced('2026-12-05T10:00:00+03:00', now)).toBe(false);
+  });
+
+  it('halts event anomaly gate on >40% drop or validation spike and protects current.json', async () => {
+    const prev = Array.from({ length: 10 }, (_, i) => makeEvent(`ev-${i}`));
+    const next = Array.from({ length: 4 }, (_, i) => makeEvent(`ev-${i}`));
+
+    const report = evaluateEventAnomalyGate({
+      previousEvents: prev,
+      nextEvents: next,
+      sourceRuns: [
+        { source: 'bubilet', status: 'ok', rawCount: 10, validCount: 3, skippedCount: 7 },
+      ],
+    });
+    expect(report.passed).toBe(false);
+    expect(report.violations.some((v) => v.code === 'COUNT_DROP_EXCEEDED')).toBe(true);
+    expect(report.violations.some((v) => v.code === 'VALIDATION_FAILURE_SPIKE')).toBe(true);
+
+    const tmpDir = await mkdtemp(path.join(os.tmpdir(), 'ubigo-ev-anomaly-'));
+    try {
+      await cp(path.join(repoRoot, 'data'), path.join(tmpDir, 'data'), { recursive: true });
+      await cp(
+        path.join(repoRoot, 'pipeline', 'fixtures'),
+        path.join(tmpDir, 'pipeline', 'fixtures'),
+        { recursive: true },
+      );
+
+      const before = await readFile(
+        path.join(tmpDir, 'data', 'ankara', 'events', 'current.json'),
+        'utf8',
+      );
+      const outcome = await runEventsPipeline({
+        rootDir: tmpDir,
+        city: 'ankara',
+        fixturesDir: path.join(tmpDir, 'pipeline', 'fixtures', 'events-corrupt'),
+      });
+      expect(outcome.exitCode).toBe(1);
+      expect(outcome.anomalyReport.passed).toBe(false);
+      const after = await readFile(
+        path.join(tmpDir, 'data', 'ankara', 'events', 'current.json'),
+        'utf8',
+      );
+      expect(after).toBe(before);
+    } finally {
+      await rm(tmpDir, { recursive: true, force: true });
+    }
+  });
+});

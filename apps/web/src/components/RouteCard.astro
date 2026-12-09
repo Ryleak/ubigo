@@ -1,0 +1,84 @@
+---
+import Badge from './Badge.astro';
+import { TRAVEL_MODE_LABELS, formatDuration, type RouteItem } from '../lib/data';
+import { ROUTE_THEME_LABELS, buildRouteMapsLegs, summarizeRouteBudget } from '../lib/routes';
+
+export interface Props {
+  route: RouteItem;
+  city?: string;
+}
+
+const { route, city = 'ankara' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const detailUrl = `${base}/${city}/rota/${route.slug}/`;
+const legs = buildRouteMapsLegs(route.stops, route.mode);
+const budgetSummary = summarizeRouteBudget(route.stops);
+const previewStops = route.stops.slice(0, 5);
+const hiddenStopCount = route.stops.length - previewStops.length;
+---
+
+<article class="flex h-full flex-col justify-between gap-4 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-5 transition-[border-color] hover:border-[var(--color-ink)]">
+  <div class="space-y-3">
+    <div class="flex flex-wrap items-center gap-1.5">
+      <Badge variant="accent">{route.stops.length} durak</Badge>
+      {legs.length > 1 && <Badge variant="new">{legs.length} bölüm</Badge>}
+      <Badge variant="neutral">{formatDuration(route.durationMin)}</Badge>
+      <Badge variant="neutral">{TRAVEL_MODE_LABELS[route.mode]}</Badge>
+      <Badge variant="neutral">{ROUTE_THEME_LABELS[route.theme] ?? route.theme}</Badge>
+      {route.guestFriendly && <Badge variant="free">İlk Kez Gelenler</Badge>}
+    </div>
+
+    <div class="space-y-1">
+      <h3 class="text-base font-semibold text-[var(--color-ink)]">
+        <a href={detailUrl} class="hover:text-[var(--color-accent)]">
+          {route.name}
+        </a>
+      </h3>
+      <p class="text-sm leading-relaxed text-[var(--color-muted)]">{route.subtitle}</p>
+    </div>
+
+    <ol class="space-y-1 text-xs text-[var(--color-muted)]">
+      {previewStops.map((stop) => (
+        <li class="flex items-baseline justify-between gap-2">
+          <span class="flex items-baseline gap-2">
+            <span class="font-semibold text-[var(--color-accent-ink)]">{stop.order}.</span>
+            <span class="text-[var(--color-ink)]">{stop.name}</span>
+          </span>
+          <span class="shrink-0 text-[11px] text-[var(--color-muted)]">{stop.stayMin} dk</span>
+        </li>
+      ))}
+    </ol>
+    {hiddenStopCount > 0 && (
+      <p class="text-xs font-medium text-[var(--color-accent-ink)]">
+        +{hiddenStopCount} durak daha (detayda tamamı)
+      </p>
+    )}
+  </div>
+
+  <div class="space-y-3 border-t border-[var(--color-border)] pt-3">
+    <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--color-muted)]">
+      <span>{route.bestTime}</span>
+      <span>{budgetSummary}</span>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
+      <a
+        href={detailUrl}
+        class="inline-flex min-h-10 items-center rounded-lg border border-[var(--color-border)] bg-[var(--color-surface-alt)] px-3 py-1.5 text-[var(--color-ink)] transition-colors hover:border-[var(--color-ink)]"
+      >
+        Detay &amp; QR →
+      </a>
+
+      {legs.map((leg) => (
+        <a
+          href={leg.googleMapsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex min-h-10 shrink-0 items-center rounded-lg bg-[var(--color-accent)] px-3 py-1.5 text-[var(--color-on-accent)] transition-colors hover:bg-[var(--color-accent-hover)]"
+        >
+          {legs.length === 1 ? 'Maps’te Aç ↗' : `Bölüm ${leg.partNumber} ↗`}
+        </a>
+      ))}
+    </div>
+  </div>
+</article>

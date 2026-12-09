@@ -1,0 +1,148 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import QuickSearchBar from '../../components/QuickSearchBar';
+import { ankaraEvents, ankaraNeighborhoods } from '../../lib/data';
+import { EVENT_TYPE_LABELS, formatEventDateParts, formatPriceRange } from '../../lib/events';
+import { buildCanonicalUrl, buildWebsiteJsonLd } from '../../lib/seo';
+import { getSuggestFormUrl } from '../../lib/site';
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.replace(/\/$/, '');
+const suggestFormUrl = getSuggestFormUrl();
+const siteOrigin = (Astro.site?.toString() ?? 'https://ubigo.github.io').replace(/\/$/, '');
+const websiteJsonLd = buildWebsiteJsonLd(
+  siteOrigin,
+  rawBase,
+  buildCanonicalUrl(siteOrigin, rawBase, '/og/ankara.png'),
+);
+
+// Yalnız menüde karşılığı olmayan kısayollar; diğer bölümlere üst/alt menüden gidilir
+const shortcuts = [
+  { label: 'Yemek', href: `${base}/ankara/kesfet/?kategori=yemek` },
+  { label: 'Kahve', href: `${base}/ankara/kesfet/?kategori=kahve` },
+  { label: 'Gece', href: `${base}/ankara/kesfet/?kategori=gece-hayati` },
+];
+
+// Tüm seanslar basılır; saati geçenleri alttaki betik tarayıcıda eler
+const sessions = ankaraEvents
+  .flatMap((ev) => ev.sessions.map((s) => ({ ev, startsAt: s.startsAt, endsAt: s.endsAt })))
+  .sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt));
+---
+
+<BaseLayout
+  title="Ubigo Ankara — Nerede yesek, ne yapsak, nereye gitsek?"
+  ogImage="og/ankara.png"
+  jsonLd={websiteJsonLd}
+  activeNav="ana"
+>
+  <div class="grid gap-10 pt-2 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-center lg:gap-16 lg:py-8">
+    <section aria-labelledby="ana-baslik" class="min-w-0">
+      <h1
+        id="ana-baslik"
+        class="max-w-[12ch] text-[2.75rem] leading-[0.98] font-bold tracking-[-0.03em] sm:text-7xl"
+      >
+        Ankara’da bugün ne yapsak?
+      </h1>
+
+      <div class="mt-6 sm:mt-8">
+        <QuickSearchBar client:load neighborhoods={ankaraNeighborhoods} base={base} />
+      </div>
+
+      <nav aria-label="Arama kısayolları" class="mt-4 flex flex-wrap gap-2">
+        {shortcuts.map((item) => (
+          <a
+            href={item.href}
+            class="inline-flex h-11 items-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] px-5 text-sm font-medium hover:border-[var(--color-ink)]"
+          >
+            {item.label}
+          </a>
+        ))}
+      </nav>
+    </section>
+
+    {sessions.length > 0 && (
+      <section
+        aria-labelledby="etkinlik-baslik"
+        class="min-w-0 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 sm:p-5"
+      >
+        <div class="flex items-center justify-between gap-4">
+          <h2 id="etkinlik-baslik" class="text-xl font-semibold tracking-tight">
+            Yaklaşan etkinlikler
+          </h2>
+          <a
+            href={`${base}/ankara/etkinlik/`}
+            class="shrink-0 py-2 text-sm font-medium text-[var(--color-accent-ink)] underline-offset-4 hover:underline"
+          >
+            Tümünü gör
+          </a>
+        </div>
+        <ul class="mt-1 divide-y divide-[var(--color-border)]">
+          {sessions.map(({ ev, startsAt, endsAt }) => {
+            const d = formatEventDateParts(startsAt);
+            return (
+              <li data-event={ev.slug} data-until={endsAt ?? startsAt} hidden>
+                <a href={`${base}/ankara/etkinlik/${ev.slug}/`} class="group flex gap-4 py-3.5">
+                  <span class="flex h-14 w-12 shrink-0 flex-col items-center justify-center rounded-xl bg-[var(--color-accent-soft)] text-[var(--color-accent-ink)]">
+                    <span class="text-2xl leading-none font-semibold">{d.day}</span>
+                    <span class="text-xs font-medium">{d.month}</span>
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block truncate text-xs text-[var(--color-muted)]">
+                      {d.weekday} {d.time}, {EVENT_TYPE_LABELS[ev.eventType] ?? ev.eventType}
+                    </span>
+                    <span class="block truncate font-semibold group-hover:underline">
+                      {ev.name}
+                    </span>
+                    <span class="block truncate text-sm text-[var(--color-muted)]">
+                      {ev.venue.name} · {formatPriceRange(ev)}
+                    </span>
+                  </span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+        <p id="etkinlik-bos" class="py-4 text-sm text-[var(--color-muted)]" hidden>
+          Yaklaşan etkinlik kalmadı.
+        </p>
+      </section>
+    )}
+  </div>
+
+  {suggestFormUrl && (
+    <section
+      aria-labelledby="oneri-baslik"
+      class="mt-10 flex flex-col gap-4 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-5 sm:flex-row sm:items-center sm:justify-between"
+    >
+      <div>
+        <h2 id="oneri-baslik" class="text-lg font-semibold">
+          Bildiğin bir yer mi var?
+        </h2>
+        <p class="mt-1 text-sm text-[var(--color-muted)]">
+          Mekan, etkinlik ya da rota öner; kontrol edip ekleyelim.
+        </p>
+      </div>
+      <a
+        href={suggestFormUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex h-11 shrink-0 items-center justify-center rounded-xl bg-[var(--color-accent)] px-5 text-sm font-semibold text-[var(--color-on-accent)] hover:bg-[var(--color-accent-hover)]"
+      >
+        Öneri gönder ↗
+      </a>
+    </section>
+  )}
+
+  <script>
+    const shown = new Set<string>();
+    document.querySelectorAll<HTMLLIElement>('[data-until]').forEach((li) => {
+      const slug = li.dataset.event ?? '';
+      if (shown.size >= 4 || shown.has(slug)) return;
+      if (Date.parse(li.dataset.until ?? '') < Date.now()) return;
+      shown.add(slug);
+      li.hidden = false;
+    });
+    const empty = document.getElementById('etkinlik-bos');
+    if (empty) empty.hidden = shown.size > 0;
+  </script>
+</BaseLayout>

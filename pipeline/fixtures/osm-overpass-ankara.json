@@ -1,0 +1,110 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API fixture",
+  "elements": [
+    {
+      "type": "node",
+      "id": 9001001,
+      "lat": 39.90415,
+      "lon": 32.81845,
+      "tags": {
+        "name": "Düveroğlu Kebap",
+        "amenity": "restaurant",
+        "cuisine": "kebab;lahmacun;pide",
+        "addr:street": "Ceyhun Atuf Kansu Caddesi",
+        "addr:housenumber": "58",
+        "addr:suburb": "Balgat",
+        "opening_hours": "Mo-Su 11:00-22:30",
+        "website": "https://duveroglu.example.tr"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9001002,
+      "lat": 39.9048,
+      "lon": 32.8609,
+      "tags": {
+        "name": "Tunalı Kavaklı Kahve<script>alert(1)</script>",
+        "amenity": "cafe",
+        "cuisine": "coffee_shop;dessert",
+        "addr:street": "Tunalı Hilmi Caddesi",
+        "addr:suburb": "Kavaklıdere",
+        "opening_hours": "Mo-Su 08:30-23:30",
+        "outdoor_seating": "yes",
+        "internet_access": "wlan",
+        "website": "http://insecure.example.com/menu",
+        "contact:instagram": "@tunalikavaklikahve"
+      }
+    },
+    {
+      "type": "way",
+      "id": 9001003,
+      "center": { "lat": 39.9102, "lon": 32.8591 },
+      "tags": {
+        "name": "Bestekar Sahne Pub",
+        "amenity": "pub",
+        "addr:street": "Bestekar Sokak",
+        "addr:suburb": "Tunus",
+        "opening_hours": "Mo-Su 16:00-02:00",
+        "live_music": "yes",
+        "outdoor_seating": "yes",
+        "website": "https://bestekarsahne.example.tr"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9001004,
+      "lat": 39.8942,
+      "lon": 32.7021,
+      "tags": {
+        "name": "Çayyolu Labirent Kaçış Evi",
+        "leisure": "escape_game",
+        "addr:street": "Park Caddesi",
+        "addr:suburb": "Çayyolu",
+        "opening_hours": "Mo-Su 12:00-23:00",
+        "website": "javascript:alert(1)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 9001005,
+      "center": { "lat": 39.9389, "lon": 32.8618 },
+      "tags": {
+        "name": "Ankara Kale Seyir Terası",
+        "tourism": "viewpoint",
+        "fee": "no",
+        "addr:suburb": "Ulus"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9001006,
+      "lat": 39.9201,
+      "lon": 32.8245,
+      "tags": {
+        "name": "Eski Bahçeli Kafe",
+        "disused:amenity": "cafe",
+        "addr:suburb": "Bahçelievler"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9001007,
+      "lat": 39.8981,
+      "lon": 32.8552,
+      "tags": {
+        "amenity": "restaurant"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9001008,
+      "lat": 41.0082,
+      "lon": 28.9784,
+      "tags": {
+        "name": "İstanbul Dışı Mekan",
+        "amenity": "restaurant"
+      }
+    }
+  ]
+}

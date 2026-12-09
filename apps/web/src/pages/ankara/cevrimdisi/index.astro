@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Badge from '../../../components/Badge.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout
+  title="Çevrimdışı Mod — Ubigo Ankara"
+  description="İnternet bağlantısı olmadığında önceden önbelleğe alınan Ubigo Ankara sayfalarına ve favorilerine erişebilirsin."
+  activeNav="kesfet"
+  canonicalPath="/ankara/cevrimdisi/"
+  ogImage="og/ankara.png"
+  noindex={true}
+>
+  <section class="mx-auto max-w-2xl space-y-6 rounded-3xl border border-[var(--color-border)] bg-[var(--color-surface)] p-6 sm:p-8">
+    <div class="flex flex-wrap items-center gap-2">
+      <Badge variant="new">Çevrimdışı</Badge>
+      <Badge variant="free">Önbellek Hazır</Badge>
+    </div>
+
+    <h1 class="text-2xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-3xl">
+      İnternet bağlantısı şu an yok
+    </h1>
+
+    <p class="text-sm leading-relaxed text-[var(--color-muted)] sm:text-base">
+      Bu sayfa henüz cihazına önbelleğe alınmamış. Bağlantı geldiğinde otomatik olarak yüklenir; o
+      zamana kadar önceden indirilen temel Ankara rehberine ve yerel favorilerine erişebilirsin.
+    </p>
+
+    <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+      <a
+        href={`${base}/ankara/`}
+        class="inline-flex min-h-11 items-center justify-center rounded-xl bg-[var(--color-accent)] px-4 text-sm font-semibold text-[var(--color-on-accent)] transition-colors hover:bg-[var(--color-accent-hover)]"
+      >
+        Ankara Ana Sayfası
+      </a>
+      <a
+        href={`${base}/ankara/favoriler/`}
+        class="inline-flex min-h-11 items-center justify-center rounded-xl border border-[var(--color-border)] bg-[var(--color-surface-alt)] px-4 text-sm font-semibold text-[var(--color-ink)] transition-colors hover:border-[var(--color-ink)]"
+      >
+        Kayıtlı Favorilerim
+      </a>
+      <a
+        href={`${base}/ankara/kesfet/`}
+        class="inline-flex min-h-11 items-center justify-center rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-4 text-sm font-semibold text-[var(--color-ink)] transition-colors hover:border-[var(--color-ink)]"
+      >
+        Mekan Keşfi
+      </a>
+      <a
+        href={`${base}/ankara/rotalar/`}
+        class="inline-flex min-h-11 items-center justify-center rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-4 text-sm font-semibold text-[var(--color-ink)] transition-colors hover:border-[var(--color-ink)]"
+      >
+        Hazır Rotalar
+      </a>
+    </div>
+  </section>
+</BaseLayout>

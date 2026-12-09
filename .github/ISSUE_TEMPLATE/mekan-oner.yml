@@ -1,0 +1,62 @@
+name: Mekan / Etkinlik / Rota Öner
+description: Ankara'da (veya başka bir şehirde) Ubigo'ya eklenmesini istediğin mekan, gizli cevher, dans gecesi, etkinlik veya rotayı öner.
+title: '[Öneri] '
+labels: ['öneri', 'inceleme-bekliyor']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Önerdiğin yer editör onayından sonra tek tıkla Ubigo'ya eklenir. Reklam veya tanıtım metni yerine gerçek deneyimini yazman yeterli.
+  - type: dropdown
+    id: city
+    attributes:
+      label: Şehir
+      options:
+        - Ankara
+        - Diğer (açıklamada belirt)
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kategori
+      options:
+        - Yeme & İçme
+        - Kahve & Çalışma
+        - Gece Hayatı, İçki & Dans
+        - Kültür, Sanat & Etkinlik
+        - Aktivite & Deneyim
+        - Sinema & Sahne
+        - Gezilecek Yer & Gizli Cevher
+        - Günübirlik Kaçamak
+        - Hazır Rota
+    validations:
+      required: true
+  - type: input
+    id: place_name
+    attributes:
+      label: Mekan / Etkinlik Adı
+      placeholder: 'Örn: Meşhur Ayrancı Pidecisi'
+    validations:
+      required: true
+  - type: input
+    id: neighborhood
+    attributes:
+      label: Semt / İlçe
+      placeholder: 'Örn: Çankaya / Ayrancı'
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Harita veya Resmi Sayfa Linki (HTTPS)
+      placeholder: 'https://maps.google.com/...'
+    validations:
+      required: false
+  - type: textarea
+    id: reason
+    attributes:
+      label: Neden öneriyorsun? (Ne yenir / ne yapılır / kime uygun?)
+      placeholder: 'Örn: Kuşbaşılı pidesi efsane, date veya arkadaş grubu için uygun, fiyat orta...'
+    validations:
+      required: true

@@ -1,0 +1,1474 @@
+[
+  {
+    "id": "ankara-modern-baski-sergisi-dogan-tasdelen-cagdas-sanatlar-merkezi-d6590f",
+    "city": "ankara",
+    "name": "Ankara Modern Baskı Sergisi",
+    "slug": "ankara-modern-baski-sergisi-dogan-tasdelen-cagdas-sanatlar-merkezi-d6590f",
+    "sources": [
+      {
+        "source": "cankaya-kultur",
+        "externalId": "cankaya-csm-sergi",
+        "url": "https://www.cankaya.bel.tr/kultur-sanat/ankara-baski-sergisi",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "sergi",
+    "summary": "Çankaya Çağdaş Sanatlar Merkezi'nde yıl sonu özgün baskı sergisi.",
+    "startsAt": "2026-12-08T10:00:00+03:00",
+    "endsAt": "2026-12-08T19:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T10:00:00+03:00",
+        "endsAt": "2026-12-08T19:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Doğan Taşdelen Çağdaş Sanatlar Merkezi",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9041,
+        "lng": 32.8617
+      }
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Çankaya Kültür",
+        "url": "https://www.cankaya.bel.tr/kultur-sanat/ankara-baski-sergisi",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "isik-ve-mekan-dijital-enstalasyon-cermodern-9a666f",
+    "city": "ankara",
+    "name": "Işık ve Mekan: Dijital Enstalasyon",
+    "slug": "isik-ve-mekan-dijital-enstalasyon-cermodern-9a666f",
+    "sources": [
+      {
+        "source": "cermodern",
+        "externalId": "cermodern-isik-ve-mekan",
+        "url": "https://www.cermodern.org/isik-ve-mekan.html",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["tek-basina", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "sergi",
+    "summary": "CerModern ana galeride ses ve ışık odaklı güncel sanat sergisi.",
+    "startsAt": "2026-12-08T11:00:00+03:00",
+    "endsAt": "2026-12-08T19:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T11:00:00+03:00",
+        "endsAt": "2026-12-08T19:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "CerModern",
+      "placeId": "cermodern-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9329,
+        "lng": 32.8492
+      }
+    },
+    "isFree": false,
+    "priceMin": 120,
+    "priceMax": 120,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CerModern",
+        "url": "https://www.cermodern.org/isik-ve-mekan.html",
+        "priceMin": 120,
+        "priceMax": 120,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "abb-kent-orkestrasi-kis-konseri-genclik-parki-kultur-merkezi-83956e",
+    "city": "ankara",
+    "name": "ABB Kent Orkestrası Kış Konseri",
+    "slug": "abb-kent-orkestrasi-kis-konseri-genclik-parki-kultur-merkezi-83956e",
+    "sources": [
+      {
+        "source": "abb-kultur",
+        "externalId": "abb-genclik-parki-konser",
+        "url": "https://kultursanat.ankara.bel.tr/etkinlik/kent-orkestrasi-kis",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["ekonomik", "canli-muzik", "date-uygun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "summary": "Ankara Büyükşehir Belediyesi Kent Orkestrası'ndan halka açık ücretsiz akşam konseri.",
+    "startsAt": "2026-12-08T19:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T19:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Gençlik Parkı Kültür Merkezi",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9368,
+        "lng": 32.8495
+      }
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "ABB Kültür Sanat",
+        "url": "https://kultursanat.ankara.bel.tr/etkinlik/kent-orkestrasi-kis",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kurk-mantolu-madonna-sinasi-sahnesi-7b91bb",
+    "city": "ankara",
+    "name": "Kürk Mantolu Madonna",
+    "slug": "kurk-mantolu-madonna-sinasi-sahnesi-7b91bb",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "dt-kurk-mantolu-madonna",
+        "url": "https://www.devtiyatro.gov.tr/DevletTiyatrolari/tr/oyun/kurk-mantolu-madonna",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Sabahattin Ali'nin ölümsüz eserinden sahneye uyarlanan iki perdelik oyun.",
+    "startsAt": "2026-12-08T20:00:00+03:00",
+    "endsAt": "2026-12-12T22:10:00+03:00",
+    "announcedAt": "2026-12-07T14:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T20:00:00+03:00",
+        "endsAt": "2026-12-08T22:10:00+03:00",
+        "hall": "Şinasi Sahnesi",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-10T20:00:00+03:00",
+        "endsAt": "2026-12-10T22:10:00+03:00",
+        "hall": "Şinasi Sahnesi",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-12T15:00:00+03:00",
+        "endsAt": "2026-12-12T17:10:00+03:00",
+        "hall": "Şinasi Sahnesi",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-12T20:00:00+03:00",
+        "endsAt": "2026-12-12T22:10:00+03:00",
+        "hall": "Şinasi Sahnesi",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Şinasi Sahnesi",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9038,
+        "lng": 32.8602
+      }
+    },
+    "isFree": false,
+    "priceMin": 115,
+    "priceMax": 115,
+    "currency": "TRY",
+    "lowStock": true,
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://www.devtiyatro.gov.tr/DevletTiyatrolari/tr/oyun/kurk-mantolu-madonna",
+        "priceMin": 115,
+        "priceMax": 115,
+        "soldOut": false,
+        "lowStock": true
+      }
+    ]
+  },
+  {
+    "id": "ankara-acik-mikrofon-stand-up-gecesi-6-45-kaybedenler-kulubu-3be512",
+    "city": "ankara",
+    "name": "Ankara Açık Mikrofon Stand-Up Gecesi",
+    "slug": "ankara-acik-mikrofon-stand-up-gecesi-6-45-kaybedenler-kulubu-3be512",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bub-standup-645",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/acik-mikrofon-645",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "summary": "6:45 sahnesinde yerel komedyenlerle kahkaha dolu salı akşamı.",
+    "startsAt": "2026-12-08T20:30:00+03:00",
+    "endsAt": "2026-12-08T22:30:00+03:00",
+    "announcedAt": "2026-12-07T18:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T20:30:00+03:00",
+        "endsAt": "2026-12-08T22:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "6:45 Kaybedenler Kulübü",
+      "placeId": "6-45-kk-ankara",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9096,
+        "lng": 32.8591
+      }
+    },
+    "isFree": false,
+    "priceMin": 220,
+    "priceMax": 220,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/acik-mikrofon-645",
+        "priceMin": 220,
+        "priceMax": 220,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sali-latin-dans-gecesi-salsa-bachata-alamut-cocktail-bar-fa7e20",
+    "city": "ankara",
+    "name": "Salı Latin Dans Gecesi (Salsa & Bachata)",
+    "slug": "sali-latin-dans-gecesi-salsa-bachata-alamut-cocktail-bar-fa7e20",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-alamut-sali",
+        "url": "https://dansara.app/ankara/alamut-sali-latin-gecesi",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["dans", "date-uygun", "gece-acik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "21:00 başlangıç seviyesi ücretsiz ısınma dersi ardından 01:00'e kadar sosyal dans.",
+    "startsAt": "2026-12-08T21:00:00+03:00",
+    "endsAt": "2026-12-09T01:00:00+03:00",
+    "announcedAt": "2026-12-07T12:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T21:00:00+03:00",
+        "endsAt": "2026-12-09T01:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Alamut Cocktail Bar",
+      "placeId": "alamut-cocktail-bar-latin-sali",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9104,
+        "lng": 32.8587
+      }
+    },
+    "isFree": false,
+    "priceMin": 180,
+    "priceMax": 180,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/ankara/alamut-sali-latin-gecesi",
+        "priceMin": 180,
+        "priceMax": 180,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cagdas-edebiyat-ve-ceviri-bulusmasi-institut-francais-ankara-98ba5c",
+    "city": "ankara",
+    "name": "Çağdaş Edebiyat ve Çeviri Buluşması",
+    "slug": "cagdas-edebiyat-ve-ceviri-bulusmasi-institut-francais-ankara-98ba5c",
+    "sources": [
+      {
+        "source": "ifturquie",
+        "externalId": "if-fransiz-soylesi",
+        "url": "https://www.ifturquie.org/tr/etkinlik/edebiyat-cevirisi-ankara/",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "soylesi",
+    "summary": "Tunus Caddesi'ndeki kültür merkezinde ücretsiz söyleşi ve imza günü.",
+    "startsAt": "2026-12-09T19:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T19:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Institut français Ankara",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9065,
+        "lng": 32.8588
+      }
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Institut français",
+        "url": "https://www.ifturquie.org/tr/etkinlik/edebiyat-cevirisi-ankara/",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "aksam-seramik-torna-ve-kupa-atolyesi-ayranci-seramik-comlek-atolyesi-b82ecf",
+    "city": "ankara",
+    "name": "Akşam Seramik Torna ve Kupa Atölyesi",
+    "slug": "aksam-seramik-torna-ve-kupa-atolyesi-ayranci-seramik-comlek-atolyesi-b82ecf",
+    "sources": [
+      {
+        "source": "spotla",
+        "externalId": "spotla-ayranci-seramik",
+        "url": "https://spotla.com.tr/ankara/ayranci-seramik-kupa",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["tek-basina", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "summary": "Ayrancı'da 2.5 saatlik malzeme dahil uygulamalı seramik atölyesi.",
+    "startsAt": "2026-12-09T19:00:00+03:00",
+    "endsAt": "2026-12-09T21:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T19:00:00+03:00",
+        "endsAt": "2026-12-09T21:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Ayrancı Seramik & Çömlek Atölyesi",
+      "placeId": "ayranci-seramik-camur-atolyesi",
+      "district": "Çankaya",
+      "neighborhood": "ayranci",
+      "geo": {
+        "lat": 39.8992,
+        "lng": 32.8572
+      }
+    },
+    "isFree": false,
+    "priceMin": 650,
+    "priceMax": 650,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Spotla",
+        "url": "https://spotla.com.tr/ankara/ayranci-seramik-kupa",
+        "priceMin": 650,
+        "priceMax": 650,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "bir-delinin-hatira-defteri-kucuk-tiyatro-defc88",
+    "city": "ankara",
+    "name": "Bir Delinin Hatıra Defteri",
+    "slug": "bir-delinin-hatira-defteri-kucuk-tiyatro-defc88",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "dt-ikinci-katil",
+        "url": "https://www.devtiyatro.gov.tr/DevletTiyatrolari/tr/oyun/bir-delinin-hatira-defteri",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Küçük Tiyatro sahnesinde klasik tek kişilik dram.",
+    "startsAt": "2026-12-09T20:00:00+03:00",
+    "endsAt": "2026-12-09T21:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:00:00+03:00",
+        "endsAt": "2026-12-09T21:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Küçük Tiyatro",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9399,
+        "lng": 32.8548
+      }
+    },
+    "isFree": false,
+    "priceMin": 95,
+    "priceMax": 95,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://www.devtiyatro.gov.tr/DevletTiyatrolari/tr/oyun/bir-delinin-hatira-defteri",
+        "priceMin": 95,
+        "priceMax": 95,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "caz-kuartet-aksami-samm-s-bistro-6df70c",
+    "city": "ankara",
+    "name": "Caz Kuartet Akşamı",
+    "slug": "caz-kuartet-aksami-samm-s-bistro-6df70c",
+    "sources": [
+      {
+        "source": "biletmio",
+        "externalId": "bmio-samm-caz",
+        "url": "https://biletmio.com/ankara/caz-kuartet-samms",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun", "romantik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "summary": "Gaziosmanpaşa'da samimi akustik caz akşamı.",
+    "startsAt": "2026-12-09T20:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "SAMM’s Bistro",
+      "placeId": "samm-bistro-caz-gop",
+      "district": "Çankaya",
+      "neighborhood": "gop-filistin",
+      "geo": {
+        "lat": 39.8919,
+        "lng": 32.8732
+      }
+    },
+    "isFree": false,
+    "priceMin": 450,
+    "priceMax": 700,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Biletmio",
+        "url": "https://biletmio.com/ankara/caz-kuartet-samms",
+        "priceMin": 450,
+        "priceMax": 700,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cumhuriyet-mimarisi-ve-ankara-soylesisi-dogan-tasdelen-cagdas-sanatlar-merkezi-5d802b",
+    "city": "ankara",
+    "name": "Cumhuriyet Mimarisi ve Ankara Söyleşisi",
+    "slug": "cumhuriyet-mimarisi-ve-ankara-soylesisi-dogan-tasdelen-cagdas-sanatlar-merkezi-5d802b",
+    "sources": [
+      {
+        "source": "cankaya-kultur",
+        "externalId": "cankaya-soylesi",
+        "url": "https://www.cankaya.bel.tr/kultur-sanat/cumhuriyet-mimarisi-soylesi",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "soylesi",
+    "summary": "Ankara'nın erken dönem modern mimarlığı üzerine ücretsiz halka açık söyleşi.",
+    "startsAt": "2026-12-10T18:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T18:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Doğan Taşdelen Çağdaş Sanatlar Merkezi",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9041,
+        "lng": 32.8617
+      }
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Çankaya Kültür",
+        "url": "https://www.cankaya.bel.tr/kultur-sanat/cumhuriyet-mimarisi-soylesi",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "da-vinci-kutu-oyunu-turnuvasi-2026",
+    "city": "ankara",
+    "name": "Hafta Sonu Catan & Strateji Kutu Oyunu Buluşması",
+    "slug": "da-vinci-kutu-oyunu-turnuvasi-2026",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "da-vinci-catan-2026",
+        "url": "https://spotla.com.tr/ankara",
+        "fetchedAt": "2026-12-08T08:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-11-28T10:00:00Z",
+    "lastSeen": "2026-12-08T08:00:00Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["grup-uygun", "yagmurlu-gun", "ekonomik"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "atolye",
+    "summary": "Bahçelievler Da Vinci Kutu Oyunu Kafesi'nde yeni başlayanlara da açık masa oyunu buluşması.",
+    "startsAt": "2026-12-10T19:00:00+03:00",
+    "endsAt": "2026-12-14T22:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T19:00:00+03:00",
+        "endsAt": "2026-12-10T22:30:00+03:00",
+        "hall": "Üst Kat Masaları",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-14T19:00:00+03:00",
+        "endsAt": "2026-12-14T22:30:00+03:00",
+        "hall": "Üst Kat Masaları",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Da Vinci Kutu Oyunu Kafesi",
+      "placeId": "da-vinci-board-game-cafe-bahcelievler",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9189,
+        "lng": 32.8261
+      }
+    },
+    "isFree": false,
+    "priceMin": 150,
+    "priceMax": 150,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Spotla",
+        "url": "https://spotla.com.tr/ankara",
+        "priceMin": 150,
+        "priceMax": 150,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cso-haftalik-senfoni-konseri-cso-ada-ankara-3c7972",
+    "city": "ankara",
+    "name": "CSO Haftalık Senfoni Konseri",
+    "slug": "cso-haftalik-senfoni-konseri-cso-ada-ankara-3c7972",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "cso-keman-resitali",
+        "url": "https://csoadaankara.gov.tr/etkinlik/cso-haftalik-senfoni",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "summary": "Ana Salon'da romantik dönem senfoni programı.",
+    "startsAt": "2026-12-11T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T20:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "priceMin": 150,
+    "priceMax": 400,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/etkinlik/cso-haftalik-senfoni",
+        "priceMin": 150,
+        "priceMax": 400,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cuma-salsa-bachata-sosyal-gecesi-salsa-ankara-dans-studyosu-db5278",
+    "city": "ankara",
+    "name": "Cuma Salsa & Bachata Sosyal Gecesi",
+    "slug": "cuma-salsa-bachata-sosyal-gecesi-salsa-ankara-dans-studyosu-db5278",
+    "sources": [
+      {
+        "source": "mambo-dance",
+        "externalId": "mambo-cuma-salsa-ankara",
+        "url": "https://mambo.dance/ankara/cuma-salsa-gecesi",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["dans", "date-uygun", "gece-acik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Bahçelievler'de geniş pistli sosyal dans gecesi ve kısa partner work workshop.",
+    "startsAt": "2026-12-11T21:30:00+03:00",
+    "endsAt": "2026-12-12T01:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T21:30:00+03:00",
+        "endsAt": "2026-12-12T01:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Salsa Ankara Dans Stüdyosu",
+      "placeId": "salsa-ankara-cuma-dans-gecesi",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9182,
+        "lng": 32.8248
+      }
+    },
+    "isFree": false,
+    "priceMin": 200,
+    "priceMax": 200,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "MAMBO Dance",
+        "url": "https://mambo.dance/ankara/cuma-salsa-gecesi",
+        "priceMin": 200,
+        "priceMax": 200,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kalben-akustik-konser-if-performance-hall-088ace",
+    "city": "ankara",
+    "name": "Kalben Akustik Konser",
+    "slug": "kalben-akustik-konser-if-performance-hall-088ace",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bub-kalben-if",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/kalben-akustik-if",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      },
+      {
+        "source": "biletinial",
+        "externalId": "bin-kalben-if",
+        "url": "https://biletinial.com/tr-tr/muzik/kalben-akustik-ankara",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "summary": "IF Performance Hall Tunus sahnesinde akustik performans.",
+    "startsAt": "2026-12-11T21:30:00+03:00",
+    "endsAt": "2026-12-11T23:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T21:30:00+03:00",
+        "endsAt": "2026-12-11T23:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "priceMin": 440,
+    "priceMax": 820,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/kalben-akustik-if",
+        "priceMin": 440,
+        "priceMax": 780,
+        "soldOut": false
+      },
+      {
+        "provider": "Biletinial",
+        "url": "https://biletinial.com/tr-tr/muzik/kalben-akustik-ankara",
+        "priceMin": 460,
+        "priceMax": 820,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kite-elektronik-techno-showcase-kite-ankara-7a78e1",
+    "city": "ankara",
+    "name": "Kite Elektronik & Techno Showcase",
+    "slug": "kite-elektronik-techno-showcase-kite-ankara-7a78e1",
+    "sources": [
+      {
+        "source": "mobilet",
+        "externalId": "mob-kite-elektronik",
+        "url": "https://mobilet.com/tr/event/kite-elektronik-showcase/",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "summary": "Tunus Caddesi'nde yerli ve konuk DJ'lerle geç saat elektronik müzik gecesi.",
+    "startsAt": "2026-12-11T23:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T23:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Kite Ankara",
+      "placeId": "kite-ankara-club",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9082,
+        "lng": 32.8576
+      }
+    },
+    "isFree": false,
+    "priceMin": 350,
+    "priceMax": 500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Mobilet",
+        "url": "https://mobilet.com/tr/event/kite-elektronik-showcase/",
+        "priceMin": 350,
+        "priceMax": 500,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "karagoz-ile-hacivat-golge-oyunu-genclik-parki-kultur-merkezi-5b0ad5",
+    "city": "ankara",
+    "name": "Karagöz ile Hacivat Gölge Oyunu",
+    "slug": "karagoz-ile-hacivat-golge-oyunu-genclik-parki-kultur-merkezi-5b0ad5",
+    "sources": [
+      {
+        "source": "abb-kultur",
+        "externalId": "abb-cocuk-tiyatro",
+        "url": "https://kultursanat.ankara.bel.tr/etkinlik/karagoz-hacivat",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["ekonomik", "aile-dostu"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "cocuk",
+    "summary": "Çocuklar ve aileler için geleneksel ücretsiz gölge oyunu gösterisi.",
+    "startsAt": "2026-12-12T14:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T14:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Gençlik Parkı Kültür Merkezi",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9368,
+        "lng": 32.8495
+      }
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "ABB Kültür Sanat",
+        "url": "https://kultursanat.ankara.bel.tr/etkinlik/karagoz-hacivat",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "findikkiran-balesi-ankara-opera-sahnesi-buyuk-tiyatro-4332fe",
+    "city": "ankara",
+    "name": "Fındıkkıran Balesi",
+    "slug": "findikkiran-balesi-ankara-opera-sahnesi-buyuk-tiyatro-4332fe",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-findikkiran",
+        "url": "https://www.operabale.gov.tr/tr-tr/sayfalar/temsil.aspx?id=findikkiran",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "summary": "Çaykovski'nin klasik iki perdelik yılbaşı balesi.",
+    "startsAt": "2026-12-12T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T20:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Ankara Opera Sahnesi (Büyük Tiyatro)",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9369,
+        "lng": 32.8535
+      }
+    },
+    "isFree": false,
+    "priceMin": 220,
+    "priceMax": 450,
+    "currency": "TRY",
+    "lowStock": true,
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://www.operabale.gov.tr/tr-tr/sayfalar/temsil.aspx?id=findikkiran",
+        "priceMin": 220,
+        "priceMax": 450,
+        "soldOut": false,
+        "lowStock": true
+      }
+    ]
+  },
+  {
+    "id": "senfonik-film-muzikleri-gecesi-cso-ada-ankara-3eb849",
+    "city": "ankara",
+    "name": "Senfonik Film Müzikleri Gecesi",
+    "slug": "senfonik-film-muzikleri-gecesi-cso-ada-ankara-3eb849",
+    "sources": [
+      {
+        "source": "u-concert",
+        "externalId": "uc-senfonik-film",
+        "url": "https://u-concert.com/ankara/senfonik-film-muzikleri",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      },
+      {
+        "source": "biletinial",
+        "externalId": "bin-senfonik-film",
+        "url": "https://biletinial.com/tr-tr/muzik/senfonik-film-muzikleri-cso",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "summary": "Dev orkestra eşliğinde sinema tarihinin unutulmaz tema müzikleri.",
+    "startsAt": "2026-12-12T20:30:00+03:00",
+    "endsAt": "2026-12-12T22:45:00+03:00",
+    "announcedAt": "2026-12-07T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T20:30:00+03:00",
+        "endsAt": "2026-12-12T22:45:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "priceMin": 350,
+    "priceMax": 920,
+    "currency": "TRY",
+    "lowStock": true,
+    "tickets": [
+      {
+        "provider": "u-concert",
+        "url": "https://u-concert.com/ankara/senfonik-film-muzikleri",
+        "priceMin": 350,
+        "priceMax": 890,
+        "soldOut": false,
+        "lowStock": true
+      },
+      {
+        "provider": "Biletinial",
+        "url": "https://biletinial.com/tr-tr/muzik/senfonik-film-muzikleri-cso",
+        "priceMin": 380,
+        "priceMax": 920,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cumartesi-bachata-kizomba-sosyal-gecesi-the-rasa-brasserie-6ce505",
+    "city": "ankara",
+    "name": "Cumartesi Bachata & Kizomba Sosyal Gecesi",
+    "slug": "cumartesi-bachata-kizomba-sosyal-gecesi-the-rasa-brasserie-6ce505",
+    "sources": [
+      {
+        "source": "bachatahub",
+        "externalId": "bh-cumartesi-rasa",
+        "url": "https://www.bachatahub.com/en/turkey/ankara/cumartesi-rasa",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["dans", "date-uygun", "gece-acik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Tunalı'da yüksek tavanlı dans pisti ve DJ performansı.",
+    "startsAt": "2026-12-12T22:00:00+03:00",
+    "endsAt": "2026-12-13T02:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T22:00:00+03:00",
+        "endsAt": "2026-12-13T02:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "The Rasa Brasserie",
+      "placeId": "rasa-brasserie-cumartesi-dans",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9049,
+        "lng": 32.8622
+      }
+    },
+    "isFree": false,
+    "priceMin": 220,
+    "priceMax": 220,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BachataHub",
+        "url": "https://www.bachatahub.com/en/turkey/ankara/cumartesi-rasa",
+        "priceMin": 220,
+        "priceMax": 220,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "duman-ankara-konseri-jolly-joker-ankara-6feb67",
+    "city": "ankara",
+    "name": "Duman Ankara Konseri",
+    "slug": "duman-ankara-konseri-jolly-joker-ankara-6feb67",
+    "sources": [
+      {
+        "source": "biletinial",
+        "externalId": "bin-jolly-rock",
+        "url": "https://biletinial.com/tr-tr/muzik/duman-jolly-joker-ankara",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "summary": "Jolly Joker Ankara'da hafta sonu rock konseri.",
+    "startsAt": "2026-12-12T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T22:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Jolly Joker Ankara",
+      "placeId": "jolly-joker-ankara",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.9146,
+        "lng": 32.8562
+      }
+    },
+    "isFree": false,
+    "priceMin": 650,
+    "priceMax": 1200,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Biletinial",
+        "url": "https://biletinial.com/tr-tr/muzik/duman-jolly-joker-ankara",
+        "priceMin": 650,
+        "priceMax": 1200,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "eymir-golu-kis-kosusu-2026",
+    "city": "ankara",
+    "name": "Eymir Gölü 10K Kış Koşusu & Yürüyüş Buluşması",
+    "slug": "eymir-golu-kis-kosusu-2026",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "eymir-kis-kosusu-2026",
+        "url": "https://kultursanat.ankara.bel.tr/etkinlikler",
+        "fetchedAt": "2026-12-08T08:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-01T10:00:00Z",
+    "lastSeen": "2026-12-08T08:00:00Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["ekonomik", "grup-uygun", "aile-dostu", "manzarali"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "spor",
+    "summary": "Araçsız göl çevresi parkurunda amatör koşu grupları ve açık hava yürüyüş etkinliği.",
+    "startsAt": "2026-12-13T09:30:00+03:00",
+    "endsAt": "2026-12-13T12:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T09:30:00+03:00",
+        "endsAt": "2026-12-13T12:00:00+03:00",
+        "hall": "Gölbaşı Orman Girişi",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Eymir Gölü Bisiklet & Kano Turu",
+      "placeId": "eymir-bisiklet-kano-kiralama",
+      "district": "Gölbaşı",
+      "neighborhood": "golbasi",
+      "geo": {
+        "lat": 39.8259,
+        "lng": 32.8289
+      }
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Ücretsiz Katılım",
+        "url": "https://kultursanat.ankara.bel.tr/etkinlikler",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cocuklar-icin-masallarla-muzik-cso-ada-ankara-61d2a5",
+    "city": "ankara",
+    "name": "Çocuklar İçin Masallarla Müzik",
+    "slug": "cocuklar-icin-masallarla-muzik-cso-ada-ankara-61d2a5",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "cso-cocuk-konseri",
+        "url": "https://csoadaankara.gov.tr/etkinlik/masallarla-muzik",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["aile-dostu"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "cocuk",
+    "summary": "Mavi Salon'da 5-11 yaş arası anlatımlı oda müziği.",
+    "startsAt": "2026-12-13T13:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T13:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "priceMin": 120,
+    "priceMax": 120,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/etkinlik/masallarla-muzik",
+        "priceMin": 120,
+        "priceMax": 120,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "hafta-sonu-analog-fotograf-atolyesi-cermodern-d30175",
+    "city": "ankara",
+    "name": "Hafta Sonu Analog Fotoğraf Atölyesi",
+    "slug": "hafta-sonu-analog-fotograf-atolyesi-cermodern-d30175",
+    "sources": [
+      {
+        "source": "cermodern",
+        "externalId": "cermodern-seramik-atolye",
+        "url": "https://www.cermodern.org/analog-atolye.html",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["tek-basina", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "summary": "Karanlık oda baskı teknikleriyle giriş seviyesi hafta sonu atölyesi.",
+    "startsAt": "2026-12-13T14:00:00+03:00",
+    "endsAt": "2026-12-13T17:00:00+03:00",
+    "announcedAt": "2026-12-07T16:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T14:00:00+03:00",
+        "endsAt": "2026-12-13T17:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "CerModern",
+      "placeId": "cermodern-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9329,
+        "lng": 32.8492
+      }
+    },
+    "isFree": false,
+    "priceMin": 450,
+    "priceMax": 450,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CerModern",
+        "url": "https://www.cermodern.org/analog-atolye.html",
+        "priceMin": 450,
+        "priceMax": 450,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ankara-kis-caz-festivali-cso-2026",
+    "city": "ankara",
+    "name": "Ankara Kış Caz Festivali — Açılış Gecesi",
+    "slug": "ankara-kis-caz-festivali-cso-2026",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ankara-kis-caz-festivali-2026",
+        "url": "https://csoadaankara.gov.tr/etkinlikler",
+        "fetchedAt": "2026-12-08T08:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T16:00:00Z",
+    "lastSeen": "2026-12-08T08:00:00Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun", "romantik", "misafir-icin"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "CSO Ada Ankara Mavi Salon'da yerli ve uluslararası caz üçlüleriyle kış festivali açılışı.",
+    "startsAt": "2026-12-13T20:00:00+03:00",
+    "endsAt": "2026-12-13T23:00:00+03:00",
+    "announcedAt": "2026-12-07T16:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T20:00:00+03:00",
+        "endsAt": "2026-12-13T23:00:00+03:00",
+        "hall": "Mavi Salon",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "priceMin": 320,
+    "priceMax": 700,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/etkinlikler",
+        "priceMin": 320,
+        "priceMax": 680,
+        "soldOut": false
+      },
+      {
+        "provider": "Biletinial",
+        "url": "https://biletinial.com/tr-tr/muzik/ankara-kis-caz-festivali",
+        "priceMin": 350,
+        "priceMax": 700,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "la-boheme-operasi-ankara-opera-sahnesi-buyuk-tiyatro-8b6498",
+    "city": "ankara",
+    "name": "La Bohème Operası",
+    "slug": "la-boheme-operasi-ankara-opera-sahnesi-buyuk-tiyatro-8b6498",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-la-boheme",
+        "url": "https://www.operabale.gov.tr/tr-tr/sayfalar/temsil.aspx?id=la-boheme",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "summary": "Giacomo Puccini'nin dört perdelik başyapıtı Ankara Opera Sahnesi'nde.",
+    "startsAt": "2026-12-15T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Ankara Opera Sahnesi (Büyük Tiyatro)",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9369,
+        "lng": 32.8535
+      }
+    },
+    "isFree": false,
+    "priceMin": 180,
+    "priceMax": 380,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://www.operabale.gov.tr/tr-tr/sayfalar/temsil.aspx?id=la-boheme",
+        "priceMin": 180,
+        "priceMax": 380,
+        "soldOut": false
+      }
+    ]
+  }
+]

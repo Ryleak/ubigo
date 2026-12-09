@@ -1,0 +1,95 @@
+[
+  {
+    "id": "cso-ada-ankara",
+    "city": "ankara",
+    "name": "CSO Ada Ankara",
+    "slug": "cso-ada-ankara",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "cso-ada-ankara",
+        "url": "https://www.google.com/maps/search/?api=1&query=CSO%20Ada%20Ankara%20Ulus%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/879793992",
+        "url": "https://www.openstreetmap.org/way/879793992",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "romantik", "misafir-icin", "yagmurlu-gun", "canli-muzik"],
+    "verified": true,
+    "kind": "sight",
+    "category": "etkinlik",
+    "subcategories": ["Konser Salonu", "Klasik Müzik", "Kültür Merkezi"],
+    "summary": "Dünya standartlarında akustiğe sahip dev konser kampüsü; haftalık senfoni ve özel konserler.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Talatpaşa Bulvarı No:38, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9355,
+      "lng": 32.8498
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 10:00-22:30",
+    "score": 97,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=CSO%20Ada%20Ankara%20Ulus%20Ankara"
+    }
+  },
+  {
+    "id": "cermodern-ankara",
+    "city": "ankara",
+    "name": "CerModern",
+    "slug": "cermodern-ankara",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "cermodern-ankara",
+        "url": "https://www.google.com/maps/search/?api=1&query=CerModern%20Ulus%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/435399786",
+        "url": "https://www.openstreetmap.org/way/435399786",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "yagmurlu-gun", "tek-basina", "misafir-icin"],
+    "verified": true,
+    "kind": "sight",
+    "category": "etkinlik",
+    "subcategories": ["Sergi", "Galeri", "Açık Hava Sineması"],
+    "summary": "Eski tren bakım atölyesinden dönüşen çağdaş sanat merkezi; sergiler, atölyeler ve yazlık sinema.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Altınsoy Cad. No:3 Sıhhiye, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9329,
+      "lng": 32.8492
+    },
+    "priceLevel": 2,
+    "openingHours": "Tu-Su 10:00-18:00",
+    "score": 95,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=CerModern%20Ulus%20Ankara",
+      "website": "https://www.cermodern.org/"
+    }
+  }
+]

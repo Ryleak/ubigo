@@ -1,0 +1,143 @@
+[
+  {
+    "id": "buyukada-heybeliada",
+    "city": "istanbul",
+    "name": "Büyükada & Heybeliada (Prens Adaları)",
+    "slug": "buyukada-heybeliada",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-dt-adalar",
+        "url": "https://www.sehirhatlari.istanbul/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["aile-dostu", "date-uygun", "manzarali"],
+    "verified": true,
+    "kind": "daytrip",
+    "region": "Adalar",
+    "summary": "Motorlu taşıtsız çam kokulu yollar, tarihi köşkler, bisiklet turu ve Aya Yorgi tepesi.",
+    "geo": {
+      "lat": 40.8693,
+      "lng": 29.1243
+    },
+    "distanceKm": 24,
+    "driveMin": 55,
+    "bestSeasons": ["ilkbahar", "yaz", "sonbahar"],
+    "whatToEat": ["Ada dondurması", "Sahilde balık & meze", "Fırından sıcak poğaça"],
+    "whatToDo": ["Büyükada bisiklet turu", "Aya Yorgi tepesi yürüyüşü", "Heybeliada Değirmenburnu"],
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Buyukada+Istanbul",
+      "transitUrl": "https://www.rome2rio.com/s/Istanbul/B%C3%BCy%C3%BCkada"
+    }
+  },
+  {
+    "id": "polonezkoy-tabiat-parki",
+    "city": "istanbul",
+    "name": "Polonezköy Tabiat Parkı",
+    "slug": "polonezkoy-tabiat-parki",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-dt-polonezkoy",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["aile-dostu", "evcil-hayvan", "gizli-cevher"],
+    "verified": true,
+    "kind": "daytrip",
+    "region": "Beykoz",
+    "summary": "Şehir merkezine 40 dakikada orman içi yürüyüş parkuru, köy kahvaltısı ve sakin bahçeler.",
+    "geo": {
+      "lat": 41.1146,
+      "lng": 29.2149
+    },
+    "distanceKm": 32,
+    "driveMin": 45,
+    "bestSeasons": ["ilkbahar", "yaz", "sonbahar", "kis"],
+    "whatToEat": ["Polonezköy vişneli pastası", "Köy kahvaltısı"],
+    "whatToDo": ["5 km tabiat yürüyüş parkuru", "Zofia Rızı Anı Evi", "Cam Sanat Merkezi"],
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Polonezkoy+Tabiat+Parki"
+    }
+  },
+  {
+    "id": "sile-agva",
+    "city": "istanbul",
+    "name": "Şile Feneri & Ağva Göksu Nehri",
+    "slug": "sile-agva",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-dt-sile-agva",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["date-uygun", "manzarali"],
+    "verified": true,
+    "kind": "daytrip",
+    "region": "Şile / Ağva",
+    "summary": "Karadeniz kıyısında tarihi deniz feneri, Ağlayan Kaya ve nehir kenarında kano keyfi.",
+    "geo": {
+      "lat": 41.1355,
+      "lng": 29.8453
+    },
+    "distanceKm": 96,
+    "driveMin": 95,
+    "bestSeasons": ["ilkbahar", "yaz", "sonbahar"],
+    "whatToEat": ["Karadeniz kalkan & palamut", "Şile bezi çarşısında gözleme"],
+    "whatToDo": ["Şile Feneri ziyareti", "Göksu nehir bisikleti/kano", "Kilimli Koyu yürüyüşü"],
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Agva+Goksu+Sile"
+    }
+  },
+  {
+    "id": "belgrad-ormani-garipce",
+    "city": "istanbul",
+    "name": "Belgrad Ormanı & Garipçe Koyu",
+    "slug": "belgrad-ormani-garipce",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-dt-belgrad",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["aile-dostu", "ekonomik", "manzarali"],
+    "verified": true,
+    "kind": "daytrip",
+    "region": "Sarıyer",
+    "summary": "Sabah Neşet Suyu koşu/yürüyüş parkuru ardından Karadeniz boğaz girişinde balıkçı köyü.",
+    "geo": {
+      "lat": 41.1869,
+      "lng": 28.9936
+    },
+    "distanceKm": 28,
+    "driveMin": 40,
+    "bestSeasons": ["ilkbahar", "sonbahar", "yaz", "kis"],
+    "whatToEat": ["Garipçe’de köy kahvaltısı", "Taze Karadeniz balığı"],
+    "whatToDo": ["Neşet Suyu 6 km parkur", "Atatürk Arboretumu", "Garipçe Kalesi manzarası"],
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Belgrad+Ormani+Sariyer"
+    }
+  }
+]

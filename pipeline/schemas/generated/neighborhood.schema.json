@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "slug": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 120,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": {},
+    "district": {},
+    "geo": {
+      "type": "object",
+      "properties": {
+        "lat": {
+          "type": "number",
+          "minimum": 35.8,
+          "maximum": 42.2
+        },
+        "lng": {
+          "type": "number",
+          "minimum": 25.6,
+          "maximum": 44.9
+        }
+      },
+      "required": ["lat", "lng"],
+      "additionalProperties": false
+    },
+    "neighbors": {
+      "minItems": 1,
+      "maxItems": 10,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 120,
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "vibe": {}
+  },
+  "required": ["slug", "name", "district", "geo", "neighbors", "vibe"],
+  "additionalProperties": false
+}

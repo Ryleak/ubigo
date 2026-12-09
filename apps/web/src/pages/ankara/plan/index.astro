@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import PlanWizardApp from '../../../components/PlanWizardApp';
+import { ankaraEvents, ankaraMovies, ankaraNeighborhoods, ankaraWeather } from '../../../lib/data';
+import { getPlanDataset } from '../../../lib/plan-data';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// Mekanlar sayfaya gömülmez; sihirbaz gereken semt parçalarını tembel yükler.
+const { manifest } = getPlanDataset('ankara');
+---
+
+<BaseLayout
+  title="Ankara Plan Yap Sihirbazı — Ubigo"
+  description="Kiminle, ne kadar, ne zaman, bütçe ve semt seç; birkaç saatlik, tam gün ya da hafta sonu Ankara planını açık saatlere ve mesafeye göre hazırla, paylaş veya takvime ekle."
+  activeNav="plan"
+  canonicalPath="/ankara/plan/"
+  ogImage="og/plan.png"
+>
+  <div class="space-y-6">
+    <PageHeader
+      title="Plan yap"
+      lede="Birkaç saatlik, tam gün ya da hafta sonu planını açık saatlere ve mesafeye göre çıkaralım."
+    />
+
+    <PlanWizardApp
+      client:load
+      manifest={manifest}
+      events={ankaraEvents}
+      movies={ankaraMovies}
+      neighborhoods={ankaraNeighborhoods}
+      weather={ankaraWeather}
+      base={base}
+      city="ankara"
+      cityName="Ankara"
+    />
+  </div>
+</BaseLayout>

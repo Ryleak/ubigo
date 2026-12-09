@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "fsq_id": "4f8a9100e4b0123456789abc",
+      "name": "Ayrancı Taş Fırın Pide & Lahmacun",
+      "geocodes": { "main": { "latitude": 39.89782, "longitude": 32.85483 } },
+      "location": {
+        "formatted_address": "Hoşdere Cad., Ayrancı, Çankaya, Ankara",
+        "locality": "Ayrancı"
+      },
+      "categories": [{ "id": 13352, "name": "Turkish Restaurant" }],
+      "price": 2,
+      "rating": 8.9,
+      "stats": { "total_ratings": 140 },
+      "hours": { "display": "Mo-Su 11:00-22:30" }
+    },
+    {
+      "fsq_id": "5b1c2200e4b0987654321def",
+      "name": "GOP Teras Roastery<img src=x onerror=alert(1)>",
+      "geocodes": { "main": { "latitude": 39.8938, "longitude": 32.8715 } },
+      "location": {
+        "formatted_address": "Filistin Cad., Gaziosmanpaşa, Çankaya, Ankara",
+        "locality": "Gaziosmanpaşa"
+      },
+      "categories": [{ "id": 13034, "name": "Coffee Shop" }],
+      "website": "https://gopteras.example.tr",
+      "price": 2,
+      "rating": 8.4,
+      "stats": { "total_ratings": 85 }
+    }
+  ]
+}

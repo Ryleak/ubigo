@@ -1,0 +1,132 @@
+[
+  {
+    "id": "kizlaragasi-han-kahvesi",
+    "city": "izmir",
+    "name": "Kızlarağası Hanı Fincanda Pişen Kahve",
+    "slug": "kizlaragasi-han-kahvesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izmir-kizlaragasi-han-kahvesi",
+        "url": "https://www.google.com/maps/search/?api=1&query=K%C4%B1zlara%C4%9Fas%C4%B1%20Han%C4%B1%20Fincanda%20Pi%C5%9Fen%20Kahve%20Konak",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["misafir-icin", "ekonomik", "bahce-teras"],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": ["Türk Kahvesi", "Tarihi Han"],
+    "summary": "1744 tarihli Kemeraltı hanı avlusunda közde ve fincanda pişen sakızlı Türk kahvesi.",
+    "district": "Konak",
+    "neighborhood": "konak-kemeralti",
+    "neighborhoodLabel": "Konak & Kemeraltı",
+    "address": "871 Sok. Kızlarağası Hanı No:19, Kemeraltı/Konak/İzmir",
+    "geo": {
+      "lat": 38.4201,
+      "lng": 27.1312
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 09:00-19:30",
+    "score": 92,
+    "badges": ["gizli-cevher", "mahalle-favorisi"],
+    "features": {
+      "outdoor": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=K%C4%B1zlara%C4%9Fas%C4%B1%20Han%C4%B1%20Fincanda%20Pi%C5%9Fen%20Kahve%20Konak%20%26%20Kemeralt%C4%B1"
+    }
+  },
+  {
+    "id": "baristocrat-alsancak",
+    "city": "izmir",
+    "name": "Baristocrat 3rd Wave Cafe",
+    "slug": "baristocrat-alsancak",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izmir-baristocrat-alsancak",
+        "url": "https://www.google.com/maps/search/?api=1&query=Baristocrat%203rd%20Wave%20Cafe%20Konak",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["sessiz-calisma", "tek-basina", "date-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": ["3. Dalga Kahve", "Çalışma Kafesi"],
+    "summary": "Kültür Mahallesi’nde sessiz sokakta V60 demleme, taze kruvasan ve laptop dostu masalar.",
+    "district": "Konak",
+    "neighborhood": "alsancak",
+    "neighborhoodLabel": "Alsancak",
+    "address": "1382 Sok. No:12, Alsancak/Konak/İzmir",
+    "geo": {
+      "lat": 38.4352,
+      "lng": 27.1449
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 08:30-22:30",
+    "score": 91,
+    "badges": ["editor-secimi"],
+    "features": {
+      "outdoor": true,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Baristocrat%203rd%20Wave%20Cafe%20Alsancak"
+    }
+  },
+  {
+    "id": "poka-coffee-bostanli",
+    "city": "izmir",
+    "name": "Poka Coffee Roasters",
+    "slug": "poka-coffee-bostanli",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izmir-poka-coffee-bostanli",
+        "url": "https://www.google.com/maps/search/?api=1&query=Poka%20Coffee%20Roasters%20Kar%C5%9F%C4%B1yaka",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["evcil-hayvan", "bahce-teras", "sessiz-calisma"],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": ["3. Dalga Kahve", "Kahve Kavurucusu"],
+    "summary": "Bostanlı sokaklarında evcil hayvan dostu bahçesi ve kendi kavurduğu nitelikli çekirdeklerle.",
+    "district": "Karşıyaka",
+    "neighborhood": "bostanli",
+    "neighborhoodLabel": "Bostanlı",
+    "address": "Bestekar Yusuf Nalkesen Sok. No:18, Bostanlı/Karşıyaka/İzmir",
+    "geo": {
+      "lat": 38.4576,
+      "lng": 27.0994
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 08:30-23:00",
+    "score": 90,
+    "badges": ["mahalle-favorisi"],
+    "features": {
+      "outdoor": true,
+      "pets": true,
+      "wifi": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Poka%20Coffee%20Roasters%20Bostanl%C4%B1"
+    }
+  }
+]

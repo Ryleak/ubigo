@@ -1,0 +1,407 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Badge from '../../../components/Badge.astro';
+import MovieDetailActions from '../../../components/MovieDetailActions';
+import MoviePoster from '../../../components/MoviePoster';
+import PlaceCard from '../../../components/PlaceCard.astro';
+import {
+  ankaraMovies,
+  getNearbyDiningForCinema,
+  type MovieItem,
+  type MovieShowtime,
+} from '../../../lib/data';
+import { formatEventDateTimeTr, getIstanbulDateKey } from '../../../lib/events';
+import { formatDistance } from '../../../lib/geo';
+import { buildGoogleCalendarUrl } from '../../../lib/ics';
+import {
+  LANGUAGE_LABELS,
+  formatMovieReleaseDateTr,
+  formatRuntimeTr,
+  getCinemaHallInfo,
+  hasRealTmdbId,
+  isMovieUpcoming,
+} from '../../../lib/movies';
+import { buildReportFormUrl, isSafeHttpsUrl } from '../../../lib/site';
+import { buildCanonicalUrl, buildMovieJsonLd } from '../../../lib/seo';
+
+export function getStaticPaths() {
+  return ankaraMovies.map((movie) => ({
+    params: { slug: movie.slug },
+    props: { movie },
+  }));
+}
+
+export interface Props {
+  movie: MovieItem;
+}
+
+const { movie } = Astro.props;
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.replace(/\/$/, '');
+const siteOrigin = (Astro.site?.toString() ?? 'https://ubigo.github.io').replace(/\/$/, '');
+const moviePath = `/ankara/sinema/${movie.slug}/`;
+const ogImagePath = `og/sinema/${movie.slug}.png`;
+const movieJsonLd = buildMovieJsonLd(
+  movie,
+  buildCanonicalUrl(siteOrigin, rawBase, moviePath),
+  buildCanonicalUrl(siteOrigin, rawBase, `/${ogImagePath}`),
+);
+const todayKey = getIstanbulDateKey(new Date()) || new Date().toISOString().slice(0, 10);
+const upcoming = isMovieUpcoming(movie, todayKey);
+const runtimeLabel = formatRuntimeTr(movie.runtimeMin);
+const reportUrl = buildReportFormUrl(`${movie.name} (/ankara/sinema/${movie.slug}/)`);
+
+// Group showtimes chronologically by cinema hall
+const showtimesByHall = new Map<string, { cinemaName: string; items: MovieShowtime[] }>();
+for (const st of movie.showtimes) {
+  const existing = showtimesByHall.get(st.cinemaId);
+  if (existing) {
+    existing.items.push(st);
+  } else {
+    showtimesByHall.set(st.cinemaId, { cinemaName: st.cinemaName, items: [st] });
+  }
+}
+
+const primaryCinemaId = movie.showtimes[0]?.cinemaId ?? 'buyulu-fener-sinemasi-kizilay';
+const primaryHall = getCinemaHallInfo(primaryCinemaId);
+const nearbyDining = getNearbyDiningForCinema(primaryCinemaId, 3);
+const tmdbMovieUrl = hasRealTmdbId(movie)
+  ? `https://www.themoviedb.org/movie/${movie.tmdbId}`
+  : null;
+const primarySourceUrl = movie.sources.find((src) => isSafeHttpsUrl(src.url))?.url;
+---
+
+<BaseLayout
+  title={`${movie.name} — Ubigo Ankara Sinema`}
+  description={
+    movie.overview ??
+    `${movie.name} (${movie.originalTitle}) Ankara sinema seansları, salonlar ve vizyon bilgileri.`
+  }
+  activeNav="sinema"
+  canonicalPath={moviePath}
+  ogImage={ogImagePath}
+  ogType="article"
+  jsonLd={movieJsonLd}
+>
+  <article class="space-y-10">
+    <a
+      href={`${base}/ankara/sinema/`}
+      class="-ml-1 inline-flex h-9 items-center gap-1 rounded-lg px-1 text-sm text-[var(--color-muted)] hover:text-[var(--color-ink)]"
+    >
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 20 20"
+        class="h-4 w-4"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+      >
+        <path d="M12.5 4.5 7 10l5.5 5.5" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      Sinema
+    </a>
+
+    <header class="grid grid-cols-1 gap-6 rounded-3xl border border-[var(--color-border)] bg-[var(--color-surface)] p-6 sm:grid-cols-[200px_1fr] sm:p-8">
+      <div class="mx-auto w-44 sm:mx-0 sm:w-full">
+        <MoviePoster
+          client:load
+          title={movie.name}
+          originalTitle={movie.originalTitle}
+          posterUrl={movie.posterUrl}
+          genres={movie.genres}
+          releaseYear={movie.releaseDateTR.slice(0, 4)}
+          isIndependent={movie.isIndependent}
+          size="detail"
+        />
+      </div>
+
+      <div class="space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          {movie.isNewThisWeek && <Badge variant="new">Bu hafta vizyonda</Badge>}
+          {movie.isIndependent && <Badge variant="gem">Bağımsız / Başka Sinema</Badge>}
+          {upcoming && <Badge variant="accent">Yakında</Badge>}
+          {movie.tmdbRating !== undefined && (
+            <Badge variant="neutral">TMDB Puanı: {movie.tmdbRating.toFixed(1)}/10</Badge>
+          )}
+          {runtimeLabel && <Badge variant="neutral">Süre: {runtimeLabel}</Badge>}
+        </div>
+
+        <div class="space-y-1">
+          <h1 class="text-[2rem] leading-[1.05] font-semibold tracking-[-0.02em] sm:text-5xl">
+            {movie.name}
+          </h1>
+          {movie.originalTitle !== movie.name && (
+            <p class="text-sm font-medium text-[var(--color-muted)]">
+              Orijinal Adı: {movie.originalTitle}
+            </p>
+          )}
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 text-xs font-semibold text-[var(--color-muted)]">
+          <span>Türkiye Vizyon Tarihi: {formatMovieReleaseDateTr(movie.releaseDateTR)}</span>
+          <span aria-hidden="true">·</span>
+          <span>Türler: {movie.genres.join(', ')}</span>
+        </div>
+
+        {movie.overview && (
+          <p class="max-w-3xl text-base leading-relaxed text-[var(--color-muted)]">
+            {movie.overview}
+          </p>
+        )}
+
+        <MovieDetailActions
+          client:load
+          movieId={movie.id}
+          slug={movie.slug}
+          title={movie.name}
+          overview={movie.overview}
+          runtimeMin={movie.runtimeMin}
+          showtimes={movie.showtimes}
+        />
+      </div>
+    </header>
+
+    <div class="grid grid-cols-1 gap-10 lg:grid-cols-3 lg:gap-12">
+      {/* Showtimes grouped by Ankara cinema hall */}
+      <section
+        aria-labelledby="seanslar-baslik"
+        class="space-y-5 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-6 lg:col-span-2"
+      >
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h2
+            id="seanslar-baslik"
+            class="text-[1.375rem] leading-tight font-semibold tracking-tight"
+          >
+            Ankara Salonları &amp; Seans Saatleri ({movie.showtimes.length} seans)
+          </h2>
+          <a
+            href={`${base}/ankara/sinema/`}
+            class="text-xs font-semibold text-[var(--color-accent-ink)] hover:underline"
+          >
+            Tüm vizyon filmleri
+          </a>
+        </div>
+
+        {movie.showtimes.length === 0 ? (
+          <div class="space-y-2 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface-alt)] p-5 text-sm text-[var(--color-muted)]">
+            <p class="font-semibold text-[var(--color-ink)]">
+              Henüz Ankara salon seansları açıklanmadı.
+            </p>
+            <p>
+              Film {formatMovieReleaseDateTr(movie.releaseDateTR)} tarihinde vizyona girdiğinde
+              Büyülü Fener, Kült Kavaklıdere, Paribu Cineverse ve Cinemapink programları otomatik
+              eklenir.
+            </p>
+          </div>
+        ) : (
+          <div class="space-y-4">
+            {[...showtimesByHall.entries()].map(([cinemaId, group]) => {
+              const hallInfo = getCinemaHallInfo(cinemaId);
+              return (
+                <div class="space-y-3 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface-alt)] p-4">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                      <h3 class="text-base font-semibold text-[var(--color-ink)]">
+                        {hallInfo?.placeId ? (
+                          <a
+                            href={`${base}/ankara/mekan/${hallInfo.placeId}/`}
+                            class="text-[var(--color-accent-ink)] hover:underline"
+                          >
+                            {group.cinemaName}
+                          </a>
+                        ) : (
+                          group.cinemaName
+                        )}
+                      </h3>
+                      {hallInfo && (
+                        <p class="text-xs text-[var(--color-muted)]">
+                          {hallInfo.neighborhoodLabel} · {hallInfo.district}
+                        </p>
+                      )}
+                    </div>
+                    {hallInfo?.isIndependent && <Badge variant="gem">Bağımsız Sinema</Badge>}
+                  </div>
+
+                  <ul class="space-y-2">
+                    {group.items.map((st) => {
+                      const safeTicketUrl = isSafeHttpsUrl(st.ticketUrl) ? st.ticketUrl : undefined;
+                      const gCalUrl = buildGoogleCalendarUrl({
+                        id: `${movie.id}-${st.cinemaId}`,
+                        name: `${movie.name} (${st.format})`,
+                        summary: movie.overview,
+                        startsAt: st.startsAt,
+                        venueName: st.cinemaName,
+                        district: 'Ankara',
+                        hall: st.format,
+                        ticketUrl: safeTicketUrl,
+                      });
+
+                      return (
+                        <li class="flex flex-col justify-between gap-2 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-3.5 py-2.5 sm:flex-row sm:items-center">
+                          <div class="flex flex-wrap items-center gap-2 text-xs">
+                            <span class="text-sm font-semibold text-[var(--color-ink)]">
+                              {formatEventDateTimeTr(st.startsAt)}
+                            </span>
+                            <Badge variant="accent">{st.format}</Badge>
+                            <Badge variant="neutral">
+                              {LANGUAGE_LABELS[st.language] ?? st.language}
+                            </Badge>
+                          </div>
+
+                          <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
+                            {safeTicketUrl && (
+                              <a
+                                href={safeTicketUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-flex min-h-10 items-center rounded-lg bg-[var(--color-accent)] px-3 text-[var(--color-on-accent)] hover:bg-[var(--color-accent-hover)]"
+                              >
+                                Bilet Al ↗
+                              </a>
+                            )}
+                            <a
+                              href={gCalUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              class="inline-flex min-h-10 items-center rounded-lg border border-[var(--color-border)] px-3 text-[var(--color-ink)] hover:border-[var(--color-ink)]"
+                            >
+                              Takvim ↗
+                            </a>
+                          </div>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
+        )}
+      </section>
+
+      {/* Right Column: Film Metadata & TMDB Attribution */}
+      <aside class="space-y-4 border-t border-[var(--color-border)] pt-6">
+        <h2 class="text-[1.375rem] leading-tight font-semibold tracking-tight">
+          Film Künyesi &amp; Kaynak
+        </h2>
+        <dl class="space-y-3 text-sm">
+          <div>
+            <dt class="text-sm font-medium text-[var(--color-muted)]">Vizyon Tarihi (TR)</dt>
+            <dd class="mt-0.5 font-semibold text-[var(--color-ink)]">
+              {formatMovieReleaseDateTr(movie.releaseDateTR)}
+            </dd>
+          </div>
+          {runtimeLabel && (
+            <div>
+              <dt class="text-sm font-medium text-[var(--color-muted)]">Süre</dt>
+              <dd class="mt-0.5 text-[var(--color-ink)]">{runtimeLabel}</dd>
+            </div>
+          )}
+          {movie.tmdbRating !== undefined && (
+            <div>
+              <dt class="text-sm font-medium text-[var(--color-muted)]">TMDB Puanı</dt>
+              <dd class="mt-0.5 font-semibold text-[var(--color-ink)]">
+                {movie.tmdbRating.toFixed(1)} / 10
+              </dd>
+            </div>
+          )}
+          <div>
+            <dt class="text-sm font-medium text-[var(--color-muted)]">Türler</dt>
+            <dd class="mt-1 flex flex-wrap gap-1.5">
+              {movie.genres.map((g) => (
+                <a
+                  href={`${base}/ankara/sinema/?tur=${encodeURIComponent(g)}`}
+                  class="rounded-md bg-[var(--color-surface-alt)] px-2.5 py-0.5 text-xs font-semibold text-[var(--color-ink)] hover:text-[var(--color-accent)]"
+                >
+                  {g}
+                </a>
+              ))}
+            </dd>
+          </div>
+        </dl>
+
+        <div class="space-y-2 border-t border-[var(--color-border)] pt-3 text-xs text-[var(--color-muted)]">
+          {tmdbMovieUrl ? (
+            <p>
+              Bu film sayfası{' '}
+              <a
+                href={tmdbMovieUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="font-semibold text-[var(--color-accent-ink)] underline underline-offset-2"
+              >
+                TMDB (#{movie.tmdbId}) ↗
+              </a>{' '}
+              ve Ankara salon programlarından derlenmiştir. Bu ürün TMDB API&apos;sini
+              kullanmaktadır ancak TMDB tarafından onaylanmamıştır.
+            </p>
+          ) : (
+            <p>
+              Bu film sayfası Ankara salon programlarından derlenmiştir
+              {primarySourceUrl && (
+                <>
+                  {' '}
+                  (
+                  <a
+                    href={primarySourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="font-semibold text-[var(--color-accent-ink)] underline underline-offset-2"
+                  >
+                    kaynak ↗
+                  </a>
+                  )
+                </>
+              )}
+              . Seans saatleri değişebilir; bilet almadan önce salonun sayfasını kontrol edin.
+            </p>
+          )}
+          <p class="pt-1 font-semibold">
+            {reportUrl && (
+              <a
+                href={reportUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-[var(--color-muted)] hover:text-[var(--color-ink)] hover:underline"
+              >
+                Bilgi düzelt / Seans bildir ↗
+              </a>
+            )}
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    {nearbyDining.length > 0 && (
+      <section aria-labelledby="sinema-yakin-yemek-baslik" class="space-y-4">
+        <div class="flex items-baseline justify-between gap-2">
+          <div>
+            <h2
+              id="sinema-yakin-yemek-baslik"
+              class="text-[1.375rem] leading-tight font-semibold tracking-tight"
+            >
+              Film Öncesi / Sonrası Yakında Yemek &amp; Kahve
+            </h2>
+            <p class="text-xs text-[var(--color-muted)]">
+              {primaryHall ? `${primaryHall.name} (${primaryHall.neighborhoodLabel})` : 'Sinema'}{' '}
+              çevresindeki yakın mekanlar
+            </p>
+          </div>
+          {primaryHall && (
+            <a
+              href={`${base}/ankara/kesfet/?semt=${primaryHall.neighborhood}&kategori=yemek`}
+              class="text-xs font-semibold text-[var(--color-accent-ink)] hover:underline"
+            >
+              Çevredeki tüm mekanlar
+            </a>
+          )}
+        </div>
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {nearbyDining.map(({ place: near, distKm }) => (
+            <PlaceCard place={near} distanceLabel={formatDistance(distKm)} />
+          ))}
+        </div>
+      </section>
+    )}
+  </article>
+</BaseLayout>

@@ -1,0 +1,114 @@
+name: Community — Weekly Moderation Digest
+
+on:
+  schedule:
+    - cron: '19 6 * * 1' # Her Pazartesi 09:19 TR (UTC+3)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: community-digest-${{ github.workflow }}
+  cancel-in-progress: true
+
+jobs:
+  prepare-digest:
+    name: Triage Open Community Issues & Build Metrics
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: read
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Export open community issues safely
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          mkdir -p pipeline/review
+          gh issue list \
+            --repo "$GH_REPO" \
+            --state open \
+            --limit 50 \
+            --json number,title,body,labels,state,createdAt,updatedAt,closedAt,url \
+            > pipeline/review/community-issues.json || echo '[]' > pipeline/review/community-issues.json
+
+      - name: Run spam/XSS triage & calculate moderation metrics
+        run: |
+          pnpm community:triage -- --input=pipeline/review/community-issues.json
+          pnpm community:metrics -- --no-write --digest-out=pipeline/review/community-digest.md
+
+      - name: Upload moderation digest artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: community-digest
+          path: |
+            pipeline/review/community-digest.md
+            pipeline/review/community-triage.md
+          if-no-files-found: warn
+
+  publish-digest:
+    name: Publish Weekly Pending Review Digest Issue
+    needs: prepare-digest
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Download moderation digest
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        continue-on-error: true
+        with:
+          name: community-digest
+
+      - name: Create or update weekly moderation digest issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if [ ! -f "community-digest.md" ]; then
+            printf '## Ubigo Haftalık Topluluk Moderasyon Özeti\n\nÖzet raporu oluşturulamadı.\n' > community-digest.md
+          fi
+          EXISTING_ISSUE="$(gh issue list --repo "$GH_REPO" --state open --search 'in:title "[Moderasyon Özeti] İnceleme Bekleyen Topluluk Önerileri"' --json number --jq '.[0].number // ""' || true)"
+          if [ -n "$EXISTING_ISSUE" ]; then
+            gh issue edit "$EXISTING_ISSUE" --repo "$GH_REPO" --body-file community-digest.md || true
+          else
+            gh issue create \
+              --repo "$GH_REPO" \
+              --title "[Moderasyon Özeti] İnceleme Bekleyen Topluluk Önerileri" \
+              --body-file community-digest.md || true
+          fi

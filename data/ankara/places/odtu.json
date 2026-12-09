@@ -1,0 +1,53 @@
+[
+  {
+    "id": "butcha-steakhouse-odtu",
+    "city": "ankara",
+    "name": "Butcha Steakhouse",
+    "slug": "butcha-steakhouse-odtu",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#butcha-steakhouse-odtu",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4123609798",
+        "url": "https://www.openstreetmap.org/node/4123609798",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4123609798",
+        "url": "https://www.openstreetmap.org/node/4123609798",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Et", "Steakhouse"],
+    "summary": "Olgunlaştırılmış etleriyle et sevenler için önerilen steakhouse.",
+    "district": "Çankaya",
+    "neighborhood": "odtu",
+    "neighborhoodLabel": "ODTÜ / Eskişehir Yolu",
+    "address": "1597. Cadde No:3, Üniversiteler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88347,
+      "lng": 32.75948
+    },
+    "priceLevel": 4,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Butcha%20Steakhouse%20%C3%9Cniversiteler%20Ankara"
+    }
+  }
+]

@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import DaytripsFilterApp from '../../../components/DaytripsFilterApp';
+import { ankaraDaytrips, type DaytripItem } from '../../../lib/data';
+import { getSuggestFormUrl } from '../../../lib/site';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const suggestDaytripUrl = getSuggestFormUrl();
+// Ada bileşenine yalnız kartta kullanılan alanlar gider; kaynak listesi gibi alanlar HTML'e gömülmez.
+const daytrips: DaytripItem[] = ankaraDaytrips.map((t) => ({
+  id: t.id,
+  name: t.name,
+  slug: t.slug,
+  region: t.region,
+  summary: t.summary,
+  geo: t.geo,
+  distanceKm: t.distanceKm,
+  driveMin: t.driveMin,
+  bestSeasons: t.bestSeasons,
+  whatToEat: t.whatToEat,
+  whatToDo: t.whatToDo,
+  ...(t.tags ? { tags: t.tags } : {}),
+  ...(t.camp ? { camp: t.camp } : {}),
+  links: t.links,
+}));
+const campCount = daytrips.filter((t) => t.camp).length;
+---
+
+<BaseLayout
+  title="Ankara Çevresi Günübirlik Kaçamaklar ve Kamp Yerleri — Ubigo"
+  description={`Ankara'dan günübirlik gidilecek ${daytrips.length} yer ve ${campCount} kamp, karavan ve doğal kamp noktası: mevsime, mesafeye ve kamp türüne göre filtrele.`}
+  activeNav="gunubirlik"
+  canonicalPath="/ankara/gunubirlik/"
+  ogImage="og/gunubirlik.png"
+>
+  <div class="space-y-6">
+    <PageHeader
+      title="Günübirlik"
+      lede="Ankara çevresinde doğa, tarih ve lezzet kaçamakları; kamp ve karavan noktaları dahil."
+    >
+      <a
+        href={`${base}/ankara/rotalar/?tema=gunubirlik`}
+        class="font-medium text-[var(--color-accent-ink)] hover:underline underline-offset-4"
+      >
+        Günübirlik rotalar
+      </a>
+      {suggestDaytripUrl && (
+        <a
+          href={suggestDaytripUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-[var(--color-muted)] hover:text-[var(--color-ink)]"
+        >
+          Kaçamak öner ↗
+        </a>
+      )}
+    </PageHeader>
+
+    <DaytripsFilterApp client:load daytrips={daytrips} base={base} />
+  </div>
+</BaseLayout>

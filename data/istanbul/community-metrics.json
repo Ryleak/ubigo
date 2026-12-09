@@ -1,0 +1,51 @@
+{
+  "city": "istanbul",
+  "updatedAt": "2026-12-08T08:00:00.000Z",
+  "slaTargetHours": 48,
+  "summary": {
+    "totalSubmissions": 2,
+    "pendingCount": 1,
+    "approvedCount": 0,
+    "publishedCount": 1,
+    "rejectedSpamCount": 0,
+    "avgHoursToPublish": 16,
+    "medianHoursToPublish": 16,
+    "slaCompliancePercent": 100
+  },
+  "spamBreakdown": {
+    "xssOrHtml": 0,
+    "unsafeUrl": 0,
+    "advertisementSpam": 0,
+    "duplicateOrIncomplete": 0
+  },
+  "records": [
+    {
+      "id": "issue-204-moda-sahaf",
+      "issueNumber": 204,
+      "kind": "mekan-onerisi",
+      "title": "Moda Bağımsız Sahaf & Kahve Köşesi",
+      "city": "istanbul",
+      "category": "kahve",
+      "neighborhood": "moda",
+      "status": "pending",
+      "submittedAt": "2026-12-08T05:30:00.000Z",
+      "sourceUrl": "https://github.com/ubigo/ubigo/issues/204"
+    },
+    {
+      "id": "issue-201-karakoy-gulluoglu",
+      "issueNumber": 201,
+      "kind": "mekan-onerisi",
+      "title": "Karaköy Güllüoğlu Gece Açılış Saati Güncellemesi",
+      "city": "istanbul",
+      "category": "yemek",
+      "neighborhood": "karakoy",
+      "targetSlug": "karakoy-gulluoglu",
+      "status": "published",
+      "submittedAt": "2026-12-07T10:00:00.000Z",
+      "reviewedAt": "2026-12-07T18:00:00.000Z",
+      "publishedAt": "2026-12-08T02:00:00.000Z",
+      "turnaroundHours": 16,
+      "sourceUrl": "https://github.com/ubigo/ubigo/issues/201"
+    }
+  ]
+}

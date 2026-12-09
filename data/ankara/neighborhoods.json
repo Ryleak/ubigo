@@ -1,0 +1,630 @@
+[
+  {
+    "slug": "ayranci",
+    "name": "Ayrancı",
+    "district": "Çankaya",
+    "geo": { "lat": 39.8995, "lng": 32.8565 },
+    "neighbors": [
+      "tunali-kavaklidere",
+      "dikmen",
+      "gop-filistin",
+      "kizilay",
+      "cankaya-yildiz",
+      "maltepe",
+      "sihhiye"
+    ],
+    "vibe": "Mahalle sıcaklığı, antika pazarı, esnaf lokantaları ve gizli kahveciler."
+  },
+  {
+    "slug": "tunali-kavaklidere",
+    "name": "Tunalı / Kavaklıdere",
+    "district": "Çankaya",
+    "geo": { "lat": 39.9046, "lng": 32.8606 },
+    "neighbors": [
+      "ayranci",
+      "tunus-bestekar",
+      "gop-filistin",
+      "kizilay",
+      "sihhiye",
+      "cankaya-yildiz",
+      "maltepe",
+      "cebeci"
+    ],
+    "vibe": "Ankara’nın vitrini: Kuğulu Park, 3. dalga kahve, bistro ve akşam yürüyüşü."
+  },
+  {
+    "slug": "tunus-bestekar",
+    "name": "Tunus / Bestekar",
+    "district": "Çankaya",
+    "geo": { "lat": 39.9098, "lng": 32.8588 },
+    "neighbors": [
+      "tunali-kavaklidere",
+      "kizilay",
+      "gop-filistin",
+      "ayranci",
+      "sihhiye",
+      "maltepe",
+      "cebeci",
+      "anittepe"
+    ],
+    "vibe": "Gece hayatı, kokteyl barlar, canlı müzik sahneleri ve Latin dans geceleri."
+  },
+  {
+    "slug": "bahcelievler",
+    "name": "Bahçelievler",
+    "district": "Çankaya",
+    "geo": { "lat": 39.9195, "lng": 32.8235 },
+    "neighbors": [
+      "kizilay",
+      "balgat",
+      "ulus",
+      "etimesgut",
+      "emek",
+      "anittepe",
+      "maltepe",
+      "cukurambar",
+      "sihhiye",
+      "sogutozu"
+    ],
+    "vibe": "7. Cadde enerjisi, tatlıcılar, kutu oyunu kafeleri, pub’lar ve Anıtkabir komşuluğu."
+  },
+  {
+    "slug": "kizilay",
+    "name": "Kızılay",
+    "district": "Çankaya",
+    "geo": { "lat": 39.9208, "lng": 32.8541 },
+    "neighbors": [
+      "tunus-bestekar",
+      "tunali-kavaklidere",
+      "bahcelievler",
+      "ulus",
+      "hamamonu",
+      "ayranci",
+      "sihhiye",
+      "maltepe",
+      "anittepe",
+      "cebeci"
+    ],
+    "vibe": "Şehrin ulaşım kalbi, Sakarya/Konur sokak lezzetleri, tiyatro ve bağımsız sinema."
+  },
+  {
+    "slug": "gop-filistin",
+    "name": "Gaziosmanpaşa / Filistin",
+    "district": "Çankaya",
+    "geo": { "lat": 39.8935, "lng": 32.8712 },
+    "neighbors": ["tunali-kavaklidere", "ayranci", "oran", "tunus-bestekar", "cankaya-yildiz"],
+    "vibe": "Şık akşam yemeği, fine dining, kokteyl barlar ve romantik date mekanları."
+  },
+  {
+    "slug": "balgat",
+    "name": "Balgat",
+    "district": "Çankaya",
+    "geo": { "lat": 39.9035, "lng": 32.8165 },
+    "neighbors": [
+      "bahcelievler",
+      "dikmen",
+      "bilkent",
+      "cayyolu-umitkoy",
+      "cukurambar",
+      "emek",
+      "yuzuncuyil",
+      "sogutozu",
+      "anittepe",
+      "maltepe"
+    ],
+    "vibe": "Ankara’nın kebap, pide, lahmacun ve esnaf lokantası üssü."
+  },
+  {
+    "slug": "dikmen",
+    "name": "Dikmen",
+    "district": "Çankaya",
+    "geo": { "lat": 39.8878, "lng": 32.8412 },
+    "neighbors": ["ayranci", "oran", "balgat", "yuzuncuyil", "cankaya-yildiz"],
+    "vibe": "Dikmen Vadisi yürüyüş parkuru, yüksek şehir manzarası ve mahalle lezzetleri."
+  },
+  {
+    "slug": "oran",
+    "name": "Oran",
+    "district": "Çankaya",
+    "geo": { "lat": 39.8495, "lng": 32.8385 },
+    "neighbors": ["dikmen", "gop-filistin", "golbasi", "incek", "bala"],
+    "vibe": "Eymir’e yakın, ferah bahçeli restoranlar ve hafta sonu kahvaltı noktaları."
+  },
+  {
+    "slug": "ulus",
+    "name": "Ulus",
+    "district": "Altındağ",
+    "geo": { "lat": 39.9412, "lng": 32.8548 },
+    "neighbors": [
+      "hamamonu",
+      "kizilay",
+      "bahcelievler",
+      "sihhiye",
+      "maltepe",
+      "aydinlikevler",
+      "cebeci",
+      "anittepe",
+      "etlik",
+      "kecioren"
+    ],
+    "vibe": "Tarihi Ankara: Kale, müzeler, Cumhuriyet mirası, döner ve Ankara tava ustaları."
+  },
+  {
+    "slug": "hamamonu",
+    "name": "Hamamönü",
+    "district": "Altındağ",
+    "geo": { "lat": 39.9324, "lng": 32.8662 },
+    "neighbors": [
+      "ulus",
+      "kizilay",
+      "sihhiye",
+      "cebeci",
+      "maltepe",
+      "anittepe",
+      "aydinlikevler",
+      "mamak"
+    ],
+    "vibe": "Restore edilmiş konaklar, kumda Türk kahvesi, el sanatları ve sanat sokağı."
+  },
+  {
+    "slug": "cayyolu-umitkoy",
+    "name": "Çayyolu / Ümitköy",
+    "district": "Çankaya",
+    "geo": { "lat": 39.8932, "lng": 32.7015 },
+    "neighbors": ["beysukent", "bilkent", "incek", "etimesgut", "konutkent", "yasamkent"],
+    "vibe": "Geniş teraslı kafeler, modern restoranlar, pub’lar ve hafta sonu brunch."
+  },
+  {
+    "slug": "beysukent",
+    "name": "Beysukent",
+    "district": "Çankaya",
+    "geo": { "lat": 39.8785, "lng": 32.7352 },
+    "neighbors": ["cayyolu-umitkoy", "bilkent", "incek", "konutkent", "yasamkent"],
+    "vibe": "Sakin, nitelikli kahveciler, butik pastaneler ve aile dostu restoranlar."
+  },
+  {
+    "slug": "bilkent",
+    "name": "Bilkent",
+    "district": "Çankaya",
+    "geo": { "lat": 39.8682, "lng": 32.7488 },
+    "neighbors": ["beysukent", "cayyolu-umitkoy", "balgat", "incek"],
+    "vibe": "Bilkent Senfoni, kampüs enerjisi, modern yemek & sinema alanları."
+  },
+  {
+    "slug": "incek",
+    "name": "İncek",
+    "district": "Gölbaşı",
+    "geo": { "lat": 39.8195, "lng": 32.7245 },
+    "neighbors": ["golbasi", "oran", "cayyolu-umitkoy", "beysukent", "haymana"],
+    "vibe": "Geniş bahçeli serpme kahvaltılar, gün batımı ve sakin kaçamak mekanları."
+  },
+  {
+    "slug": "golbasi",
+    "name": "Gölbaşı",
+    "district": "Gölbaşı",
+    "geo": { "lat": 39.7918, "lng": 32.8058 },
+    "neighbors": ["oran", "incek", "haymana", "bala", "evren"],
+    "vibe": "Mogan & Eymir gölleri, bisiklet, kano, göl kenarı yürüyüş ve mangal/kahvaltı."
+  },
+  {
+    "slug": "batikent",
+    "name": "Batıkent",
+    "district": "Yenimahalle",
+    "geo": { "lat": 39.9695, "lng": 32.7325 },
+    "neighbors": ["etimesgut", "ulus", "ostim", "demetevler", "eryaman", "kahramankazan"],
+    "vibe": "Geniş parklar, mahalle fırınları, aile dostu pideci ve kebapçılar."
+  },
+  {
+    "slug": "etimesgut",
+    "name": "Etimesgut",
+    "district": "Etimesgut",
+    "geo": { "lat": 39.9462, "lng": 32.6815 },
+    "neighbors": [
+      "batikent",
+      "cayyolu-umitkoy",
+      "bahcelievler",
+      "ostim",
+      "eryaman",
+      "elvankent",
+      "baglica",
+      "sincan"
+    ],
+    "vibe": "Göksu Parkı, aktivite merkezleri, aile yemekleri ve yürüyüş rotaları."
+  },
+  {
+    "slug": "sihhiye",
+    "name": "Sıhhiye",
+    "district": "Çankaya",
+    "geo": { "lat": 39.929, "lng": 32.856 },
+    "neighbors": [
+      "ayranci",
+      "tunali-kavaklidere",
+      "tunus-bestekar",
+      "bahcelievler",
+      "kizilay",
+      "ulus",
+      "hamamonu",
+      "maltepe",
+      "anittepe",
+      "cebeci"
+    ],
+    "vibe": "Hastaneler bölgesi, öğrenci lokantaları, Abdi İpekçi Parkı ve Kurtuluş’a uzanan yürüyüş aksı."
+  },
+  {
+    "slug": "maltepe",
+    "name": "Maltepe",
+    "district": "Çankaya",
+    "geo": { "lat": 39.9262, "lng": 32.8405 },
+    "neighbors": [
+      "ayranci",
+      "tunali-kavaklidere",
+      "tunus-bestekar",
+      "bahcelievler",
+      "kizilay",
+      "balgat",
+      "ulus",
+      "hamamonu",
+      "sihhiye",
+      "anittepe"
+    ],
+    "vibe": "Esnaf lokantaları, eski apartman kafeleri ve Gazi Mahallesi’ne açılan sakin sokaklar."
+  },
+  {
+    "slug": "anittepe",
+    "name": "Anıttepe",
+    "district": "Çankaya",
+    "geo": { "lat": 39.9305, "lng": 32.8305 },
+    "neighbors": [
+      "tunus-bestekar",
+      "bahcelievler",
+      "kizilay",
+      "balgat",
+      "ulus",
+      "hamamonu",
+      "maltepe",
+      "sihhiye",
+      "yenimahalle"
+    ],
+    "vibe": "Anıtkabir’in hemen yanı başında küçük kafeler, ev yemekleri ve öğrenci ritmi."
+  },
+  {
+    "slug": "cebeci",
+    "name": "Cebeci",
+    "district": "Çankaya",
+    "geo": { "lat": 39.9305, "lng": 32.879 },
+    "neighbors": [
+      "tunali-kavaklidere",
+      "tunus-bestekar",
+      "kizilay",
+      "ulus",
+      "hamamonu",
+      "sihhiye",
+      "siteler",
+      "mamak"
+    ],
+    "vibe": "Fakülte çevresi, uygun fiyatlı kahvaltıcılar, Cebeci Asri Mezarlığı ve Kurtuluş Parkı."
+  },
+  {
+    "slug": "emek",
+    "name": "Emek",
+    "district": "Çankaya",
+    "geo": { "lat": 39.914, "lng": 32.81 },
+    "neighbors": ["bahcelievler", "balgat", "cukurambar", "sogutozu", "yuzuncuyil"],
+    "vibe": "Bahçeli kafeler, mahalle fırınları ve 8. Cadde boyunca akşam yürüyüşü."
+  },
+  {
+    "slug": "cukurambar",
+    "name": "Çukurambar",
+    "district": "Çankaya",
+    "geo": { "lat": 39.9085, "lng": 32.8045 },
+    "neighbors": ["bahcelievler", "balgat", "emek", "sogutozu", "odtu", "yuzuncuyil"],
+    "vibe": "Plaza arası brunch, zincir kahveciler ve geç saate kadar açık restoranlar."
+  },
+  {
+    "slug": "sogutozu",
+    "name": "Söğütözü",
+    "district": "Çankaya",
+    "geo": { "lat": 39.9095, "lng": 32.7865 },
+    "neighbors": ["bahcelievler", "balgat", "emek", "cukurambar", "odtu"],
+    "vibe": "AVM’ler, otel restoranları ve iş çıkışı buluşma noktaları."
+  },
+  {
+    "slug": "odtu",
+    "name": "ODTÜ / Eskişehir Yolu",
+    "district": "Çankaya",
+    "geo": { "lat": 39.891, "lng": 32.779 },
+    "neighbors": ["balgat", "sogutozu", "cukurambar", "yuzuncuyil"],
+    "vibe": "Kampüs ormanı, Eymir yolu, bilim parkı ve öğrenci kafeleri."
+  },
+  {
+    "slug": "yuzuncuyil",
+    "name": "Yüzüncüyıl / Balgat Güneyi",
+    "district": "Çankaya",
+    "geo": { "lat": 39.887, "lng": 32.815 },
+    "neighbors": ["balgat", "dikmen", "odtu", "cukurambar", "emek"],
+    "vibe": "Sakin konut sokakları, semt pazarı ve tatlıcılar."
+  },
+  {
+    "slug": "cankaya-yildiz",
+    "name": "Yıldız",
+    "district": "Çankaya",
+    "geo": { "lat": 39.879, "lng": 32.868 },
+    "neighbors": ["ayranci", "tunali-kavaklidere", "gop-filistin", "dikmen", "bala"],
+    "vibe": "Köşk çevresi, manzaralı teraslar, Seğmenler ve Botanik Parkı’na yakın sokaklar."
+  },
+  {
+    "slug": "konutkent",
+    "name": "Konutkent",
+    "district": "Çankaya",
+    "geo": { "lat": 39.8775, "lng": 32.66 },
+    "neighbors": ["yasamkent", "cayyolu-umitkoy", "baglica", "beysukent", "polatli"],
+    "vibe": "Batı yakasında aile dostu kafeler, parklar ve sakin yeme içme."
+  },
+  {
+    "slug": "yasamkent",
+    "name": "Yaşamkent",
+    "district": "Çankaya",
+    "geo": { "lat": 39.865, "lng": 32.672 },
+    "neighbors": ["konutkent", "cayyolu-umitkoy", "beysukent", "baglica", "haymana"],
+    "vibe": "Site içi kafeler, yürüyüş yolları ve yeni açılan mahalle restoranları."
+  },
+  {
+    "slug": "kecioren",
+    "name": "Keçiören",
+    "district": "Keçiören",
+    "geo": { "lat": 39.985, "lng": 32.865 },
+    "neighbors": ["aydinlikevler", "etlik", "siteler", "ulus", "pursaklar", "cubuk", "akyurt"],
+    "vibe": "Estergon Kalesi, Kuyubaşı, çay bahçeleri ve kalabalık aile restoranları."
+  },
+  {
+    "slug": "etlik",
+    "name": "Etlik",
+    "district": "Keçiören",
+    "geo": { "lat": 39.964, "lng": 32.84 },
+    "neighbors": ["ulus", "kecioren", "aydinlikevler", "yenimahalle", "demetevler", "pursaklar"],
+    "vibe": "Hastane bölgesi, kebapçılar, pideciler ve eski bağ evleri."
+  },
+  {
+    "slug": "aydinlikevler",
+    "name": "Aydınlıkevler",
+    "district": "Altındağ",
+    "geo": { "lat": 39.96, "lng": 32.866 },
+    "neighbors": ["ulus", "hamamonu", "kecioren", "etlik", "siteler", "pursaklar"],
+    "vibe": "Mahalle fırınları, simitçiler ve Hasköy’e yakın uygun fiyatlı lezzetler."
+  },
+  {
+    "slug": "siteler",
+    "name": "Siteler",
+    "district": "Altındağ",
+    "geo": { "lat": 39.964, "lng": 32.905 },
+    "neighbors": ["kecioren", "aydinlikevler", "mamak", "cebeci", "pursaklar", "akyurt", "elmadag"],
+    "vibe": "Mobilya çarşısı, esnaf lokantaları ve çay ocakları."
+  },
+  {
+    "slug": "mamak",
+    "name": "Mamak",
+    "district": "Mamak",
+    "geo": { "lat": 39.93, "lng": 32.92 },
+    "neighbors": ["siteler", "cebeci", "hamamonu", "sihhiye", "elmadag"],
+    "vibe": "Yeşil vadiler, Mamak Parkı, ocakbaşları ve mahalle tatlıcıları."
+  },
+  {
+    "slug": "yenimahalle",
+    "name": "Yenimahalle",
+    "district": "Yenimahalle",
+    "geo": { "lat": 39.969, "lng": 32.804 },
+    "neighbors": ["etlik", "demetevler", "ostim", "anittepe"],
+    "vibe": "Eski Ankara mahalle dokusu, Ragıp Tüzün çevresi ve köklü kebapçılar."
+  },
+  {
+    "slug": "demetevler",
+    "name": "Demetevler",
+    "district": "Yenimahalle",
+    "geo": { "lat": 39.97, "lng": 32.783 },
+    "neighbors": ["yenimahalle", "ostim", "batikent", "etlik"],
+    "vibe": "Kalabalık çarşı, döner ve lahmacun durakları, akşam çay bahçeleri."
+  },
+  {
+    "slug": "ostim",
+    "name": "Ostim / İvedik",
+    "district": "Yenimahalle",
+    "geo": { "lat": 39.975, "lng": 32.75 },
+    "neighbors": ["batikent", "yenimahalle", "demetevler", "etimesgut", "kahramankazan"],
+    "vibe": "Sanayi esnafının öğle yemeği adresleri ve hızlı lezzet noktaları."
+  },
+  {
+    "slug": "eryaman",
+    "name": "Eryaman",
+    "district": "Etimesgut",
+    "geo": { "lat": 39.975, "lng": 32.64 },
+    "neighbors": ["elvankent", "etimesgut", "sincan", "batikent", "kahramankazan", "ayas"],
+    "vibe": "Göletli parklar, aile kafeleri, AVM sinemaları ve spor tesisleri."
+  },
+  {
+    "slug": "elvankent",
+    "name": "Elvankent",
+    "district": "Etimesgut",
+    "geo": { "lat": 39.944, "lng": 32.616 },
+    "neighbors": ["eryaman", "sincan", "baglica", "etimesgut", "ayas"],
+    "vibe": "Mahalle pazarları, kahvaltı salonları ve uygun fiyatlı restoranlar."
+  },
+  {
+    "slug": "baglica",
+    "name": "Bağlıca",
+    "district": "Etimesgut",
+    "geo": { "lat": 39.905, "lng": 32.617 },
+    "neighbors": ["konutkent", "yasamkent", "elvankent", "etimesgut", "sincan", "polatli"],
+    "vibe": "Müstakil evler arasında bahçeli kafeler ve hafta sonu kahvaltıları."
+  },
+  {
+    "slug": "sincan",
+    "name": "Sincan",
+    "district": "Sincan",
+    "geo": { "lat": 39.969, "lng": 32.582 },
+    "neighbors": ["eryaman", "elvankent", "baglica", "etimesgut", "ayas"],
+    "vibe": "Çarşı merkezi, pideciler, Ankara Park’a yakın eğlence ve geniş parklar."
+  },
+  {
+    "slug": "pursaklar",
+    "name": "Pursaklar",
+    "district": "Pursaklar",
+    "geo": { "lat": 40.038, "lng": 32.9 },
+    "neighbors": [
+      "kecioren",
+      "siteler",
+      "aydinlikevler",
+      "etlik",
+      "cubuk",
+      "akyurt",
+      "kahramankazan",
+      "kalecik"
+    ],
+    "vibe": "Kuzey yakasında aile restoranları, mesire alanları ve yeni sosyal tesisler."
+  },
+  {
+    "slug": "cubuk",
+    "name": "Çubuk",
+    "district": "Çubuk",
+    "geo": { "lat": 40.239, "lng": 33.031 },
+    "neighbors": ["akyurt", "pursaklar", "kahramankazan", "kecioren", "kalecik", "kizilcahamam"],
+    "vibe": "Turşusuyla ünlü ilçe, Karagöl tabiat parkı ve kır kahvaltıları."
+  },
+  {
+    "slug": "akyurt",
+    "name": "Akyurt",
+    "district": "Akyurt",
+    "geo": { "lat": 40.133, "lng": 33.086 },
+    "neighbors": ["cubuk", "pursaklar", "siteler", "kecioren", "elmadag", "kalecik"],
+    "vibe": "Havalimanı yakınında köy kahvaltıları ve doğa yürüyüşleri."
+  },
+  {
+    "slug": "kahramankazan",
+    "name": "Kahramankazan",
+    "district": "Kahramankazan",
+    "geo": { "lat": 40.207, "lng": 32.683 },
+    "neighbors": [
+      "cubuk",
+      "eryaman",
+      "pursaklar",
+      "ostim",
+      "batikent",
+      "gudul",
+      "kizilcahamam",
+      "camlidere"
+    ],
+    "vibe": "Kazan ovası, Saray Bölgesi ve yol üstü et lokantaları."
+  },
+  {
+    "slug": "elmadag",
+    "name": "Elmadağ",
+    "district": "Elmadağ",
+    "geo": { "lat": 39.921, "lng": 33.231 },
+    "neighbors": ["kalecik", "mamak", "akyurt", "siteler", "bala", "serefli-kochisar", "evren"],
+    "vibe": "Kayak merkezi, Hasanoğlan çevresi ve dağ havası."
+  },
+  {
+    "slug": "kalecik",
+    "name": "Kalecik",
+    "district": "Kalecik",
+    "geo": { "lat": 40.098, "lng": 33.409 },
+    "neighbors": ["elmadag", "akyurt", "cubuk", "pursaklar"],
+    "vibe": "Tarihi kale, bağ yolları ve Kalecik Karası üzüm bağları."
+  },
+  {
+    "slug": "beypazari",
+    "name": "Beypazarı",
+    "district": "Beypazarı",
+    "geo": { "lat": 40.168, "lng": 31.921 },
+    "neighbors": ["gudul", "ayas", "nallihan", "camlidere"],
+    "vibe": "Osmanlı konakları, kurusu ve havuç lokumu, hafta sonu kalabalığı."
+  },
+  {
+    "slug": "ayas",
+    "name": "Ayaş",
+    "district": "Ayaş",
+    "geo": { "lat": 40.019, "lng": 32.344 },
+    "neighbors": [
+      "beypazari",
+      "sincan",
+      "gudul",
+      "elvankent",
+      "eryaman",
+      "nallihan",
+      "polatli",
+      "camlidere"
+    ],
+    "vibe": "Domatesiyle bilinen ilçe, kaplıcalar ve eski taş evler."
+  },
+  {
+    "slug": "gudul",
+    "name": "Güdül",
+    "district": "Güdül",
+    "geo": { "lat": 40.211, "lng": 32.246 },
+    "neighbors": ["beypazari", "ayas", "camlidere", "kahramankazan", "nallihan", "kizilcahamam"],
+    "vibe": "Sakin dağ ilçesi, Sorgun göleti ve kırsal yürüyüş rotaları."
+  },
+  {
+    "slug": "nallihan",
+    "name": "Nallıhan",
+    "district": "Nallıhan",
+    "geo": { "lat": 40.186, "lng": 31.351 },
+    "neighbors": ["beypazari", "gudul", "ayas", "polatli"],
+    "vibe": "Kuş cenneti, renkli tepeler ve tarihi çarşı."
+  },
+  {
+    "slug": "polatli",
+    "name": "Polatlı",
+    "district": "Polatlı",
+    "geo": { "lat": 39.584, "lng": 32.147 },
+    "neighbors": ["nallihan", "haymana", "ayas", "baglica", "konutkent"],
+    "vibe": "Gordion antik kenti, Sakarya Meydan Muharebesi alanı ve ova lezzetleri."
+  },
+  {
+    "slug": "haymana",
+    "name": "Haymana",
+    "district": "Haymana",
+    "geo": { "lat": 39.432, "lng": 32.496 },
+    "neighbors": ["polatli", "incek", "golbasi", "yasamkent", "serefli-kochisar"],
+    "vibe": "Termal kaplıcalar, sağlık turizmi ve bozkır manzaraları."
+  },
+  {
+    "slug": "bala",
+    "name": "Bala",
+    "district": "Bala",
+    "geo": { "lat": 39.553, "lng": 33.124 },
+    "neighbors": ["golbasi", "oran", "elmadag", "cankaya-yildiz", "serefli-kochisar", "evren"],
+    "vibe": "Bozkır kasabası, Tuz Gölü yolu ve yerel et lokantaları."
+  },
+  {
+    "slug": "serefli-kochisar",
+    "name": "Şereflikoçhisar",
+    "district": "Şereflikoçhisar",
+    "geo": { "lat": 38.939, "lng": 33.541 },
+    "neighbors": ["evren", "bala", "haymana", "elmadag"],
+    "vibe": "Tuz Gölü kıyısı, pembe gün batımları ve tuz ovası."
+  },
+  {
+    "slug": "evren",
+    "name": "Evren",
+    "district": "Evren",
+    "geo": { "lat": 39.024, "lng": 33.806 },
+    "neighbors": ["serefli-kochisar", "bala", "elmadag", "golbasi"],
+    "vibe": "Hirfanlı Barajı kıyısında küçük ilçe ve göl manzarası."
+  },
+  {
+    "slug": "kizilcahamam",
+    "name": "Kızılcahamam",
+    "district": "Kızılcahamam",
+    "geo": { "lat": 40.47, "lng": 32.65 },
+    "neighbors": ["camlidere", "kahramankazan", "cubuk", "gudul"],
+    "vibe": "Soğuksu Milli Parkı, kaplıcalar ve çam ormanlarında kahvaltı."
+  },
+  {
+    "slug": "camlidere",
+    "name": "Çamlıdere",
+    "district": "Çamlıdere",
+    "geo": { "lat": 40.49, "lng": 32.476 },
+    "neighbors": ["beypazari", "gudul", "kizilcahamam", "kahramankazan", "ayas"],
+    "vibe": "Baraj gölü, fosil ormanı ve serin yayla havası."
+  }
+]

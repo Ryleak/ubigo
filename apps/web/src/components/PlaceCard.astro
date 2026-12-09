@@ -1,0 +1,47 @@
+---
+import Badge from './Badge.astro';
+import {
+  BADGE_LABELS,
+  CATEGORY_LABELS,
+  formatPriceLevel,
+  isPlaceNew,
+  type PlaceItem,
+} from '../lib/data';
+
+export interface Props {
+  place: PlaceItem;
+  city?: string;
+  distanceLabel?: string | undefined;
+}
+
+const { place, city = place.city || 'ankara', distanceLabel } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const categoryLabel = CATEGORY_LABELS[place.category] ?? place.category;
+const detailUrl = `${base}/${city}/mekan/${place.slug}/`;
+const isNew = place.badges.includes('yeni') || isPlaceNew(place.firstSeen);
+const metaLine = distanceLabel
+  ? `${distanceLabel}, ${formatPriceLevel(place.priceLevel)}`
+  : formatPriceLevel(place.priceLevel);
+const otherBadges = place.badges.filter((b) => b !== 'yeni').slice(0, isNew ? 1 : 2);
+---
+
+<article class="relative flex h-full flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 transition-colors hover:border-[var(--color-ink)]">
+  <p class="truncate text-sm text-[var(--color-muted)]">
+    {categoryLabel}, {place.neighborhoodLabel}
+  </p>
+  <h3 class="mt-1 text-lg leading-snug font-semibold text-[var(--color-ink)]">
+    <a href={detailUrl} class="after:absolute after:inset-0 after:rounded-2xl">
+      {place.name}
+    </a>
+  </h3>
+  <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-[var(--color-muted)]">{place.summary}</p>
+
+  <div class="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1.5 pt-4 text-sm">
+    <span class="font-medium text-[var(--color-ink)]">{metaLine}</span>
+    {isNew && <Badge variant="new">Yeni</Badge>}
+    {otherBadges.map((b) => {
+      const info = BADGE_LABELS[b];
+      return info ? <Badge variant={info.variant}>{info.label}</Badge> : null;
+    })}
+  </div>
+</article>

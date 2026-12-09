@@ -1,0 +1,61 @@
+[
+  {
+    "id": "baklavaci-hacibaba-yuzuncuyil",
+    "city": "ankara",
+    "name": "Baklavacı Hacıbaba",
+    "slug": "baklavaci-hacibaba-yuzuncuyil",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-tatli#baklavaci-hacibaba-yuzuncuyil",
+        "url": "https://eksisozluk.com/ankaranin-en-iyi-baklavacisi--7909162",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tatli2#baklavaci-hacibaba-yuzuncuyil",
+        "url": "https://yemek.com/ankara-tatlicilari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4652805870",
+        "url": "https://www.openstreetmap.org/node/4652805870",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4652805870",
+        "url": "https://www.openstreetmap.org/node/4652805870",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "aile-dostu", "alkolsuz", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Baklava", "Tatlı"],
+    "summary": "Balgat’ta ılık tereyağlı baklavası ve fıstıklı tatlılarıyla klasik Antep tatlıcısı.",
+    "district": "Çankaya",
+    "neighborhood": "yuzuncuyil",
+    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
+    "address": "Şehit Fehmi Alemdar Yaya Üst Geçidi, İşçi Blokları Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89252,
+      "lng": 32.8123
+    },
+    "priceLevel": 3,
+    "score": 91,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Baklavac%C4%B1%20Hac%C4%B1baba%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%20Mahallesi%20Ankara"
+    }
+  }
+]

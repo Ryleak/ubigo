@@ -1,0 +1,57 @@
+[
+  {
+    "id": "paribu-cineverse-ankamall",
+    "city": "ankara",
+    "name": "Paribu Cineverse ANKAmall",
+    "slug": "paribu-cineverse-ankamall",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "paribu-cineverse-ankamall",
+        "url": "https://www.paribucineverse.com/",
+        "fetchedAt": "2026-12-09T03:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4679476629",
+        "url": "https://www.openstreetmap.org/node/4679476629",
+        "fetchedAt": "2026-12-09T03:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/3903605139",
+        "url": "https://www.openstreetmap.org/node/3903605139",
+        "fetchedAt": "2026-12-09T03:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T03:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "yagmurlu-gun", "grup-uygun", "aile-dostu"],
+    "verified": true,
+    "kind": "sight",
+    "category": "sinema",
+    "subcategories": ["Sinema Salonu"],
+    "summary": "ANKAmall AVM içinde vizyon filmlerinin gösterildiği Paribu Cineverse salonu.",
+    "district": "Yenimahalle",
+    "neighborhood": "etlik",
+    "neighborhoodLabel": "Etlik",
+    "address": "ANKAmall AVM, Akköprü, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.950851,
+      "lng": 32.830936
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": ["yeni"],
+    "features": {
+      "parking": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.950851,32.830936",
+      "website": "https://www.paribucineverse.com/"
+    }
+  }
+]

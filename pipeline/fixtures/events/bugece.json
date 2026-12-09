@@ -1,0 +1,67 @@
+{
+  "success": true,
+  "status": 200,
+  "data": {
+    "totalHits": 5,
+    "hits": [
+      {
+        "_id": "fx-001",
+        "name": "Pixel Presents: Modular Ensemble",
+        "start_time": "2026-12-11T20:00:00.000Z",
+        "end_time": "2026-12-12T02:00:00.000Z",
+        "venue": { "name": "Pixel Ankara", "slug": "pixel-ankara" },
+        "slug": "pixel-presents-modular-ensemble-12-11-26--fx000001",
+        "music_categories": [{ "name": "House" }, { "name": "Techno" }],
+        "city": { "name": "Ankara" },
+        "_geo": { "lat": 39.9061408, "lng": 32.8570323 },
+        "show_price": true,
+        "starting_from": 300
+      },
+      {
+        "_id": "fx-002",
+        "name": "Hard Techno Night <script>alert(1)</script>",
+        "start_time": "2026-12-12T20:00:00.000Z",
+        "end_time": "2026-12-13T02:00:00.000Z",
+        "venue": { "name": "Kite Ankara", "slug": "kite-ankara" },
+        "slug": "hard-techno-night-12-12-26--fx000002",
+        "music_categories": [{ "name": "Hard Techno" }],
+        "city": { "name": "Ankara" },
+        "_geo": { "lat": 39.898818, "lng": 32.853681 },
+        "show_price": true,
+        "starting_from": 500
+      },
+      {
+        "_id": "fx-003",
+        "name": "Javascript Slug Denemesi",
+        "start_time": "2026-12-13T20:00:00.000Z",
+        "venue": { "name": "Kite Ankara" },
+        "slug": "javascript:alert(1)",
+        "city": { "name": "Ankara" },
+        "_geo": { "lat": 39.898818, "lng": 32.853681 }
+      },
+      {
+        "_id": "fx-004",
+        "name": "Bosphorus Rooftop Session",
+        "start_time": "2026-12-19T20:00:00.000Z",
+        "venue": { "name": "Karaköy Rooftop" },
+        "slug": "bosphorus-rooftop-session-12-19-26--fx000004",
+        "city": { "name": "İstanbul" },
+        "_geo": { "lat": 41.0227, "lng": 28.9744 },
+        "starting_from": 900
+      },
+      {
+        "_id": "fx-005",
+        "name": "New Year's Eve Garden Party",
+        "start_time": "2026-12-31T18:00:00.000Z",
+        "end_time": "2027-01-01T02:00:00.000Z",
+        "venue": { "name": "Backyard Secrets" },
+        "slug": "new-years-eve-garden-party-12-31-26--fx000005",
+        "music_categories": [{ "name": "Melodic" }],
+        "city": { "name": "Ankara" },
+        "_geo": { "lat": 39.9075156, "lng": 32.8600671 },
+        "show_price": false,
+        "starting_from": 700
+      }
+    ]
+  }
+}

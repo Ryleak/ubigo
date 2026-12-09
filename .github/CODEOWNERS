@@ -1,0 +1,15 @@
+# Ubigo Code Owners — Güvenlik, Küratörlük ve Altyapı Onayı
+
+* @ubigo/maintainers
+
+# Güvenlik ve CI/CD kapıları
+/.github/ @ubigo/security @ubigo/maintainers
+/SECURITY.md @ubigo/security @ubigo/maintainers
+/pipeline/src/sanitize.ts @ubigo/security @ubigo/maintainers
+/pipeline/src/core/security-audit.ts @ubigo/security @ubigo/maintainers
+
+# Küratörlü şehir verileri & topluluk moderasyonu
+/data/ @ubigo/curators @ubigo/maintainers
+/pipeline/src/community/ @ubigo/curators @ubigo/maintainers
+/CONTRIBUTING.md @ubigo/curators @ubigo/maintainers
+/docs/TAKEDOWN.md @ubigo/curators @ubigo/maintainers

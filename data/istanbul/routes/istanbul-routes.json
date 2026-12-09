@@ -1,0 +1,221 @@
+[
+  {
+    "id": "karakoy-galata-beyoglu-yuruyusu",
+    "city": "istanbul",
+    "name": "Karaköy, Galata & Beyoğlu Kültür Yürüyüşü",
+    "slug": "karakoy-galata-beyoglu-yuruyusu",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-route-galata",
+        "url": "https://www.istanbulmodern.org/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["misafir-icin", "date-uygun", "manzarali"],
+    "verified": true,
+    "kind": "route",
+    "subtitle": "Boğaz kıyısından taş yokuşlara: modern sanat, kule manzarası, caz ve tarihi pasajlar.",
+    "theme": "tarih",
+    "durationMin": 270,
+    "mode": "walking",
+    "bestTime": "Öğle 12:30 başlangıç",
+    "guestFriendly": true,
+    "stops": [
+      {
+        "order": 1,
+        "name": "Karaköy Güllüoğlu",
+        "placeId": "karakoy-gulluoglu",
+        "geo": {
+          "lat": 41.0221,
+          "lng": 28.9781
+        },
+        "stayMin": 35,
+        "tip": "Güne fıstıklı baklava ve demli çayla başlayın.",
+        "costNote": "₺₺"
+      },
+      {
+        "order": 2,
+        "name": "İstanbul Modern Sanat Müzesi",
+        "placeId": "istanbul-modern-karakoy",
+        "geo": {
+          "lat": 41.0262,
+          "lng": 28.9833
+        },
+        "stayMin": 90,
+        "tip": "Üst kattaki terastan Tarihi Yarımada manzarasını kaçırmayın.",
+        "costNote": "Müze girişi"
+      },
+      {
+        "order": 3,
+        "name": "Galata Kulesi",
+        "placeId": "galata-kulesi",
+        "geo": {
+          "lat": 41.0256,
+          "lng": 28.9741
+        },
+        "stayMin": 55,
+        "tip": "Kamondo Merdivenleri üzerinden yürüyerek çıkın.",
+        "costNote": "MüzeKart / bilet"
+      },
+      {
+        "order": 4,
+        "name": "Mandabatmaz Türk Kahvesi",
+        "placeId": "mandabatmaz-beyoglu",
+        "geo": {
+          "lat": 41.0332,
+          "lng": 28.9768
+        },
+        "stayMin": 30,
+        "tip": "İstiklal yürüyüşü ortasında klasik Türk kahvesi molası.",
+        "costNote": "₺"
+      },
+      {
+        "order": 5,
+        "name": "Atlas 1948 Sineması & Müzesi",
+        "placeId": "atlas-1948-sinemasi",
+        "geo": {
+          "lat": 41.0343,
+          "lng": 28.9788
+        },
+        "stayMin": 60,
+        "tip": "Türk sineması sergisini gezip akşam seansına göz atın.",
+        "costNote": "₺₺"
+      }
+    ]
+  },
+  {
+    "id": "kadikoy-moda-lezzet-sahil",
+    "city": "istanbul",
+    "name": "Kadıköy Çarşı & Moda Sahil Lezzet Rotası",
+    "slug": "kadikoy-moda-lezzet-sahil",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-route-kadikoy",
+        "url": "https://www.ciya.com.tr/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["misafir-icin", "grup-uygun", "date-uygun"],
+    "verified": true,
+    "kind": "route",
+    "subtitle": "Anadolu yakasının çarşı sıcaklığı, kahve durakları ve gün batımı sahil yürüyüşü.",
+    "theme": "lezzet",
+    "durationMin": 240,
+    "mode": "walking",
+    "bestTime": "Öğleden sonra 14:00",
+    "guestFriendly": true,
+    "stops": [
+      {
+        "order": 1,
+        "name": "Çiya Sofrası",
+        "placeId": "ciya-sofrasi-kadikoy",
+        "geo": {
+          "lat": 40.9892,
+          "lng": 29.0247
+        },
+        "stayMin": 75,
+        "tip": "Yöresel zeytinyağlılar ve günün tencere yemeklerinden tadım tabağı yapın.",
+        "costNote": "₺₺₺"
+      },
+      {
+        "order": 2,
+        "name": "Montag Coffee Roasters",
+        "placeId": "montag-coffee-moda",
+        "geo": {
+          "lat": 40.9843,
+          "lng": 29.0258
+        },
+        "stayMin": 45,
+        "tip": "Yemek sonrası Moda yokuşuna çıkarken nitelikli kahve molası.",
+        "costNote": "₺₺"
+      },
+      {
+        "order": 3,
+        "name": "Moda Sahil Parkı & İskelesi",
+        "placeId": "moda-sahil-parki",
+        "geo": {
+          "lat": 40.9788,
+          "lng": 29.0268
+        },
+        "stayMin": 75,
+        "tip": "Gün batımında Adalar silüetine karşı yürüyüş yapın.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "tarihi-yarimada-kuzguncuk-vapur",
+    "city": "istanbul",
+    "name": "Tarihi Yarımada’dan Kuzguncuk’a Vapur Rotası",
+    "slug": "tarihi-yarimada-kuzguncuk-vapur",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ist-route-kuzguncuk",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["misafir-icin", "aile-dostu"],
+    "verified": true,
+    "kind": "route",
+    "subtitle": "Topkapı Sarayı’nın görkeminden Boğaz’ın sakin mahallesi Kuzguncuk’a geçiş.",
+    "theme": "muze",
+    "durationMin": 300,
+    "mode": "transit",
+    "bestTime": "Sabah 09:30",
+    "guestFriendly": true,
+    "stops": [
+      {
+        "order": 1,
+        "name": "Topkapı Sarayı & Gülhane Parkı",
+        "placeId": "topkapi-sarayi-gulhane",
+        "geo": {
+          "lat": 41.0115,
+          "lng": 28.9833
+        },
+        "stayMin": 150,
+        "tip": "Sabah erken giderek kuyrukları azaltın.",
+        "costNote": "Müze bileti"
+      },
+      {
+        "order": 2,
+        "name": "Nail Kitabevi & Kafe (Kuzguncuk)",
+        "placeId": "nail-kitabevi-kuzguncuk",
+        "geo": {
+          "lat": 41.0352,
+          "lng": 29.0314
+        },
+        "stayMin": 50,
+        "tip": "Eminönü/Karaköy’den Üsküdar vapuruyla geçip İcadiye Caddesi’ne yürüyün.",
+        "costNote": "₺₺"
+      },
+      {
+        "order": 3,
+        "name": "İsmet Baba Balık Lokantası",
+        "placeId": "kuzguncuk-ismet-baba",
+        "geo": {
+          "lat": 41.0348,
+          "lng": 29.0294
+        },
+        "stayMin": 90,
+        "tip": "Boğaz kenarında akşam yemeğiyle günü tamamlayın.",
+        "costNote": "₺₺₺"
+      }
+    ]
+  }
+]

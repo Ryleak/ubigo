@@ -1,0 +1,150 @@
+[
+  {
+    "id": "kazan-dede-corba-sincan",
+    "city": "ankara",
+    "name": "Kazan Dede Çorba",
+    "slug": "kazan-dede-corba-sincan",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/14121402305",
+        "url": "https://www.openstreetmap.org/node/14121402305",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14121402305",
+        "url": "https://www.openstreetmap.org/node/14121402305",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T12:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["gece-acik", "ekonomik", "alkolsuz", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Çorba", "Gece Açık"],
+    "summary": "Yirmi dört saat açık; gece çıkışı ya da sabah erken saatte sıcak çorba için batı Ankara durağı.",
+    "district": "Sincan",
+    "neighborhood": "sincan",
+    "neighborhoodLabel": "Sincan",
+    "address": "Sincan/Ankara",
+    "geo": {
+      "lat": 39.98367,
+      "lng": 32.56506
+    },
+    "priceLevel": 1,
+    "openingHours": "24/7",
+    "score": 92,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kazan%20Dede%20%C3%87orba%20Sincan%20Ankara"
+    }
+  },
+  {
+    "id": "camuzoglu-kunefe-sincan",
+    "city": "ankara",
+    "name": "Camuzoğlu Künefe",
+    "slug": "camuzoglu-kunefe-sincan",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-tatli#camuzoglu-kunefe-sincan",
+        "url": "https://eksisozluk.com/ankaranin-en-iyi-baklavacisi--7909162",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12051506353",
+        "url": "https://www.openstreetmap.org/node/12051506353",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["ekonomik", "gizli-cevher", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Künefe", "Baklava"],
+    "summary": "Sincan’da künefe ve baklavasıyla forumlarda uygun fiyatlı tatlıcı olarak geçen dükkan.",
+    "district": "Sincan",
+    "neighborhood": "sincan",
+    "neighborhoodLabel": "Sincan",
+    "address": "Vatan Caddesi, Pınarbaşı Mahallesi, Sincan/Ankara",
+    "geo": {
+      "lat": 39.95189,
+      "lng": 32.57718
+    },
+    "priceLevel": 1,
+    "score": 90,
+    "badges": ["gizli-cevher", "topluluk-onerisi"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Camuzo%C4%9Flu%20K%C3%BCnefe%20P%C4%B1narba%C5%9F%C4%B1%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "mevlana-pide-kebap-salonu-sincan",
+    "city": "ankara",
+    "name": "Mevlana Pide & Kebap Salonu",
+    "slug": "mevlana-pide-kebap-salonu-sincan",
+    "sources": [
+      {
+        "source": "gezgin-yorumlari",
+        "externalId": "ta-sincan",
+        "url": "https://www.tripadvisor.com/Restaurants-g3237694-Sincan.html",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4435581790",
+        "url": "https://www.openstreetmap.org/node/4435581790",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4435581790",
+        "url": "https://www.openstreetmap.org/node/4435581790",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["aile-dostu", "ekonomik", "alkolsuz", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Pide", "Kebap"],
+    "summary": "Sincan’da pide ve kebap için gezgin listelerinde öne çıkan salon.",
+    "district": "Sincan",
+    "neighborhood": "sincan",
+    "neighborhoodLabel": "Sincan",
+    "address": "Güzergah Sokak, Selçuklu Mahallesi, Sincan/Ankara",
+    "geo": {
+      "lat": 39.95022,
+      "lng": 32.59546
+    },
+    "priceLevel": 1,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mevlana%20Pide%20%26%20Kebap%20Salonu%20Sel%C3%A7uklu%20Mahallesi%20Ankara"
+    }
+  }
+]

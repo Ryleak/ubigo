@@ -1,0 +1,1435 @@
+[
+  {
+    "id": "ankara-tam-gun-klasikleri",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Tam Gün Büyük Ankara Turu (12 Durak)",
+    "slug": "ankara-tam-gun-klasikleri",
+    "subtitle": "Sabah Anıtkabir ve Ulus mirasından Kale ve Hamamönü’ne, akşam Kızılay, Kuğulu ve Atakule’ye 12 duraklı eksiksiz Ankara günü.",
+    "theme": "cumhuriyet",
+    "durationMin": 600,
+    "mode": "transit",
+    "bestTime": "Sabah 09:00 – 20:00 (Tam gün)",
+    "guestFriendly": true,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-08T09:00:00Z",
+    "lastSeen": "2026-12-08T09:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "tags": ["misafir-icin", "aile-dostu", "manzarali"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-tam-gun-12",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T09:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Anıtkabir",
+        "placeId": "anitkabir",
+        "geo": {
+          "lat": 39.925,
+          "lng": 32.8369
+        },
+        "stayMin": 90,
+        "tip": "Güne Tandoğan veya Anıttepe girişinden Aslanlı Yol yürüyüşüyle başlayın.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Kurtuluş Savaşı Müzesi (I. TBMM)",
+        "geo": {
+          "lat": 39.9419,
+          "lng": 32.8539
+        },
+        "stayMin": 40,
+        "tip": "Ankaray + metroyla Ulus’a geçip Cumhuriyetin ilk meclis binasını gezin.",
+        "costNote": "MüzeKart geçerli"
+      },
+      {
+        "order": 3,
+        "name": "Cumhuriyet Müzesi (II. TBMM)",
+        "geo": {
+          "lat": 39.9412,
+          "lng": 32.8515
+        },
+        "stayMin": 35,
+        "tip": "I. TBMM’den hemen 3 dakika yürüyüş mesafesinde.",
+        "costNote": "MüzeKart geçerli"
+      },
+      {
+        "order": 4,
+        "name": "Augustus Tapınağı & Hacı Bayram",
+        "placeId": "augustus-tapinagi-roma-hamami",
+        "geo": {
+          "lat": 39.9445,
+          "lng": 32.8581
+        },
+        "stayMin": 35,
+        "tip": "Roma dönemi Ankara Anıtı ve tarihi meydanda kısa soluklanma.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 5,
+        "name": "Anadolu Medeniyetleri Müzesi",
+        "placeId": "anadolu-medeniyetleri-muzesi",
+        "geo": {
+          "lat": 39.9382,
+          "lng": 32.8619
+        },
+        "stayMin": 75,
+        "tip": "Kale yamacında dünya çapındaki Hitit ve Anadolu koleksiyonunu görün.",
+        "costNote": "MüzeKart geçerli"
+      },
+      {
+        "order": 6,
+        "name": "Pirinç Han Avlusu Çay & Kahve Molası",
+        "placeId": "pirinc-han-avlu-cay-kahve",
+        "geo": {
+          "lat": 39.9371,
+          "lng": 32.8634
+        },
+        "stayMin": 35,
+        "tip": "Tarihi ahşap handa öğle öncesi çay veya Türk kahvesi molası.",
+        "costNote": "₺"
+      },
+      {
+        "order": 7,
+        "name": "Ankara Kalesi Panoraması",
+        "geo": {
+          "lat": 39.9412,
+          "lng": 32.865
+        },
+        "stayMin": 50,
+        "tip": "Sur burçlarından eski ve yeni Ankara manzarasını izleyin.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 8,
+        "name": "Arslanhane Camii (UNESCO)",
+        "placeId": "arslanhane-camii-unesco",
+        "geo": {
+          "lat": 39.9367,
+          "lng": 32.8655
+        },
+        "stayMin": 25,
+        "tip": "13. yüzyıl ahşap direkli Selçuklu mirası.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 9,
+        "name": "Hamamönü Öğle Yemeği & Kumda Kahve",
+        "placeId": "hamamonu-kumda-kahve",
+        "geo": {
+          "lat": 39.9324,
+          "lng": 32.8662
+        },
+        "stayMin": 65,
+        "tip": "Tarihi konaklar arasında gözleme veya güveç molası.",
+        "costNote": "₺–₺₺"
+      },
+      {
+        "order": 10,
+        "name": "CSO Ada Ankara & Gençlik/Sıhhiye Hattı",
+        "placeId": "cso-ada-ankara",
+        "geo": {
+          "lat": 39.9336,
+          "lng": 32.8511
+        },
+        "stayMin": 40,
+        "tip": "Özel mimarili kültür kampüsü bahçesinde yürüyüş ve metroyla Çankaya’ya geçiş.",
+        "costNote": "Ücretsiz alan"
+      },
+      {
+        "order": 11,
+        "name": "Kuğulu Park & Tunalı Hilmi",
+        "placeId": "kugulu-park",
+        "geo": {
+          "lat": 39.9016,
+          "lng": 32.8602
+        },
+        "stayMin": 50,
+        "tip": "Çankaya kalbinde kuğular ve kitapçılar arasında öğleden sonra keyfi.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 12,
+        "name": "Botanik Parkı & Atakule Gün Batımı",
+        "placeId": "botanik-parki-atakule",
+        "geo": {
+          "lat": 39.8857,
+          "lng": 32.8561
+        },
+        "stayMin": 60,
+        "tip": "Günü Ankara’nın en güzel şehir ışıkları manzarasıyla kapatın.",
+        "costNote": "Park ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "anitkabir-cumhuriyet-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Anıtkabir & Cumhuriyet Rotası",
+    "slug": "anitkabir-cumhuriyet-rotasi",
+    "subtitle": "Ankara’ya ilk kez gelen misafirler için olmazsa olmaz Cumhuriyet mirası yürüyüşü.",
+    "theme": "cumhuriyet",
+    "durationMin": 300,
+    "mode": "transit",
+    "bestTime": "Sabah 09:00 başlangıç",
+    "guestFriendly": true,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-07T16:50:00Z",
+    "lastSeen": "2026-12-07T16:50:00Z",
+    "updatedAt": "2026-12-07T16:50:00Z",
+    "tags": ["misafir-icin", "aile-dostu"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-cumhuriyet",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-07T16:50:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Anıtkabir",
+        "placeId": "anitkabir",
+        "geo": {
+          "lat": 39.925,
+          "lng": 32.8369
+        },
+        "stayMin": 120,
+        "tip": "Aslanlı Yol’dan girip Atatürk ve Kurtuluş Savaşı Müzesi’ni mutlaka gezin.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Kurtuluş Savaşı Müzesi (I. TBMM)",
+        "geo": {
+          "lat": 39.9419,
+          "lng": 32.8539
+        },
+        "stayMin": 50,
+        "tip": "Anıtkabir’den Ankaray + metro veya 10 dk taksiyle Ulus’a geçin.",
+        "costNote": "MüzeKart geçerli"
+      },
+      {
+        "order": 3,
+        "name": "Cumhuriyet Müzesi (II. TBMM)",
+        "geo": {
+          "lat": 39.9412,
+          "lng": 32.8515
+        },
+        "stayMin": 45,
+        "tip": "I. TBMM’ye 3 dakika yürüyüş mesafesinde; Atatürk’ün kişisel eşyaları burada.",
+        "costNote": "MüzeKart geçerli"
+      },
+      {
+        "order": 4,
+        "name": "İş Bankası İktisadi Bağımsızlık Müzesi",
+        "geo": {
+          "lat": 39.9404,
+          "lng": 32.8548
+        },
+        "stayMin": 45,
+        "tip": "Ulus Meydanı’nda tarihi genel müdürlük binası ve kasa dairesi çok etkileyici.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 5,
+        "name": "Ulus Tarihi Döner / Ankara Tava Molası",
+        "geo": {
+          "lat": 39.9416,
+          "lng": 32.8576
+        },
+        "stayMin": 60,
+        "tip": "Rota bitiminde Ulus’ta odun ateşinde döner veya Ankara tava ile günü taçlandırın.",
+        "costNote": "₺₺"
+      }
+    ]
+  },
+  {
+    "id": "ankara-muze-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Altın Müze Rotası (Kale Çevresi)",
+    "slug": "ankara-muze-rotasi",
+    "subtitle": "Yürüyerek birbirine 5 dakikalık mesafede Türkiye’nin en güçlü 4 müzesi.",
+    "theme": "muze",
+    "durationMin": 270,
+    "mode": "walking",
+    "bestTime": "Salı–Pazar 10:00 (Pazartesi bazıları kapalı)",
+    "guestFriendly": true,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-07T16:50:00Z",
+    "lastSeen": "2026-12-07T16:50:00Z",
+    "updatedAt": "2026-12-07T16:50:00Z",
+    "tags": ["misafir-icin", "yagmurlu-gun", "tek-basina"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-muze",
+        "url": "https://muze.gov.tr/",
+        "fetchedAt": "2026-12-07T16:50:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Anadolu Medeniyetleri Müzesi",
+        "placeId": "anadolu-medeniyetleri-muzesi",
+        "geo": {
+          "lat": 39.9382,
+          "lng": 32.8619
+        },
+        "stayMin": 90,
+        "tip": "Hitit, Frig ve Çatalhöyük koleksiyonu dünya çapında; sabah sakinliğinde başlayın.",
+        "costNote": "MüzeKart geçerli"
+      },
+      {
+        "order": 2,
+        "name": "Erimtan Arkeoloji ve Sanat Müzesi",
+        "placeId": "erimtan-arkeoloji-sanat-muzesi",
+        "geo": {
+          "lat": 39.9377,
+          "lng": 32.8632
+        },
+        "stayMin": 55,
+        "tip": "Hemen karşı sokakta; modern kürasyonu ve cam koleksiyonu harika.",
+        "costNote": "Ücretli"
+      },
+      {
+        "order": 3,
+        "name": "Çengelhan Rahmi M. Koç Müzesi",
+        "placeId": "cengelhan-rahmi-koc-muzesi",
+        "geo": {
+          "lat": 39.9378,
+          "lng": 32.8638
+        },
+        "stayMin": 65,
+        "tip": "Tarihi kervansaray içinde klasik otomobiller, maketler ve avlu kafesi.",
+        "costNote": "Ücretli"
+      },
+      {
+        "order": 4,
+        "name": "Etnografya Müzesi & Resim Heykel Müzesi",
+        "placeId": "devlet-resim-heykel-muzesi",
+        "geo": {
+          "lat": 39.9328,
+          "lng": 32.8553
+        },
+        "stayMin": 60,
+        "tip": "Yokuş aşağı inerken Namazgah Tepesi’nde yan yana iki başyapıt bina.",
+        "costNote": "MüzeKart geçerli"
+      }
+    ]
+  },
+  {
+    "id": "kale-hamamonu-tarih-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Ankara Kalesi & Hamamönü Yürüyüşü",
+    "slug": "kale-hamamonu-tarih-rotasi",
+    "subtitle": "Tarihi sokaklar, zanaat dükkanları, kumda kahve ve gün batımı manzarası.",
+    "theme": "tarih",
+    "durationMin": 240,
+    "mode": "walking",
+    "bestTime": "Öğleden sonra 14:00 – gün batımı",
+    "guestFriendly": true,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-07T16:50:00Z",
+    "lastSeen": "2026-12-07T16:50:00Z",
+    "updatedAt": "2026-12-07T16:50:00Z",
+    "tags": ["misafir-icin", "date-uygun", "manzarali"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-kale-hamamonu",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-07T16:50:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Samanpazarı & Pirinç Han",
+        "placeId": "pirinc-han-avlu-cay-kahve",
+        "geo": {
+          "lat": 39.9371,
+          "lng": 32.8634
+        },
+        "stayMin": 40,
+        "tip": "Antikacılar ve çay molası için 18. yüzyıl ahşap hanı.",
+        "costNote": "Ücretsiz giriş"
+      },
+      {
+        "order": 2,
+        "name": "Ankara Kalesi & Akkale Burcu",
+        "geo": {
+          "lat": 39.9412,
+          "lng": 32.865
+        },
+        "stayMin": 70,
+        "tip": "Kalenin en tepesinden 360° Ankara panoraması; fotoğraf için altın saat harika.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Koyunpazarı Yokuşu & Arslanhane Camii",
+        "placeId": "arslanhane-camii-unesco",
+        "geo": {
+          "lat": 39.9367,
+          "lng": 32.8655
+        },
+        "stayMin": 40,
+        "tip": "UNESCO Dünya Mirası ahşap direkli Selçuklu camisini mutlaka görün.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 4,
+        "name": "Hamamönü & Mehmet Akif Ersoy Parkı",
+        "placeId": "hamamonu-kumda-kahve",
+        "geo": {
+          "lat": 39.9324,
+          "lng": 32.8662
+        },
+        "stayMin": 90,
+        "tip": "Taceddin Dergahı’nı gezip taş sokaklarda kumda kahve ve gözleme molası verin.",
+        "costNote": "₺"
+      }
+    ]
+  },
+  {
+    "id": "ankara-lezzet-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Ankara Klasik Lezzet Rotası",
+    "slug": "ankara-lezzet-rotasi",
+    "subtitle": "Sabah Ankara simidinden öğlen döner ve Ankara tavaya, akşam aspir ve kokoreçe tam gurme günü.",
+    "theme": "lezzet",
+    "durationMin": 360,
+    "mode": "transit",
+    "bestTime": "Hafta sonu 10:00 başlangıç",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-07T16:50:00Z",
+    "lastSeen": "2026-12-07T16:50:00Z",
+    "updatedAt": "2026-12-07T16:50:00Z",
+    "tags": ["grup-uygun"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-lezzet",
+        "url": "https://www.google.com/maps/search/?api=1&query=Ankara+Ulus+Lezzet",
+        "fetchedAt": "2026-12-07T16:50:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Ulus — Sıcak Pekmezli Ankara Simidi & Çay",
+        "geo": {
+          "lat": 39.9415,
+          "lng": 32.8555
+        },
+        "stayMin": 35,
+        "tip": "Koyu renkli, çıtır gerçek Ankara simidini fırından sıcak yakalayın.",
+        "costNote": "₺"
+      },
+      {
+        "order": 2,
+        "name": "Ulus / Kale — Meşhur Ankara Döneri",
+        "geo": {
+          "lat": 39.9401,
+          "lng": 32.8579
+        },
+        "stayMin": 55,
+        "tip": "Öğle 13:30’dan önce gitmek önemli; odun ateşinde yaprak döner çabuk biter.",
+        "costNote": "₺₺"
+      },
+      {
+        "order": 3,
+        "name": "Balgat — Taş Fırın Pide / Lahmacun veya Beyti",
+        "geo": {
+          "lat": 39.9035,
+          "lng": 32.8165
+        },
+        "stayMin": 70,
+        "tip": "Paylaşımlı sipariş verip birden fazla çeşidi tadın.",
+        "costNote": "₺₺"
+      },
+      {
+        "order": 4,
+        "name": "Bahçelievler — Dondurma & Tatlı Molası",
+        "geo": {
+          "lat": 39.9195,
+          "lng": 32.8235
+        },
+        "stayMin": 45,
+        "tip": "7. Cadde yürüyüşü eşliğinde taze tatlı veya kahve.",
+        "costNote": "₺"
+      },
+      {
+        "order": 5,
+        "name": "AOÇ — Gece Kokoreç Finali",
+        "geo": {
+          "lat": 39.9368,
+          "lng": 32.8012
+        },
+        "stayMin": 50,
+        "tip": "Ankara klasiği: Atatürk Orman Çiftliği’nde kömürde kokoreç ve ayran.",
+        "costNote": "₺"
+      }
+    ]
+  },
+  {
+    "id": "golbasi-mogan-eymir-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Gölbaşı: Eymir & Mogan Doğa Rotası",
+    "slug": "golbasi-mogan-eymir-rotasi",
+    "subtitle": "Şehirden 25 dakikada göl kenarı bisiklet, kuş gözlemi ve gün batımı keyfi.",
+    "theme": "doga",
+    "durationMin": 300,
+    "mode": "driving",
+    "bestTime": "Sabah 09:30 veya 15:00 sonrası",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-07T16:50:00Z",
+    "lastSeen": "2026-12-07T16:50:00Z",
+    "updatedAt": "2026-12-07T16:50:00Z",
+    "tags": ["aile-dostu", "date-uygun", "manzarali"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-golbasi",
+        "url": "https://www.google.com/maps/search/?api=1&query=Eymir+Golu+Ankara",
+        "fetchedAt": "2026-12-07T16:50:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "ODTÜ Eymir Gölü (Oran Girişi)",
+        "geo": {
+          "lat": 39.8257,
+          "lng": 32.8286
+        },
+        "stayMin": 120,
+        "tip": "Göl çevresi 10.5 km; girişte bisiklet kiralayıp göl kenarında balık-ekmek veya kahvaltı yapabilirsiniz.",
+        "costNote": "Yaya/bisiklet ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Mogan Parkı & Ahşap İskeleler",
+        "geo": {
+          "lat": 39.7767,
+          "lng": 32.8005
+        },
+        "stayMin": 90,
+        "tip": "Sazlıklar boyunca yürüyüş ve kuş gözlem kulesi; gün batımında harika ışık verir.",
+        "costNote": "Düşük otopark ücreti"
+      },
+      {
+        "order": 3,
+        "name": "Gölbaşı Göl Kenarı Kahve / Akşam Yemeği",
+        "geo": {
+          "lat": 39.7875,
+          "lng": 32.8051
+        },
+        "stayMin": 75,
+        "tip": "Göl kıyısında çay-kahve veya sakin akşam yemeği ile günü bitirin.",
+        "costNote": "₺₺"
+      }
+    ]
+  },
+  {
+    "id": "tunali-kugulu-aksam-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Tunalı, Kuğulu & Tunus Akşam Rotası",
+    "slug": "tunali-kugulu-aksam-rotasi",
+    "subtitle": "Date veya arkadaş grubuyla gün batımından gece yarısına yürüyerek kusursuz Çankaya akşamı.",
+    "theme": "aksam",
+    "durationMin": 270,
+    "mode": "walking",
+    "bestTime": "17:30 – 23:30",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-07T16:50:00Z",
+    "lastSeen": "2026-12-07T16:50:00Z",
+    "updatedAt": "2026-12-07T16:50:00Z",
+    "tags": ["date-uygun", "romantik", "grup-uygun", "gece-acik"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-tunali-aksam",
+        "url": "https://www.google.com/maps/search/?api=1&query=Kugulu+Park+Ankara",
+        "fetchedAt": "2026-12-07T16:50:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Atakule & Botanik Parkı Gün Batımı",
+        "placeId": "botanik-parki-atakule",
+        "geo": {
+          "lat": 39.8857,
+          "lng": 32.8561
+        },
+        "stayMin": 50,
+        "tip": "Botanik Parkı’nda kısa yürüyüş veya Atakule terasından şehir manzarası.",
+        "costNote": "Park ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Kuğulu Park & Tunalı Hilmi Caddesi",
+        "placeId": "kugulu-park",
+        "geo": {
+          "lat": 39.9016,
+          "lng": 32.8602
+        },
+        "stayMin": 45,
+        "tip": "Kuğuları izleyip Tunalı pasajlarında ve kitapçılarında dolaşın.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Kavaklıdere / Filistin — Akşam Yemeği",
+        "geo": {
+          "lat": 39.8995,
+          "lng": 32.8665
+        },
+        "stayMin": 90,
+        "tip": "Bistro, meyhane veya pizza seçenekleri için Cuma/Cmt önceden rezervasyon önerilir.",
+        "costNote": "₺₺–₺₺₺"
+      },
+      {
+        "order": 4,
+        "name": "Tunus / Bestekar — Kokteyl, Canlı Müzik veya Dans",
+        "geo": {
+          "lat": 39.9095,
+          "lng": 32.8588
+        },
+        "stayMin": 90,
+        "tip": "Gecenin devamında canlı müzik (IF), kokteyl bar veya sosyal dans gecesi.",
+        "costNote": "₺₺"
+      }
+    ]
+  },
+  {
+    "id": "kizilcahamam-doga-termal-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Kızılcahamam Soğuksu & Termal Rotası",
+    "slug": "kizilcahamam-doga-termal-rotasi",
+    "subtitle": "Karaçam ormanı havası, fosil ağaçlar, yöresel bazlama ve termal dinlenme.",
+    "theme": "gunubirlik",
+    "durationMin": 420,
+    "mode": "driving",
+    "bestTime": "İlkbahar, yaz ve karlı kış sabahı 09:00",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-07T16:50:00Z",
+    "lastSeen": "2026-12-07T16:50:00Z",
+    "updatedAt": "2026-12-07T16:50:00Z",
+    "tags": ["aile-dostu", "manzarali", "date-uygun"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-kizilcahamam",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-07T16:50:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Soğuksu Milli Parkı",
+        "geo": {
+          "lat": 40.4539,
+          "lng": 32.6331
+        },
+        "stayMin": 150,
+        "tip": "Çam kokulu yürüyüş parkuru ve kara akbaba gözlem noktası; yanınıza kalın hırka alın.",
+        "costNote": "Milli park giriş ücreti"
+      },
+      {
+        "order": 2,
+        "name": "Kızılcahamam Merkez — Yöresel Bazlama & Maden Suyu",
+        "geo": {
+          "lat": 40.4712,
+          "lng": 32.6502
+        },
+        "stayMin": 75,
+        "tip": "Yöresel höşmerim, bazlama ve taze köy tereyağıyla öğle molası.",
+        "costNote": "₺₺"
+      },
+      {
+        "order": 3,
+        "name": "Abacı Peri Bacaları (Yol Üstü Durak)",
+        "geo": {
+          "lat": 40.3915,
+          "lng": 32.6251
+        },
+        "stayMin": 45,
+        "tip": "Ankara’nın az bilinen peri bacaları oluşumu; dönüş yolunda harika fotoğraf durağı.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "beypazari-gunubirlik-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Beypazarı Tarihi Konaklar & Lezzet Rotası",
+    "slug": "beypazari-gunubirlik-rotasi",
+    "subtitle": "Osmanlı sokakları, 80 katlı baklava, yaprak sarma, havuç lokumu ve İnözü Vadisi.",
+    "theme": "gunubirlik",
+    "durationMin": 450,
+    "mode": "driving",
+    "bestTime": "Hafta sonu 09:30 (erken gitmek park için avantaj)",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-07T16:50:00Z",
+    "lastSeen": "2026-12-07T16:50:00Z",
+    "updatedAt": "2026-12-07T16:50:00Z",
+    "tags": ["aile-dostu", "date-uygun"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-beypazari",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-07T16:50:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Alaaddin Sokak & Suluhan Kervansarayı",
+        "geo": {
+          "lat": 40.1681,
+          "lng": 31.9212
+        },
+        "stayMin": 90,
+        "tip": "Telkari gümüşçüler, Beypazarı kurusu fırınları ve taze havuç suyu.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Yaşayan Müze (Abbaszade Konağı)",
+        "geo": {
+          "lat": 40.1695,
+          "lng": 31.9228
+        },
+        "stayMin": 60,
+        "tip": "Ebru ve ıhlamur baskı deneyimiyle interaktif Osmanlı konağı müzesi.",
+        "costNote": "Ücretli"
+      },
+      {
+        "order": 3,
+        "name": "Tarihi Konakta Beypazarı Güveci & 80 Katlı Baklava",
+        "geo": {
+          "lat": 40.1688,
+          "lng": 31.9204
+        },
+        "stayMin": 80,
+        "tip": "İncecik Beypazarı yaprak sarması, güveç ve ev baklavasını mutlaka deneyin.",
+        "costNote": "₺₺"
+      },
+      {
+        "order": 4,
+        "name": "Hıdırlık Tepesi & İnözü Vadisi",
+        "geo": {
+          "lat": 40.1755,
+          "lng": 31.9181
+        },
+        "stayMin": 90,
+        "tip": "Kasabaya tepeden bakıp İnözü Vadisi’nde kısa yürüyüşle günü kapatın.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "ulus-inanc-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Hacı Bayram & Ulus İnanç Turu",
+    "slug": "ulus-inanc-rotasi",
+    "subtitle": "Ulus’ta yürüyerek camiler, Hacı Bayram Veli Türbesi ve hemen yanı başında Roma tapınağı.",
+    "theme": "inanc",
+    "durationMin": 180,
+    "mode": "walking",
+    "bestTime": "Sabah; cuma namazı saati dışında",
+    "guestFriendly": true,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-08T09:00:00Z",
+    "lastSeen": "2026-12-08T09:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "tags": ["misafir-icin"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-ulus-inanc-rotasi",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T09:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Melike Hatun Camii",
+        "geo": {
+          "lat": 39.9364,
+          "lng": 32.8556
+        },
+        "stayMin": 30,
+        "tip": "Opera meydanındaki büyük camiden tura başlayın.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Zincirli Camii",
+        "geo": {
+          "lat": 39.942,
+          "lng": 32.8564
+        },
+        "stayMin": 20,
+        "tip": "Anafartalar Caddesi üzerinde küçük ve sakin bir tarihi cami.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Hacı Bayram Veli Camii & Türbesi",
+        "geo": {
+          "lat": 39.9444,
+          "lng": 32.8579
+        },
+        "stayMin": 75,
+        "tip": "Cami ve türbeyi birlikte gezin; ibadet saatlerine ve kıyafete dikkat edin.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 4,
+        "name": "Augustus Tapınağı",
+        "geo": {
+          "lat": 39.9442,
+          "lng": 32.8585
+        },
+        "stayMin": 25,
+        "tip": "Camiye bitişik Roma tapınağının duvarlarındaki yazıtlara bakın.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "ahi-selcuklu-camileri-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Ahi Mirası & Ahşap Direkli Camiler",
+    "slug": "ahi-selcuklu-camileri-rotasi",
+    "subtitle": "Samanpazarı çevresinde Ahi döneminden kalan ahşap direkli camiler ve Hamamönü molası.",
+    "theme": "inanc",
+    "durationMin": 180,
+    "mode": "walking",
+    "bestTime": "Öğleden sonra",
+    "guestFriendly": true,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-08T09:00:00Z",
+    "lastSeen": "2026-12-08T09:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "tags": ["misafir-icin"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-ahi-selcuklu-camileri-rotasi",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T09:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Arslanhane (Ahi Şerafettin) Camii",
+        "geo": {
+          "lat": 39.9367,
+          "lng": 32.8652
+        },
+        "stayMin": 45,
+        "tip": "Ahşap direkleri ve çini mihrabı mutlaka görün.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Ahi Elvan Camii",
+        "geo": {
+          "lat": 39.9361,
+          "lng": 32.8636
+        },
+        "stayMin": 30,
+        "tip": "Koyunpazarı Sokağı’nda, ahşap tavanlı mütevazı bir yapı.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Samanpazarı El Sanatları Çarşısı",
+        "geo": {
+          "lat": 39.9354,
+          "lng": 32.8631
+        },
+        "stayMin": 40,
+        "tip": "Bakırcı ve antikacı dükkânlarını gezin.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 4,
+        "name": "Hamamönü Çay Molası",
+        "geo": {
+          "lat": 39.9335,
+          "lng": 32.8661
+        },
+        "stayMin": 50,
+        "tip": "Restore edilmiş konakların arasında dinlenin.",
+        "costNote": "₺₺"
+      }
+    ]
+  },
+  {
+    "id": "buyuk-camiler-turbeler-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Kocatepe’den Hüseyin Gazi’ye Cami & Türbe Turu",
+    "slug": "buyuk-camiler-turbeler-rotasi",
+    "subtitle": "Şehrin simge camisi, Hacı Bayram ve Mamak sırtlarında Hüseyin Gazi Türbesi.",
+    "theme": "inanc",
+    "durationMin": 300,
+    "mode": "driving",
+    "bestTime": "Sabah başlangıç",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-08T09:00:00Z",
+    "lastSeen": "2026-12-08T09:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "tags": [],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-buyuk-camiler-turbeler-rotasi",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T09:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Kocatepe Camii",
+        "geo": {
+          "lat": 39.9168,
+          "lng": 32.8607
+        },
+        "stayMin": 45,
+        "tip": "Geniş avlusu ve iç süslemeleriyle başkentin simge camisi.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Hacı Bayram Veli Camii & Türbesi",
+        "geo": {
+          "lat": 39.9444,
+          "lng": 32.8579
+        },
+        "stayMin": 75,
+        "tip": "Ulus’ta araç park yeri sınırlıdır; otopark kullanın.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Hüseyin Gazi Türbesi",
+        "geo": {
+          "lat": 39.9459,
+          "lng": 32.9628
+        },
+        "stayMin": 60,
+        "tip": "Tepeden şehir manzarası görülür; rüzgâra karşı hazırlıklı gidin.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "roma-ankarasi-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Roma Ankarası: Ancyra Yürüyüşü",
+    "slug": "roma-ankarasi-rotasi",
+    "subtitle": "Roma Hamamı’ndan Julianus Sütunu’na, tapınaktan kaleye iki bin yıllık iz.",
+    "theme": "tarih",
+    "durationMin": 210,
+    "mode": "walking",
+    "bestTime": "Gündüz, müze saatlerinde",
+    "guestFriendly": true,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-08T09:00:00Z",
+    "lastSeen": "2026-12-08T09:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "tags": ["misafir-icin"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-roma-ankarasi-rotasi",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T09:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Roma Hamamı Açık Hava Müzesi",
+        "geo": {
+          "lat": 39.9464,
+          "lng": 32.8532
+        },
+        "stayMin": 50,
+        "tip": "Isıtma sisteminin kalıntılarını yakından inceleyin.",
+        "costNote": "MüzeKart geçerli"
+      },
+      {
+        "order": 2,
+        "name": "Julianus Sütunu",
+        "geo": {
+          "lat": 39.9433,
+          "lng": 32.8559
+        },
+        "stayMin": 15,
+        "tip": "Valilik yanındaki sütunun tepesinde leylek yuvası görebilirsiniz.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Augustus Tapınağı",
+        "geo": {
+          "lat": 39.9442,
+          "lng": 32.8585
+        },
+        "stayMin": 30,
+        "tip": "Augustus’un yaptıklarını anlatan ünlü yazıt buradadır.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 4,
+        "name": "Ankara Kalesi",
+        "geo": {
+          "lat": 39.9408,
+          "lng": 32.8644
+        },
+        "stayMin": 70,
+        "tip": "Surlarda devşirme Roma taşlarını arayın.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "cocukla-bilim-koy-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Çocukla Bilim & Köy Hayatı Günü",
+    "slug": "cocukla-bilim-koy-rotasi",
+    "subtitle": "Sabah bilim merkezi, öğleden sonra Altınköy’de köy yaşamı.",
+    "theme": "muze",
+    "durationMin": 330,
+    "mode": "driving",
+    "bestTime": "Hafta içi sabah daha sakin",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-08T09:00:00Z",
+    "lastSeen": "2026-12-08T09:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "tags": [],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-cocukla-bilim-koy-rotasi",
+        "url": "https://www.altindag.bel.tr/",
+        "fetchedAt": "2026-12-08T09:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Feza Gürsey Bilim Merkezi",
+        "geo": {
+          "lat": 39.9684,
+          "lng": 32.8799
+        },
+        "stayMin": 120,
+        "tip": "Deney düzenekleri için gitmeden açık günleri kontrol edin.",
+        "costNote": "Biletli"
+      },
+      {
+        "order": 2,
+        "name": "Altınköy Açık Hava Müzesi",
+        "geo": {
+          "lat": 39.9775,
+          "lng": 32.9563
+        },
+        "stayMin": 150,
+        "tip": "Değirmen, köy evleri ve hayvanlar çocukların ilgisini çeker.",
+        "costNote": "Biletli"
+      }
+    ]
+  },
+  {
+    "id": "havacilik-demiryolu-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Uçak & Tren Meraklıları Rotası",
+    "slug": "havacilik-demiryolu-rotasi",
+    "subtitle": "Hava Kuvvetleri Müzesi’ndeki uçaklar ve açık havada eski lokomotifler.",
+    "theme": "muze",
+    "durationMin": 210,
+    "mode": "driving",
+    "bestTime": "Gündüz; pazartesi kapalı olabilir",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-08T09:00:00Z",
+    "lastSeen": "2026-12-08T09:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "tags": [],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-havacilik-demiryolu-rotasi",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T09:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Hava Kuvvetleri Müzesi",
+        "geo": {
+          "lat": 39.9465,
+          "lng": 32.708
+        },
+        "stayMin": 120,
+        "tip": "Kimlik belgenizi yanınıza alın."
+      },
+      {
+        "order": 2,
+        "name": "TCDD Açık Hava Tren Müzesi",
+        "geo": {
+          "lat": 39.9427,
+          "lng": 32.7719
+        },
+        "stayMin": 45,
+        "tip": "Buharlı lokomotiflerin yanında fotoğraf çekin."
+      }
+    ]
+  },
+  {
+    "id": "sanat-opera-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Sanat Hattı: Etnografya, CerModern & CSO Ada",
+    "slug": "sanat-opera-rotasi",
+    "subtitle": "Opera çevresinde müze, çağdaş sanat ve konser salonu.",
+    "theme": "muze",
+    "durationMin": 270,
+    "mode": "walking",
+    "bestTime": "Öğleden sonra başlayıp konserle bitirin",
+    "guestFriendly": true,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-08T09:00:00Z",
+    "lastSeen": "2026-12-08T09:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "tags": ["misafir-icin"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-sanat-opera-rotasi",
+        "url": "https://www.cermodern.org/",
+        "fetchedAt": "2026-12-08T09:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Etnografya Müzesi",
+        "geo": {
+          "lat": 39.9327,
+          "lng": 32.8553
+        },
+        "stayMin": 60,
+        "tip": "Atatürk’ün geçici kabrinin bulunduğu holü görün.",
+        "costNote": "MüzeKart geçerli"
+      },
+      {
+        "order": 2,
+        "name": "CerModern",
+        "geo": {
+          "lat": 39.9318,
+          "lng": 32.8502
+        },
+        "stayMin": 90,
+        "tip": "Güncel sergi programına gitmeden bakın.",
+        "costNote": "Sergiye göre"
+      },
+      {
+        "order": 3,
+        "name": "CSO Ada Ankara",
+        "geo": {
+          "lat": 39.933,
+          "lng": 32.8506
+        },
+        "stayMin": 90,
+        "tip": "Akşam konseri için biletinizi önceden alın.",
+        "costNote": "Etkinliğe göre"
+      }
+    ]
+  },
+  {
+    "id": "cankaya-parklar-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Çankaya Parkları Yürüyüşü",
+    "slug": "cankaya-parklar-rotasi",
+    "subtitle": "Kuğulu’dan Seğmenler’e, oradan Botanik Parkı ve Atakule’ye yeşil bir gün.",
+    "theme": "doga",
+    "durationMin": 210,
+    "mode": "walking",
+    "bestTime": "Öğleden sonra, gün batımına doğru",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-08T09:00:00Z",
+    "lastSeen": "2026-12-08T09:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "tags": [],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-cankaya-parklar-rotasi",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T09:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Kuğulu Park",
+        "geo": {
+          "lat": 39.9019,
+          "lng": 32.8602
+        },
+        "stayMin": 40,
+        "tip": "Tunalı’dan kahve alıp parkta oturun.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Seğmenler Parkı",
+        "geo": {
+          "lat": 39.896,
+          "lng": 32.8628
+        },
+        "stayMin": 60,
+        "tip": "Çimlerde piknik molası verin.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Atakule & Botanik Parkı",
+        "geo": {
+          "lat": 39.8861,
+          "lng": 32.8561
+        },
+        "stayMin": 70,
+        "tip": "Yokuş yukarı etap için rahat ayakkabı giyin.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "gordion-polatli-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Gordion & Sakarya Savaşı Rotası",
+    "slug": "gordion-polatli-rotasi",
+    "subtitle": "Frig başkenti, Midas Tümülüsü ve Polatlı’da Duatepe Anıtı.",
+    "theme": "gunubirlik",
+    "durationMin": 420,
+    "mode": "driving",
+    "bestTime": "İlkbahar ve sonbahar, sabah çıkış",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-08T09:00:00Z",
+    "lastSeen": "2026-12-08T09:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "tags": [],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-gordion-polatli-rotasi",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T09:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Midas Tümülüsü & Gordion Müzesi",
+        "geo": {
+          "lat": 39.654,
+          "lng": 31.998
+        },
+        "stayMin": 120,
+        "tip": "Tümülüs ve karşısındaki müzeyi birlikte gezin.",
+        "costNote": "MüzeKart geçerli"
+      },
+      {
+        "order": 2,
+        "name": "Duatepe Şehitlik Anıtı",
+        "geo": {
+          "lat": 39.6061,
+          "lng": 32.0632
+        },
+        "stayMin": 45,
+        "tip": "Savaş alanını tepeden görün; rüzgârlık alın.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Sakarya Şehitliği",
+        "geo": {
+          "lat": 39.5088,
+          "lng": 32.08
+        },
+        "stayMin": 40,
+        "tip": "Dönüş yolundan önce son durak.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "nallihan-kus-cenneti-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Nallıhan Kuş Cenneti & Renkli Tepeler",
+    "slug": "nallihan-kus-cenneti-rotasi",
+    "subtitle": "Baraj kıyısında kuş gözlemi, rengârenk tepeler ve tarihi Kocahan.",
+    "theme": "gunubirlik",
+    "durationMin": 480,
+    "mode": "driving",
+    "bestTime": "İlkbahar ve sonbahar, erken çıkış",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-08T09:00:00Z",
+    "lastSeen": "2026-12-08T09:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "tags": [],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-nallihan-kus-cenneti-rotasi",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T09:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Nallıhan Kuş Cenneti",
+        "geo": {
+          "lat": 40.1069,
+          "lng": 31.5992
+        },
+        "stayMin": 120,
+        "tip": "Dürbün götürün; renkli tepeler en iyi öğleden önce fotoğraflanır.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Kocahan & Nallıhan Çarşısı",
+        "geo": {
+          "lat": 40.1848,
+          "lng": 31.3501
+        },
+        "stayMin": 90,
+        "tip": "İğne oyası gibi yerel el işlerine bakın.",
+        "costNote": "₺"
+      }
+    ]
+  },
+  {
+    "id": "gavurkale-haymana-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Gavurkale & Haymana Kaplıca Günü",
+    "slug": "gavurkale-haymana-rotasi",
+    "subtitle": "Hitit kaya kabartmaları ve dönüşten önce sıcak su molası.",
+    "theme": "gunubirlik",
+    "durationMin": 360,
+    "mode": "driving",
+    "bestTime": "Kuru havada, gündüz",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-08T09:00:00Z",
+    "lastSeen": "2026-12-08T09:00:00Z",
+    "updatedAt": "2026-12-08T09:00:00Z",
+    "tags": [],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-gavurkale-haymana-rotasi",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T09:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Gavurkale Hitit Anıtı",
+        "geo": {
+          "lat": 39.5313,
+          "lng": 32.5587
+        },
+        "stayMin": 60,
+        "tip": "Son kısım yürüyüş gerektirir; kabartmalar kayanın yüzündedir.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Haymana Kaplıcaları",
+        "geo": {
+          "lat": 39.4414,
+          "lng": 32.5089
+        },
+        "stayMin": 150,
+        "tip": "Havlu ve terlik götürün.",
+        "costNote": "Tesise göre"
+      }
+    ]
+  }
+]

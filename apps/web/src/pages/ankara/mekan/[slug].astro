@@ -1,0 +1,441 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Badge from '../../../components/Badge.astro';
+import PlaceActions from '../../../components/PlaceActions';
+import PlaceCard from '../../../components/PlaceCard.astro';
+import {
+  BADGE_LABELS,
+  CATEGORY_LABELS,
+  FEATURE_LABELS,
+  MOOD_LABELS,
+  ankaraPlaces,
+  formatPriceLevel,
+  getEventsForVenue,
+  getMoviesForCinemaVenue,
+  isPlaceNew,
+  type PlaceFeatures,
+  type PlaceItem,
+} from '../../../lib/data';
+import { formatEventDateParts, formatPriceRange } from '../../../lib/events';
+import { buildDirectionsLinks, formatDistance, haversineKm } from '../../../lib/geo';
+import { formatOpeningHoursTurkish } from '../../../lib/opening-hours';
+import { LANGUAGE_LABELS } from '../../../lib/movies';
+import { buildReportFormUrl, getSuggestFormUrl, isSafeHttpsUrl } from '../../../lib/site';
+import { buildCanonicalUrl, buildPlaceJsonLd } from '../../../lib/seo';
+
+export function getStaticPaths() {
+  return ankaraPlaces.map((place) => ({
+    params: { slug: place.slug },
+    props: { place },
+  }));
+}
+
+export interface Props {
+  place: PlaceItem;
+}
+
+const { place } = Astro.props;
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.replace(/\/$/, '');
+const siteOrigin = (Astro.site?.toString() ?? 'https://ubigo.github.io').replace(/\/$/, '');
+const placePath = `/ankara/mekan/${place.slug}/`;
+const ogImagePath = `og/mekan/${place.slug}.png`;
+const placeJsonLd = buildPlaceJsonLd(
+  place,
+  buildCanonicalUrl(siteOrigin, rawBase, placePath),
+  buildCanonicalUrl(siteOrigin, rawBase, `/${ogImagePath}`),
+);
+const categoryLabel = CATEGORY_LABELS[place.category] ?? place.category;
+const directions = buildDirectionsLinks(place.geo, place.name);
+const isNew = place.badges.includes('yeni') || isPlaceNew(place.firstSeen);
+const reportUrl = buildReportFormUrl(`${place.name} (/ankara/mekan/${place.slug}/)`);
+const suggestUrl = getSuggestFormUrl();
+
+function isSafeHttps(url: string | undefined): url is string {
+  if (!url) return false;
+  try {
+    return new URL(url).protocol === 'https:';
+  } catch {
+    return false;
+  }
+}
+
+const activeFeatures = (Object.entries(FEATURE_LABELS) as Array<[keyof PlaceFeatures, string]>)
+  .filter(([key]) => place.features?.[key] === true)
+  .map(([, label]) => label);
+
+const nearbyPlaces = ankaraPlaces
+  .filter((other) => other.slug !== place.slug)
+  .map((other) => ({
+    place: other,
+    distKm: haversineKm(place.geo, other.geo),
+  }))
+  .sort((a, b) => a.distKm - b.distKm)
+  .slice(0, 3);
+
+const venueEvents = getEventsForVenue(place.id);
+const venueMovies = getMoviesForCinemaVenue(place.id);
+const headlineBadges = place.badges
+  .filter((b) => b !== 'yeni')
+  .map((b) => BADGE_LABELS[b])
+  .filter((info): info is NonNullable<typeof info> => Boolean(info))
+  .slice(0, 2);
+---
+
+<BaseLayout
+  title={`${place.name} (${place.neighborhoodLabel}) — Ubigo Ankara`}
+  description={`${place.name}: ${place.summary}`}
+  activeNav="kesfet"
+  canonicalPath={placePath}
+  ogImage={ogImagePath}
+  ogType="article"
+  jsonLd={placeJsonLd}
+>
+  <article class="space-y-10">
+    <header class="space-y-4">
+      <a
+        href={`${base}/ankara/kesfet/?kategori=${place.category}`}
+        class="-ml-1 inline-flex h-9 items-center gap-1 rounded-lg px-1 text-sm text-[var(--color-muted)] hover:text-[var(--color-ink)]"
+      >
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 20 20"
+          class="h-4 w-4"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        >
+          <path d="M12.5 4.5 7 10l5.5 5.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        {categoryLabel}
+      </a>
+
+      <div class="space-y-2">
+        <p class="text-sm text-[var(--color-muted)]">
+          {place.neighborhoodLabel}, {place.district}
+          <span class="text-[var(--color-ink)]"> · {formatPriceLevel(place.priceLevel)}</span>
+        </p>
+        <h1 class="text-[2rem] leading-[1.05] font-semibold tracking-[-0.02em] text-[var(--color-ink)] sm:text-5xl">
+          {place.name}
+        </h1>
+        {(isNew || headlineBadges.length > 0) && (
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            {isNew && <Badge variant="new">Yeni</Badge>}
+            {headlineBadges.map((info) => (
+              <Badge variant={info.variant}>{info.label}</Badge>
+            ))}
+          </div>
+        )}
+      </div>
+
+      <p class="max-w-2xl text-base leading-relaxed text-[var(--color-muted)] sm:text-lg">
+        {place.summary}
+      </p>
+
+      {place.editorNote && (
+        <blockquote class="max-w-2xl border-l-2 border-[var(--color-accent)] pl-4 text-base text-[var(--color-ink)]">
+          {place.editorNote}
+          <footer class="mt-1 text-sm text-[var(--color-muted)]">Editör notu</footer>
+        </blockquote>
+      )}
+
+      <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+        <a
+          href={directions.google}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex h-12 items-center justify-center rounded-xl bg-[var(--color-accent)] px-5 text-base font-semibold text-[var(--color-on-accent)] transition-colors hover:bg-[var(--color-accent-hover)]"
+        >
+          Google Haritalar Yol Tarifi ↗
+        </a>
+        <PlaceActions
+          client:load
+          slug={place.slug}
+          name={place.name}
+          openingHours={place.openingHours}
+          base={base}
+        />
+      </div>
+    </header>
+
+    <section aria-labelledby="bilgi-baslik" class="border-t border-[var(--color-border)] pt-6">
+      <h2 id="bilgi-baslik" class="text-[1.375rem] leading-tight font-semibold tracking-tight">
+        Bilgiler
+      </h2>
+      <dl class="mt-4 grid grid-cols-1 gap-x-8 gap-y-4 text-base sm:grid-cols-2">
+        <div>
+          <dt class="text-sm text-[var(--color-muted)]">Adres</dt>
+          <dd class="mt-0.5">{place.address}</dd>
+        </div>
+        <div>
+          <dt class="text-sm text-[var(--color-muted)]">Çalışma saatleri</dt>
+          <dd class="mt-0.5">{formatOpeningHoursTurkish(place.openingHours)}</dd>
+        </div>
+        <div>
+          <dt class="text-sm text-[var(--color-muted)]">Semt</dt>
+          <dd class="mt-0.5">
+            <a
+              href={`${base}/ankara/kesfet/?semt=${place.neighborhood}`}
+              class="text-[var(--color-accent-ink)] underline underline-offset-4"
+            >
+              {place.neighborhoodLabel}
+            </a>
+            , {place.district}
+          </dd>
+        </div>
+        <div>
+          <dt class="text-sm text-[var(--color-muted)]">Diğer haritalar</dt>
+          <dd class="mt-0.5 flex flex-wrap gap-x-4 gap-y-1">
+            <a
+              href={directions.apple}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-[var(--color-accent-ink)] hover:underline"
+            >
+              Apple Harita ↗
+            </a>
+            <a
+              href={directions.yandex}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-[var(--color-accent-ink)] hover:underline"
+            >
+              Yandex Harita ↗
+            </a>
+            <a
+              href={place.links.googleMaps}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-[var(--color-accent-ink)] hover:underline"
+            >
+              Google’da Gör ↗
+            </a>
+          </dd>
+        </div>
+        {(isSafeHttps(place.links.website) ||
+          isSafeHttps(place.links.menu) ||
+          isSafeHttps(place.links.instagram)) && (
+          <div>
+            <dt class="text-sm text-[var(--color-muted)]">Bağlantılar</dt>
+            <dd class="mt-0.5 flex flex-wrap gap-x-4 gap-y-1">
+              {isSafeHttps(place.links.website) && (
+                <a
+                  href={place.links.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-[var(--color-accent-ink)] hover:underline"
+                >
+                  Web sitesi ↗
+                </a>
+              )}
+              {isSafeHttps(place.links.menu) && (
+                <a
+                  href={place.links.menu}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-[var(--color-accent-ink)] hover:underline"
+                >
+                  Menü ↗
+                </a>
+              )}
+              {isSafeHttps(place.links.instagram) && (
+                <a
+                  href={place.links.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-[var(--color-accent-ink)] hover:underline"
+                >
+                  Instagram ↗
+                </a>
+              )}
+            </dd>
+          </div>
+        )}
+      </dl>
+
+      {(place.subcategories.length > 0 || place.tags.length > 0 || activeFeatures.length > 0) && (
+        <div class="mt-6 flex flex-wrap gap-2">
+          {place.subcategories.map((sub) => (
+            <a
+              href={`${base}/ankara/kesfet/?alttur=${encodeURIComponent(sub)}`}
+              class="inline-flex h-10 items-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] px-3.5 text-sm hover:border-[var(--color-ink)]"
+            >
+              {sub}
+            </a>
+          ))}
+          {place.tags.map((tag) => (
+            <a
+              href={`${base}/ankara/kesfet/?etiket=${tag}`}
+              class="inline-flex h-10 items-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] px-3.5 text-sm hover:border-[var(--color-ink)]"
+            >
+              {MOOD_LABELS[tag] ?? tag}
+            </a>
+          ))}
+          {activeFeatures.map((feat) => (
+            <span class="inline-flex h-10 items-center rounded-full bg-[var(--color-surface-alt)] px-3.5 text-sm text-[var(--color-muted)]">
+              {feat}
+            </span>
+          ))}
+        </div>
+      )}
+    </section>
+
+    {venueEvents.length > 0 && (
+      <section
+        aria-labelledby="etkinlik-programi-baslik"
+        class="border-t border-[var(--color-border)] pt-6"
+      >
+        <h2
+          id="etkinlik-programi-baslik"
+          class="text-[1.375rem] leading-tight font-semibold tracking-tight"
+        >
+          Yaklaşan Etkinlik Programı
+        </h2>
+        <ol class="mt-4 divide-y divide-[var(--color-border)]">
+          {venueEvents.map((ev) => {
+            const d = formatEventDateParts(ev.startsAt);
+            const firstTicket = ev.tickets[0];
+            const safeTicketUrl =
+              firstTicket && isSafeHttpsUrl(firstTicket.url) ? firstTicket.url : undefined;
+            return (
+              <li class="flex items-center gap-3 py-3">
+                <div class="flex w-12 shrink-0 flex-col items-center rounded-xl bg-[var(--color-accent-soft)] py-1.5 text-[var(--color-accent-ink)]">
+                  <span class="text-xl leading-none font-bold">{d.day}</span>
+                  <span class="text-xs font-medium">{d.month}</span>
+                </div>
+                <div class="min-w-0 flex-1">
+                  <h3 class="font-semibold">
+                    <a
+                      href={`${base}/ankara/etkinlik/${ev.slug}/`}
+                      class="block truncate py-0.5 hover:underline"
+                    >
+                      {ev.name}
+                    </a>
+                  </h3>
+                  <p class="text-sm text-[var(--color-muted)]">
+                    {d.weekday} {d.time}, {formatPriceRange(ev)}
+                  </p>
+                </div>
+                {safeTicketUrl && (
+                  <a
+                    href={safeTicketUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex h-10 shrink-0 items-center rounded-xl border border-[var(--color-border)] px-3 text-sm font-medium hover:border-[var(--color-ink)]"
+                  >
+                    Bilet ↗
+                  </a>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      </section>
+    )}
+
+    {venueMovies.length > 0 && (
+      <section
+        aria-labelledby="sinema-programi-baslik"
+        class="border-t border-[var(--color-border)] pt-6"
+      >
+        <h2
+          id="sinema-programi-baslik"
+          class="text-[1.375rem] leading-tight font-semibold tracking-tight"
+        >
+          Vizyon &amp; Seans Programı
+        </h2>
+        <ol class="mt-4 divide-y divide-[var(--color-border)]">
+          {venueMovies.map(({ movie, showtime }) => {
+            const d = formatEventDateParts(showtime.startsAt);
+            const safeTicketUrl = isSafeHttpsUrl(showtime.ticketUrl)
+              ? showtime.ticketUrl
+              : undefined;
+            return (
+              <li class="flex items-center gap-3 py-3">
+                <div class="flex w-12 shrink-0 flex-col items-center rounded-xl bg-[var(--color-surface-alt)] py-1.5">
+                  <span class="text-base leading-none font-semibold">{d.time}</span>
+                  <span class="mt-0.5 text-xs text-[var(--color-muted)]">
+                    {d.day} {d.month}
+                  </span>
+                </div>
+                <div class="min-w-0 flex-1">
+                  <h3 class="font-semibold">
+                    <a
+                      href={`${base}/ankara/sinema/${movie.slug}/`}
+                      class="block truncate py-0.5 hover:underline"
+                    >
+                      {movie.name}
+                    </a>
+                  </h3>
+                  <p class="text-sm text-[var(--color-muted)]">
+                    {showtime.format}, {LANGUAGE_LABELS[showtime.language] ?? showtime.language}
+                  </p>
+                </div>
+                {safeTicketUrl && (
+                  <a
+                    href={safeTicketUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex h-10 shrink-0 items-center rounded-xl border border-[var(--color-border)] px-3 text-sm font-medium hover:border-[var(--color-ink)]"
+                  >
+                    Bilet ↗
+                  </a>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      </section>
+    )}
+
+    {nearbyPlaces.length > 0 && (
+      <section
+        aria-labelledby="yakin-mekanlar-baslik"
+        class="border-t border-[var(--color-border)] pt-6"
+      >
+        <div class="flex items-end justify-between gap-4">
+          <h2
+            id="yakin-mekanlar-baslik"
+            class="text-[1.375rem] leading-tight font-semibold tracking-tight"
+          >
+            Yakındakiler
+          </h2>
+          <a
+            href={`${base}/ankara/kesfet/?semt=${place.neighborhood}`}
+            class="shrink-0 py-2 text-sm font-medium text-[var(--color-accent-ink)] underline-offset-4 hover:underline"
+          >
+            Tümünü gör
+          </a>
+        </div>
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {nearbyPlaces.map(({ place: near, distKm }) => (
+            <PlaceCard place={near} distanceLabel={formatDistance(distKm)} />
+          ))}
+        </div>
+      </section>
+    )}
+
+    <p class="flex flex-wrap gap-x-4 gap-y-1 border-t border-[var(--color-border)] pt-6 text-sm">
+      {reportUrl && (
+        <a
+          href={reportUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-[var(--color-muted)] hover:text-[var(--color-ink)]"
+        >
+          Bilgi yanlış mı? Düzelt ↗
+        </a>
+      )}
+      {suggestUrl && (
+        <a
+          href={suggestUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-[var(--color-muted)] hover:text-[var(--color-ink)]"
+        >
+          Mekan öner ↗
+        </a>
+      )}
+    </p>
+  </article>
+</BaseLayout>

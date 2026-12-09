@@ -1,0 +1,130 @@
+[
+  {
+    "id": "karadeniz-doner-besiktas",
+    "city": "istanbul",
+    "name": "Karadeniz Döner Asım Usta",
+    "slug": "karadeniz-doner-besiktas",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-karadeniz-doner-besiktas",
+        "url": "https://www.google.com/maps/search/?api=1&query=Karadeniz%20D%C3%B6ner%20As%C4%B1m%20Usta%20Be%C5%9Fikta%C5%9F",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Döner", "Sokak Lezzeti"],
+    "summary": "Beşiktaş Çarşı’da odun ateşinde pişen, öğleden sonra tükenen meşhur yaprak döner.",
+    "district": "Beşiktaş",
+    "neighborhood": "besiktas",
+    "neighborhoodLabel": "Beşiktaş Çarşı",
+    "address": "Mumcu Bakkal Sok. No:6, Beşiktaş/İstanbul",
+    "geo": {
+      "lat": 41.0436,
+      "lng": 29.0056
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 10:30-16:30",
+    "editorNote": "Öğle saatinde sıra uzar ama hızlı akar; bitmeden gitmekte fayda var.",
+    "score": 92,
+    "badges": ["mahalle-favorisi"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Karadeniz%20D%C3%B6ner%20As%C4%B1m%20Usta%20Be%C5%9Fikta%C5%9F%20%C3%87ar%C5%9F%C4%B1"
+    }
+  },
+  {
+    "id": "besiktas-cakmak-kahvalti",
+    "city": "istanbul",
+    "name": "Çakmak Kahvaltı Salonu",
+    "slug": "besiktas-cakmak-kahvalti",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-besiktas-cakmak-kahvalti",
+        "url": "https://www.google.com/maps/search/?api=1&query=%C3%87akmak%20Kahvalt%C4%B1%20Salonu%20Be%C5%9Fikta%C5%9F",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["grup-uygun", "aile-dostu", "ekonomik"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Kahvaltı", "Brunch"],
+    "summary": "Beşiktaş Kahvaltıcılar Sokağı’nda bal-kaymak, menemen ve taze pişiyle klasik sabah durağı.",
+    "district": "Beşiktaş",
+    "neighborhood": "besiktas",
+    "neighborhoodLabel": "Beşiktaş Çarşı",
+    "address": "Çelebi Oğlu Sok. No:8, Beşiktaş/İstanbul",
+    "geo": {
+      "lat": 41.0442,
+      "lng": 29.0052
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 07:30-16:00",
+    "score": 87,
+    "badges": ["mahalle-favorisi"],
+    "features": {
+      "outdoor": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87akmak%20Kahvalt%C4%B1%20Salonu%20Be%C5%9Fikta%C5%9F%20%C3%87ar%C5%9F%C4%B1"
+    }
+  },
+  {
+    "id": "bosphorus-brewing-besiktas",
+    "city": "istanbul",
+    "name": "Bosphorus Craft Pub",
+    "slug": "bosphorus-brewing-besiktas",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-bosphorus-brewing-besiktas",
+        "url": "https://www.google.com/maps/search/?api=1&query=Bosphorus%20Craft%20Pub%20Be%C5%9Fikta%C5%9F",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["grup-uygun", "gece-acik", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub & Bira", "Craft Bira"],
+    "summary": "Zengin fıçı bira seçkisi ve rahat sohbet ortamıyla Beşiktaş’ın sevilen pub durağı.",
+    "district": "Beşiktaş",
+    "neighborhood": "besiktas",
+    "neighborhoodLabel": "Beşiktaş Çarşı",
+    "address": "Sinanpaşa Mah. Şair Nedim Cad. No:22, Beşiktaş/İstanbul",
+    "geo": {
+      "lat": 41.0454,
+      "lng": 29.0044
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 14:00-02:00",
+    "score": 86,
+    "badges": [],
+    "features": {
+      "outdoor": true,
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bosphorus%20Craft%20Pub%20Be%C5%9Fikta%C5%9F%20%C3%87ar%C5%9F%C4%B1"
+    }
+  }
+]

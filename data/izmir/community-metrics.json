@@ -1,0 +1,51 @@
+{
+  "city": "izmir",
+  "updatedAt": "2026-12-08T08:00:00.000Z",
+  "slaTargetHours": 48,
+  "summary": {
+    "totalSubmissions": 2,
+    "pendingCount": 1,
+    "approvedCount": 0,
+    "publishedCount": 1,
+    "rejectedSpamCount": 0,
+    "avgHoursToPublish": 14,
+    "medianHoursToPublish": 14,
+    "slaCompliancePercent": 100
+  },
+  "spamBreakdown": {
+    "xssOrHtml": 0,
+    "unsafeUrl": 0,
+    "advertisementSpam": 0,
+    "duplicateOrIncomplete": 0
+  },
+  "records": [
+    {
+      "id": "issue-302-alsancak-boyoz",
+      "issueNumber": 302,
+      "kind": "mekan-onerisi",
+      "title": "Alsancak Sabah Gevrek & Boyoz Fırını",
+      "city": "izmir",
+      "category": "yemek",
+      "neighborhood": "alsancak",
+      "status": "pending",
+      "submittedAt": "2026-12-08T06:00:00.000Z",
+      "sourceUrl": "https://github.com/ubigo/ubigo/issues/302"
+    },
+    {
+      "id": "issue-301-bostanli-teras",
+      "issueNumber": 301,
+      "kind": "mekan-onerisi",
+      "title": "Bostanlı Gün Batımı Terası Bilgisi",
+      "city": "izmir",
+      "category": "gezilecek",
+      "neighborhood": "bostanli",
+      "targetSlug": "bostanli-gun-batimi-terasi",
+      "status": "published",
+      "submittedAt": "2026-12-07T09:00:00.000Z",
+      "reviewedAt": "2026-12-07T16:00:00.000Z",
+      "publishedAt": "2026-12-07T23:00:00.000Z",
+      "turnaroundHours": 14,
+      "sourceUrl": "https://github.com/ubigo/ubigo/issues/301"
+    }
+  ]
+}

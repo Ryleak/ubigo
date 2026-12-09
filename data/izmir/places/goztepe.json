@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tarihi-asansor-dario-moreno",
+    "city": "izmir",
+    "name": "Tarihi Asansör & Dario Moreno Sokağı",
+    "slug": "tarihi-asansor-dario-moreno",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izmir-tarihi-asansor-dario-moreno",
+        "url": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Asans%C3%B6r%20%26%20Dario%20Moreno%20Soka%C4%9F%C4%B1%20Konak",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["manzarali", "date-uygun", "misafir-icin", "romantik"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Tarihi Yapı", "Manzara"],
+    "summary": "1907’de iki caddeyi bağlamak için kurulan asansörün üst terasından panoramik İzmir Körfezi manzarası.",
+    "district": "Konak",
+    "neighborhood": "goztepe",
+    "neighborhoodLabel": "Göztepe & Asansör",
+    "address": "Şehit Nihatbey Cad. No:76/A, Karataş/Konak/İzmir",
+    "geo": {
+      "lat": 38.4087,
+      "lng": 27.1176
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 08:00-00:00",
+    "score": 95,
+    "badges": ["ucretsiz", "editor-secimi"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Asans%C3%B6r%20%26%20Dario%20Moreno%20Soka%C4%9F%C4%B1%20G%C3%B6ztepe%20%26%20Asans%C3%B6r"
+    }
+  },
+  {
+    "id": "goztepe-seramik-atolyesi",
+    "city": "izmir",
+    "name": "Göztepe Torna & Seramik Atölyesi",
+    "slug": "goztepe-seramik-atolyesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izmir-goztepe-seramik-atolyesi",
+        "url": "https://www.google.com/maps/search/?api=1&query=G%C3%B6ztepe%20Torna%20%26%20Seramik%20At%C3%B6lyesi%20Konak",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["date-uygun", "yagmurlu-gun", "tek-basina"],
+    "verified": true,
+    "kind": "activity",
+    "category": "aktivite",
+    "subcategories": ["Seramik & Çömlek", "Atölye"],
+    "summary": "Sahil yakınında akşam ve hafta sonu günlük seramik ve çini deneme atölyeleri.",
+    "district": "Konak",
+    "neighborhood": "goztepe",
+    "neighborhoodLabel": "Göztepe & Asansör",
+    "address": "İnönü Cad. No:214, Göztepe/Konak/İzmir",
+    "geo": {
+      "lat": 38.4029,
+      "lng": 27.1128
+    },
+    "priceLevel": 2,
+    "openingHours": "Tu-Su 11:00-20:30",
+    "score": 88,
+    "badges": ["gizli-cevher"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%B6ztepe%20Torna%20%26%20Seramik%20At%C3%B6lyesi%20G%C3%B6ztepe%20%26%20Asans%C3%B6r"
+    }
+  }
+]

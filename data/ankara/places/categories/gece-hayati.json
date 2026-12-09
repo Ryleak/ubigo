@@ -1,0 +1,2413 @@
+[
+  {
+    "id": "babel-pub-kizilay",
+    "city": "ankara",
+    "name": "Babel Pub",
+    "slug": "babel-pub-kizilay",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-bar#babel-pub-kizilay",
+        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-kizbar#babel-pub-kizilay",
+        "url": "https://eksisozluk.com/kizilaydaki-barlar--5127860",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4621807654",
+        "url": "https://www.openstreetmap.org/node/4621807654",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4621807654",
+        "url": "https://www.openstreetmap.org/node/4621807654",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "evcil-hayvan", "gizli-cevher", "ekonomik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub"],
+    "summary": "Konur Sokak’ta kedili ortamı ve renkli birasıyla anılan Kızılay pub’ı.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Konur Sokağı No:7, Meşrutiyet Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91898,
+      "lng": 32.85619
+    },
+    "priceLevel": 1,
+    "score": 97,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Babel%20Pub%20Me%C5%9Frutiyet%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "siyah-beyaz-ayranci",
+    "city": "ankara",
+    "name": "Siyah Beyaz",
+    "slug": "siyah-beyaz-ayranci",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-bar#siyah-beyaz-ayranci",
+        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-12#siyah-beyaz-ayranci",
+        "url": "https://yemek.com/ankara-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13415264304",
+        "url": "https://www.openstreetmap.org/node/13415264304",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13415264304",
+        "url": "https://www.openstreetmap.org/node/13415264304",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "date-uygun", "canli-muzik", "gizli-cevher", "yagmurlu-gun"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Caz", "Bar", "Sanat Galerisi"],
+    "summary": "Güvenevler’de sanat galerisiyle iç içe, caz ve blues çalan köklü bar.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Kavaklıdere Caddesi, Güvenevler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90058,
+      "lng": 32.85855
+    },
+    "priceLevel": 3,
+    "score": 97,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Siyah%20Beyaz%20G%C3%BCvenevler%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "cafe-bien-bestekar",
+    "city": "ankara",
+    "name": "Cafe Bien",
+    "slug": "cafe-bien-bestekar",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4621621597",
+        "url": "https://www.openstreetmap.org/node/4621621597",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4621621597",
+        "url": "https://www.openstreetmap.org/node/4621621597",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "alkollu", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Kafe-Bar", "Bistro"],
+    "summary": "Bestekar ile Bülten Sokak arasında yıllardır akşamları dolan, gündüz kafe gece bar havasındaki köklü mekân.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Bestekar Sok. No:80 (girişi Bülten Sok.), Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90705,
+      "lng": 32.85963
+    },
+    "priceLevel": 3,
+    "score": 94,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Bien%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "if-performance-hall-tunus",
+    "city": "ankara",
+    "name": "IF Performance Hall",
+    "slug": "if-performance-hall-tunus",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "if-performance-hall-tunus",
+        "url": "https://www.google.com/maps/search/?api=1&query=IF%20Performance%20Hall%20Tunus%20%2F%20Bestekar%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4619389478",
+        "url": "https://www.openstreetmap.org/node/4619389478",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["canli-muzik", "grup-uygun", "gece-acik", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Canlı Müzik", "Konser Salonu", "Bar"],
+    "summary": "Ankara canlı müzik kültürünün kalbi; her hafta yerli rock, alternatif ve pop konserleri.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus Cad. No:14/A, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9102,
+      "lng": 32.8584
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 20:00-04:00",
+    "score": 94,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=IF%20Performance%20Hall%20Tunus%20%2F%20Bestekar%20Ankara"
+    }
+  },
+  {
+    "id": "kitir-tunali",
+    "city": "ankara",
+    "name": "Kıtır",
+    "slug": "kitir-tunali",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/1706279072",
+        "url": "https://www.openstreetmap.org/node/1706279072",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/1706279072",
+        "url": "https://www.openstreetmap.org/node/1706279072",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "alkollu", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Gastropub", "Bira & Atıştırmalık"],
+    "summary": "Tunalı’da kızartma tabakları, geniş bira seçkisi ve rock müziğiyle kuşaklar boyu sevilen gastropub.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Tunalı Hilmi Cad., Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90263,
+      "lng": 32.86008
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 12:00-00:00",
+    "score": 94,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=K%C4%B1t%C4%B1r%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "ruhi-bey-meyhanesi",
+    "city": "ankara",
+    "name": "Ruhi Bey",
+    "slug": "ruhi-bey-meyhanesi",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4773895921",
+        "url": "https://www.openstreetmap.org/node/4773895921",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4773895921",
+        "url": "https://www.openstreetmap.org/node/4773895921",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["canli-muzik", "grup-uygun", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Meyhane", "Canlı Müzik"],
+    "summary": "Geleneksel meyhane sofrasını canlı müzikle buluşturan, müzisyen ve tiyatrocuların uğrak yeri sayılan meyhane.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Budak Sok. No:5, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89713,
+      "lng": 32.86588
+    },
+    "priceLevel": 3,
+    "score": 94,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ruhi%20Bey%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    }
+  },
+  {
+    "id": "samm-bistro-caz-gop",
+    "city": "ankara",
+    "name": "SAMM’s Bistro (Canlı Caz)",
+    "slug": "samm-bistro-caz-gop",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "samm-bistro-caz-gop",
+        "url": "https://www.google.com/maps/search/?api=1&query=SAMM%E2%80%99s%20Bistro%20(Canl%C4%B1%20Caz)%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["romantik", "date-uygun", "canli-muzik", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Caz Bar", "Canlı Müzik", "Fine Dining"],
+    "summary": "Ankara’nın en seçkin canlı caz sahnesi; şık akşam yemeği ve samimi romantik date ortamı.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Uğur Mumcu Cad. Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8919,
+      "lng": 32.8732
+    },
+    "priceLevel": 4,
+    "openingHours": "Tu-Su 18:00-00:30",
+    "score": 94,
+    "badges": ["editor-secimi", "gizli-cevher", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=SAMM%E2%80%99s%20Bistro%20(Canl%C4%B1%20Caz)%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    }
+  },
+  {
+    "id": "always-rock-bar-kizilay",
+    "city": "ankara",
+    "name": "Always Rock Bar",
+    "slug": "always-rock-bar-kizilay",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-always",
+        "url": "https://eksisozluk.com/always-rock--1962264",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12081392355",
+        "url": "https://www.openstreetmap.org/node/12081392355",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12081392355",
+        "url": "https://www.openstreetmap.org/node/12081392355",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "ekonomik", "gizli-cevher", "grup-uygun", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Rock Bar"],
+    "summary": "Grup fotoğraflarıyla bezeli, sohbet edilebilecek kadar sakin ve hesaplı rock barı.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "İnkılap Sokağı No:5/11, Cumhuriyet Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92269,
+      "lng": 32.85607
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 11:30-01:30",
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Always%20Rock%20Bar%20Cumhuriyet%20Mahallesi%20Ankara",
+      "instagram": "https://www.instagram.com/alwaysrockbar"
+    }
+  },
+  {
+    "id": "ara-sokak-pub-vegan-tas-firin-tunus-bestekar",
+    "city": "ankara",
+    "name": "Ara Sokak Pub & Vegan Taş Fırın",
+    "slug": "ara-sokak-pub-vegan-tas-firin-tunus-bestekar",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-yilbasi#ara-sokak-pub-vegan-tas-firin-tunus-bestekar",
+        "url": "https://yemek.com/ankara-yilbasi-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13238834901",
+        "url": "https://www.openstreetmap.org/node/13238834901",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13238834901",
+        "url": "https://www.openstreetmap.org/node/13238834901",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "gizli-cevher"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub", "Vegan"],
+    "summary": "Esat’ta pub atmosferini vegan taş fırın lezzetleriyle birleştiren mekan.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Esat Caddesi No:52, Kavaklıdere Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91071,
+      "lng": 32.86057
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ara%20Sokak%20Pub%20%26%20Vegan%20Ta%C5%9F%20F%C4%B1r%C4%B1n%20Kavakl%C4%B1dere%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "backhouse-grunge-rock-bar-kizilay",
+    "city": "ankara",
+    "name": "Backhouse Grunge & Rock Bar",
+    "slug": "backhouse-grunge-rock-bar-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "ct-night#backhouse-grunge-rock-bar-kizilay",
+        "url": "https://theculturetrip.com/europe/turkey/articles/after-dark-ankaras-best-nightlife-venues",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/11160806107",
+        "url": "https://www.openstreetmap.org/node/11160806107",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11160806107",
+        "url": "https://www.openstreetmap.org/node/11160806107",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "gizli-cevher", "ekonomik", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Rock Bar"],
+    "summary": "İnkılap Sokak’ta grunge ve rock çalan küçük bar.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "İnkılap Sokağı No:5, Cumhuriyet Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92275,
+      "lng": 32.85603
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 12:00-01:00",
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true,
+      "wifi": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Backhouse%20Grunge%20%26%20Rock%20Bar%20Cumhuriyet%20Mahallesi%20Ankara",
+      "instagram": "https://www.instagram.com/backhouserockbar"
+    }
+  },
+  {
+    "id": "kafka-bar-bistro-tunus-bestekar",
+    "city": "ankara",
+    "name": "Kafka Bar & Bistro",
+    "slug": "kafka-bar-bistro-tunus-bestekar",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "ct-night#kafka-bar-bistro-tunus-bestekar",
+        "url": "https://theculturetrip.com/europe/turkey/articles/after-dark-ankaras-best-nightlife-venues",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/6908297127",
+        "url": "https://www.openstreetmap.org/node/6908297127",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/6908297127",
+        "url": "https://www.openstreetmap.org/node/6908297127",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["ekonomik", "grup-uygun", "alkollu", "canli-muzik", "date-uygun", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Bar", "Bistro"],
+    "summary": "Meşrutiyet’in ara sokağında öğrenci dostu fiyatları ve bira-meze kombinleriyle bilinen salaş bar-bistro.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Olgunlar Sok. No:9/A, Meşrutiyet, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91517,
+      "lng": 32.85736
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 10:00-01:00",
+    "score": 93,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kafka%20Bar%20%26%20Bistro%20K%C4%B1z%C4%B1lay%20Ankara"
+    }
+  },
+  {
+    "id": "kalender-zebra-ayranci",
+    "city": "ankara",
+    "name": "Kalender Zebra",
+    "slug": "kalender-zebra-ayranci",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "onedio#kalender-zebra-ayranci",
+        "url": "https://onedio.com/haber/ankara-gri-bir-memur-sehri-diye-hayiflananlara-ozel-17-mekan-onerisi-572286",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12942427410",
+        "url": "https://www.openstreetmap.org/node/12942427410",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12942427410",
+        "url": "https://www.openstreetmap.org/node/12942427410",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "date-uygun", "gizli-cevher", "bahce-teras", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Meyhane", "Meze"],
+    "summary": "Güvenevler’de rezervasyonla çalışan, butik ve samimi bir meyhane.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Farabi Sokağı No:32, Güvenevler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89677,
+      "lng": 32.85723
+    },
+    "priceLevel": 3,
+    "openingHours": "\"Rezervasyon ve talebe göre açılır.\"",
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "outdoor": true,
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kalender%20Zebra%20G%C3%BCvenevler%20Mahallesi%20Ankara",
+      "website": "https://kalenderzebra.com/"
+    }
+  },
+  {
+    "id": "kite-ankara-club",
+    "city": "ankara",
+    "name": "Kite Ankara",
+    "slug": "kite-ankara-club",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "kite-ankara-club",
+        "url": "https://www.google.com/maps/search/?api=1&query=Kite%20Ankara%20Tunus%20%2F%20Bestekar%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4773860021",
+        "url": "https://www.openstreetmap.org/node/4773860021",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["dans", "gece-acik", "grup-uygun", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Club", "Elektronik Müzik", "Dans"],
+    "summary": "Ankara elektronik/techno/house sahnesinin öncü kulübü; güçlü ses sistemi ve uluslararası DJ’ler.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Güvenlik Cd. No:97, Güvenevler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8988,
+      "lng": 32.8537
+    },
+    "priceLevel": 3,
+    "openingHours": "We-Su 22:00-05:00",
+    "score": 93,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.898800,32.853700",
+      "website": "https://kiteankara.com/"
+    }
+  },
+  {
+    "id": "net-piknik-kizilay",
+    "city": "ankara",
+    "name": "Net Piknik",
+    "slug": "net-piknik-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-meyhane#net-piknik-kizilay",
+        "url": "https://yemek.com/ankara-meyhaneleri/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4119001400",
+        "url": "https://www.openstreetmap.org/node/4119001400",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4119001400",
+        "url": "https://www.openstreetmap.org/node/4119001400",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14189785102",
+        "url": "https://www.openstreetmap.org/node/14189785102",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "grup-uygun", "ekonomik", "gece-acik", "gizli-cevher"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Meyhane", "Ocakbaşı"],
+    "summary": "Kızılay’ın göbeğinde ocakbaşı ile meyhane sofrasını birleştiren, uzun yıllardır ayakta kalmış salaş adres.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "İnkılap Sokağı, Cumhuriyet Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92228,
+      "lng": 32.85592
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Net%20Piknik%20Cumhuriyet%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "nry-pub-cankaya-yildiz",
+    "city": "ankara",
+    "name": "NRY Pub",
+    "slug": "nry-pub-cankaya-yildiz",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-bar#nry-pub-cankaya-yildiz",
+        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/10152567642",
+        "url": "https://www.openstreetmap.org/node/10152567642",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/10152567642",
+        "url": "https://www.openstreetmap.org/node/10152567642",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "grup-uygun", "gizli-cevher", "bahce-teras"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub", "Dart"],
+    "summary": "Atakule tarafında dart odaklı, küçük ve samimi bir mahalle pub’ı.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Sedat Simavi Caddesi, Güzeltepe Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88273,
+      "lng": 32.85619
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "outdoor": true,
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=NRY%20Pub%20G%C3%BCzeltepe%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "retrox-pub-tunus-bestekar",
+    "city": "ankara",
+    "name": "Retrox Pub",
+    "slug": "retrox-pub-tunus-bestekar",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-bar#retrox-pub-tunus-bestekar",
+        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/6821713268",
+        "url": "https://www.openstreetmap.org/node/6821713268",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/6821713268",
+        "url": "https://www.openstreetmap.org/node/6821713268",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "gizli-cevher", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Bar", "Rock"],
+    "summary": "Tunus Caddesi’nin başında bazı müdavimlerin efsane saydığı bar.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90825,
+      "lng": 32.85864
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Retrox%20Pub%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "terradan-vegan-pub-mutfak-ayranci",
+    "city": "ankara",
+    "name": "Terradan Vegan Pub & Mutfak",
+    "slug": "terradan-vegan-pub-mutfak-ayranci",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#terradan-vegan-pub-mutfak-ayranci",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12630068514",
+        "url": "https://www.openstreetmap.org/node/12630068514",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12630068514",
+        "url": "https://www.openstreetmap.org/node/12630068514",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "gizli-cevher"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub", "Vegan"],
+    "summary": "Tamamen bitkisel menülü pub; vegan atıştırmalık ve bira bir arada.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Paris Caddesi No:49B, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90135,
+      "lng": 32.85753
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Terradan%20Vegan%20Pub%20%26%20Mutfak%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "le-porte-guzeltepe",
+    "city": "ankara",
+    "name": "Le Porte",
+    "slug": "le-porte-guzeltepe",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12851080201",
+        "url": "https://www.openstreetmap.org/node/12851080201",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12851080201",
+        "url": "https://www.openstreetmap.org/node/12851080201",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T12:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "romantik", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Bar", "Akşam Yemeği"],
+    "summary": "Güzeltepe’nin sakin bir sokağında, kapalı salonunda sigarasız akşamlar sunan şık bar-restoran.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Ahmet Mithat Efendi Sok., Güzeltepe, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8844,
+      "lng": 32.85477
+    },
+    "priceLevel": 3,
+    "score": 92,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Le%20Porte%20Dikmen%20Ankara"
+    }
+  },
+  {
+    "id": "mujgan-bestekar",
+    "city": "ankara",
+    "name": "Müjgan Bestekar",
+    "slug": "mujgan-bestekar",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/10882105305",
+        "url": "https://www.openstreetmap.org/node/10882105305",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/10882105305",
+        "url": "https://www.openstreetmap.org/node/10882105305",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["gece-acik", "grup-uygun", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub", "Karaoke"],
+    "summary": "Bestekar Caddesi’nde sabaha karşıya kadar açık, karaoke geceleri ve salaş pub havasıyla bilinen bar.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Bestekar Cad. No:38/A, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90964,
+      "lng": 32.8586
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 11:00-04:00",
+    "score": 92,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=M%C3%BCjgan%20Bestekar%20Tunus%20%2F%20Bestekar%20Ankara",
+      "instagram": "https://www.instagram.com/kulupmujgan"
+    }
+  },
+  {
+    "id": "pixel-ankara-teras-club",
+    "city": "ankara",
+    "name": "Pixel Ankara & Teras",
+    "slug": "pixel-ankara-teras-club",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "pixel-ankara-teras-club",
+        "url": "https://www.google.com/maps/search/?api=1&query=Pixel%20Ankara%20%26%20Teras%20Tunus%20%2F%20Bestekar%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["dans", "gece-acik", "date-uygun", "grup-uygun", "alkollu", "bahce-teras"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Club", "Dans Gecesi", "Elektronik Müzik"],
+    "summary": "Hafta sonu elektronik/DJ geceleri, Çarşamba akşamları ise terasta Salsa & Bachata sosyal dans!",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9091,
+      "lng": 32.8595
+    },
+    "priceLevel": 3,
+    "openingHours": "We-Su 20:30-04:30",
+    "editorNote": "Çarşamba 20:30 Eterno Latin Dance Night (partner zorunlu değil).",
+    "score": 92,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {
+      "outdoor": true,
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pixel%20Ankara%20%26%20Teras%20Tunus%20%2F%20Bestekar%20Ankara"
+    }
+  },
+  {
+    "id": "6-45-kk-ankara",
+    "city": "ankara",
+    "name": "6:45 Kaybedenler Kulübü",
+    "slug": "6-45-kk-ankara",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "6-45-kk-ankara",
+        "url": "https://www.google.com/maps/search/?api=1&query=6%3A45%20Kaybedenler%20Kul%C3%BCb%C3%BC%20Tunus%20%2F%20Bestekar%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["canli-muzik", "grup-uygun", "gece-acik", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Canlı Müzik", "Bar", "Alternatif"],
+    "summary": "Tunus’ta canlı gruplar, DJ performansları ve sabaha yakın süren Ankara gece enerjisi.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus Cad. Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9096,
+      "lng": 32.8591
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 19:00-04:00",
+    "score": 91,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=6%3A45%20Kaybedenler%20Kul%C3%BCb%C3%BC%20Tunus%20%2F%20Bestekar%20Ankara"
+    }
+  },
+  {
+    "id": "alamut-cocktail-bar-latin-sali",
+    "city": "ankara",
+    "name": "Alamut Cocktail Bar (Salı Latin Dans)",
+    "slug": "alamut-cocktail-bar-latin-sali",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "alamut-cocktail-bar-latin-sali",
+        "url": "https://www.google.com/maps/search/?api=1&query=Alamut%20Cocktail%20Bar%20(Sal%C4%B1%20Latin%20Dans)%20Tunus%20%2F%20Bestekar%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["dans", "date-uygun", "grup-uygun", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Kokteyl Bar", "Dans Gecesi", "Salsa & Bachata"],
+    "summary": "İmza kokteyller ve her Salı Trio Dans ile başlangıç workshoplu Salsa/Bachata/Kizomba gecesi.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus Cad. Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9104,
+      "lng": 32.8587
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 18:00-02:00",
+    "editorNote": "Salı 20:30 başlangıç workshop + sosyal dans gecesi.",
+    "score": 91,
+    "badges": ["editor-secimi", "gizli-cevher", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Alamut%20Cocktail%20Bar%20(Sal%C4%B1%20Latin%20Dans)%20Tunus%20%2F%20Bestekar%20Ankara"
+    }
+  },
+  {
+    "id": "corvus-pub-tunali-kavaklidere",
+    "city": "ankara",
+    "name": "Corvus Pub",
+    "slug": "corvus-pub-tunali-kavaklidere",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-bar#corvus-pub-tunali-kavaklidere",
+        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "onedio#corvus-pub-tunali-kavaklidere",
+        "url": "https://onedio.com/haber/ankara-gri-bir-memur-sehri-diye-hayiflananlara-ozel-17-mekan-onerisi-572286",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4617561925",
+        "url": "https://www.openstreetmap.org/node/4617561925",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4617561925",
+        "url": "https://www.openstreetmap.org/node/4617561925",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "grup-uygun", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub"],
+    "summary": "Bestekar’da üniversiteli kalabalığın uğrak yeri; birkaç bira ve tanıdık yüzler için.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Bestekar Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90674,
+      "lng": 32.86018
+    },
+    "priceLevel": 2,
+    "score": 91,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Corvus%20Pub%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "louise-cocktail-gop",
+    "city": "ankara",
+    "name": "Filistin İmza Kokteyl Bar",
+    "slug": "louise-cocktail-gop",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "louise-cocktail-gop",
+        "url": "https://www.google.com/maps/search/?api=1&query=Filistin%20%C4%B0mza%20Kokteyl%20Bar%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "romantik", "alkollu", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Kokteyl Bar", "Lounge"],
+    "summary": "Özenli barmen reçeteleri, loş aydınlatma ve akşam sohbeti için şık kokteyl durağı.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Filistin Cad. Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8955,
+      "lng": 32.8692
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 17:00-02:00",
+    "score": 91,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Filistin%20%C4%B0mza%20Kokteyl%20Bar%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    }
+  },
+  {
+    "id": "tavukcu-meyhane-kizilay",
+    "city": "ankara",
+    "name": "Tavukçu Lokantası & Meyhane",
+    "slug": "tavukcu-meyhane-kizilay",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "tavukcu-meyhane-kizilay",
+        "url": "https://www.google.com/maps/search/?api=1&query=Tavuk%C3%A7u%20Lokantas%C4%B1%20%26%20Meyhane%20K%C4%B1z%C4%B1lay%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "misafir-icin", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Meyhane", "Meze"],
+    "summary": "Ankara’nın tarihi klasik meyhanesi: sakin rakı-meze sohbeti, ciğer ve nostaljik servis.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Konur / Sakarya çevresi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9205,
+      "lng": 32.8559
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Sa 12:00-00:00",
+    "score": 91,
+    "badges": ["editor-secimi", "gizli-cevher", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tavuk%C3%A7u%20Lokantas%C4%B1%20%26%20Meyhane%20K%C4%B1z%C4%B1lay%20Ankara"
+    }
+  },
+  {
+    "id": "jolly-joker-ankara",
+    "city": "ankara",
+    "name": "Jolly Joker Ankara",
+    "slug": "jolly-joker-ankara",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "jolly-joker-ankara",
+        "url": "https://www.google.com/maps/search/?api=1&query=Jolly%20Joker%20Ankara%20K%C4%B1z%C4%B1lay%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/3093603025",
+        "url": "https://www.openstreetmap.org/node/3093603025",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["canli-muzik", "grup-uygun", "gece-acik", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Canlı Müzik", "Konser Salonu"],
+    "summary": "Büyük yerli sanatçı konserleri, bistro masa düzeni ve yüksek enerjili hafta sonu sahnesi.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Kızılırmak Cad. Kavaklıdere/Kızılay, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9146,
+      "lng": 32.8562
+    },
+    "priceLevel": 3,
+    "openingHours": "We-Su 20:00-03:00",
+    "score": 90,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Jolly%20Joker%20Ankara%20K%C4%B1z%C4%B1lay%20Ankara"
+    }
+  },
+  {
+    "id": "kavaklidere-sarap-evi",
+    "city": "ankara",
+    "name": "Kavaklıdere Butik Şarap Evi",
+    "slug": "kavaklidere-sarap-evi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "kavaklidere-sarap-evi",
+        "url": "https://www.google.com/maps/search/?api=1&query=Kavakl%C4%B1dere%20Butik%20%C5%9Earap%20Evi%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["romantik", "date-uygun", "alkollu", "yagmurlu-gun"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Şarap Evi", "Peynir Tabağı"],
+    "summary": "Anadolu üzümleri tadım menüsü, artizan peynir tabağı ve çok sakin romantik ortam.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9044,
+      "lng": 32.8634
+    },
+    "priceLevel": 3,
+    "openingHours": "Tu-Su 17:00-00:30",
+    "score": 90,
+    "badges": ["gizli-cevher", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kavakl%C4%B1dere%20Butik%20%C5%9Earap%20Evi%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "last-penny-pub-tunali",
+    "city": "ankara",
+    "name": "Last Penny Pub",
+    "slug": "last-penny-pub-tunali",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "last-penny-pub-tunali",
+        "url": "https://www.google.com/maps/search/?api=1&query=Last%20Penny%20Pub%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "date-uygun", "alkollu", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub & Bira", "Bistro"],
+    "summary": "Geniş fıçı ve craft bira seçkisi, rahat ahşap atmosfer ve arkadaş grubu buluşma klasiği.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Büklüm Sok. Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9065,
+      "lng": 32.8618
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 14:00-02:00",
+    "score": 90,
+    "badges": ["mahalle-favorisi", "yeni"],
+    "features": {
+      "outdoor": true,
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Last%20Penny%20Pub%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "salsa-ankara-cuma-dans-gecesi",
+    "city": "ankara",
+    "name": "Salsa Ankara Cuma Dans Gecesi",
+    "slug": "salsa-ankara-cuma-dans-gecesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "salsa-ankara-cuma-dans-gecesi",
+        "url": "https://www.google.com/maps/search/?api=1&query=Salsa%20Ankara%20Cuma%20Dans%20Gecesi%20Bah%C3%A7elievler%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["dans", "date-uygun", "grup-uygun", "tek-basina"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Dans Gecesi", "Salsa & Bachata", "Dans Kursu"],
+    "summary": "Cuma akşamları başlangıç dersi + gece yarısına kadar enerjik Salsa & Bachata sosyal gecesi.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bahçelievler / Çankaya, Ankara",
+    "geo": {
+      "lat": 39.9182,
+      "lng": 32.8248
+    },
+    "priceLevel": 2,
+    "openingHours": "Fr 20:30-01:00",
+    "editorNote": "Partner gerekmiyor; workshop sırasında eş değiştirerek herkes dans edebiliyor.",
+    "score": 90,
+    "badges": ["editor-secimi", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Salsa%20Ankara%20Cuma%20Dans%20Gecesi%20Bah%C3%A7elievler%20Ankara"
+    }
+  },
+  {
+    "id": "ayranci-mahalle-meyhanesi",
+    "city": "ankara",
+    "name": "Ayrancı Bahçe Meyhanesi",
+    "slug": "ayranci-mahalle-meyhanesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ayranci-mahalle-meyhanesi",
+        "url": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Bah%C3%A7e%20Meyhanesi%20Ayranc%C4%B1%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "grup-uygun", "alkollu", "bahce-teras"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Meyhane", "Meze"],
+    "summary": "Gürültülü fasıldan uzak, sıcak mahalle ortamında ev yapımı mezeler ve ara sıcaklar.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Aşağı Ayrancı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9006,
+      "lng": 32.8543
+    },
+    "priceLevel": 3,
+    "openingHours": "Tu-Su 16:00-00:30",
+    "score": 89,
+    "badges": ["gizli-cevher", "mahalle-favorisi", "yeni"],
+    "features": {
+      "outdoor": true,
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Bah%C3%A7e%20Meyhanesi%20Ayranc%C4%B1%20Ankara"
+    }
+  },
+  {
+    "id": "rasa-brasserie-cumartesi-dans",
+    "city": "ankara",
+    "name": "The Rasa Brasserie & Cumartesi Dans",
+    "slug": "rasa-brasserie-cumartesi-dans",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "rasa-brasserie-cumartesi-dans",
+        "url": "https://www.google.com/maps/search/?api=1&query=The%20Rasa%20Brasserie%20%26%20Cumartesi%20Dans%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["dans", "date-uygun", "romantik", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Kokteyl Bar", "Dans Gecesi", "Bistro"],
+    "summary": "Şık akşam yemeği, kokteyller ve Cumartesi geceleri Ankara’nın popüler Latin sosyal dans buluşması.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9049,
+      "lng": 32.8622
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 12:00-02:00",
+    "score": 89,
+    "badges": ["mahalle-favorisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=The%20Rasa%20Brasserie%20%26%20Cumartesi%20Dans%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "afitap-meyhane-tunus-tunus-bestekar",
+    "city": "ankara",
+    "name": "Afitap Meyhane Tunus",
+    "slug": "afitap-meyhane-tunus-tunus-bestekar",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-mey",
+        "url": "https://eksisozluk.com/ankaranin-en-iyi-meyhaneleri--5321467",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "o-mey",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "date-uygun", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Meyhane", "Meze"],
+    "summary": "Tunus Caddesi’nde yaratıcı mezeleriyle, rezervasyonsuz yer bulmanın zor olduğu çok konuşulan meyhane.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus Caddesi No:63, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90789,
+      "lng": 32.85802
+    },
+    "priceLevel": 3,
+    "score": 88,
+    "badges": ["topluluk-onerisi"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Afitap%20Meyhane%20Tunus%20Tunus%20%2F%20Bestekar%20Ankara"
+    }
+  },
+  {
+    "id": "cayyolu-teras-pub-lounge",
+    "city": "ankara",
+    "name": "Çayyolu Pub & Canlı Akustik",
+    "slug": "cayyolu-teras-pub-lounge",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "cayyolu-teras-pub-lounge",
+        "url": "https://www.google.com/maps/search/?api=1&query=%C3%87ayyolu%20Pub%20%26%20Canl%C4%B1%20Akustik%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "canli-muzik", "alkollu", "otopark"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub & Bira", "Canlı Müzik"],
+    "summary": "Merkeze inmeden Çayyolu’nda kaliteli fıçı bira, kokteyl ve Cuma-Cumartesi akustik sahne.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "Park Caddesi, Çayyolu, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8938,
+      "lng": 32.7022
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 15:00-02:00",
+    "score": 88,
+    "badges": ["mahalle-favorisi", "yeni"],
+    "features": {
+      "parking": true,
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87ayyolu%20Pub%20%26%20Canl%C4%B1%20Akustik%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
+    }
+  },
+  {
+    "id": "amarillo-gop-filistin",
+    "city": "ankara",
+    "name": "Amarillo",
+    "slug": "amarillo-gop-filistin",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-bar#amarillo-gop-filistin",
+        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/122487904",
+        "url": "https://www.openstreetmap.org/node/122487904",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/122487904",
+        "url": "https://www.openstreetmap.org/node/122487904",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "grup-uygun", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Bar", "Rock", "Caz"],
+    "summary": "Gaziosmanpaşa’da rock, caz ve blues sevenlerin yıllardır önerdiği bar-restoran.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Reşit Galip Caddesi, Kazım Özalp Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89275,
+      "lng": 32.86958
+    },
+    "priceLevel": 3,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Amarillo%20Kaz%C4%B1m%20%C3%96zalp%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "ankara-agora-meyhane-bahcelievler",
+    "city": "ankara",
+    "name": "Ankara Agora Meyhane",
+    "slug": "ankara-agora-meyhane-bahcelievler",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-yilbasi#ankara-agora-meyhane-bahcelievler",
+        "url": "https://yemek.com/ankara-yilbasi-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13970194802",
+        "url": "https://www.openstreetmap.org/node/13970194802",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13970194802",
+        "url": "https://www.openstreetmap.org/node/13970194802",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "alkollu", "canli-muzik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Meyhane", "Meze"],
+    "summary": "Bahçelievler 7. Cadde’de fasıl ve mezelerle klasik meyhane akşamı.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "61. Cadde, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92353,
+      "lng": 32.82627
+    },
+    "priceLevel": 3,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ankara%20Agora%20Meyhane%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "black-pub-bahcelievler",
+    "city": "ankara",
+    "name": "Bahçeli Craft Pub & Bahçe",
+    "slug": "black-pub-bahcelievler",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "black-pub-bahcelievler",
+        "url": "https://www.google.com/maps/search/?api=1&query=Bah%C3%A7eli%20Craft%20Pub%20%26%20Bah%C3%A7e%20Bah%C3%A7elievler%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "bahce-teras", "alkollu", "ekonomik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub & Bira"],
+    "summary": "7. Cadde sokaklarında ferah bahçeli, uygun fiyatlı bira ve çıtır atıştırmalıklar.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Yukarı Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9192,
+      "lng": 32.8256
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 13:00-01:30",
+    "score": 87,
+    "badges": ["mahalle-favorisi", "yeni"],
+    "features": {
+      "outdoor": true,
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bah%C3%A7eli%20Craft%20Pub%20%26%20Bah%C3%A7e%20Bah%C3%A7elievler%20Ankara"
+    }
+  },
+  {
+    "id": "deli-yengec-gop-filistin",
+    "city": "ankara",
+    "name": "Deli Yengeç",
+    "slug": "deli-yengec-gop-filistin",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-meyhane#deli-yengec-gop-filistin",
+        "url": "https://yemek.com/ankara-meyhaneleri/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4619031443",
+        "url": "https://www.openstreetmap.org/node/4619031443",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4619031443",
+        "url": "https://www.openstreetmap.org/node/4619031443",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "grup-uygun", "misafir-icin"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Meyhane", "Deniz Ürünleri"],
+    "summary": "Gaziosmanpaşa’da deniz mezeleri ve rakı sofrasıyla meyhane listelerine giren mekan.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Filistin Caddesi, Gaziosmanpaşa Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89709,
+      "lng": 32.86703
+    },
+    "priceLevel": 3,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Deli%20Yenge%C3%A7%20Gaziosmanpa%C5%9Fa%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "gaga-manjero-gop-filistin",
+    "city": "ankara",
+    "name": "Gaga Manjero",
+    "slug": "gaga-manjero-gop-filistin",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "onedio#gaga-manjero-gop-filistin",
+        "url": "https://onedio.com/haber/ankara-gri-bir-memur-sehri-diye-hayiflananlara-ozel-17-mekan-onerisi-572286",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/321719294",
+        "url": "https://www.openstreetmap.org/node/321719294",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/321719294",
+        "url": "https://www.openstreetmap.org/node/321719294",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "alkollu", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Bar", "Restoran"],
+    "summary": "Gaziosmanpaşa’da yemekten sonra içkiye uzanan, kalabalık bir bar-restoran.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Filistin Caddesi, 100. Yıl Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8984,
+      "lng": 32.86986
+    },
+    "priceLevel": 3,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true,
+      "wifi": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaga%20Manjero%20100.%20Y%C4%B1l%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "gelidonya-feneri-cankaya-yildiz",
+    "city": "ankara",
+    "name": "Gelidonya Feneri",
+    "slug": "gelidonya-feneri-cankaya-yildiz",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-meyhane#gelidonya-feneri-cankaya-yildiz",
+        "url": "https://yemek.com/ankara-meyhaneleri/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/247618858",
+        "url": "https://www.openstreetmap.org/node/247618858",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/247618858",
+        "url": "https://www.openstreetmap.org/node/247618858",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "misafir-icin", "bahce-teras", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Meyhane", "Balık"],
+    "summary": "Çankaya’da balık ve deniz mezeleriyle tanınan meyhane-restoran.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Prof. Dr. Aziz Sancar Caddesi, Çankaya Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88458,
+      "lng": 32.85627
+    },
+    "priceLevel": 3,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "outdoor": true,
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gelidonya%20Feneri%20%C3%87ankaya%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "leman-kultur-tunali-kavaklidere",
+    "city": "ankara",
+    "name": "Leman Kültür",
+    "slug": "leman-kultur-tunali-kavaklidere",
+    "sources": [
+      {
+        "source": "gezgin-yorumlari",
+        "externalId": "wl-me#leman-kultur-tunali-kavaklidere",
+        "url": "https://wanderlog.com/list/geoCategory/763580/best-middle-eastern-foods-and-restaurants-in-ankara",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4617561933",
+        "url": "https://www.openstreetmap.org/node/4617561933",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4617561933",
+        "url": "https://www.openstreetmap.org/node/4617561933",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "alkollu", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Bar", "Kafe"],
+    "summary": "Tunalı’da karikatür temalı, sandviç ve biranın buluştuğu kalabalık buluşma noktası.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Bestekar Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90707,
+      "lng": 32.85981
+    },
+    "priceLevel": 2,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Leman%20K%C3%BClt%C3%BCr%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "muddy-waters-pub-kizilay",
+    "city": "ankara",
+    "name": "Muddy Waters Pub",
+    "slug": "muddy-waters-pub-kizilay",
+    "sources": [
+      {
+        "source": "gezgin-yorumlari",
+        "externalId": "wl-muddy",
+        "url": "https://wanderlog.com/list/geoCategory/1837271",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/14192222001",
+        "url": "https://www.openstreetmap.org/node/14192222001",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14192222001",
+        "url": "https://www.openstreetmap.org/node/14192222001",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub", "Rock", "Blues"],
+    "summary": "Ziya Gökalp tarafında caz ve rock’n’roll temalı pub.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Ziya Gökalp Caddesi No:16, Kocatepe Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92109,
+      "lng": 32.85744
+    },
+    "priceLevel": 2,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Muddy%20Waters%20Pub%20Kocatepe%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "route-selanik-kizilay",
+    "city": "ankara",
+    "name": "Route Selanik",
+    "slug": "route-selanik-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-yilbasi#route-selanik-kizilay",
+        "url": "https://yemek.com/ankara-yilbasi-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/6908297130",
+        "url": "https://www.openstreetmap.org/node/6908297130",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/6908297130",
+        "url": "https://www.openstreetmap.org/node/6908297130",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["dans", "alkollu", "gece-acik", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Gece Kulübü", "Dans"],
+    "summary": "Kızılay Selanik Caddesi’nde dans müziğiyle gece geç saatlere uzanan kulüp.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Selanik Caddesi No:70, Meşrutiyet Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91706,
+      "lng": 32.85761
+    },
+    "priceLevel": 2,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Route%20Selanik%20Me%C5%9Frutiyet%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "sakal-pub-tunus-bestekar",
+    "city": "ankara",
+    "name": "Sakal Pub",
+    "slug": "sakal-pub-tunus-bestekar",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "onedio#sakal-pub-tunus-bestekar",
+        "url": "https://onedio.com/haber/ankara-gri-bir-memur-sehri-diye-hayiflananlara-ozel-17-mekan-onerisi-572286",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4524023989",
+        "url": "https://www.openstreetmap.org/node/4524023989",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4524023989",
+        "url": "https://www.openstreetmap.org/node/4524023989",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Pub"],
+    "summary": "Kennedy Caddesi’nde sohbet ağırlıklı, uygun fiyatlı bir pub.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "John F. Kennedy Caddesi, Kavaklıdere Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90918,
+      "lng": 32.85848
+    },
+    "priceLevel": 2,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sakal%20Pub%20Kavakl%C4%B1dere%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "telwe-kizilay",
+    "city": "ankara",
+    "name": "Telwe",
+    "slug": "telwe-kizilay",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-kizbar#telwe-kizilay",
+        "url": "https://eksisozluk.com/kizilaydaki-barlar--5127860",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4524023589",
+        "url": "https://www.openstreetmap.org/node/4524023589",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4524023589",
+        "url": "https://www.openstreetmap.org/node/4524023589",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["canli-muzik", "alkollu", "ekonomik", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Bar", "Canlı Müzik"],
+    "summary": "Kızılay’da hafta sonları canlı müzikle coşan öğrenci barı.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "İnkılap Sokağı, Cumhuriyet Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92239,
+      "lng": 32.85585
+    },
+    "priceLevel": 1,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Telwe%20Cumhuriyet%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "teras-bar-kizilay",
+    "city": "ankara",
+    "name": "Teras Bar",
+    "slug": "teras-bar-kizilay",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-bar#teras-bar-kizilay",
+        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13030095142",
+        "url": "https://www.openstreetmap.org/node/13030095142",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13020129302",
+        "url": "https://www.openstreetmap.org/node/13020129302",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13030095142",
+        "url": "https://www.openstreetmap.org/node/13030095142",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "ekonomik", "bahce-teras"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Bar", "Teras"],
+    "summary": "Sakarya Caddesi’nde uygun fiyatlı içki için önerilen teraslı bar.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "İnkılap Sokağı, Cumhuriyet Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92269,
+      "lng": 32.85608
+    },
+    "priceLevel": 1,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "outdoor": true,
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Teras%20Bar%20Cumhuriyet%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "varuna-gezgin-tunali-kavaklidere",
+    "city": "ankara",
+    "name": "Varuna Gezgin",
+    "slug": "varuna-gezgin-tunali-kavaklidere",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "onedio#varuna-gezgin-tunali-kavaklidere",
+        "url": "https://onedio.com/haber/ankara-gri-bir-memur-sehri-diye-hayiflananlara-ozel-17-mekan-onerisi-572286",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4773890221",
+        "url": "https://www.openstreetmap.org/node/4773890221",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4773890221",
+        "url": "https://www.openstreetmap.org/node/4773890221",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "alkollu", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Kafe-Bar"],
+    "summary": "Tunalı’da dünya mutfağı ve kokteylleriyle gezgin temalı kafe-bar.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Abay Kunanbay Caddesi No:14, Barbaros Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90397,
+      "lng": 32.8623
+    },
+    "priceLevel": 3,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Varuna%20Gezgin%20Barbaros%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "ayvaz-ege-den-tunali-kavaklidere",
+    "city": "ankara",
+    "name": "Ayvaz Ege’den",
+    "slug": "ayvaz-ege-den-tunali-kavaklidere",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-meyhane#ayvaz-ege-den-tunali-kavaklidere",
+        "url": "https://yemek.com/ankara-meyhaneleri/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4626474032",
+        "url": "https://www.openstreetmap.org/node/4626474032",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "date-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Meyhane", "Ege Mutfağı"],
+    "summary": "Tunalı’da Ege otlu mezeleri ve balıkla akşamı uzatan meyhane.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Tunus Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90415,
+      "lng": 32.85983
+    },
+    "priceLevel": 3,
+    "score": 84,
+    "badges": ["topluluk-onerisi"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayvaz%20Ege%E2%80%99den%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "mesrep-yasamkent",
+    "city": "ankara",
+    "name": "Meşrep",
+    "slug": "mesrep-yasamkent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-yilbasi#mesrep-yasamkent",
+        "url": "https://yemek.com/ankara-yilbasi-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["alkollu", "canli-muzik", "grup-uygun", "gece-acik"],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": ["Meyhane", "Fasıl", "Canlı Müzik"],
+    "summary": "Alacaatlı’da hafta içi de fasılla meyhane kültürünü sürdüren, eğlenceli akşamların adresi.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "3313/1. Sokak No:1, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8596,
+      "lng": 32.6854
+    },
+    "priceLevel": 3,
+    "score": 81,
+    "badges": ["topluluk-onerisi"],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Frep%20Ya%C5%9Famkent%20Ankara"
+    }
+  }
+]

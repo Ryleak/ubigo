@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import PlaceGridFilterApp, { type FilterGroupOption } from '../../../components/PlaceGridFilterApp';
+import { CATEGORY_LABELS, ankaraDaytrips, ankaraPlaces, toExplorePlace } from '../../../lib/data';
+import { getSuggestFormUrl } from '../../../lib/site';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const hiddenGems = ankaraPlaces
+  .filter((p) => p.badges.includes('gizli-cevher'))
+  .map(toExplorePlace);
+
+const hiddenDaytrips = ankaraDaytrips.filter((d) => d.tags?.includes('gizli-cevher'));
+
+const categoryOptions: FilterGroupOption[] = Object.entries(CATEGORY_LABELS)
+  .map(([key, label]) => ({
+    key,
+    label,
+    count: hiddenGems.filter((p) => p.category === key).length,
+  }))
+  .filter((o) => o.count > 0);
+
+const suggestGemUrl = getSuggestFormUrl();
+---
+
+<BaseLayout
+  title="Ankara’nın Gizli Cevherleri — Ubigo"
+  description="Zincir olmayan, yüksek kürasyon kalitesine sahip, mahalle sakinlerinin ve editörlerin seçtiği az bilinen Ankara mekanları."
+  activeNav="gizli"
+  canonicalPath="/ankara/gizli-cevherler/"
+  ogImage="og/gizli-cevherler.png"
+>
+  <div class="space-y-6">
+    <PageHeader title="Gizli cevherler" lede="Az bilinen, zincir olmayan, gitmeye değer yerler.">
+      {suggestGemUrl && (
+        <a
+          href={suggestGemUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-[var(--color-accent-ink)] hover:underline underline-offset-4"
+        >
+          Gizli Cevher Öner ↗
+        </a>
+      )}
+    </PageHeader>
+
+    <PlaceGridFilterApp
+      client:load
+      places={hiddenGems}
+      base={base}
+      filterBy="category"
+      options={categoryOptions}
+    />
+
+    {hiddenDaytrips.length > 0 && (
+      <section aria-labelledby="gizli-gunubirlik-baslik" class="space-y-4 pt-4">
+        <div class="flex items-end justify-between gap-4">
+          <h2
+            id="gizli-gunubirlik-baslik"
+            class="text-[1.375rem] leading-tight font-semibold tracking-tight sm:text-2xl"
+          >
+            Şehir dışında az bilinenler
+          </h2>
+          <a
+            href={`${base}/ankara/gunubirlik/`}
+            class="shrink-0 py-2 text-sm font-medium text-[var(--color-accent-ink)] underline-offset-4 hover:underline"
+          >
+            Tümünü gör
+          </a>
+        </div>
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {hiddenDaytrips.map((trip) => (
+            <a
+              href={`${base}/ankara/gunubirlik/#${trip.slug}`}
+              class="flex h-full flex-col rounded-2xl bg-[var(--color-gem-soft)] p-4 text-[var(--color-gem-ink)]"
+            >
+              <span class="text-sm">
+                {trip.distanceKm} km, yaklaşık {trip.driveMin} dk
+              </span>
+              <h3 class="mt-0.5 text-lg leading-snug font-semibold">{trip.name}</h3>
+              <p class="mt-1 line-clamp-2 text-sm">{trip.summary}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+</BaseLayout>

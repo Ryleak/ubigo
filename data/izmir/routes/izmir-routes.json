@@ -1,0 +1,221 @@
+[
+  {
+    "id": "kordon-alsancak-sanat-lezzet",
+    "city": "izmir",
+    "name": "Alsancak & Kordon Boyozu, Kahve ve Sanat Rotası",
+    "slug": "kordon-alsancak-sanat-lezzet",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izm-route-kordon",
+        "url": "https://www.arkassanatmerkezi.com/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["misafir-icin", "date-uygun", "ekonomik"],
+    "verified": true,
+    "kind": "route",
+    "subtitle": "Sıcak boyozla başlayıp Arkas Sanat sergisi ve Kordon gün batımıyla biten İzmir klasiği.",
+    "theme": "lezzet",
+    "durationMin": 240,
+    "mode": "walking",
+    "bestTime": "Sabah 09:30 veya Öğle",
+    "guestFriendly": true,
+    "stops": [
+      {
+        "order": 1,
+        "name": "Dostlar Fırını (Meşhur Boyoz)",
+        "placeId": "dostlar-firini-alsancak",
+        "geo": {
+          "lat": 38.4388,
+          "lng": 27.1432
+        },
+        "stayMin": 35,
+        "tip": "Sade ve enginarlı boyozu taze demlenmiş çayla deneyin.",
+        "costNote": "₺"
+      },
+      {
+        "order": 2,
+        "name": "Baristocrat 3rd Wave Cafe",
+        "placeId": "baristocrat-alsancak",
+        "geo": {
+          "lat": 38.4352,
+          "lng": 27.1449
+        },
+        "stayMin": 45,
+        "tip": "Alsancak’ın sakin ara sokaklarında kahve molası.",
+        "costNote": "₺₺"
+      },
+      {
+        "order": 3,
+        "name": "Arkas Sanat Merkezi",
+        "placeId": "arkas-sanat-merkezi-kordon",
+        "geo": {
+          "lat": 38.4352,
+          "lng": 27.1394
+        },
+        "stayMin": 70,
+        "tip": "Ücretsiz resim ve heykel sergilerini gezin.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 4,
+        "name": "Deniz Restoran (Kordon)",
+        "placeId": "deniz-restoran-kordon",
+        "geo": {
+          "lat": 38.4366,
+          "lng": 27.1387
+        },
+        "stayMin": 80,
+        "tip": "Körfeze karşı Ege otları ve gün batımı.",
+        "costNote": "₺₺₺₺"
+      }
+    ]
+  },
+  {
+    "id": "konak-kemeralti-asansor-rotasi",
+    "city": "izmir",
+    "name": "Saat Kulesi, Kemeraltı & Tarihi Asansör Rotası",
+    "slug": "konak-kemeralti-asansor-rotasi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izm-route-kemeralti",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["misafir-icin", "aile-dostu", "manzarali"],
+    "verified": true,
+    "kind": "route",
+    "subtitle": "Konak’tan Kemeraltı hanlarına, oradan tramvayla Tarihi Asansör gün batımına.",
+    "theme": "tarih",
+    "durationMin": 270,
+    "mode": "transit",
+    "bestTime": "Öğle 13:00 başlangıç",
+    "guestFriendly": true,
+    "stops": [
+      {
+        "order": 1,
+        "name": "İzmir Saat Kulesi & Konak Meydanı",
+        "placeId": "konak-saat-kulesi",
+        "geo": {
+          "lat": 38.4189,
+          "lng": 27.1287
+        },
+        "stayMin": 30,
+        "tip": "Yalı Camii ve İlk Kurşun Anıtı ile birlikte meydanı dolaşın.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Tarihi Kemeraltı Börekçisi",
+        "placeId": "tarihi-kemeralti-borekcisi",
+        "geo": {
+          "lat": 38.4198,
+          "lng": 27.1319
+        },
+        "stayMin": 35,
+        "tip": "Çarşı içinde sıcak su böreği veya kol böreği molası.",
+        "costNote": "₺"
+      },
+      {
+        "order": 3,
+        "name": "Kızlarağası Hanı Kahvesi",
+        "placeId": "kizlaragasi-han-kahvesi",
+        "geo": {
+          "lat": 38.4201,
+          "lng": 27.1312
+        },
+        "stayMin": 45,
+        "tip": "Han avlusunda fincanda pişen sakızlı kahve için.",
+        "costNote": "₺"
+      },
+      {
+        "order": 4,
+        "name": "Tarihi Asansör & Dario Moreno Sokağı",
+        "placeId": "tarihi-asansor-dario-moreno",
+        "geo": {
+          "lat": 38.4087,
+          "lng": 27.1176
+        },
+        "stayMin": 75,
+        "tip": "Konak Tramvayı ile Karataş durağında inip gün batımına yetişin.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "karsiyaka-bostanli-sahil-aksami",
+    "city": "izmir",
+    "name": "Bostanlı Gün Batımı & Sahil Akşamı",
+    "slug": "karsiyaka-bostanli-sahil-aksami",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izm-route-bostanli",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["date-uygun", "grup-uygun", "manzarali"],
+    "verified": true,
+    "kind": "route",
+    "subtitle": "Kahveyle başlayıp gün batımı terası ve Bostanlı craft pub akşamıyla biten Karşıyaka rotası.",
+    "theme": "aksam",
+    "durationMin": 210,
+    "mode": "walking",
+    "bestTime": "Akşamüstü 16:30",
+    "guestFriendly": true,
+    "stops": [
+      {
+        "order": 1,
+        "name": "Poka Coffee Roasters",
+        "placeId": "poka-coffee-bostanli",
+        "geo": {
+          "lat": 38.4576,
+          "lng": 27.0994
+        },
+        "stayMin": 50,
+        "tip": "Bahçede filtre kahve molası verin.",
+        "costNote": "₺₺"
+      },
+      {
+        "order": 2,
+        "name": "Bostanlı Gün Batımı Terası",
+        "placeId": "bostanli-gun-batimi-terasi",
+        "geo": {
+          "lat": 38.4563,
+          "lng": 27.0942
+        },
+        "stayMin": 60,
+        "tip": "Ahşap terasta güneşin körfeze batışını izleyin.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Bostanlı Craft & Taproom",
+        "placeId": "bostanli-craft-house",
+        "geo": {
+          "lat": 38.4581,
+          "lng": 27.0981
+        },
+        "stayMin": 90,
+        "tip": "Akşam sohbeti için sokak masalarına geçin.",
+        "costNote": "₺₺"
+      }
+    ]
+  }
+]

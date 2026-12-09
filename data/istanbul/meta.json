@@ -1,0 +1,29 @@
+{
+  "city": "istanbul",
+  "displayName": "İstanbul",
+  "updatedAt": "2026-12-08T08:00:00.000Z",
+  "counts": {
+    "places": 24,
+    "activities": 4,
+    "totalVenues": 28,
+    "hiddenGems": 8,
+    "events": 6,
+    "movies": 8,
+    "routes": 3,
+    "daytrips": 4
+  },
+  "sources": [
+    {
+      "name": "ubigo-curated",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-08T08:00:00.000Z",
+      "itemCount": 35
+    },
+    {
+      "name": "open-meteo",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-08T08:00:00.000Z",
+      "itemCount": 168
+    }
+  ]
+}

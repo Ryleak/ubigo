@@ -1,0 +1,117 @@
+[
+  {
+    "id": "liman-kitap-kafe-emek",
+    "city": "ankara",
+    "name": "Liman Kitap Kafe",
+    "slug": "liman-kitap-kafe-emek",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "nomax#liman-kitap-kafe-emek",
+        "url": "https://nomax.app/ankara/cafes/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/7272936085",
+        "url": "https://www.openstreetmap.org/node/7272936085",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/7272936085",
+        "url": "https://www.openstreetmap.org/node/7272936085",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma",
+      "tek-basina",
+      "gizli-cevher",
+      "alkolsuz",
+      "yagmurlu-gun",
+      "gece-acik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": ["Kitap Kafe"],
+    "summary": "Balgat’ta kitapevi ile kafeyi birleştiren, gece yarısına kadar açık sakin bir mekan.",
+    "district": "Çankaya",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Ufuk Üniversitesi Caddesi No:8, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90938,
+      "lng": 32.81043
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 09:00-00:00",
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false,
+      "lateNight": true,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Liman%20Kitap%20Kafe%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%20Ankara",
+      "website": "https://www.limankitap.com/"
+    }
+  },
+  {
+    "id": "paribu-cineverse-armada",
+    "city": "ankara",
+    "name": "Paribu Cineverse Armada",
+    "slug": "paribu-cineverse-armada",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "paribu-cineverse-armada",
+        "url": "https://www.paribucineverse.com/",
+        "fetchedAt": "2026-12-09T03:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/6478010543",
+        "url": "https://www.openstreetmap.org/node/6478010543",
+        "fetchedAt": "2026-12-09T03:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T03:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "yagmurlu-gun", "grup-uygun", "aile-dostu"],
+    "verified": true,
+    "kind": "sight",
+    "category": "sinema",
+    "subcategories": ["Sinema Salonu"],
+    "summary": "Armada AVM içinde vizyon filmlerinin gösterildiği Paribu Cineverse salonu.",
+    "district": "Yenimahalle",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Armada AVM, Söğütözü, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.912747,
+      "lng": 32.808649
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": ["yeni"],
+    "features": {
+      "parking": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.912747,32.808649",
+      "website": "https://www.paribucineverse.com/"
+    }
+  }
+]

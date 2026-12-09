@@ -1,0 +1,281 @@
+[
+  {
+    "id": "tahtakale-kahvecisi-hamamonu",
+    "city": "ankara",
+    "name": "Tahtakale Kahvecisi",
+    "slug": "tahtakale-kahvecisi-hamamonu",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-hamamonu",
+        "url": "https://yemek.com/hamamonu-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/5327387722",
+        "url": "https://www.openstreetmap.org/node/5327387722",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/5327387722",
+        "url": "https://www.openstreetmap.org/node/5327387722",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["tek-basina", "gizli-cevher", "alkolsuz", "date-uygun", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": ["Türk Kahvesi", "Dibek Kahvesi"],
+    "summary": "Hamamönü’nün yokuşlarında dibek kahvesi ve hafif kahvaltı için konak kahvecisi.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Sarıkadı Sokak, Hacettepe Mahallesi, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93295,
+      "lng": 32.86656
+    },
+    "priceLevel": 1,
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tahtakale%20Kahvecisi%20Hacettepe%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "ulucanlar-cezaevi-muzesi",
+    "city": "ankara",
+    "name": "Ulucanlar Cezaevi Müzesi",
+    "slug": "ulucanlar-cezaevi-muzesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "ulucanlar-cezaevi-muzesi",
+        "url": "https://www.google.com/maps/search/?api=1&query=Ulucanlar%20Cezaevi%20M%C3%BCzesi%20Hamam%C3%B6n%C3%BC%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/420319692",
+        "url": "https://www.openstreetmap.org/way/420319692",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "tek-basina", "yagmurlu-gun"],
+    "verified": true,
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": ["Müze", "Tarihi Yapı"],
+    "summary": "Yakın siyasi ve edebiyat tarihine tanıklık eden koğuşlar ve etkileyici atmosfer.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Ulucanlar Cad. Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9351,
+      "lng": 32.8742
+    },
+    "priceLevel": 1,
+    "openingHours": "Tu-Su 10:00-17:00",
+    "score": 92,
+    "badges": ["editor-secimi", "gizli-cevher", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ulucanlar%20Cezaevi%20M%C3%BCzesi%20Hamam%C3%B6n%C3%BC%20Ankara",
+      "website": "https://www.ulucanlarcezaevimuzesi.com/"
+    }
+  },
+  {
+    "id": "hamamonu-kumda-kahve",
+    "city": "ankara",
+    "name": "Hamamönü Kumda Türk Kahvesi",
+    "slug": "hamamonu-kumda-kahve",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "hamamonu-kumda-kahve",
+        "url": "https://www.google.com/maps/search/?api=1&query=Hamam%C3%B6n%C3%BC%20Kumda%20T%C3%BCrk%20Kahvesi%20Hamam%C3%B6n%C3%BC%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "date-uygun", "ekonomik", "bahce-teras"],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": ["Türk Kahvesi", "Çay Bahçesi"],
+    "summary": "Bakır cezvede ağır ağır pişen kumda kahve, lokum ve tarihi sokak manzarası.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Hamamönü Meydanı, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9328,
+      "lng": 32.8658
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 10:00-23:00",
+    "score": 88,
+    "badges": ["mahalle-favorisi", "yeni"],
+    "features": {
+      "outdoor": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hamam%C3%B6n%C3%BC%20Kumda%20T%C3%BCrk%20Kahvesi%20Hamam%C3%B6n%C3%BC%20Ankara"
+    }
+  },
+  {
+    "id": "ceritoglu-konagi-hamamonu",
+    "city": "ankara",
+    "name": "Ceritoğlu Konağı",
+    "slug": "ceritoglu-konagi-hamamonu",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-manti#ceritoglu-konagi-hamamonu",
+        "url": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["gizli-cevher", "manzarali", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Mantı", "Gözleme", "Konak"],
+    "summary": "Kale içindeki tarihi konakta mantı ve gözleme.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Kale Kapısı Sokak No:19, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93824,
+      "lng": 32.86412
+    },
+    "priceLevel": 2,
+    "score": 87,
+    "badges": ["gizli-cevher", "topluluk-onerisi"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cerito%C4%9Flu%20Kona%C4%9F%C4%B1%20Hamam%C3%B6n%C3%BC%20Ankara"
+    }
+  },
+  {
+    "id": "meydan-1957-doner-hamamonu",
+    "city": "ankara",
+    "name": "Meydan 1957 Döner",
+    "slug": "meydan-1957-doner-hamamonu",
+    "sources": [
+      {
+        "source": "haber-listesi",
+        "externalId": "ntv-lezzet",
+        "url": "https://www.ntv.com.tr/yasam/galeri-unlu-sefler-baskentin-lezzet-haritasini-cikardi-1743683",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/11111952610",
+        "url": "https://www.openstreetmap.org/node/11111952610",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11111952610",
+        "url": "https://www.openstreetmap.org/node/11111952610",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["ekonomik", "alkolsuz", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Ankara Döneri"],
+    "summary": "Ulus’ta ünlü şeflerin Ankara lezzet haritasına aldığı, odun ateşinde Ankara döneri.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Hamamönü, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93729,
+      "lng": 32.86389
+    },
+    "priceLevel": 2,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Meydan%201957%20D%C3%B6ner%20Hamam%C3%B6n%C3%BC%20Ankara"
+    }
+  },
+  {
+    "id": "hamamonu-gozleme-konagi",
+    "city": "ankara",
+    "name": "Hamamönü Tarihi Konak Gözleme & Mantı",
+    "slug": "hamamonu-gozleme-konagi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "hamamonu-gozleme-konagi",
+        "url": "https://www.google.com/maps/search/?api=1&query=Hamam%C3%B6n%C3%BC%20Tarihi%20Konak%20G%C3%B6zleme%20%26%20Mant%C4%B1%20Hamam%C3%B6n%C3%BC%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["misafir-icin", "aile-dostu", "ekonomik", "bahce-teras"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Gözleme", "Mantı", "Ev Yemeği"],
+    "summary": "Restore edilmiş taş avluda sac gözleme, yayık ayranı ve ev yapımı baklava.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Dutlu Sok. Hamamönü, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9321,
+      "lng": 32.8669
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 09:30-21:30",
+    "score": 86,
+    "badges": ["mahalle-favorisi", "yeni"],
+    "features": {
+      "outdoor": true,
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hamam%C3%B6n%C3%BC%20Tarihi%20Konak%20G%C3%B6zleme%20%26%20Mant%C4%B1%20Hamam%C3%B6n%C3%BC%20Ankara"
+    }
+  }
+]

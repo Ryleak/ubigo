@@ -1,0 +1,93 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import PlaceGridFilterApp, { type FilterGroupOption } from '../../../components/PlaceGridFilterApp';
+import {
+  ankaraCatalogManifest,
+  ankaraNeighborhoods,
+  ankaraPlaces,
+  toExplorePlace,
+} from '../../../lib/data';
+import { slimManifest } from '../../../lib/place-catalog';
+import { getSuggestFormUrl } from '../../../lib/site';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const sights = ankaraPlaces
+  .filter((p) => p.kind === 'sight' || p.category === 'gezilecek')
+  .map(toExplorePlace);
+const catalogManifest = slimManifest(ankaraCatalogManifest);
+const totalCount = Math.max(
+  sights.length,
+  ankaraCatalogManifest.countsByCategory['gezilecek'] ?? 0,
+);
+
+// Sayılar istemcide (katalog yüklendikçe) hesaplanır; boş gruplar gizlenir.
+const options: FilterGroupOption[] = [
+  { key: 'muze', label: 'Müze & Arkeoloji', keywords: ['müze', 'arkeoloji', 'planetaryum'] },
+  {
+    key: 'tarih',
+    label: 'Tarihi Yapı, Kale & Anıt',
+    keywords: ['tarihi', 'anıt', 'antik', 'unesco', 'tümülüs', 'kale'],
+  },
+  {
+    key: 'ibadet',
+    label: 'Cami, Kilise & Türbe',
+    keywords: ['cami', 'kilise', 'sinagog', 'türbe'],
+  },
+  {
+    key: 'park',
+    label: 'Park, Doğa & Manzara',
+    keywords: ['park', 'manzara', 'seyir', 'bahçe', 'mesire', 'şelale', 'mağara', 'tabiat'],
+  },
+  {
+    key: 'kultur',
+    label: 'Kültür, Sanat & Kütüphane',
+    keywords: ['kültür', 'sanat', 'tiyatro', 'kütüphane', 'galeri', 'heykel', 'antika'],
+  },
+].map((o) => ({ ...o, count: 0 }));
+
+const suggestUrl = getSuggestFormUrl();
+---
+
+<BaseLayout
+  title="Ankara’da Gezilecek Yerler — Ubigo"
+  description="Ankara'nın tüm ilçelerinde müzeler, tarihi yapılar, kaleler, antik kentler, camiler, parklar, seyir noktaları, kültür merkezleri ve kütüphaneler."
+  activeNav="gezilecek"
+  canonicalPath="/ankara/gezilecek/"
+  ogImage="og/gezilecek.png"
+>
+  <div class="space-y-6">
+    <PageHeader
+      title="Gezilecek yerler"
+      lede={`Ankara genelinde ${totalCount.toLocaleString('tr-TR')} durak: müzeler, tarihi yapılar, parklar ve seyir noktaları.`}
+    >
+      <a
+        href={`${base}/ankara/rotalar/?tema=muze`}
+        class="font-medium text-[var(--color-accent-ink)] hover:underline underline-offset-4"
+      >
+        Müze rotaları
+      </a>
+      {suggestUrl && (
+        <a
+          href={suggestUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-[var(--color-muted)] hover:text-[var(--color-ink)]"
+        >
+          Mekan öner ↗
+        </a>
+      )}
+    </PageHeader>
+
+    <PlaceGridFilterApp
+      client:load
+      places={sights}
+      base={base}
+      filterBy="subcategoryGroup"
+      options={options}
+      catalogManifest={catalogManifest}
+      catalogCategories={['gezilecek']}
+      neighborhoods={ankaraNeighborhoods}
+    />
+  </div>
+</BaseLayout>

@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "alsancak",
+    "name": "Alsancak",
+    "district": "Konak",
+    "geo": {
+      "lat": 38.4368,
+      "lng": 27.1435
+    },
+    "neighbors": ["kordon", "konak-kemeralti", "bayrakli"],
+    "vibe": "Gevrek & boyoz fırınları, 3. dalga kahveciler, Gazi Kadınlar sokak pub’ları ve Karaca Sineması."
+  },
+  {
+    "slug": "kordon",
+    "name": "Kordonboyu",
+    "district": "Konak",
+    "geo": {
+      "lat": 38.4384,
+      "lng": 27.1391
+    },
+    "neighbors": ["alsancak", "konak-kemeralti"],
+    "vibe": "Çimlerde gün batımı, deniz kenarı balık lokantaları ve Arkas Sanat Merkezi."
+  },
+  {
+    "slug": "konak-kemeralti",
+    "name": "Konak & Kemeraltı",
+    "district": "Konak",
+    "geo": {
+      "lat": 38.4189,
+      "lng": 27.1287
+    },
+    "neighbors": ["alsancak", "kordon", "goztepe"],
+    "vibe": "Tarihi Saat Kulesi, Kızlarağası Hanı, Agora antik kenti ve esnaf lokantaları."
+  },
+  {
+    "slug": "goztepe",
+    "name": "Göztepe & Asansör",
+    "district": "Konak",
+    "geo": {
+      "lat": 38.4044,
+      "lng": 27.1145
+    },
+    "neighbors": ["konak-kemeralti", "guzelyali"],
+    "vibe": "Dario Moreno Sokağı, Tarihi Asansör manzarası ve sahil yürüyüşü."
+  },
+  {
+    "slug": "guzelyali",
+    "name": "Güzelyalı & Üçkuyular",
+    "district": "Konak",
+    "geo": {
+      "lat": 38.3976,
+      "lng": 27.0812
+    },
+    "neighbors": ["goztepe", "inciralti"],
+    "vibe": "Ahmed Adnan Saygun Sanat Merkezi, sahil kafeleri ve ferah akşam yürüyüşleri."
+  },
+  {
+    "slug": "inciralti",
+    "name": "İnciraltı",
+    "district": "Balçova",
+    "geo": {
+      "lat": 38.4105,
+      "lng": 27.0398
+    },
+    "neighbors": ["guzelyali"],
+    "vibe": "Kent ormanı, bisiklet parkuru, deniz müzesi ve hafta sonu piknik alanı."
+  },
+  {
+    "slug": "karsiyaka",
+    "name": "Karşıyaka Çarşı",
+    "district": "Karşıyaka",
+    "geo": {
+      "lat": 38.4552,
+      "lng": 27.1194
+    },
+    "neighbors": ["bostanli", "bayrakli"],
+    "vibe": "Vapur iskelesi çevresi, hareketli çarşı lezzetleri ve sahil bandı."
+  },
+  {
+    "slug": "bostanli",
+    "name": "Bostanlı",
+    "district": "Karşıyaka",
+    "geo": {
+      "lat": 38.4569,
+      "lng": 27.0972
+    },
+    "neighbors": ["karsiyaka"],
+    "vibe": "Gün batımı terası, yeni nesil bistrolar, craft bira barları ve parklar."
+  },
+  {
+    "slug": "bornova",
+    "name": "Bornova / Küçükpark",
+    "district": "Bornova",
+    "geo": {
+      "lat": 38.4622,
+      "lng": 27.2165
+    },
+    "neighbors": ["bayrakli"],
+    "vibe": "Üniversite enerjisi, kutu oyunu kafeleri, ekonomik lezzetler ve kaçış odaları."
+  },
+  {
+    "slug": "bayrakli",
+    "name": "Bayraklı Sahil",
+    "district": "Bayraklı",
+    "geo": {
+      "lat": 38.4628,
+      "lng": 27.1636
+    },
+    "neighbors": ["alsancak", "karsiyaka", "bornova"],
+    "vibe": "Körfez yürüyüş yolu, Smyrna ören yeri yakınlığı ve bisiklet rotaları."
+  }
+]

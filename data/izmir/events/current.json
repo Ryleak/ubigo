@@ -1,0 +1,333 @@
+[
+  {
+    "id": "arkas-sanat-akdeniz-renkleri-sergisi",
+    "city": "izmir",
+    "name": "Akdeniz’in Işığı: Modern Resim Seçkisi",
+    "slug": "arkas-sanat-akdeniz-renkleri-sergisi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izm-ev-arkas",
+        "url": "https://www.arkassanatmerkezi.com/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["ekonomik", "date-uygun", "yagmurlu-gun"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "sergi",
+    "summary": "Arkas Sanat Merkezi’nde ücretsiz ziyaret edilebilen geçici sergi ve hafta sonu rehberli turu.",
+    "startsAt": "2026-12-08T10:00:00+03:00",
+    "endsAt": "2026-12-08T18:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T10:00:00+03:00",
+        "endsAt": "2026-12-08T18:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Arkas Sanat Merkezi",
+      "placeId": "arkas-sanat-merkezi-kordon",
+      "district": "Konak",
+      "neighborhood": "kordon",
+      "geo": {
+        "lat": 38.4352,
+        "lng": 27.1394
+      }
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Arkas Sanat (Ücretsiz)",
+        "url": "https://www.arkassanatmerkezi.com/",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "izdso-kis-senfoni-konseri-aassm",
+    "city": "izmir",
+    "name": "İZDSO Cuma Akşamı Senfoni Konseri",
+    "slug": "izdso-kis-senfoni-konseri-aassm",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izm-ev-izdso",
+        "url": "https://www.aassm.org.tr/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun", "romantik"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "summary": "İzmir Devlet Senfoni Orkestrası’ndan Büyük Salon’da Çaykovski ve Saygun eserleri.",
+    "startsAt": "2026-12-11T20:00:00+03:00",
+    "endsAt": "2026-12-11T22:00:00+03:00",
+    "announcedAt": "2026-12-08T08:00:00.000Z",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T20:00:00+03:00",
+        "endsAt": "2026-12-11T22:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Ahmed Adnan Saygun Sanat Merkezi (AASSM)",
+      "placeId": "ahmed-adnan-saygun-sanat-merkezi",
+      "district": "Konak",
+      "neighborhood": "guzelyali",
+      "geo": {
+        "lat": 38.3991,
+        "lng": 27.0818
+      }
+    },
+    "isFree": false,
+    "priceMin": 120,
+    "priceMax": 280,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "AASSM / Biletinial",
+        "url": "https://www.aassm.org.tr/",
+        "priceMin": 120,
+        "priceMax": 280,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "bios-bar-alsancak-akustik-gece",
+    "city": "izmir",
+    "name": "Bios Bar: Akustik Rock & Ege Alternatif Gecesi",
+    "slug": "bios-bar-alsancak-akustik-gece",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izm-ev-bios",
+        "url": "https://www.bubilet.com.tr/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["canli-muzik", "grup-uygun", "gece-acik"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "konser",
+    "summary": "Alsancak Gazi Kadınlar Sokağı’nda canlı grup performansı.",
+    "startsAt": "2026-12-08T22:00:00+03:00",
+    "endsAt": "2026-12-09T00:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-08T22:00:00+03:00",
+        "endsAt": "2026-12-09T00:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Bios Bar & Canlı Sahne",
+      "placeId": "bios-bar-alsancak",
+      "district": "Konak",
+      "neighborhood": "alsancak",
+      "geo": {
+        "lat": 38.4375,
+        "lng": 27.1438
+      }
+    },
+    "isFree": false,
+    "priceMin": 220,
+    "priceMax": 300,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/",
+        "priceMin": 220,
+        "priceMax": 300,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "la-puerta-alsancak-salsa-persembe",
+    "city": "izmir",
+    "name": "Alsancak Perşembe Salsa & Bachata Sosyal Gecesi",
+    "slug": "la-puerta-alsancak-salsa-persembe",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izm-ev-dans",
+        "url": "https://www.biletinial.com/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["dans", "date-uygun", "grup-uygun"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Başlangıç adımları dersi sonrası sabaha kadar süren sosyal Latin dans gecesi.",
+    "startsAt": "2026-12-10T20:30:00+03:00",
+    "endsAt": "2026-12-11T01:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T20:30:00+03:00",
+        "endsAt": "2026-12-11T01:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "La Puerta Salsa & Sosyal Dans Gecesi",
+      "placeId": "la-puerta-alsancak-dans",
+      "district": "Konak",
+      "neighborhood": "alsancak",
+      "geo": {
+        "lat": 38.4369,
+        "lng": 27.1457
+      }
+    },
+    "isFree": false,
+    "priceMin": 180,
+    "priceMax": 220,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Kapıda Giriş",
+        "url": "https://www.biletinial.com/",
+        "priceMin": 180,
+        "priceMax": 220,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "izmir-dt-karaca-sahne-oyunu",
+    "city": "izmir",
+    "name": "İzmir DT Konak Sahnesi: Vanya Dayı",
+    "slug": "izmir-dt-karaca-sahne-oyunu",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izm-ev-dt-vanya",
+        "url": "https://www.devtiyatro.gov.tr/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["ekonomik", "yagmurlu-gun"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Çehov’un ölümsüz eseri İzmir Devlet Tiyatrosu yorumuyla sahnede.",
+    "startsAt": "2026-12-12T20:00:00+03:00",
+    "endsAt": "2026-12-12T22:15:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T20:00:00+03:00",
+        "endsAt": "2026-12-12T22:15:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Karaca Sineması & Kültür Merkezi",
+      "placeId": "karaca-sinemasi-alsancak",
+      "district": "Konak",
+      "neighborhood": "alsancak",
+      "geo": {
+        "lat": 38.4342,
+        "lng": 27.1431
+      }
+    },
+    "isFree": false,
+    "priceMin": 70,
+    "priceMax": 120,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://www.devtiyatro.gov.tr/",
+        "priceMin": 70,
+        "priceMax": 120,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "goztepe-cumartesi-seramik-atolyesi",
+    "city": "izmir",
+    "name": "Göztepe’de Seramik Kupa & Torna Atölyesi",
+    "slug": "goztepe-cumartesi-seramik-atolyesi",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "izm-ev-seramik",
+        "url": "https://www.mobilet.com/",
+        "fetchedAt": "2026-12-08T08:00:00.000Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T08:00:00.000Z",
+    "lastSeen": "2026-12-08T08:00:00.000Z",
+    "updatedAt": "2026-12-08T08:00:00.000Z",
+    "status": "active",
+    "tags": ["date-uygun", "yagmurlu-gun", "tek-basina"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "atolye",
+    "summary": "Küçük grupla el yapımı seramik şekillendirme ve sırlama workshop’u.",
+    "startsAt": "2026-12-13T14:00:00+03:00",
+    "endsAt": "2026-12-13T16:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T14:00:00+03:00",
+        "endsAt": "2026-12-13T16:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Göztepe Torna & Seramik Atölyesi",
+      "placeId": "goztepe-seramik-atolyesi",
+      "district": "Konak",
+      "neighborhood": "goztepe",
+      "geo": {
+        "lat": 38.4029,
+        "lng": 27.1128
+      }
+    },
+    "isFree": false,
+    "priceMin": 580,
+    "priceMax": 580,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Atölye Kayıt",
+        "url": "https://www.mobilet.com/",
+        "priceMin": 580,
+        "priceMax": 580,
+        "soldOut": false
+      }
+    ]
+  }
+]

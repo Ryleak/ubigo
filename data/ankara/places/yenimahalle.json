@@ -1,0 +1,210 @@
+[
+  {
+    "id": "meshur-inegol-koftecisi-yenimahalle",
+    "city": "ankara",
+    "name": "Meşhur İnegöl Köftecisi",
+    "slug": "meshur-inegol-koftecisi-yenimahalle",
+    "sources": [
+      {
+        "source": "haber-listesi",
+        "externalId": "ya-eski#meshur-inegol-koftecisi-yenimahalle",
+        "url": "https://www.yeniankara.com.tr/ankara/ankaranin-en-eski-lokantalari-7-tarihi-lezzet-duragi-ve-kurulus-yillari-191264",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/1863719068",
+        "url": "https://www.openstreetmap.org/node/1863719068",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/1863719068",
+        "url": "https://www.openstreetmap.org/node/1863719068",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["ekonomik", "aile-dostu", "gizli-cevher", "alkolsuz", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Köfte", "Esnaf Lokantası"],
+    "summary": "1960’lardan beri Yenimahalle’de ızgara köftesiyle ayakta kalan, şehrin en eski lokantalarından sayılan köfteci.",
+    "district": "Yenimahalle",
+    "neighborhood": "yenimahalle",
+    "neighborhoodLabel": "Yenimahalle",
+    "address": "Yenimahalle, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.96549,
+      "lng": 32.81156
+    },
+    "priceLevel": 1,
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20%C4%B0neg%C3%B6l%20K%C3%B6ftecisi%20Yenimahalle%20Ankara"
+    }
+  },
+  {
+    "id": "fevzi-hoca-balik-lokantasi-yenimahalle",
+    "city": "ankara",
+    "name": "Fevzi Hoca Balık Lokantası",
+    "slug": "fevzi-hoca-balik-lokantasi-yenimahalle",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-balik#fevzi-hoca-balik-lokantasi-yenimahalle",
+        "url": "https://eksisozluk.com/ankarada-balik-yenilebilecek-en-iyi-mekan-listesi--6684290",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12057677869",
+        "url": "https://www.openstreetmap.org/node/12057677869",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12057677869",
+        "url": "https://www.openstreetmap.org/node/12057677869",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["aile-dostu", "alkolsuz", "ekonomik", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Balık", "Balık Köfte"],
+    "summary": "Söğütözü’nde alkolsüz balık yemek isteyenlerin forumlarda önerdiği pratik balık lokantası.",
+    "district": "Yenimahalle",
+    "neighborhood": "yenimahalle",
+    "neighborhoodLabel": "Yenimahalle",
+    "address": "Nergiz Sokağı No:8/6, Beştepe Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.91671,
+      "lng": 32.80568
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 09:00-23:00",
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fevzi%20Hoca%20Bal%C4%B1k%20Lokantas%C4%B1%20Be%C5%9Ftepe%20Mahallesi%20Ankara",
+      "website": "https://www.fevzihoca.com.tr/"
+    }
+  },
+  {
+    "id": "that-s-burger-yenimahalle",
+    "city": "ankara",
+    "name": "That's Burger",
+    "slug": "that-s-burger-yenimahalle",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#that-s-burger-yenimahalle",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/14141044667",
+        "url": "https://www.openstreetmap.org/node/14141044667",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14141044667",
+        "url": "https://www.openstreetmap.org/node/14141044667",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Burger"],
+    "summary": "Burger listelerinde öne çıkan, öğrenci bölgesine yakın burgerci.",
+    "district": "Yenimahalle",
+    "neighborhood": "yenimahalle",
+    "neighborhoodLabel": "Yenimahalle",
+    "address": "Silahtar Caddesi, Emniyet Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.94365,
+      "lng": 32.82017
+    },
+    "priceLevel": 2,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=That%27s%20Burger%20Emniyet%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "paribu-cineverse-antares",
+    "city": "ankara",
+    "name": "Paribu Cineverse Antares AVM",
+    "slug": "paribu-cineverse-antares",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "paribu-cineverse-antares",
+        "url": "https://www.paribucineverse.com/",
+        "fetchedAt": "2026-12-09T03:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11335770670",
+        "url": "https://www.openstreetmap.org/node/11335770670",
+        "fetchedAt": "2026-12-09T03:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T03:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "yagmurlu-gun", "grup-uygun", "aile-dostu"],
+    "verified": true,
+    "kind": "sight",
+    "category": "sinema",
+    "subcategories": ["Sinema Salonu"],
+    "summary": "Antares AVM içinde vizyon filmlerinin gösterildiği Paribu Cineverse salonu.",
+    "district": "Keçiören",
+    "neighborhood": "yenimahalle",
+    "neighborhoodLabel": "Yenimahalle",
+    "address": "Antares AVM, Etlik, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.970381,
+      "lng": 32.82162
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": ["yeni"],
+    "features": {
+      "parking": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.970381,32.821620",
+      "website": "https://www.paribucineverse.com/"
+    }
+  }
+]

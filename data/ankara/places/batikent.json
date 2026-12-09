@@ -1,0 +1,324 @@
+[
+  {
+    "id": "buta-baku-batikent",
+    "city": "ankara",
+    "name": "Buta Bakü",
+    "slug": "buta-baku-batikent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-batikent-k#buta-baku-batikent",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "way/429586467",
+        "url": "https://www.openstreetmap.org/way/429586467",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/429586467",
+        "url": "https://www.openstreetmap.org/way/429586467",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["aile-dostu", "gizli-cevher", "grup-uygun", "bahce-teras"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Azerbaycan Mutfağı", "Kahvaltı"],
+    "summary": "Batıkent’te Azerbaycan peynirleri ve hafta sonu serpme kahvaltısıyla farklı bir sofra.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "1667/2. Sokak, Uğur Mumcu Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.95746,
+      "lng": 32.73986
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "outdoor": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Buta%20Bak%C3%BC%20U%C4%9Fur%20Mumcu%20Mahallesi%20Ankara",
+      "website": "https://butaankara.com/"
+    }
+  },
+  {
+    "id": "batikent-meshur-etli-ekmek",
+    "city": "ankara",
+    "name": "Batıkent Konya Etli Ekmek & Bıçakarası",
+    "slug": "batikent-meshur-etli-ekmek",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "batikent-meshur-etli-ekmek",
+        "url": "https://www.google.com/maps/search/?api=1&query=Bat%C4%B1kent%20Konya%20Etli%20Ekmek%20%26%20B%C4%B1%C3%A7akaras%C4%B1%20Bat%C4%B1kent%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["aile-dostu", "grup-uygun", "ekonomik", "otopark"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Pide", "Etli Ekmek"],
+    "summary": "Metrelerce incecik Konya etli ekmeği ve fırın kebabı; geniş aile masaları.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "Başkent Bulvarı, Batıkent, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.9682,
+      "lng": 32.7338
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 11:00-22:00",
+    "score": 87,
+    "badges": ["mahalle-favorisi", "yeni"],
+    "features": {
+      "parking": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bat%C4%B1kent%20Konya%20Etli%20Ekmek%20%26%20B%C4%B1%C3%A7akaras%C4%B1%20Bat%C4%B1kent%20Ankara"
+    }
+  },
+  {
+    "id": "maziden-cafe-batikent",
+    "city": "ankara",
+    "name": "Maziden Cafe",
+    "slug": "maziden-cafe-batikent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-batikent-k#maziden-cafe-batikent",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["gizli-cevher", "aile-dostu", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": ["Kahvaltı", "Nostalji"],
+    "summary": "Kentkoop’ta eski Türk filmi temalı, parkın içinde serpme kahvaltı.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "Başkent Bulvarı No:203, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.96709,
+      "lng": 32.73067
+    },
+    "priceLevel": 2,
+    "score": 87,
+    "badges": ["gizli-cevher", "topluluk-onerisi"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Maziden%20Cafe%20Bat%C4%B1kent%20Ankara"
+    }
+  },
+  {
+    "id": "merhabalik-batikent",
+    "city": "ankara",
+    "name": "MerhaBalık",
+    "slug": "merhabalik-batikent",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-balik#merhabalik-batikent",
+        "url": "https://eksisozluk.com/ankarada-balik-yenilebilecek-en-iyi-mekan-listesi--6684290",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13059147422",
+        "url": "https://www.openstreetmap.org/node/13059147422",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13059147422",
+        "url": "https://www.openstreetmap.org/node/13059147422",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["grup-uygun", "alkollu", "canli-muzik"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Balık", "Meze", "Canlı Müzik"],
+    "summary": "Batıkent tarafında mezeleri ve özenli servisiyle övülen, canlı müzikli balık restoranı.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "1637. Sokak, Uğur Mumcu Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.95351,
+      "lng": 32.73472
+    },
+    "priceLevel": 3,
+    "score": 87,
+    "badges": ["topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=MerhaBal%C4%B1k%20U%C4%9Fur%20Mumcu%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "retro-cafe-batikent-batikent",
+    "city": "ankara",
+    "name": "Retro Cafe Batıkent",
+    "slug": "retro-cafe-batikent-batikent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-batikent-k#retro-cafe-batikent-batikent",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["aile-dostu", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": ["Kahvaltı", "Kafe"],
+    "summary": "Batıkent’te nostaljik dekorla serpme kahvaltı ve gözleme.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "2382. Sokak No:6, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.9771,
+      "lng": 32.6902
+    },
+    "priceLevel": 2,
+    "score": 81,
+    "badges": ["topluluk-onerisi"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Retro%20Cafe%20Bat%C4%B1kent%20Bat%C4%B1kent%20Ankara"
+    }
+  },
+  {
+    "id": "veyona-coffee-house-batikent",
+    "city": "ankara",
+    "name": "Veyona Coffee House",
+    "slug": "veyona-coffee-house-batikent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-batikent-k#veyona-coffee-house-batikent",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["tek-basina", "alkolsuz"],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": ["Kahve", "Bagel"],
+    "summary": "Batıkent’te haşhaşlı peynirli bageliyle sabah kahvecisi.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "Alacadağ Sokak No:4, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.97255,
+      "lng": 32.69459
+    },
+    "priceLevel": 2,
+    "score": 81,
+    "badges": ["topluluk-onerisi"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Veyona%20Coffee%20House%20Bat%C4%B1kent%20Ankara"
+    }
+  },
+  {
+    "id": "paribu-cineverse-atlantis",
+    "city": "ankara",
+    "name": "Paribu Cineverse Atlantis Batıkent",
+    "slug": "paribu-cineverse-atlantis",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "paribu-cineverse-atlantis",
+        "url": "https://www.paribucineverse.com/",
+        "fetchedAt": "2026-12-09T03:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/5282119305",
+        "url": "https://www.openstreetmap.org/node/5282119305",
+        "fetchedAt": "2026-12-09T03:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T03:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "yagmurlu-gun", "grup-uygun", "aile-dostu"],
+    "verified": true,
+    "kind": "sight",
+    "category": "sinema",
+    "subcategories": ["Sinema Salonu"],
+    "summary": "Atlantis AVM içinde vizyon filmlerinin gösterildiği Paribu Cineverse salonu.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "Atlantis AVM, Batıkent, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.969016,
+      "lng": 32.715066
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": ["yeni"],
+    "features": {
+      "parking": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.969016,32.715066",
+      "website": "https://www.paribucineverse.com/"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "name": "@ubigo/pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "validate-data": "tsx src/validate-data.ts",
+    "generate-schemas": "tsx src/generate-json-schemas.ts",
+    "run:places": "tsx src/cli/run-places.ts",
+    "run:events": "tsx src/cli/run-events.ts",
+    "run:cinema": "tsx src/cli/run-cinema.ts",
+    "run:weather": "tsx src/cli/run-weather.ts",
+    "run:archive": "tsx src/cli/run-archive.ts",
+    "run:health": "tsx src/cli/run-health.ts",
+    "run:community-triage": "tsx src/cli/run-community-triage.ts",
+    "run:community-metrics": "tsx src/cli/run-community-metrics.ts",
+    "perf:budget": "tsx src/cli/run-perf-budget.ts",
+    "security:verify": "tsx src/cli/run-security-audit.ts",
+    "run:oneri": "tsx src/cli/run-oneri.ts"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3"
+  }
+}

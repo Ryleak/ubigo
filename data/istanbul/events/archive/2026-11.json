@@ -1,0 +1,51 @@
+[
+  {
+    "id": "istanbul-kasim-acilis-konseri",
+    "city": "istanbul",
+    "name": "İstanbul Sonbahar Oda Müziği Buluşması",
+    "slug": "istanbul-kasim-acilis-konseri",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "istanbul-archive-nov",
+        "url": "https://www.kulturportali.gov.tr/",
+        "fetchedAt": "2026-11-20T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-11-15T10:00:00Z",
+    "lastSeen": "2026-11-22T22:00:00Z",
+    "updatedAt": "2026-11-23T00:11:00Z",
+    "status": "past",
+    "tags": ["ekonomik"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "summary": "Kasım ayı kültür-sanat programı kapsamında gerçekleşen yaylı dörtlü konseri.",
+    "startsAt": "2026-11-22T19:30:00+03:00",
+    "endsAt": "2026-11-22T21:15:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-11-22T19:30:00+03:00",
+        "endsAt": "2026-11-22T21:15:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "KadıköySahne",
+      "district": "Kadıköy"
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Kültür Portalı (Ücretsiz)",
+        "url": "https://www.kulturportali.gov.tr/",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "pasam-simit-cafe-mamak",
+    "city": "ankara",
+    "name": "Paşam Simit Cafe",
+    "slug": "pasam-simit-cafe-mamak",
+    "sources": [
+      {
+        "source": "gezgin-yorumlari",
+        "externalId": "yandex-pasam",
+        "url": "https://yandex.com.tr/maps/org/pasam_simit_cafe/1266201625/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4958100789",
+        "url": "https://www.openstreetmap.org/node/4958100789",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4958100789",
+        "url": "https://www.openstreetmap.org/node/4958100789",
+        "fetchedAt": "2026-12-09T02:28:29.803Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["ekonomik", "gizli-cevher", "alkolsuz", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": ["Simit", "Kahvaltı"],
+    "summary": "Mamak’ta taş fırın simidi ve uygun fiyatlı kahvaltısıyla mahalle kafesi.",
+    "district": "Mamak",
+    "neighborhood": "mamak",
+    "neighborhoodLabel": "Mamak",
+    "address": "Mamak/Ankara",
+    "geo": {
+      "lat": 39.93677,
+      "lng": 32.89841
+    },
+    "priceLevel": 1,
+    "score": 93,
+    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pa%C5%9Fam%20Simit%20Cafe%20Mamak%20Ankara"
+    }
+  },
+  {
+    "id": "prestige-nata-vega",
+    "city": "ankara",
+    "name": "Prestige Nata Vega (Anatolium AVM)",
+    "slug": "prestige-nata-vega",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "prestige-nata-vega",
+        "url": "https://www.beyazperde.com/sinemalar/sinema-T0414/",
+        "fetchedAt": "2026-12-09T03:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T03:00:00Z",
+    "lastSeen": "2026-12-09T03:00:00Z",
+    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "status": "active",
+    "tags": ["date-uygun", "yagmurlu-gun", "grup-uygun", "aile-dostu"],
+    "verified": true,
+    "kind": "sight",
+    "category": "sinema",
+    "subcategories": ["Sinema Salonu", "11 Salon"],
+    "summary": "Nata Vega AVM (Anatolium) içinde vizyon filmlerinin gösterildiği Prestige salonu.",
+    "district": "Mamak",
+    "neighborhood": "mamak",
+    "neighborhoodLabel": "Mamak",
+    "address": "Nata Vega AVM (Anatolium), Üreğil / Anatolium AVM, Mamak/Ankara",
+    "geo": {
+      "lat": 39.88807,
+      "lng": 32.93415
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [],
+    "features": {
+      "parking": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.888070,32.934150",
+      "website": "https://www.beyazperde.com/sinemalar/sinema-T0414/"
+    }
+  }
+]

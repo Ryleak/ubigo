@@ -1,0 +1,134 @@
+[
+  {
+    "slug": "kadikoy",
+    "name": "Kadıköy Çarşı & Bahariye",
+    "district": "Kadıköy",
+    "geo": {
+      "lat": 40.9906,
+      "lng": 29.0235
+    },
+    "neighbors": ["moda", "uskudar", "bagdat-caddesi", "karakoy"],
+    "vibe": "Tarihi çarşı, esnaf lokantaları, plakçılar, bağımsız sinema ve canlı sokak kültürü."
+  },
+  {
+    "slug": "moda",
+    "name": "Moda",
+    "district": "Kadıköy",
+    "geo": {
+      "lat": 40.9801,
+      "lng": 29.0291
+    },
+    "neighbors": ["kadikoy", "bagdat-caddesi"],
+    "vibe": "Sahil çimleri, 3. dalga kahveciler, seramik atölyeleri ve gün batımı yürüyüşü."
+  },
+  {
+    "slug": "besiktas",
+    "name": "Beşiktaş Çarşı",
+    "district": "Beşiktaş",
+    "geo": {
+      "lat": 41.0431,
+      "lng": 29.0067
+    },
+    "neighbors": ["ortakoy", "nisantasi", "karakoy", "bebek"],
+    "vibe": "Kahvaltıcılar sokağı, dönerciler, samimi pub’lar ve vapur iskelesi hareketliliği."
+  },
+  {
+    "slug": "ortakoy",
+    "name": "Ortaköy & Arnavutköy",
+    "district": "Beşiktaş",
+    "geo": {
+      "lat": 41.0553,
+      "lng": 29.0273
+    },
+    "neighbors": ["besiktas", "bebek", "nisantasi"],
+    "vibe": "Boğaz kıyısı, kumpir ve waffle klasikleri, tarihi yalılar ve kokteyl barlar."
+  },
+  {
+    "slug": "karakoy",
+    "name": "Karaköy",
+    "district": "Beyoğlu",
+    "geo": {
+      "lat": 41.0226,
+      "lng": 28.9765
+    },
+    "neighbors": ["galata", "beyoglu-istiklal", "besiktas", "kadikoy"],
+    "vibe": "Galataport sanat müzeleri, baklava ustaları, tasarım kafeler ve vapur bağlantıları."
+  },
+  {
+    "slug": "galata",
+    "name": "Galata & Şişhane",
+    "district": "Beyoğlu",
+    "geo": {
+      "lat": 41.0256,
+      "lng": 28.9741
+    },
+    "neighbors": ["karakoy", "beyoglu-istiklal", "cihangir"],
+    "vibe": "Tarihi taş sokaklar, caz kulüpleri, butik plak dükkanları ve kule manzarası."
+  },
+  {
+    "slug": "beyoglu-istiklal",
+    "name": "Beyoğlu / İstiklal",
+    "district": "Beyoğlu",
+    "geo": {
+      "lat": 41.0338,
+      "lng": 28.9779
+    },
+    "neighbors": ["galata", "cihangir", "karakoy", "nisantasi"],
+    "vibe": "Tarihi pasajlar, Atlas 1948, sanat galerileri, meyhane sokakları ve dans geceleri."
+  },
+  {
+    "slug": "cihangir",
+    "name": "Cihangir & Çukurcuma",
+    "district": "Beyoğlu",
+    "geo": {
+      "lat": 41.0318,
+      "lng": 28.9838
+    },
+    "neighbors": ["beyoglu-istiklal", "galata", "besiktas"],
+    "vibe": "Antika dükkanları, sessiz mahalle kahveleri, kitapçılar ve yokuşlu bohem sokaklar."
+  },
+  {
+    "slug": "nisantasi",
+    "name": "Nişantaşı & Teşvikiye",
+    "district": "Şişli",
+    "geo": {
+      "lat": 41.0504,
+      "lng": 28.9942
+    },
+    "neighbors": ["besiktas", "beyoglu-istiklal", "ortakoy"],
+    "vibe": "Ağaçlı caddeler, nitelikli kahve kavurucuları, bistro restoranlar ve sanat galerileri."
+  },
+  {
+    "slug": "bebek",
+    "name": "Bebek & Rumeli Hisarı",
+    "district": "Beşiktaş",
+    "geo": {
+      "lat": 41.0772,
+      "lng": 29.0441
+    },
+    "neighbors": ["ortakoy", "besiktas"],
+    "vibe": "Boğaz yürüyüş parkuru, sabah kahvesi ve tarihi hisar manzarası."
+  },
+  {
+    "slug": "uskudar",
+    "name": "Üsküdar & Kuzguncuk",
+    "district": "Üsküdar",
+    "geo": {
+      "lat": 41.0265,
+      "lng": 29.0153
+    },
+    "neighbors": ["kadikoy", "karakoy"],
+    "vibe": "Kız Kulesi karşısında çay bahçeleri, ahşap Kuzguncuk evleri ve bostan yürüyüşleri."
+  },
+  {
+    "slug": "bagdat-caddesi",
+    "name": "Bağdat Caddesi & Kalamış",
+    "district": "Kadıköy",
+    "geo": {
+      "lat": 40.9665,
+      "lng": 29.0652
+    },
+    "neighbors": ["moda", "kadikoy"],
+    "vibe": "Geniş yürüyüş kaldırımları, marina yelken aktiviteleri ve akşam buluşma noktaları."
+  }
+]

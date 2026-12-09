@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import RoutesFilterApp from '../../../components/RoutesFilterApp';
+import { ankaraRoutes } from '../../../lib/data';
+import { getSuggestFormUrl } from '../../../lib/site';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const suggestRouteUrl = getSuggestFormUrl();
+---
+
+<BaseLayout
+  title="Ankara Hazır Rotalar — Ubigo"
+  description="Ankara’da yürüyüş, araç veya toplu taşıma ile gezilebilecek çok duraklı hazır rotalar. Tek tıkla Google Maps, QR kod ve yazdırma görünümü."
+  activeNav="rotalar"
+  canonicalPath="/ankara/rotalar/"
+  ogImage="og/rotalar.png"
+>
+  <div class="space-y-6">
+    <PageHeader
+      title="Hazır rotalar"
+      lede="Sırası ve süresi belli rotalar; tek dokunuşla haritada aç."
+    >
+      {suggestRouteUrl && (
+        <a
+          href={suggestRouteUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-[var(--color-muted)] hover:text-[var(--color-ink)]"
+        >
+          Rota öner ↗
+        </a>
+      )}
+    </PageHeader>
+
+    <RoutesFilterApp client:load routes={ankaraRoutes} base={base} />
+  </div>
+</BaseLayout>

@@ -1,0 +1,29 @@
+{
+  "city": "izmir",
+  "displayName": "İzmir",
+  "updatedAt": "2026-12-08T08:00:00.000Z",
+  "counts": {
+    "places": 19,
+    "activities": 3,
+    "totalVenues": 22,
+    "hiddenGems": 7,
+    "events": 6,
+    "movies": 8,
+    "routes": 3,
+    "daytrips": 4
+  },
+  "sources": [
+    {
+      "name": "ubigo-curated",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-08T08:00:00.000Z",
+      "itemCount": 29
+    },
+    {
+      "name": "open-meteo",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-08T08:00:00.000Z",
+      "itemCount": 168
+    }
+  ]
+}
