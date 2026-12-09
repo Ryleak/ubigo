@@ -24,7 +24,7 @@ const festivals = getSortedFestivals(ankaraFestivals, getIstanbulDateKey(new Dat
   canonicalPath="/ankara/sinema/"
   ogImage="og/sinema.png"
 >
-  <div class="space-y-6">
+  <div class="space-y-10">
     <PageHeader title="Sinema" lede="Vizyondaki filmler ve Ankara salonlarındaki seanslar.">
       {suggestMovieUrl && (
         <a
@@ -38,7 +38,10 @@ const festivals = getSortedFestivals(ankaraFestivals, getIstanbulDateKey(new Dat
       )}
     </PageHeader>
 
-    <MoviesApp client:load builtAt={new Date().toISOString()} movies={ankaraMovies} base={base} />
+    {/* astro-island display:contents olduğundan boşluk ancak sarmalayıcıyla oluşur */}
+    <div>
+      <MoviesApp client:load builtAt={new Date().toISOString()} movies={ankaraMovies} base={base} />
+    </div>
 
     <section aria-labelledby="festivaller-baslik" class="space-y-4">
       <div class="flex flex-wrap items-baseline justify-between gap-2">

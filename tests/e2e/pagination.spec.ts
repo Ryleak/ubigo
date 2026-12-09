@@ -49,3 +49,36 @@ test('günübirlik #bağlantısı ilk sayfada olmayan karta götürür', async (
   await page.goto(`/ankara/gunubirlik/#${slug}`, { waitUntil: 'networkidle' });
   await expect(page.locator(`article[id="${slug}"]`)).toBeInViewport();
 });
+
+const SECTION_PAGES = [
+  {
+    url: '/ankara/sinema/',
+    nav: 'Salon sayfaları',
+    item: 'section[aria-labelledby="salonlar-baslik"] li',
+  },
+  {
+    url: '/ankara/gizli-cevherler/',
+    nav: 'Günübirlik sayfaları',
+    item: 'section[aria-labelledby="gizli-gunubirlik-baslik"] h3',
+  },
+  {
+    url: '/ankara/mekan/cso-ada-ankara/',
+    nav: 'Etkinlik sayfaları',
+    item: 'section[aria-labelledby="etkinlik-programi-baslik"] li',
+  },
+];
+
+for (const { url, nav, item } of SECTION_PAGES) {
+  test(`${url} alt bölümü (${nav}) adrese dokunmadan sayfalanır`, async ({ page }) => {
+    await page.goto(url, { waitUntil: 'networkidle' });
+    const first = await page.locator(item).first().innerText();
+    const pager = page.getByRole('navigation', { name: nav, exact: true });
+    await pager.getByRole('button', { name: 'Sayfa 2', exact: true }).click();
+    await expect(page.locator(item).first()).not.toHaveText(first);
+    await expect(page).not.toHaveURL(/[?&]s=/);
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+    );
+    expect(overflow).toBeLessThanOrEqual(0);
+  });
+}

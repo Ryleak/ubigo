@@ -1,5 +1,7 @@
 import { useMemo, useState } from 'preact/hooks';
 import { liveShowtimes, useNow } from '../lib/live';
+import { usePagination } from '../lib/use-pagination';
+import Pagination from './Pagination';
 
 /** Gün seçicide gösterilen tek seans. Gruplama alanları (salon ya da film) sayfaya göre değişir. */
 export interface DayPickerShowtime {
@@ -22,6 +24,8 @@ interface Props {
   builtAt: string;
 }
 
+/** Seçili günde bir sayfada gösterilen salon (ya da film) sayısı. */
+const GROUPS_PER_PAGE = 6;
 const ISTANBUL_OFFSET_MS = 3 * 60 * 60 * 1000;
 const WEEKDAYS = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
 const MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
@@ -76,6 +80,11 @@ export default function ShowtimeDayPicker({ showtimes: all, label, builtAt }: Pr
     return [...map.values()];
   }, [showtimes, activeDay]);
 
+  const { page, pages, visible, topRef, goToPage } = usePagination(groups, activeDay, true, {
+    pageSize: GROUPS_PER_PAGE,
+    fromUrl: false,
+  });
+
   const countByDay = useMemo(() => {
     const c = new Map<string, number>();
     for (const s of showtimes) {
@@ -90,7 +99,7 @@ export default function ShowtimeDayPicker({ showtimes: all, label, builtAt }: Pr
   }
 
   return (
-    <div class="space-y-4">
+    <div ref={topRef} class="scroll-mt-24 space-y-4">
       <div
         role="group"
         aria-label={label}
@@ -120,7 +129,7 @@ export default function ShowtimeDayPicker({ showtimes: all, label, builtAt }: Pr
       </div>
 
       <div class="space-y-3" aria-live="polite">
-        {groups.map(({ head, items }) => (
+        {visible.map(({ head, items }) => (
           <div
             key={head.groupKey}
             class="space-y-3 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface-alt)] p-4"
@@ -182,6 +191,7 @@ export default function ShowtimeDayPicker({ showtimes: all, label, builtAt }: Pr
           </div>
         ))}
       </div>
+      <Pagination page={page} pages={pages} onChange={goToPage} label="Seans sayfaları" />
     </div>
   );
 }

@@ -15,6 +15,7 @@ import {
   type MovieSortOption,
 } from '../lib/movies';
 import { usePagination } from '../lib/use-pagination';
+import CinemaHalls from './CinemaHalls';
 import { FilterChip, FilterPanel, FilterRail, FilterSelect, ResultBar } from './FilterControls';
 import MoviePoster from './MoviePoster';
 import Pagination from './Pagination';
@@ -381,75 +382,15 @@ export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAp
         </div>
       )}
 
-      {/* Ankara Cinema Halls Directory */}
-      <section aria-labelledby="salonlar-baslik" class="space-y-4 pt-4">
-        <div class="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 id="salonlar-baslik" class="text-xl font-semibold tracking-tight sm:text-2xl">
-            Ankara Sinema Salonları
-          </h2>
-          <span class="text-xs text-[var(--color-muted)]">
-            {ANKARA_CINEMA_HALLS.length} salon ve kültür mekânı; seansı otomatik gelmeyenlerde resmi
-            program bağlantısı
-          </span>
-        </div>
-
-        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {ANKARA_CINEMA_HALLS.map((hall) => {
-            const count = hallCounts.get(hall.cinemaId) ?? 0;
-            return (
-              <article class="flex flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4">
-                <p class="text-sm text-[var(--color-muted)]">
-                  {hall.neighborhoodLabel}
-                  {hall.isIndependent ? ', bağımsız' : ''}
-                </p>
-                <h3 class="mt-0.5 text-lg leading-snug font-semibold text-[var(--color-ink)]">
-                  {hall.name}
-                </h3>
-                <p class="text-sm text-[var(--color-muted)]">
-                  {count > 0
-                    ? `${count} film seansta`
-                    : hall.dataStatus === 'baglanti'
-                      ? 'Seanslar salonun sayfasında'
-                      : 'Program bekleniyor'}
-                </p>
-                <div class="mt-auto flex flex-wrap items-center gap-2 pt-3">
-                  {count > 0 && (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setSection('all');
-                        setCinemaId(hall.cinemaId);
-                        window.scrollTo({ top: 0, behavior: 'smooth' });
-                      }}
-                      class="inline-flex h-10 items-center rounded-xl border border-[var(--color-border)] px-3.5 text-sm font-medium text-[var(--color-ink)] hover:border-[var(--color-ink)]"
-                    >
-                      Filmleri göster
-                    </button>
-                  )}
-                  {hall.programUrl && (
-                    <a
-                      href={hall.programUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="inline-flex h-10 items-center px-2 text-sm font-medium text-[var(--color-accent-ink)] hover:underline"
-                    >
-                      Program ↗
-                    </a>
-                  )}
-                  {hall.placeId && (
-                    <a
-                      href={`${base}/ankara/mekan/${hall.placeId}/`}
-                      class="inline-flex h-10 items-center px-2 text-sm font-medium text-[var(--color-accent-ink)] hover:underline"
-                    >
-                      Salon sayfası
-                    </a>
-                  )}
-                </div>
-              </article>
-            );
-          })}
-        </div>
-      </section>
+      <CinemaHalls
+        base={base}
+        hallCounts={hallCounts}
+        onShowMovies={(id) => {
+          setSection('all');
+          setCinemaId(id);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+      />
     </div>
   );
 }

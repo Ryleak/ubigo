@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
+import HiddenDaytrips, { type HiddenDaytrip } from '../../../components/HiddenDaytrips';
 import PlaceGridFilterApp, { type FilterGroupOption } from '../../../components/PlaceGridFilterApp';
 import {
   CATEGORY_LABELS,
@@ -16,7 +17,15 @@ const hiddenGems = ankaraPlaces
   .filter((p) => p.badges.includes('gizli-cevher'))
   .map(toExplorePlace);
 
-const hiddenDaytrips = ankaraDaytrips.filter((d) => d.tags?.includes('gizli-cevher'));
+const hiddenDaytrips: HiddenDaytrip[] = ankaraDaytrips
+  .filter((d) => d.tags?.includes('gizli-cevher'))
+  .map(({ slug, name, summary, distanceKm, driveMin }) => ({
+    slug,
+    name,
+    summary,
+    distanceKm,
+    driveMin,
+  }));
 
 const categoryOptions: FilterGroupOption[] = Object.entries(CATEGORY_LABELS)
   .map(([key, label]) => ({
@@ -61,36 +70,9 @@ const suggestGemUrl = getSuggestFormUrl();
     />
 
     {hiddenDaytrips.length > 0 && (
-      <section aria-labelledby="gizli-gunubirlik-baslik" class="space-y-4 pt-4">
-        <div class="flex items-end justify-between gap-4">
-          <h2
-            id="gizli-gunubirlik-baslik"
-            class="text-[1.375rem] leading-tight font-semibold tracking-tight sm:text-2xl"
-          >
-            Şehir dışında az bilinenler
-          </h2>
-          <a
-            href={`${base}/ankara/gunubirlik/`}
-            class="shrink-0 py-2 text-sm font-medium text-[var(--color-accent-ink)] underline-offset-4 hover:underline"
-          >
-            Tümünü gör
-          </a>
-        </div>
-        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {hiddenDaytrips.map((trip) => (
-            <a
-              href={`${base}/ankara/gunubirlik/#${trip.slug}`}
-              class="flex h-full flex-col rounded-2xl bg-[var(--color-gem-soft)] p-4 text-[var(--color-gem-ink)]"
-            >
-              <span class="text-sm">
-                {trip.distanceKm} km, yaklaşık {trip.driveMin} dk
-              </span>
-              <h3 class="mt-0.5 text-lg leading-snug font-semibold">{trip.name}</h3>
-              <p class="mt-1 line-clamp-2 text-sm">{trip.summary}</p>
-            </a>
-          ))}
-        </div>
-      </section>
+      <div class="pt-4">
+        <HiddenDaytrips client:load trips={hiddenDaytrips} base={base} />
+      </div>
     )}
   </div>
 </BaseLayout>
