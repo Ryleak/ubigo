@@ -11,6 +11,8 @@ export default [
       '**/node_modules/**',
       'playwright-report/**',
       'test-results/**',
+      // Kaynak sitelerden alınmış ağsız test girdileri; çalıştırılmaz, yalnız veri olarak okunur.
+      'pipeline/fixtures/**',
     ],
   },
   js.configs.recommended,

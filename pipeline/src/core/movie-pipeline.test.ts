@@ -99,6 +99,61 @@ describe('Movie Dedupe, Lifecycle & Cinema Anomaly Gate', () => {
     expect(card?.sources).toHaveLength(2);
   });
 
+  it('merges subtitle variants from hall chains without letting showtime-only sources override the release date', () => {
+    const src = (source: string, ext: string) => [
+      {
+        source,
+        externalId: `${source}-${ext}`,
+        url: 'https://cinefora.com.tr/',
+        fetchedAt: '2026-12-09T06:00:00Z',
+      },
+    ];
+    const existing = makeMovie('nils', {
+      name: 'Nils ve Uçan Kaz: Bulutların Ötesinde',
+      originalTitle: 'Nils ve Uçan Kaz: Bulutların Ötesinde',
+      tmdbId: 900_000_101,
+      releaseDateTR: '2026-12-04',
+      sources: src('paribu-cineverse', 'nils'),
+    });
+    const incoming = makeMovie('nils-kisa', {
+      name: 'Nils ve Uçan Kaz',
+      originalTitle: 'Nils ve Uçan Kaz',
+      tmdbId: 900_000_102,
+      releaseDateTR: '2026-12-01',
+      sources: src('cinefora', 'nils-kisa'),
+      showtimes: [
+        {
+          cinemaId: 'cinefora-kecioren',
+          cinemaName: 'Cinefora Keçiören',
+          startsAt: '2026-12-09T11:00:00+03:00',
+          format: '2D',
+          language: 'TR-Dublaj',
+          ticketUrl: 'https://cinefora.com.tr/',
+        },
+      ],
+    });
+    const merged = dedupeMovies([existing], [incoming], '2026-12-09T06:00:00Z');
+    expect(merged.movies).toHaveLength(1);
+    expect(merged.movies[0]?.releaseDateTR).toBe('2026-12-04');
+    expect(merged.movies[0]?.showtimes.map((s) => s.cinemaId)).toContain('cinefora-kecioren');
+
+    const sequel = makeMovie('avatar', {
+      name: 'Avatar',
+      originalTitle: 'Avatar',
+      tmdbId: 900_000_103,
+      releaseDateTR: '2009-12-18',
+      sources: src('cinefora', 'avatar'),
+    });
+    const sequelNew = makeMovie('avatar-3', {
+      name: 'Avatar: Ateş ve Kül',
+      originalTitle: 'Avatar: Ateş ve Kül',
+      tmdbId: 900_000_104,
+      releaseDateTR: '2026-12-18',
+      sources: src('cinefora', 'avatar-3'),
+    });
+    expect(dedupeMovies([sequel], [sequelNew], '2026-12-09T06:00:00Z').movies).toHaveLength(2);
+  });
+
   it('recomputes Friday release badges and transitions aged records to past without deletion', () => {
     const upcomingFriday = makeMovie('friday-new', {
       releaseDateTR: '2026-12-11',

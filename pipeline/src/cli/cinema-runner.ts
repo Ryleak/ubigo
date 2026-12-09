@@ -57,8 +57,8 @@ async function loadFixturesMap(dir: string): Promise<Map<string, string>> {
   if (!(await fileExists(dir))) return map;
   const files = await readdir(dir);
   for (const f of files) {
-    if (!f.endsWith('.html') && !f.endsWith('.json')) continue;
-    const base = f.replace(/\.(html|json)$/, '');
+    if (!/\.(html|json|js)$/.test(f)) continue;
+    const base = f.replace(/\.(html|json|js)$/, '');
     const content = await readFile(path.join(dir, f), 'utf8');
     map.set(base, content);
   }

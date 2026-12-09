@@ -176,6 +176,15 @@ export const ANKARA_CINEMA_HALLS: readonly AnkaraCinemaHall[] = [
     aliases: ['gordion', 'world cinezone'],
     website: 'https://www.worldcinezone.com.tr/',
   },
+  {
+    cinemaId: 'cinefora-kecioren',
+    name: 'Cinefora Keçiören',
+    district: 'Keçiören',
+    neighborhood: 'kecioren',
+    isIndependent: false,
+    aliases: ['cinefora', 'kecioren cinefora'],
+    website: 'https://cinefora.com.tr/',
+  },
 ];
 
 export const MOVIE_SOURCE_CONFIGS: readonly MovieSourceConfig[] = [
@@ -184,7 +193,7 @@ export const MOVIE_SOURCE_CONFIGS: readonly MovieSourceConfig[] = [
     name: 'baskasinema',
     tier: 1,
     sourceUrl: 'https://www.baskasinema.com/filmler?tab=vizyonda',
-    allowedHosts: ['baskasinema.com', 'biletinial.com'],
+    allowedHosts: ['baskasinema.com', 'biletinial.com', 'biletiva.com', 'paribucineverse.com'],
     disallowedPathPrefixes: [...DISALLOWED_CINEMA_PATH_PREFIXES, '/api', '/admin'],
     license: 'Başka Sinema kamuya açık film & seans JSON-LD (yalnızca olgusal alanlar)',
     rateLimitPerDay: 40,

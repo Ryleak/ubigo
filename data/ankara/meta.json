@@ -1,7 +1,7 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-09T02:28:29.803Z",
+  "updatedAt": "2026-12-09T08:04:07.830Z",
   "counts": {
     "places": 4760,
     "activities": 265,
@@ -125,45 +125,64 @@
     },
     {
       "name": "tmdb",
-      "status": "ok",
+      "status": "skipped",
       "lastFetchedAt": "2026-12-08T06:50:00.000Z",
       "itemCount": 9
     },
     {
       "name": "baskasinema",
       "status": "ok",
-      "lastFetchedAt": "2026-12-08T06:50:00.000Z",
+      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
       "itemCount": 3
     },
     {
       "name": "buyulu-fener",
       "status": "ok",
-      "lastFetchedAt": "2026-12-08T06:50:00.000Z",
-      "itemCount": 3
+      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
+      "itemCount": 18
     },
     {
       "name": "kult-kizilirmak",
       "status": "ok",
-      "lastFetchedAt": "2026-12-08T06:50:00.000Z",
-      "itemCount": 2
+      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
+      "itemCount": 36
     },
     {
       "name": "paribu-cineverse",
       "status": "ok",
-      "lastFetchedAt": "2026-12-08T06:50:00.000Z",
-      "itemCount": 3
+      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
+      "itemCount": 29,
+      "lastModified": "Wed, 09 Dec 2026 08:02:45 GMT"
     },
     {
       "name": "cinemapink",
       "status": "ok",
-      "lastFetchedAt": "2026-12-08T06:50:00.000Z",
-      "itemCount": 2
+      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
+      "itemCount": 6
     },
     {
       "name": "osm-overpass",
       "status": "ok",
       "lastFetchedAt": "2026-12-09T02:28:29.803Z",
       "itemCount": 4982
+    },
+    {
+      "name": "paribu-salonlar",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
+      "itemCount": 21
+    },
+    {
+      "name": "worldcinezone",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
+      "itemCount": 7
+    },
+    {
+      "name": "cinefora",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
+      "itemCount": 6
     }
   ]
 }

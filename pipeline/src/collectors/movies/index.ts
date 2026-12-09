@@ -1,9 +1,11 @@
 import type { CityCinemaHall, Movie } from '../../schemas/index.js';
 import type { Collector } from '../base.js';
+import { CHAIN_SOURCE_CONFIGS, createChainCollector } from './chains.js';
 import { MOVIE_SOURCE_CONFIGS, type MovieSourceConfig } from './configs.js';
 import { createMovieHallCollector } from './halls.js';
 import { createTmdbCollector, type TmdbFixtureData, type TmdbMovieListResponse } from './tmdb.js';
 
+export * from './chains.js';
 export * from './configs.js';
 export * from './halls.js';
 export * from './parser.js';
@@ -36,7 +38,7 @@ function resolveFixturePages(
 }
 
 /**
- * Builds the ordered cinema collector list (TMDB metadata + Başka Sinema + Büyülü Fener + Kült + Paribu Cineverse).
+ * Builds the ordered cinema collector list (TMDB metadata + Başka Sinema + Büyülü Fener + Kült + Paribu Cineverse + AVM zinciri salonları).
  */
 export function createAllMovieCollectors(
   options: MovieCollectorBundleOptions = {},
@@ -82,5 +84,36 @@ export function createAllMovieCollectors(
     );
   }
 
+  // AVM zinciri salon seansları (JSON uç noktaları / salon sayfaları) yalnızca Ankara için tanımlı.
+  if (!citySlug || citySlug === 'ankara') {
+    for (const chain of CHAIN_SOURCE_CONFIGS) {
+      // Fikstür: `{zincir}.json` = { "<istek URL'si>": "<fikstür adı>" } eşlemesi.
+      const fixtureMapping = fixtures.get(chain.name);
+      const chainFixtures = fixtureMapping
+        ? resolveFixtureMapping(fixtures, fixtureMapping)
+        : undefined;
+      collectors.push(
+        createChainCollector(chain, {
+          ...(chainFixtures ? { fixtures: chainFixtures } : {}),
+          ...(options.cinemaHalls ? { cinemaHalls: options.cinemaHalls } : {}),
+        }),
+      );
+    }
+  }
+
   return collectors;
+}
+
+function resolveFixtureMapping(
+  fixtures: ReadonlyMap<string, string>,
+  mappingJson: string,
+): Record<string, string> {
+  const mapping = JSON.parse(mappingJson) as Record<string, unknown>;
+  const out: Record<string, string> = {};
+  for (const [url, key] of Object.entries(mapping)) {
+    if (typeof key !== 'string') continue;
+    const body = fixtures.get(key);
+    if (body !== undefined) out[url] = body;
+  }
+  return out;
 }

@@ -106,7 +106,11 @@ Kural: yalnızca olgusal alanlar (film adı, özgün ad, tür, süre, vizyon tar
 | **Başka Sinema** (`baskasinema`) | `baskasinema.com/filmler?tab=vizyonda` → `/filmler/{slug}` (en çok 25) | `Disallow: /admin, /api, /dcp-indirme`; geri kalanı açık | `Movie` + `ScreeningEvent` JSON-LD (`workPresented` → `@id`) | Ankara seansları (Büyülü Fener, Arcadium, Gordion, Panora…); yalnız Ankara seansı olan filmler alınır |
 | **Büyülü Fener** (`buyulu-fener`) | `buyulufener.com.tr/sinema/buyulu-fener-kizilay-sinemasi` + `/buyulu-fener-bahcelievler` | `Allow: /`. Sayfada `noindex, nofollow` meta var: arama dizini değil; günde 1–2 istek, yalnız olgusal seans | Next.js sunucu yükünde `seances` dizisi | Kızılay salonunun tüm seansları (ana akım filmler dahil). Bahçelievler sayfası seansları tarayıcıda yüklüyor, şu an boş dönüyor |
 | **Kült Kavaklıdere** (`kult-kizilirmak`) | `etkinlik.kultkavaklidere.org/takvim` | `Allow: /` | SSR kartlar (`<h3>`, `<time dateTime>`, mekan, kategori); yalnız "Sinema" | Kavaklıdere salonu + Kült Teras gösterimleri. **biletinial `/kino/` engeli bu kaynakla kapandı** |
-| **Paribu Cineverse** (`paribu-cineverse`) | `paribucineverse.com/vizyondakiler` | `Disallow: /biletleme/, /en/ticketing/`; geri kalanı açık | `WebPage > mainEntity > ItemList > Movie` JSON-LD | Ulusal vizyon listesi (Ankara'da 9 salon). Salon seansları tarayıcıda yükleniyor → salon sayfasına bağlantı |
+| **Paribu Cineverse** (`paribu-cineverse`) | `paribucineverse.com/vizyondakiler` | `Disallow: /biletleme/, /en/ticketing/`; geri kalanı açık | `WebPage > mainEntity > ItemList > Movie` JSON-LD | Ulusal vizyon listesi (vizyon tarihi, tür, süre) |
+| **Paribu Cineverse salonları** (`paribu-salonlar`) | `paribucineverse.com/sinemalar/{salon}?tarih=GG-AA-YYYY` (9 Ankara salonu × 3 gün = 27 istek/gün, 3 sn aralık) | Aynı robots.txt; `/biletleme/` bilet adımı bağlantıları okunmaz, kullanıcı salon sayfasına yönlenir. Kullanım koşulları içerik kopyalamayı ve sunucuyu zorlayan otomatik yüklemeyi yasaklıyor: yalnız olgusal seans alanı, düşük istek | Sunucuda işlenen salon sayfası (`movieRow`, `cinema-list-item title="HH:MM"`, format/dil etiketi) | Salon bazlı seanslar (IMAX, 4DX, Gold Class dahil) |
+| **Cinemapink** (`cinemapink`) | `cinemapinkbymaximum.com.tr/placeevents/{ANKARA_365AVM_CINEMAPINK\|ANKARA_FORUM_CINEMAPINK}/{YYYY-MM-DD}` (2 salon × 3 gün) | robots.txt 404 (kısıt yok); sayfanın kendi kullandığı herkese açık JSON | JSON (`STAGE_EVENTS > SALONLAR > SEANSLAR`) | 365 AVM + Forum Ankara seansları; özet metni alınmaz |
+| **WorldCineZone** (`worldcinezone`) | `worldcinezone.com.tr/assets/data.js` (1 istek/gün) | `Allow: /`; koşullar logo/metin/afişin kopyalanmasını yasaklıyor → yalnız olgusal seans alanı | Statik betikteki canlı seans nesnesi; kod çalıştırılmadan JSON olarak çözülür | Gordion (şube 37366) seansları, 3 gün |
+| **Cinefora** (`cinefora`) | `cinefora.com.tr/api/movies/with-showtimes` + `/api/showtimes?branch_id=…&show_date=…` (1 + 3 istek/gün) | `Allow: /`; sitenin kendi kullandığı herkese açık API | JSON | Keçiören salonu seansları |
 | **TMDB** (`tmdb`) | API | Resmi API, atıf zorunlu | JSON | `TMDB_API_KEY` yoksa atlanır |
 
 Eski yapılandırmadaki `baskasinema.com/vizyondakiler/`, `buyulufener.com.tr/program`, `kultkavaklidere.org/program`, `paribucineverse.com/ankara-sinemalari` ve `cinemapink.com.tr/ankara` adresleri 404 / çözümsüz olduğu için kaldırıldı.
@@ -115,10 +119,7 @@ Eski yapılandırmadaki `baskasinema.com/vizyondakiler/`, `buyulufener.com.tr/pr
 
 | Kaynak | Durum | Karar |
 |---|---|---|
-| Cinemapink (`cinemapinkbymaximum.com.tr`; 365 AVM, Forum Ankara) | robots.txt 404; seanslar tarayıcıda (Angular) yükleniyor | Salon sayfasına bağlantı |
-| WorldCineZone (`worldcinezone.com.tr`; Gordion AVM) | `Allow: /`; veri tarayıcıda yükleniyor | Bağlantı; Başka Sinema filmlerinin Gordion seansları JSON-LD'den gelir |
-| Cinefora Keçiören (`cinefora.com.tr`) | `Allow: /`; tek sayfa uygulaması | Bağlantı |
-| Prestige (Kentpark, Subayevleri Vega, Nata Vega), A City Cinevizyon, Bilkent Cinederin, Avşar Optimum, Göksu Sinemax, D Vizyon Polatlı | Doğrulanmış resmi seans sayfası bulunamadı | Rehberde listelenir; varsa Beyazperde salon sayfasına bağlantı |
+| Prestige (Kentpark, Subayevleri Vega, Nata Vega), A City Cinevizyon, Bilkent Cinederin, Avşar Optimum, Göksu Sinemax, D Vizyon Polatlı | Doğrulanmış resmi seans sayfası bulunamadı (`dvizyon.com` sinema değil, başka bir şirket) | Rehberde listelenir; varsa Beyazperde salon sayfasına bağlantı |
 | Beyazperde (`beyazperde.com`) | robots.txt genel yolları açık; ticari toplayıcı | **Kazıma yok**; yalnızca salon doğrulaması ve kullanıcıya bağlantı |
 | biletinial `/tr-tr/sinema/{film}` | `*` için yalnız `/kino/` ve `WebLogin` yasak | Başka Sinema JSON-LD'deki bilet bağlantısı olarak kullanılır; `/kino/` bağlantıları atılır |
 | CerModern, Institut français Ankara | Etkinlik collector'larıyla izleniyor | Rehberde kültür mekânı olarak |

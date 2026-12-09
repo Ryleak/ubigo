@@ -84,6 +84,39 @@ function isFromTmdb(movie: Movie): boolean {
   return movie.sources.some((s) => s.source === 'tmdb') || isRealTmdbId(movie.tmdbId);
 }
 
+/** Yalnızca salon seansı sağlayan, vizyon tarihi güvenilir olmayan kaynaklar. */
+const SHOWTIME_ONLY_SOURCES: ReadonlySet<string> = new Set([
+  'paribu-salonlar',
+  'cinemapink',
+  'worldcinezone',
+  'cinefora',
+]);
+
+function isShowtimeOnly(movie: Movie): boolean {
+  return (
+    movie.sources.length > 0 && movie.sources.every((s) => SHOWTIME_ONLY_SOURCES.has(s.source))
+  );
+}
+
+/**
+ * Alt başlıklı ad ile kısa adın eşleşmesi ("Nils ve Uçan Kaz" ↔ "Nils ve Uçan Kaz: Bulutların Ötesinde").
+ * Devam filmlerini karıştırmamak için vizyon tarihleri en fazla 45 gün ayrık olmalı.
+ */
+function subtitleVariantMatch(a: Movie, b: Movie): boolean {
+  const da = Date.parse(`${a.releaseDateTR}T00:00:00Z`);
+  const db = Date.parse(`${b.releaseDateTR}T00:00:00Z`);
+  if (!Number.isFinite(da) || !Number.isFinite(db)) return false;
+  if (Math.abs(da - db) > 45 * 24 * 60 * 60 * 1000) return false;
+  const mainTitle = (t: string) => normalizeTurkish(t.split(/\s*[:–-]\s+|\s*:\s*/)[0] ?? t);
+  const na = normalizeTurkish(a.name);
+  const nb = normalizeTurkish(b.name);
+  const short = na.length <= nb.length ? na : nb;
+  const long = na.length <= nb.length ? b.name : a.name;
+  return (
+    short.split(' ').length >= 2 && short !== normalizeTurkish(long) && mainTitle(long) === short
+  );
+}
+
 function titlesMatch(a: Movie, b: Movie): { matched: boolean; similarity: number } {
   const namesA = [a.name, a.originalTitle].filter(Boolean);
   const namesB = [b.name, b.originalTitle].filter(Boolean);
@@ -99,6 +132,10 @@ function titlesMatch(a: Movie, b: Movie): { matched: boolean; similarity: number
       const sim = normalizedNameSimilarity(na, nb);
       if (sim > best) best = sim;
     }
+  }
+
+  if (best < MOVIE_DEDUPE_SIMILARITY_THRESHOLD && subtitleVariantMatch(a, b)) {
+    return { matched: true, similarity: 0.95 };
   }
 
   return {
@@ -138,7 +175,12 @@ function mergeMoviePair(existing: Movie, incoming: Movie, nowIso: string): Movie
   const sources = mergeSources(existing.sources, incoming.sources);
   const tags = [...new Set([...existing.tags, ...incoming.tags])].slice(0, 16);
 
-  const releaseDateTR = isFromTmdb(primary) ? primary.releaseDateTR : secondary.releaseDateTR;
+  // Salon seans kaynakları (AVM zincirleri) vizyon tarihini güvenilir vermez; mevcut tarihi ezmez.
+  const releaseDateTR = isFromTmdb(primary)
+    ? primary.releaseDateTR
+    : isShowtimeOnly(incoming) && !isShowtimeOnly(existing)
+      ? existing.releaseDateTR
+      : secondary.releaseDateTR;
   const now = new Date(nowIso);
 
   return MovieSchema.parse({

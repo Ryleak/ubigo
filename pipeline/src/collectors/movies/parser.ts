@@ -474,7 +474,7 @@ const HTML_ENTITY_MAP: Readonly<Record<string, string>> = {
   nbsp: ' ',
 };
 
-function decodeHtmlEntities(text: string): string {
+export function decodeHtmlEntities(text: string): string {
   return text.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (whole, code: string) => {
     if (code[0] === '#') {
       const n =
@@ -543,6 +543,40 @@ function extractJsonArrayAfterKey(text: string, key: string): unknown[] {
     from = end + 1;
   }
   return results;
+}
+
+/**
+ * Metindeki `marker` dizgesinin son geçtiği yerde başlayan JSON nesnesini (marker `{` ile biter)
+ * parantez dengesine göre kesip `JSON.parse` ile çözer; kod çalıştırılmaz. Bulunamazsa `null`.
+ */
+export function extractJsonLiteralAfter(text: string, marker: string): unknown {
+  if (!marker.endsWith('{')) return null;
+  const at = text.lastIndexOf(marker);
+  if (at === -1) return null;
+  const start = at + marker.length - 1;
+  let depth = 0;
+  let inStr = false;
+  for (let i = start; i < text.length; i += 1) {
+    const ch = text[i];
+    if (inStr) {
+      if (ch === '\\') i += 1;
+      else if (ch === '"') inStr = false;
+      continue;
+    }
+    if (ch === '"') inStr = true;
+    else if (ch === '{' || ch === '[') depth += 1;
+    else if (ch === '}' || ch === ']') {
+      depth -= 1;
+      if (depth === 0) {
+        try {
+          return JSON.parse(text.slice(start, i + 1)) as unknown;
+        } catch {
+          return null;
+        }
+      }
+    }
+  }
+  return null;
 }
 
 /**
@@ -656,9 +690,21 @@ export function parseMovieDocument(html: string, ctx: MovieParserContext): Movie
     }
     rawCandidates = [...jsonCandidates, ...extractHtmlMovieCards(html)];
   }
+  return buildMoviesFromCandidates(rawCandidates, ctx);
+}
 
+/**
+ * Ham film/seans adaylarını temizler, şehir ve URL kapılarından geçirir ve `MovieSchema` ile doğrular.
+ * JSON uç noktası kullanan zincir collector'ları da bu işlevi kullanır.
+ */
+export function buildMoviesFromCandidates(
+  rawCandidates: readonly RawMovieCandidate[],
+  ctx: MovieParserContext,
+): MovieParseOutcome {
   const warnings: string[] = [];
   let skippedCount = 0;
+  // Hedef şehir dışındaki adaylar doğrulama hatası değildir; anomali oranına katılmaz.
+  let outOfScopeCount = 0;
 
   // Group candidates by normalized title inside the same page (e.g. multiple ScreeningEvents for one film)
   const grouped = new Map<string, Movie>();
@@ -682,6 +728,7 @@ export function parseMovieDocument(html: string, ctx: MovieParserContext): Movie
 
     const validShowtimes: Movie['showtimes'] = [];
     let rejectedByCityOrUrl = false;
+    let otherCityCount = 0;
 
     for (const s of raw.showtimes) {
       const cityNorm = normalizeTurkish(`${s.cityHint ?? ''} ${s.cinemaName}`);
@@ -697,6 +744,7 @@ export function parseMovieDocument(html: string, ctx: MovieParserContext): Movie
           ));
       if (isOtherCity) {
         rejectedByCityOrUrl = true;
+        otherCityCount += 1;
         continue;
       }
 
@@ -708,7 +756,7 @@ export function parseMovieDocument(html: string, ctx: MovieParserContext): Movie
       if (!ticketRes || ticketRes.disallowed) {
         rejectedByCityOrUrl = true;
         warnings.push(
-          `[${ctx.sourceName}] ${ticketRes?.disallowed ? 'robots.txt yasaklı bilet yolu (/kino/ vb.)' : 'Güvensiz bilet URL'} atlandı: ${cleanTitle}`,
+          `[${ctx.sourceName}] ${ticketRes?.disallowed ? 'robots.txt yasaklı bilet yolu (/kino/ vb.)' : 'Güvensiz bilet URL'} atlandı: ${cleanTitle} [${s.cinemaName} | ${s.cityHint ?? '-'} | ${s.ticketUrl ?? '-'}]`,
         );
         continue;
       }
@@ -728,7 +776,8 @@ export function parseMovieDocument(html: string, ctx: MovieParserContext): Movie
     }
 
     if (raw.showtimes.length > 0 && validShowtimes.length === 0) {
-      skippedCount += 1;
+      if (otherCityCount === raw.showtimes.length) outOfScopeCount += 1;
+      else skippedCount += 1;
       if (rejectedByCityOrUrl) {
         warnings.push(
           `[${ctx.sourceName}] ${ctx.city} dışı veya yasaklı seans atlandı: ${cleanTitle}`,
@@ -831,13 +880,13 @@ export function parseMovieDocument(html: string, ctx: MovieParserContext): Movie
   let movies = [...grouped.values()];
   if (ctx.requireCityShowtimes) {
     const withShows = movies.filter((m) => m.showtimes.length > 0);
-    skippedCount += movies.length - withShows.length;
+    outOfScopeCount += movies.length - withShows.length;
     movies = withShows;
   }
 
   return {
     movies,
-    rawCount: rawCandidates.length,
+    rawCount: Math.max(0, rawCandidates.length - outOfScopeCount),
     skippedCount,
     warnings,
   };

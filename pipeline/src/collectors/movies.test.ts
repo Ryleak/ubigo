@@ -5,15 +5,21 @@ import { describe, expect, it } from 'vitest';
 import { PoliteHttpClient } from '../core/http.js';
 import { MovieSchema, NeighborhoodListSchema } from '../schemas/index.js';
 import {
+  CHAIN_SOURCE_CONFIGS,
   MOVIE_SOURCE_CONFIGS,
+  buildIstanbulStart,
+  createChainCollector,
   buildTmdbPosterUrl,
   computeIsNewThisWeek,
   createMovieHallCollector,
   createTmdbCollector,
   extractDetailLinks,
   extractNextFlightText,
+  extractJsonLiteralAfter,
+  getChainSourceConfig,
   getMovieSourceConfig,
   parseIsoDurationMinutes,
+  parseTurkishDate,
   type TmdbMovieListResponse,
 } from './movies/index.js';
 
@@ -40,6 +46,35 @@ function loadFixturePages(source: string): Record<string, string> | undefined {
   return Object.fromEntries(
     Object.entries(mapping).map(([url, key]) => [url, loadHtmlFixture(key)]),
   );
+}
+
+/** `{zincir}.json` eşlemesindeki (istek URL'si → fikstür adı) gövdeleri yükler. */
+function loadChainFixtures(name: string): Record<string, string> {
+  const dir = path.join(repoRoot, 'pipeline', 'fixtures', 'movies');
+  const mapping = JSON.parse(readFileSync(path.join(dir, `${name}.json`), 'utf8')) as Record<
+    string,
+    string
+  >;
+  return Object.fromEntries(
+    Object.entries(mapping).map(([url, key]) => {
+      const file = ['.html', '.json', '.js']
+        .map((ext) => path.join(dir, `${key}${ext}`))
+        .find((p) => existsSync(p));
+      if (!file) throw new Error(`missing fixture ${key}`);
+      return [url, readFileSync(file, 'utf8')];
+    }),
+  );
+}
+
+async function collectChain(name: string) {
+  const cfg = getChainSourceConfig(name);
+  if (!cfg) throw new Error(`missing chain config ${name}`);
+  return createChainCollector(cfg, { fixtures: loadChainFixtures(name) }).collect({
+    city: 'ankara',
+    now: new Date('2026-12-09T12:00:00+03:00'),
+    http: new PoliteHttpClient(),
+    neighborhoods,
+  });
 }
 
 function loadJsonFixture<T>(name: string): T {
@@ -296,6 +331,93 @@ describe('Cinema Collectors (TMDB + Başka Sinema + Büyülü Fener + Kült + Pa
         expectedPeriodHours: 24,
       }),
     ).toThrow(/robots\.txt/);
+  });
+
+  it('chain collectors (Paribu salon, Cinemapink, WorldCineZone, Cinefora) parse saved fixtures into valid Ankara showtimes', async () => {
+    expect(CHAIN_SOURCE_CONFIGS.map((c) => c.name)).toEqual([
+      'paribu-salonlar',
+      'cinemapink',
+      'worldcinezone',
+      'cinefora',
+    ]);
+    for (const cfg of CHAIN_SOURCE_CONFIGS) {
+      const res = await collectChain(cfg.name);
+      expect(res.status, cfg.name).toBe('ok');
+      expect(res.items.length, cfg.name).toBeGreaterThan(0);
+      for (const movie of res.items) {
+        expect(MovieSchema.safeParse(movie).success).toBe(true);
+        expect(movie.overview).toBeUndefined();
+        for (const st of movie.showtimes) {
+          expect(st.startsAt).toMatch(/^2026-12-(09|10|11)T\d{2}:\d{2}:00\+03:00$/);
+          expect(st.ticketUrl).not.toMatch(/biletleme|\/api\//);
+        }
+      }
+    }
+  });
+
+  it('paribu-salonlar reads the server-rendered hall page for the selected day and never uses ticketing URLs', async () => {
+    const res = await collectChain('paribu-salonlar');
+    const names = res.items.map((m) => m.name).sort();
+    expect(names).toContain('2 Aile Arasında');
+    expect(names).toContain('Hexe: Sihir Krallığı');
+    const aile = res.items.find((m) => m.name === '2 Aile Arasında');
+    expect(aile?.runtimeMin).toBe(137);
+    expect(aile?.showtimes[0]?.cinemaId).toBe('paribu-cineverse-panora');
+    expect(aile?.showtimes[0]?.language).toBe('Orijinal');
+    expect(aile?.showtimes[0]?.ticketUrl).toBe('https://www.paribucineverse.com/sinemalar/panora');
+    const hexe = res.items.find((m) => m.name === 'Hexe: Sihir Krallığı');
+    expect(hexe?.showtimes.some((s) => s.format === '4DX' && s.language === 'TR-Dublaj')).toBe(
+      true,
+    );
+  });
+
+  it('cinemapink reads placeevents JSON, strips markup from titles and infers dub for animation', async () => {
+    const res = await collectChain('cinemapink');
+    expect(res.items.map((m) => m.name).sort()).toEqual([
+      '2 Aile Arasında',
+      'Açlık Oyunları: Hasatta Gündoğumu',
+      'Aşk Tesadüfleri Sever 3',
+      'Nils ve Uçan Kaz: Bulutların Ötesinde',
+    ]);
+    const aile = res.items.find((m) => m.name === '2 Aile Arasında');
+    expect(aile?.showtimes).toHaveLength(14);
+    expect(aile?.releaseDateTR).toBe('2026-12-04');
+    const hunger = res.items.find((m) => m.name.startsWith('Açlık'));
+    expect(hunger?.originalTitle).toBe('The Hunger Games: Sunrise on the Reaping');
+    expect(hunger?.showtimes[0]?.language).toBe('TR-Altyazi');
+    const nils = res.items.find((m) => m.name.startsWith('Nils'));
+    expect(nils?.showtimes[0]?.language).toBe('TR-Dublaj');
+    expect(nils?.showtimes[0]?.cinemaId).toBe('cinemapink-365');
+  });
+
+  it('worldcinezone decodes the static live-session object without executing it and keeps only Gordion', async () => {
+    expect(extractJsonLiteralAfter('x})({"a":[1,{"b":"}"}]})', '})({')).toEqual({
+      a: [1, { b: '}' }],
+    });
+    expect(extractJsonLiteralAfter('no marker', '})({')).toBeNull();
+    const res = await collectChain('worldcinezone');
+    for (const movie of res.items) {
+      expect(movie.showtimes.every((s) => s.cinemaId === 'world-cinezone-gordion')).toBe(true);
+    }
+    const aile = res.items.find((m) => m.name === '2 Aile Arasında');
+    expect(aile?.showtimes.some((s) => s.format === 'IMAX')).toBe(true);
+    expect(aile?.showtimes[0]?.language).toBe('Orijinal');
+  });
+
+  it('cinefora joins showtimes with the movie list and drops other branches', async () => {
+    const res = await collectChain('cinefora');
+    const all = res.items.flatMap((m) => m.showtimes);
+    expect(all.length).toBe(23);
+    expect(all.every((s) => s.cinemaId === 'cinefora-kecioren')).toBe(true);
+    const hexe = res.items.find((m) => m.name === 'Hexe: Sihir Krallığı');
+    expect(hexe?.showtimes[0]?.language).toBe('TR-Dublaj');
+  });
+
+  it('parses Turkish dates and rolls after-midnight sessions to the next calendar day', () => {
+    expect(parseTurkishDate('4 Aralık 2026')).toBe('2026-12-04');
+    expect(parseTurkishDate('31 Şubat')).toBeUndefined();
+    expect(buildIstanbulStart('2026-12-31', '00:30')).toBe('2027-01-01T00:30:00+03:00');
+    expect(buildIstanbulStart('2026-12-09', '25:00')).toBeUndefined();
   });
 
   it('parses ISO 8601 durations and decodes Next.js flight payload strings safely', () => {
