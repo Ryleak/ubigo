@@ -107,7 +107,8 @@ async function main(): Promise<void> {
   if (await exists(placesDir)) {
     const entries = await readdir(placesDir);
     for (const file of entries) {
-      if (!file.endsWith('.json')) continue;
+      // all.json yalnız derlemede okunur, tarayıcıya gitmez
+      if (!file.endsWith('.json') || file === 'all.json') continue;
       const fullPath = path.join(placesDir, file);
       const st = await stat(fullPath);
       if (!st.isFile()) continue;
