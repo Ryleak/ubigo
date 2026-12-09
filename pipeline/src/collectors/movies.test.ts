@@ -5,7 +5,10 @@ import { describe, expect, it } from 'vitest';
 import { PoliteHttpClient } from '../core/http.js';
 import { MovieSchema, NeighborhoodListSchema } from '../schemas/index.js';
 import {
+  BILETINIAL_CONFIG,
   CHAIN_SOURCE_CONFIGS,
+  createBiletinialCollector,
+  parseBiletinialCityFilms,
   MOVIE_SOURCE_CONFIGS,
   buildIstanbulStart,
   createChainCollector,
@@ -337,6 +340,7 @@ describe('Cinema Collectors (TMDB + Başka Sinema + Büyülü Fener + Kült + Pa
     expect(CHAIN_SOURCE_CONFIGS.map((c) => c.name)).toEqual([
       'paribu-salonlar',
       'cinemapink',
+      'biletiva',
       'worldcinezone',
       'cinefora',
     ]);
@@ -411,6 +415,60 @@ describe('Cinema Collectors (TMDB + Başka Sinema + Büyülü Fener + Kült + Pa
     expect(all.every((s) => s.cinemaId === 'cinefora-kecioren')).toBe(true);
     const hexe = res.items.find((m) => m.name === 'Hexe: Sihir Krallığı');
     expect(hexe?.showtimes[0]?.language).toBe('TR-Dublaj');
+  });
+
+  it('biletiva reads the place JSON (events key) for Arcadium with the shared Cinemapink parser', async () => {
+    const res = await collectChain('biletiva');
+    const names = res.items.map((m) => m.name);
+    expect(names).toContain('2 Aile Arasında');
+    expect(
+      res.items.every((m) => m.showtimes.every((s) => s.cinemaId === 'arcadium-umitkoy')),
+    ).toBe(true);
+    const hexe = res.items.find((m) => m.name.startsWith('Hexe'));
+    expect(hexe?.originalTitle).toBe('Hexed');
+    expect(hexe?.showtimes[0]?.ticketUrl).toBe(
+      'https://www.biletiva.com/place/ARCADIUM_SINEMALARI',
+    );
+  });
+
+  it('biletinial-salonlar reads city films, event ids and seances; skips halls that have their own source', async () => {
+    const cityHtml =
+      loadChainFixtures('biletinial-salonlar')['https://biletinial.com/tr-tr/sinema/ankara'] ?? '';
+    const slugs = parseBiletinialCityFilms(cityHtml, 50);
+    expect(slugs).toContain('2-aile-arasinda');
+    expect(slugs.some((s) => s.includes('kino') || s === 'ankara')).toBe(false);
+
+    const res = await createBiletinialCollector(BILETINIAL_CONFIG, {
+      fixtures: loadChainFixtures('biletinial-salonlar'),
+    }).collect({
+      city: 'ankara',
+      now: new Date('2026-12-09T12:00:00+03:00'),
+      http: new PoliteHttpClient(),
+      neighborhoods,
+    });
+    expect(res.status).toBe('ok');
+    const ids = new Set(res.items.flatMap((m) => m.showtimes.map((s) => s.cinemaId)));
+    expect(ids.has('acity-cinevizyon')).toBe(true);
+    expect(ids.has('bilkent-cinederin')).toBe(true);
+    for (const own of [
+      'buyulu-fener-sinemasi-kizilay',
+      'world-cinezone-gordion',
+      'cinefora-kecioren',
+    ]) {
+      expect(ids.has(own)).toBe(false);
+    }
+    const aile = res.items.find((m) => m.name === '2 Aile Arasında');
+    expect(aile?.releaseDateTR).toBe('2026-12-04');
+    expect(aile?.runtimeMin).toBe(137);
+    expect(
+      aile?.showtimes.every(
+        (s) => s.ticketUrl === 'https://biletinial.com/tr-tr/sinema/2-aile-arasinda',
+      ),
+    ).toBe(true);
+    const hexe = res.items.find((m) => m.name.startsWith('Hexe'));
+    expect(hexe?.genres).toContain('Animasyon');
+    expect(hexe?.showtimes[0]?.language).toBe('TR-Dublaj');
+    for (const movie of res.items) expect(MovieSchema.safeParse(movie).success).toBe(true);
   });
 
   it('parses Turkish dates and rolls after-midnight sessions to the next calendar day', () => {

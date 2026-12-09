@@ -26,7 +26,7 @@ export interface ChainHallTarget {
 }
 
 export interface ChainSourceConfig {
-  readonly name: 'paribu-salonlar' | 'cinemapink' | 'worldcinezone' | 'cinefora';
+  readonly name: 'paribu-salonlar' | 'cinemapink' | 'biletiva' | 'worldcinezone' | 'cinefora';
   readonly sourceUrl: string;
   readonly allowedHosts: readonly string[];
   readonly license: string;
@@ -115,6 +115,34 @@ export const CHAIN_SOURCE_CONFIGS: readonly ChainSourceConfig[] = [
         code: 'ANKARA_FORUM_CINEMAPINK',
         cinemaName: 'Cinemapink Forum Ankara',
         programUrl: 'https://www.cinemapinkbymaximum.com.tr/sinema/ANKARA_FORUM_CINEMAPINK',
+      },
+    ],
+  },
+  {
+    // Cinemapink'in de altyapısı olan bilet sağlayıcısı; salon sayfasının çağırdığı
+    // `/place/{salon}/{YYYY-MM-DD}?type=1` JSON'u. robots.txt `/place/` yolunu yasaklamaz.
+    name: 'biletiva',
+    sourceUrl: 'https://www.biletiva.com/place/',
+    allowedHosts: ['biletiva.com'],
+    license: 'Biletiva kamuya açık salon seans JSON’u (olgusal alanlar)',
+    rateLimitPerDay: 12,
+    minDelayMs: 2500,
+    days: 3,
+    halls: [
+      {
+        code: 'ARCADIUM_SINEMALARI',
+        cinemaName: 'Arcadium Sineması',
+        programUrl: 'https://www.biletiva.com/place/ARCADIUM_SINEMALARI',
+      },
+      {
+        code: 'TAURUS_CINEMARINE',
+        cinemaName: 'Cinemarine Taurus',
+        programUrl: 'https://www.biletiva.com/place/TAURUS_CINEMARINE',
+      },
+      {
+        code: 'BEYPAZARI_BELEDIYESI_CANKARA_SINEMASI',
+        cinemaName: 'Beypazarı Cankara Sineması',
+        programUrl: 'https://www.biletiva.com/place/BEYPAZARI_BELEDIYESI_CANKARA_SINEMASI',
       },
     ],
   },
@@ -225,7 +253,7 @@ export function istanbulDateKeys(now: Date, count: number): string[] {
  * Kaynak dil etiketi yoksa ya da yalnızca "Türkçe" ise: animasyon ya da ayrı özgün adı olan
  * (yabancı) filmlerde dublaj, yerli filmde orijinal dil kabul edilir.
  */
-function inferLanguage(
+export function inferLanguage(
   raw: string | undefined,
   isForeign: boolean,
   genres: readonly string[],
@@ -348,7 +376,9 @@ export function parseCinemapinkEvents(
   dateKey: string,
 ): RawMovieCandidate[] {
   const root = asRecord(payload);
-  const events = Array.isArray(root?.['STAGE_EVENTS']) ? root['STAGE_EVENTS'] : [];
+  // Cinemapink: `STAGE_EVENTS`; Biletiva salon uç noktası: `events` (aynı kayıt yapısı).
+  const rawEvents = root?.['STAGE_EVENTS'] ?? root?.['events'];
+  const events = Array.isArray(rawEvents) ? rawEvents : [];
   const out: RawMovieCandidate[] = [];
   for (const ev of events) {
     const rec = asRecord(ev);
@@ -535,13 +565,20 @@ export interface ChainCollectorOptions {
   cinemaHalls?: readonly CityCinemaHall[] | undefined;
 }
 
+/** Cinemapink `/placeevents/{salon}/{gün}` ve Biletiva `/place/{salon}/{gün}?type=1`. */
+export function placeEventsUrl(config: ChainSourceConfig, hall: ChainHallTarget, dateKey: string) {
+  return config.name === 'biletiva'
+    ? `${config.sourceUrl}${hall.code}/${dateKey}?type=1`
+    : `${config.sourceUrl}${hall.code}/${dateKey}`;
+}
+
 function chainRequestUrls(config: ChainSourceConfig, now: Date): string[] {
   const days = istanbulDateKeys(now, config.days);
   if (config.name === 'paribu-salonlar') {
     return config.halls.flatMap((h) => days.map((d) => paribuHallUrl(h, d)));
   }
-  if (config.name === 'cinemapink') {
-    return config.halls.flatMap((h) => days.map((d) => `${config.sourceUrl}${h.code}/${d}`));
+  if (config.name === 'cinemapink' || config.name === 'biletiva') {
+    return config.halls.flatMap((h) => days.map((d) => placeEventsUrl(config, h, d)));
   }
   if (config.name === 'cinefora') {
     return [
@@ -619,10 +656,10 @@ export function createChainCollector(
             if (body) candidates.push(...parseParibuHallPage(body, hall, d));
           }
         }
-      } else if (config.name === 'cinemapink') {
+      } else if (config.name === 'cinemapink' || config.name === 'biletiva') {
         for (const hall of config.halls) {
           for (const d of days) {
-            const body = bodies.get(`${config.sourceUrl}${hall.code}/${d}`);
+            const body = bodies.get(placeEventsUrl(config, hall, d));
             if (body) candidates.push(...parseCinemapinkEvents(safeJson(body), hall, d));
           }
         }

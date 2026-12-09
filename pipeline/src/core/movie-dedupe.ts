@@ -88,6 +88,8 @@ function isFromTmdb(movie: Movie): boolean {
 const SHOWTIME_ONLY_SOURCES: ReadonlySet<string> = new Set([
   'paribu-salonlar',
   'cinemapink',
+  'biletiva',
+  'biletinial-salonlar',
   'worldcinezone',
   'cinefora',
 ]);

@@ -1,10 +1,12 @@
 import type { CityCinemaHall, Movie } from '../../schemas/index.js';
 import type { Collector } from '../base.js';
+import { BILETINIAL_CONFIG, createBiletinialCollector } from './biletinial.js';
 import { CHAIN_SOURCE_CONFIGS, createChainCollector } from './chains.js';
 import { MOVIE_SOURCE_CONFIGS, type MovieSourceConfig } from './configs.js';
 import { createMovieHallCollector } from './halls.js';
 import { createTmdbCollector, type TmdbFixtureData, type TmdbMovieListResponse } from './tmdb.js';
 
+export * from './biletinial.js';
 export * from './chains.js';
 export * from './configs.js';
 export * from './halls.js';
@@ -99,6 +101,16 @@ export function createAllMovieCollectors(
         }),
       );
     }
+    // Ortak bilet altyapısı: kendi resmi kaynağı olmayan salonlar (Cinevizyon, Avşar, D Vizyon…).
+    const biletinialMapping = fixtures.get(BILETINIAL_CONFIG.name);
+    collectors.push(
+      createBiletinialCollector(BILETINIAL_CONFIG, {
+        ...(biletinialMapping
+          ? { fixtures: resolveFixtureMapping(fixtures, biletinialMapping) }
+          : {}),
+        ...(options.cinemaHalls ? { cinemaHalls: options.cinemaHalls } : {}),
+      }),
+    );
   }
 
   return collectors;

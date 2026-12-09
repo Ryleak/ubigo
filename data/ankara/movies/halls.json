@@ -267,10 +267,11 @@
     "cinemaId": "arcadium-umitkoy",
     "screens": 7,
     "isIndependent": false,
-    "programUrl": "https://www.beyazperde.com/sinemalar/sinema-T0026/",
-    "dataStatus": "baglanti",
-    "note": "Başka Sinema filmlerinin Arcadium seansları otomatik gelir; diğer seanslar için program bağlantısı.",
-    "verifiedAt": "2026-12-09"
+    "programUrl": "https://www.biletiva.com/place/ARCADIUM_SINEMALARI",
+    "dataStatus": "otomatik",
+    "note": "AVM sitesinin yönlendirdiği Biletiva salon seans JSON'u günlük çekilir (robots.txt /place/ yolunu yasaklamaz).",
+    "verifiedAt": "2026-12-09",
+    "website": "https://www.arcadium.com.tr/sinema"
   },
   {
     "id": "world-cinezone-gordion",
@@ -315,13 +316,14 @@
     "kind": "avm-zinciri",
     "district": "Çankaya",
     "areaLabel": "Kentpark AVM / Eskişehir Yolu",
-    "neighborhood": "balgat",
+    "neighborhood": "sogutozu",
     "cinemaId": "prestige-kentpark",
     "screens": 6,
     "isIndependent": false,
     "dataStatus": "baglanti",
-    "note": "Doğrulanmış resmi seans sayfası bulunamadı; seanslar için bilet platformlarına bakın.",
-    "verifiedAt": "2026-12-09"
+    "note": "Salonun bilet kanalı biletinial'da şu an program yok (0 film); program açıldığında biletinial collector'ı seansları otomatik alır.",
+    "verifiedAt": "2026-12-09",
+    "programUrl": "https://biletinial.com/tr-tr/mekan/ankara-kentpark-prestige"
   },
   {
     "id": "prestige-subayevleri-vega",
@@ -334,9 +336,10 @@
     "cinemaId": "prestige-subayevleri-vega",
     "screens": 7,
     "isIndependent": false,
-    "programUrl": "https://www.beyazperde.com/sinemalar/sinema-T2902/",
+    "programUrl": "https://biletinial.com/tr-tr/mekan/subayevleri-prestige",
     "dataStatus": "baglanti",
-    "verifiedAt": "2026-12-09"
+    "verifiedAt": "2026-12-09",
+    "note": "Salonun bilet kanalı biletinial'da şu an program yok (0 film); program açıldığında biletinial collector'ı seansları otomatik alır."
   },
   {
     "id": "prestige-nata-vega",
@@ -349,9 +352,10 @@
     "cinemaId": "prestige-nata-vega",
     "screens": 11,
     "isIndependent": false,
-    "programUrl": "https://www.beyazperde.com/sinemalar/sinema-T0414/",
+    "programUrl": "https://biletinial.com/tr-tr/mekan/ankara-natavega-prestige",
     "dataStatus": "baglanti",
-    "verifiedAt": "2026-12-09"
+    "verifiedAt": "2026-12-09",
+    "note": "Salonun bilet kanalı biletinial'da şu an program yok (0 film); program açıldığında biletinial collector'ı seansları otomatik alır."
   },
   {
     "id": "acity-cinevizyon",
@@ -363,23 +367,30 @@
     "cinemaId": "acity-cinevizyon",
     "screens": 8,
     "isIndependent": false,
-    "programUrl": "https://www.beyazperde.com/sinemalar/sinema-T0535/",
-    "dataStatus": "baglanti",
-    "verifiedAt": "2026-12-09"
+    "programUrl": "https://biletinial.com/tr-tr/mekan/ankara-acity-cinevizyon",
+    "dataStatus": "otomatik",
+    "verifiedAt": "2026-12-09",
+    "chain": "Cinevizyon",
+    "neighborhood": "demetevler",
+    "website": "https://www.cinevizyonsinemalari.com/",
+    "note": "Ortak bilet altyapısı biletinial (salonun kendi sitesinin yönlendirdiği satış kanalı) üzerinden günlük çekilir; yalnız film/salon/saat/format."
   },
   {
     "id": "bilkent-cinederin",
     "city": "ankara",
-    "name": "Bilkent Cinederin",
+    "name": "Bilkent Center Cinevizyon",
     "kind": "avm-zinciri",
     "district": "Çankaya",
-    "areaLabel": "Bilkent Center",
+    "areaLabel": "Bilkent Center AVM",
     "neighborhood": "bilkent",
     "cinemaId": "bilkent-cinederin",
     "isIndependent": false,
-    "programUrl": "https://www.beyazperde.com/sinemalar/sinema-T2939/",
-    "dataStatus": "baglanti",
-    "verifiedAt": "2026-12-09"
+    "programUrl": "https://biletinial.com/tr-tr/mekan/bilkent-cinevizyon",
+    "dataStatus": "otomatik",
+    "verifiedAt": "2026-12-09",
+    "chain": "Cinevizyon",
+    "website": "https://www.cinevizyonsinemalari.com/",
+    "note": "Ortak bilet altyapısı biletinial (salonun kendi sitesinin yönlendirdiği satış kanalı) üzerinden günlük çekilir; yalnız film/salon/saat/format. Eski adıyla listelenen Bilkent salonu bugün Cinevizyon işletmesinde."
   },
   {
     "id": "optimum-avsar",
@@ -389,12 +400,15 @@
     "kind": "avm-zinciri",
     "district": "Etimesgut",
     "areaLabel": "Optimum AVM / Ayaş Yolu",
-    "neighborhood": "etimesgut",
+    "neighborhood": "eryaman",
     "cinemaId": "optimum-avsar",
     "screens": 9,
     "isIndependent": false,
-    "dataStatus": "baglanti",
-    "verifiedAt": "2026-12-09"
+    "dataStatus": "otomatik",
+    "verifiedAt": "2026-12-09",
+    "website": "https://www.avsarsinema.com.tr/sinemalar/ankara-optimum-avsar",
+    "programUrl": "https://www.avsarsinema.com.tr/sinemalar/ankara-optimum-avsar",
+    "note": "Ortak bilet altyapısı biletinial (salonun kendi sitesinin yönlendirdiği satış kanalı) üzerinden günlük çekilir; yalnız film/salon/saat/format. Avşar sitesindeki seans listesi oturum çerezi + form gönderimi istediği için onun yerine bu kanal kullanılır."
   },
   {
     "id": "goksu-sinemax",
@@ -407,7 +421,8 @@
     "cinemaId": "goksu-sinemax",
     "isIndependent": false,
     "dataStatus": "baglanti",
-    "verifiedAt": "2026-12-09"
+    "verifiedAt": "2026-12-09",
+    "note": "Resmi site, AVM sitesi ve bilinen bilet altyapılarında (biletinial, Biletiva) güncel program bulunamadı; salonun faal olup olmadığı doğrulanamadı."
   },
   {
     "id": "polatli-d-vizyon",
@@ -420,7 +435,61 @@
     "screens": 4,
     "isIndependent": false,
     "website": "https://www.dvizyon.com/",
-    "dataStatus": "baglanti",
+    "dataStatus": "otomatik",
+    "verifiedAt": "2026-12-09",
+    "neighborhood": "polatli",
+    "programUrl": "https://biletinial.com/tr-tr/mekan/d-vizyon-sinemasi",
+    "note": "Ortak bilet altyapısı biletinial (salonun kendi sitesinin yönlendirdiği satış kanalı) üzerinden günlük çekilir; yalnız film/salon/saat/format."
+  },
+  {
+    "id": "cinemarine-taurus",
+    "name": "Cinemarine Taurus",
+    "chain": "Cinemarine",
+    "kind": "avm-zinciri",
+    "district": "Çankaya",
+    "areaLabel": "Taurus AVM / Mevlana Bulvarı",
+    "neighborhood": "balgat",
+    "cinemaId": "cinemarine-taurus",
+    "website": "https://www.biletiva.com/place/TAURUS_CINEMARINE",
+    "programUrl": "https://www.biletiva.com/place/TAURUS_CINEMARINE",
+    "dataStatus": "otomatik",
+    "note": "Biletiva salon seans JSON'u günlük çekilir.",
+    "city": "ankara",
+    "isIndependent": false,
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "beypazari-cankara-sinemasi",
+    "name": "Beypazarı Cankara Sineması",
+    "chain": "Beypazarı Belediyesi",
+    "kind": "kultur-merkezi",
+    "district": "Beypazarı",
+    "areaLabel": "Alparslan Türkeş Bulvarı",
+    "neighborhood": "beypazari",
+    "cinemaId": "beypazari-cankara-sinemasi",
+    "website": "https://www.biletiva.com/place/BEYPAZARI_BELEDIYESI_CANKARA_SINEMASI",
+    "programUrl": "https://www.biletiva.com/place/BEYPAZARI_BELEDIYESI_CANKARA_SINEMASI",
+    "dataStatus": "otomatik",
+    "note": "Belediye sineması; Biletiva salon seans JSON'u günlük çekilir.",
+    "city": "ankara",
+    "isIndependent": false,
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "kalecik-belediye-sinemasi",
+    "name": "Kalecik Belediye Sineması",
+    "chain": "Kalecik Belediyesi",
+    "kind": "kultur-merkezi",
+    "district": "Kalecik",
+    "areaLabel": "Kalecik merkez",
+    "neighborhood": "kalecik",
+    "cinemaId": "kalecik-belediye-sinemasi",
+    "website": "https://biletinial.com/tr-tr/mekan/kalecik-belediye-sinemasi",
+    "programUrl": "https://biletinial.com/tr-tr/mekan/kalecik-belediye-sinemasi",
+    "dataStatus": "otomatik",
+    "note": "Ortak bilet altyapısı biletinial (salonun kendi sitesinin yönlendirdiği satış kanalı) üzerinden günlük çekilir; yalnız film/salon/saat/format.",
+    "city": "ankara",
+    "isIndependent": false,
     "verifiedAt": "2026-12-09"
   },
   {
