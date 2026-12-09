@@ -52,6 +52,8 @@ jobs:
         run: pnpm pipeline:events
 
       - name: Update Open-Meteo 7-day weather forecast
+        # Hava durumu alınamazsa asıl veri güncellemesi durmasın
+        continue-on-error: true
         run: pnpm pipeline:weather
 
       - name: Upload staged event & weather artifacts
