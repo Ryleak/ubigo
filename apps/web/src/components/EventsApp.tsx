@@ -20,10 +20,12 @@ import { liveEvents, useNow } from '../lib/live';
 import { downloadIcsFile } from '../lib/ics';
 import { isSafeHttpsUrl } from '../lib/site';
 import { getWeatherForEventHour, type WeatherForecastData } from '../lib/weather';
+import { usePagination } from '../lib/use-pagination';
 import { neighborhoodSlugs, parseNeighborhoodParam } from '../lib/semt';
 import EventPosterShare from './EventPosterShare';
 import { FilterChip, FilterPanel, FilterRail, FilterSelect, ResultBar } from './FilterControls';
 import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
+import Pagination from './Pagination';
 
 export interface EventsAppProps {
   events: readonly EventItem[];
@@ -84,20 +86,6 @@ export default function EventsApp({
     setHydrated(true);
   }, [neighborhoods]);
 
-  useEffect(() => {
-    if (!hydrated) return;
-    const params = new URLSearchParams();
-    if (timeWindow !== 'all') params.set('zaman', timeWindow);
-    if (eventType !== 'tumu') params.set('tur', eventType);
-    if (freeOnly) params.set('ucretsiz', '1');
-    if (newlyAnnouncedOnly) params.set('yeni', '1');
-    if (neighborhood !== 'tumu') params.set('semt', neighborhood);
-    if (query.trim()) params.set('q', query.trim().slice(0, 80));
-    const qs = params.toString();
-    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
-    window.history.replaceState(null, '', nextUrl);
-  }, [timeWindow, eventType, freeOnly, newlyAnnouncedOnly, neighborhood, query, hydrated]);
-
   const userGeo = useMemo<Geo | null>(() => {
     if (gpsGeo) return gpsGeo;
     const picked = neighborhoodSlugs(neighborhood);
@@ -146,6 +134,35 @@ export default function EventsApp({
       now,
     ],
   );
+
+  const { page, rawPage, pages, visible, topRef, goToPage } = usePagination(
+    results,
+    JSON.stringify([
+      timeWindow,
+      eventType,
+      freeOnly,
+      newlyAnnouncedOnly,
+      neighborhood,
+      query,
+      sort,
+    ]),
+    hydrated,
+  );
+
+  useEffect(() => {
+    if (!hydrated) return;
+    const params = new URLSearchParams();
+    if (timeWindow !== 'all') params.set('zaman', timeWindow);
+    if (eventType !== 'tumu') params.set('tur', eventType);
+    if (freeOnly) params.set('ucretsiz', '1');
+    if (newlyAnnouncedOnly) params.set('yeni', '1');
+    if (neighborhood !== 'tumu') params.set('semt', neighborhood);
+    if (query.trim()) params.set('q', query.trim().slice(0, 80));
+    if (rawPage > 1) params.set('s', String(rawPage));
+    const qs = params.toString();
+    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    window.history.replaceState(null, '', nextUrl);
+  }, [timeWindow, eventType, freeOnly, newlyAnnouncedOnly, neighborhood, query, rawPage, hydrated]);
 
   function requestGps() {
     if (typeof navigator === 'undefined' || !navigator.geolocation) {
@@ -354,143 +371,146 @@ export default function EventsApp({
           </button>
         </div>
       ) : (
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {results.map(({ event: ev, distanceKm }) => {
-            const wx = getWeatherForEventHour(weather, ev.startsAt);
-            const countdown = ev.allDay ? null : formatEventCountdownTr(ev.startsAt, now);
-            const isNewlyAnn = isEventNewlyAnnounced(ev, now);
-            const isNew = isEventNew(ev, now);
-            const priceLabel = formatPriceRange(ev);
-            const dp = formatEventDateParts(ev.startsAt, ev.allDay);
-            const primaryTicket = ev.tickets[0];
-            const calItem = {
-              id: ev.id,
-              name: ev.name,
-              ...(ev.summary ? { summary: ev.summary } : {}),
-              startsAt: ev.startsAt,
-              ...(ev.endsAt ? { endsAt: ev.endsAt } : {}),
-              venueName: ev.venue.name,
-              district: ev.venue.district,
-              ...(primaryTicket && isSafeHttpsUrl(primaryTicket.url)
-                ? { ticketUrl: primaryTicket.url }
-                : {}),
-            };
+        <div ref={topRef} class="scroll-mt-24 space-y-8">
+          <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {visible.map(({ event: ev, distanceKm }) => {
+              const wx = getWeatherForEventHour(weather, ev.startsAt);
+              const countdown = ev.allDay ? null : formatEventCountdownTr(ev.startsAt, now);
+              const isNewlyAnn = isEventNewlyAnnounced(ev, now);
+              const isNew = isEventNew(ev, now);
+              const priceLabel = formatPriceRange(ev);
+              const dp = formatEventDateParts(ev.startsAt, ev.allDay);
+              const primaryTicket = ev.tickets[0];
+              const calItem = {
+                id: ev.id,
+                name: ev.name,
+                ...(ev.summary ? { summary: ev.summary } : {}),
+                startsAt: ev.startsAt,
+                ...(ev.endsAt ? { endsAt: ev.endsAt } : {}),
+                venueName: ev.venue.name,
+                district: ev.venue.district,
+                ...(primaryTicket && isSafeHttpsUrl(primaryTicket.url)
+                  ? { ticketUrl: primaryTicket.url }
+                  : {}),
+              };
 
-            return (
-              <article
-                key={ev.id}
-                class="flex h-full flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4"
-              >
-                <div class="flex items-start gap-3">
-                  <div class="flex w-14 shrink-0 flex-col items-center rounded-xl bg-[var(--color-accent-soft)] py-2 text-[var(--color-accent-ink)]">
-                    <span class="text-[1.75rem] leading-none font-bold">{dp.day}</span>
-                    <span class="mt-0.5 text-xs font-medium">{dp.month}</span>
+              return (
+                <article
+                  key={ev.id}
+                  class="flex h-full flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4"
+                >
+                  <div class="flex items-start gap-3">
+                    <div class="flex w-14 shrink-0 flex-col items-center rounded-xl bg-[var(--color-accent-soft)] py-2 text-[var(--color-accent-ink)]">
+                      <span class="text-[1.75rem] leading-none font-bold">{dp.day}</span>
+                      <span class="mt-0.5 text-xs font-medium">{dp.month}</span>
+                    </div>
+                    <div class="min-w-0 flex-1">
+                      <p class="text-sm text-[var(--color-muted)]">
+                        {ev.allDay
+                          ? formatEventDateRangeTr(ev.startsAt, ev.endsAt)
+                          : `${dp.weekday} ${dp.time}`}
+                        , {EVENT_TYPE_LABELS[ev.eventType]}
+                        {countdown ? (
+                          <span class="text-[var(--color-accent-ink)]"> · {countdown}</span>
+                        ) : null}
+                      </p>
+                      <h3 class="mt-0.5 line-clamp-2 text-lg leading-snug font-semibold text-[var(--color-ink)]">
+                        <a
+                          href={`${base}/ankara/etkinlik/${ev.slug}/`}
+                          class="block py-0.5 hover:underline"
+                        >
+                          {ev.name}
+                        </a>
+                      </h3>
+                    </div>
                   </div>
-                  <div class="min-w-0 flex-1">
-                    <p class="text-sm text-[var(--color-muted)]">
-                      {ev.allDay
-                        ? formatEventDateRangeTr(ev.startsAt, ev.endsAt)
-                        : `${dp.weekday} ${dp.time}`}
-                      , {EVENT_TYPE_LABELS[ev.eventType]}
-                      {countdown ? (
-                        <span class="text-[var(--color-accent-ink)]"> · {countdown}</span>
-                      ) : null}
-                    </p>
-                    <h3 class="mt-0.5 line-clamp-2 text-lg leading-snug font-semibold text-[var(--color-ink)]">
+
+                  <p class="mt-3 truncate text-sm text-[var(--color-muted)]">
+                    {ev.venue.placeId ? (
                       <a
-                        href={`${base}/ankara/etkinlik/${ev.slug}/`}
-                        class="block py-0.5 hover:underline"
+                        href={`${base}/ankara/mekan/${ev.venue.placeId}/`}
+                        class="text-[var(--color-ink)] underline decoration-[var(--color-border)] underline-offset-2 hover:decoration-[var(--color-ink)]"
                       >
-                        {ev.name}
+                        {ev.venue.name}
                       </a>
-                    </h3>
-                  </div>
-                </div>
+                    ) : (
+                      <span class="text-[var(--color-ink)]">{ev.venue.name}</span>
+                    )}
+                    {', '}
+                    {ev.venue.district}
+                    {distanceKm !== undefined ? `, ${formatDistance(distanceKm)}` : ''}
+                  </p>
 
-                <p class="mt-3 truncate text-sm text-[var(--color-muted)]">
-                  {ev.venue.placeId ? (
-                    <a
-                      href={`${base}/ankara/mekan/${ev.venue.placeId}/`}
-                      class="text-[var(--color-ink)] underline decoration-[var(--color-border)] underline-offset-2 hover:decoration-[var(--color-ink)]"
-                    >
-                      {ev.venue.name}
-                    </a>
-                  ) : (
-                    <span class="text-[var(--color-ink)]">{ev.venue.name}</span>
-                  )}
-                  {', '}
-                  {ev.venue.district}
-                  {distanceKm !== undefined ? `, ${formatDistance(distanceKm)}` : ''}
-                </p>
-
-                <div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm">
-                  <span
-                    class={
-                      ev.isFree
-                        ? 'font-medium text-[var(--color-free-ink)]'
-                        : 'font-medium text-[var(--color-ink)]'
-                    }
-                  >
-                    {ev.isFree ? 'Ücretsiz' : priceLabel}
-                  </span>
-                  {ev.sessions.length > 1 && (
-                    <span class="text-[var(--color-muted)]">{ev.sessions.length} seans</span>
-                  )}
-                  {wx && (
+                  <div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm">
                     <span
-                      title={`${wx.label} (${wx.precipitationProb}% yağış olasılığı)`}
                       class={
-                        wx.isRainWarning
-                          ? 'text-[var(--color-new-ink)]'
-                          : 'text-[var(--color-muted)]'
+                        ev.isFree
+                          ? 'font-medium text-[var(--color-free-ink)]'
+                          : 'font-medium text-[var(--color-ink)]'
                       }
                     >
-                      {wx.shortText}
+                      {ev.isFree ? 'Ücretsiz' : priceLabel}
                     </span>
-                  )}
-                  {ev.lowStock ? (
-                    <span class="rounded-md bg-[var(--color-accent-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-accent-ink)]">
-                      Bilet tükenmek üzere
-                    </span>
-                  ) : isNewlyAnn || isNew ? (
-                    <span class="rounded-md bg-[var(--color-new-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-new-ink)]">
-                      {isNewlyAnn ? 'Yeni duyuruldu' : 'Yeni'}
-                    </span>
-                  ) : null}
-                </div>
-
-                <div class="mt-auto flex flex-wrap items-center gap-2 pt-4">
-                  {ev.tickets.map((t, idx) =>
-                    isSafeHttpsUrl(t.url) ? (
-                      <a
-                        key={`${t.provider}-${t.url}`}
-                        href={t.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class={`inline-flex h-10 items-center rounded-xl px-3.5 text-sm font-medium ${
-                          idx === 0
-                            ? 'bg-[var(--color-accent)] text-[var(--color-on-accent)] hover:bg-[var(--color-accent-hover)]'
-                            : 'border border-[var(--color-border)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-                        }`}
+                    {ev.sessions.length > 1 && (
+                      <span class="text-[var(--color-muted)]">{ev.sessions.length} seans</span>
+                    )}
+                    {wx && (
+                      <span
+                        title={`${wx.label} (${wx.precipitationProb}% yağış olasılığı)`}
+                        class={
+                          wx.isRainWarning
+                            ? 'text-[var(--color-new-ink)]'
+                            : 'text-[var(--color-muted)]'
+                        }
                       >
-                        {t.provider} ↗
-                      </a>
-                    ) : null,
-                  )}
-                  <button
-                    type="button"
-                    onClick={() => {
-                      downloadIcsFile(ev.slug, [calItem]);
-                      setIcsFeedback(`${ev.name} (.ics) indirildi`);
-                    }}
-                    class="ml-auto inline-flex h-10 items-center rounded-xl px-2 text-sm font-medium text-[var(--color-muted)] hover:text-[var(--color-ink)]"
-                  >
-                    .ics Takvim
-                  </button>
-                </div>
-              </article>
-            );
-          })}
+                        {wx.shortText}
+                      </span>
+                    )}
+                    {ev.lowStock ? (
+                      <span class="rounded-md bg-[var(--color-accent-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-accent-ink)]">
+                        Bilet tükenmek üzere
+                      </span>
+                    ) : isNewlyAnn || isNew ? (
+                      <span class="rounded-md bg-[var(--color-new-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-new-ink)]">
+                        {isNewlyAnn ? 'Yeni duyuruldu' : 'Yeni'}
+                      </span>
+                    ) : null}
+                  </div>
+
+                  <div class="mt-auto flex flex-wrap items-center gap-2 pt-4">
+                    {ev.tickets.map((t, idx) =>
+                      isSafeHttpsUrl(t.url) ? (
+                        <a
+                          key={`${t.provider}-${t.url}`}
+                          href={t.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class={`inline-flex h-10 items-center rounded-xl px-3.5 text-sm font-medium ${
+                            idx === 0
+                              ? 'bg-[var(--color-accent)] text-[var(--color-on-accent)] hover:bg-[var(--color-accent-hover)]'
+                              : 'border border-[var(--color-border)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
+                          }`}
+                        >
+                          {t.provider} ↗
+                        </a>
+                      ) : null,
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => {
+                        downloadIcsFile(ev.slug, [calItem]);
+                        setIcsFeedback(`${ev.name} (.ics) indirildi`);
+                      }}
+                      class="ml-auto inline-flex h-10 items-center rounded-xl px-2 text-sm font-medium text-[var(--color-muted)] hover:text-[var(--color-ink)]"
+                    >
+                      .ics Takvim
+                    </button>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+          <Pagination page={page} pages={pages} onChange={goToPage} label="Etkinlik sayfaları" />
         </div>
       )}
 

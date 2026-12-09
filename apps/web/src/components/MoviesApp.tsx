@@ -14,8 +14,10 @@ import {
   type MovieSectionTab,
   type MovieSortOption,
 } from '../lib/movies';
+import { usePagination } from '../lib/use-pagination';
 import { FilterChip, FilterPanel, FilterRail, FilterSelect, ResultBar } from './FilterControls';
 import MoviePoster from './MoviePoster';
+import Pagination from './Pagination';
 import SearchField from './SearchField';
 
 export interface MoviesAppProps {
@@ -64,20 +66,6 @@ export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAp
     if (q) setQuery(q.slice(0, 80));
     setHydrated(true);
   }, []);
-
-  useEffect(() => {
-    if (!hydrated) return;
-    const params = new URLSearchParams();
-    if (section !== 'all') params.set('bolum', section);
-    if (genre !== 'tumu') params.set('tur', genre);
-    if (cinemaId !== 'tumu') params.set('salon', cinemaId);
-    if (format !== 'tumu') params.set('format', format);
-    if (language !== 'tumu') params.set('dil', language);
-    if (query.trim()) params.set('q', query.trim().slice(0, 80));
-    const qs = params.toString();
-    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
-    window.history.replaceState(null, '', nextUrl);
-  }, [section, genre, cinemaId, format, language, query, hydrated]);
 
   const counts = useMemo(() => {
     let vizyonda = 0;
@@ -136,6 +124,27 @@ export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAp
       ),
     [movies, section, genre, cinemaId, format, language, query, sort, now],
   );
+
+  const { page, rawPage, pages, visible, topRef, goToPage } = usePagination(
+    results,
+    JSON.stringify([section, genre, cinemaId, format, language, query, sort]),
+    hydrated,
+  );
+
+  useEffect(() => {
+    if (!hydrated) return;
+    const params = new URLSearchParams();
+    if (section !== 'all') params.set('bolum', section);
+    if (genre !== 'tumu') params.set('tur', genre);
+    if (cinemaId !== 'tumu') params.set('salon', cinemaId);
+    if (format !== 'tumu') params.set('format', format);
+    if (language !== 'tumu') params.set('dil', language);
+    if (query.trim()) params.set('q', query.trim().slice(0, 80));
+    if (rawPage > 1) params.set('s', String(rawPage));
+    const qs = params.toString();
+    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    window.history.replaceState(null, '', nextUrl);
+  }, [section, genre, cinemaId, format, language, query, rawPage, hydrated]);
 
   function resetAll() {
     setSection('all');
@@ -289,81 +298,86 @@ export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAp
           </button>
         </div>
       ) : (
-        <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {results.map((movie) => {
-            const detailUrl = `${base}/ankara/sinema/${movie.slug}/`;
-            const upcoming = isMovieUpcoming(movie, todayKey);
-            const runtimeLabel = formatRuntimeTr(movie.runtimeMin);
-            const firstShowtime = movie.showtimes[0];
+        <div ref={topRef} class="scroll-mt-24 space-y-8">
+          <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {visible.map((movie) => {
+              const detailUrl = `${base}/ankara/sinema/${movie.slug}/`;
+              const upcoming = isMovieUpcoming(movie, todayKey);
+              const runtimeLabel = formatRuntimeTr(movie.runtimeMin);
+              const firstShowtime = movie.showtimes[0];
 
-            return (
-              <article
-                key={movie.id}
-                class="relative flex h-full gap-4 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-3 transition-colors hover:border-[var(--color-ink)] sm:p-4"
-              >
-                <div class="w-[84px] shrink-0 sm:w-24">
-                  <MoviePoster
-                    title={movie.name}
-                    originalTitle={movie.originalTitle}
-                    posterUrl={movie.posterUrl}
-                    genres={movie.genres}
-                    releaseYear={movie.releaseDateTR.slice(0, 4)}
-                    isIndependent={movie.isIndependent}
-                  />
-                </div>
-
-                <div class="flex min-w-0 flex-1 flex-col">
-                  <p class="truncate text-sm text-[var(--color-muted)]">
-                    {[movie.genres.slice(0, 2).join(', '), runtimeLabel].filter(Boolean).join(', ')}
-                  </p>
-                  <h2 class="mt-0.5 line-clamp-2 text-lg leading-snug font-semibold text-[var(--color-ink)]">
-                    <a href={detailUrl} class="after:absolute after:inset-0 after:rounded-2xl">
-                      {movie.name}
-                    </a>
-                  </h2>
-                  <div class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm">
-                    {movie.tmdbRating !== undefined && (
-                      <span class="font-medium text-[var(--color-ink)]">
-                        {movie.tmdbRating.toFixed(1)}/10
-                      </span>
-                    )}
-                    {movie.isNewThisWeek ? (
-                      <span class="rounded-md bg-[var(--color-new-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-new-ink)]">
-                        Bu hafta vizyonda
-                      </span>
-                    ) : upcoming ? (
-                      <span class="rounded-md bg-[var(--color-accent-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-accent-ink)]">
-                        Yakında, {formatMovieReleaseDateTr(movie.releaseDateTR)}
-                      </span>
-                    ) : null}
-                    {movie.isIndependent && (
-                      <span class="rounded-md bg-[var(--color-gem-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-gem-ink)]">
-                        Bağımsız
-                      </span>
-                    )}
+              return (
+                <article
+                  key={movie.id}
+                  class="relative flex h-full gap-4 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-3 transition-colors hover:border-[var(--color-ink)] sm:p-4"
+                >
+                  <div class="w-[84px] shrink-0 sm:w-24">
+                    <MoviePoster
+                      title={movie.name}
+                      originalTitle={movie.originalTitle}
+                      posterUrl={movie.posterUrl}
+                      genres={movie.genres}
+                      releaseYear={movie.releaseDateTR.slice(0, 4)}
+                      isIndependent={movie.isIndependent}
+                    />
                   </div>
 
-                  <p class="mt-auto pt-3 text-sm text-[var(--color-muted)]">
-                    {firstShowtime ? (
-                      <>
-                        <span class="text-[var(--color-ink)]">
-                          {formatShowtimeShortTr(firstShowtime.startsAt)}
+                  <div class="flex min-w-0 flex-1 flex-col">
+                    <p class="truncate text-sm text-[var(--color-muted)]">
+                      {[movie.genres.slice(0, 2).join(', '), runtimeLabel]
+                        .filter(Boolean)
+                        .join(', ')}
+                    </p>
+                    <h2 class="mt-0.5 line-clamp-2 text-lg leading-snug font-semibold text-[var(--color-ink)]">
+                      <a href={detailUrl} class="after:absolute after:inset-0 after:rounded-2xl">
+                        {movie.name}
+                      </a>
+                    </h2>
+                    <div class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm">
+                      {movie.tmdbRating !== undefined && (
+                        <span class="font-medium text-[var(--color-ink)]">
+                          {movie.tmdbRating.toFixed(1)}/10
                         </span>
-                        {`, ${firstShowtime.cinemaName}`}
-                        {movie.showtimes.length > 1
-                          ? ` (+${movie.showtimes.length - 1} seans)`
-                          : ''}
-                      </>
-                    ) : upcoming ? (
-                      'Seanslar vizyon haftasında eklenir'
-                    ) : (
-                      'Şu an listede seansı yok'
-                    )}
-                  </p>
-                </div>
-              </article>
-            );
-          })}
+                      )}
+                      {movie.isNewThisWeek ? (
+                        <span class="rounded-md bg-[var(--color-new-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-new-ink)]">
+                          Bu hafta vizyonda
+                        </span>
+                      ) : upcoming ? (
+                        <span class="rounded-md bg-[var(--color-accent-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-accent-ink)]">
+                          Yakında, {formatMovieReleaseDateTr(movie.releaseDateTR)}
+                        </span>
+                      ) : null}
+                      {movie.isIndependent && (
+                        <span class="rounded-md bg-[var(--color-gem-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-gem-ink)]">
+                          Bağımsız
+                        </span>
+                      )}
+                    </div>
+
+                    <p class="mt-auto pt-3 text-sm text-[var(--color-muted)]">
+                      {firstShowtime ? (
+                        <>
+                          <span class="text-[var(--color-ink)]">
+                            {formatShowtimeShortTr(firstShowtime.startsAt)}
+                          </span>
+                          {`, ${firstShowtime.cinemaName}`}
+                          {movie.showtimes.length > 1
+                            ? ` (+${movie.showtimes.length - 1} seans)`
+                            : ''}
+                        </>
+                      ) : upcoming ? (
+                        'Seanslar vizyon haftasında eklenir'
+                      ) : (
+                        'Şu an listede seansı yok'
+                      )}
+                    </p>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+          <Pagination page={page} pages={pages} onChange={goToPage} label="Film sayfaları" />
         </div>
       )}
 

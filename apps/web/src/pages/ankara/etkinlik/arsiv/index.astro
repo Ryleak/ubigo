@@ -1,34 +1,12 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import ArchiveApp from '../../../../components/ArchiveApp';
 import Badge from '../../../../components/Badge.astro';
 import { getAnkaraArchivedEvents } from '../../../../lib/data';
-import { EVENT_TYPE_LABELS, formatEventDateTimeTr, formatPriceRange } from '../../../../lib/events';
-import { isSafeHttpsUrl } from '../../../../lib/site';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const months = getAnkaraArchivedEvents();
 const totalArchived = months.reduce((acc, m) => acc + m.events.length, 0);
-
-const MONTH_NAMES_TR: Record<string, string> = {
-  '01': 'Ocak',
-  '02': 'Şubat',
-  '03': 'Mart',
-  '04': 'Nisan',
-  '05': 'Mayıs',
-  '06': 'Haziran',
-  '07': 'Temmuz',
-  '08': 'Ağustos',
-  '09': 'Eylül',
-  '10': 'Ekim',
-  '11': 'Kasım',
-  '12': 'Aralık',
-};
-
-function formatMonthTitle(monthKey: string): string {
-  const [year, m] = monthKey.split('-');
-  const label = (m && MONTH_NAMES_TR[m]) ?? m ?? '';
-  return `${label} ${year ?? ''}`.trim();
-}
 ---
 
 <BaseLayout
@@ -81,76 +59,7 @@ function formatMonthTitle(monthKey: string): string {
         <p class="text-sm text-[var(--color-muted)]">Henüz arşivlenmiş etkinlik bulunmuyor.</p>
       </div>
     ) : (
-      <div class="space-y-8">
-        {months.map((group) => (
-          <section aria-labelledby={`arsiv-${group.monthKey}`} class="space-y-4">
-            <div class="flex items-baseline justify-between gap-2 border-b border-[var(--color-border)] pb-2">
-              <h2
-                id={`arsiv-${group.monthKey}`}
-                class="text-[1.375rem] leading-tight font-semibold tracking-tight"
-              >
-                {formatMonthTitle(group.monthKey)}
-              </h2>
-              <span class="text-xs font-semibold text-[var(--color-muted)]">
-                {group.events.length} etkinlik
-              </span>
-            </div>
-
-            <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-              {group.events.map((ev) => {
-                const srcUrl = ev.sources[0]?.url;
-                return (
-                  <article class="flex h-full flex-col justify-between gap-3 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-5">
-                    <div class="space-y-2">
-                      <div class="flex flex-wrap items-center gap-1.5">
-                        <Badge variant="neutral">Gerçekleşti</Badge>
-                        <Badge variant="accent">
-                          {EVENT_TYPE_LABELS[ev.eventType] ?? ev.eventType}
-                        </Badge>
-                        <Badge variant="neutral">{formatPriceRange(ev)}</Badge>
-                      </div>
-                      <p class="text-xs font-semibold text-[var(--color-muted)]">
-                        {formatEventDateTimeTr(ev.startsAt, ev.allDay, ev.endsAt)}
-                      </p>
-                      <h3 class="text-base font-semibold text-[var(--color-ink)]">{ev.name}</h3>
-                      {ev.summary && (
-                        <p class="text-sm leading-relaxed text-[var(--color-muted)]">
-                          {ev.summary}
-                        </p>
-                      )}
-                      <p class="text-xs font-semibold text-[var(--color-ink)]">
-                        {ev.venue.placeId ? (
-                          <a
-                            href={`${base}/ankara/mekan/${ev.venue.placeId}/`}
-                            class="underline decoration-[var(--color-border)] hover:text-[var(--color-accent)]"
-                          >
-                            {ev.venue.name}
-                          </a>
-                        ) : (
-                          ev.venue.name
-                        )}{' '}
-                        · {ev.venue.district}
-                      </p>
-                    </div>
-                    {isSafeHttpsUrl(srcUrl) && (
-                      <div class="border-t border-[var(--color-border)] pt-2.5 text-xs font-semibold">
-                        <a
-                          href={srcUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          class="text-[var(--color-accent-ink)] hover:underline"
-                        >
-                          Orijinal Kaynak ↗
-                        </a>
-                      </div>
-                    )}
-                  </article>
-                );
-              })}
-            </div>
-          </section>
-        ))}
-      </div>
+      <ArchiveApp client:load months={months} base={base} />
     )}
   </div>
 </BaseLayout>

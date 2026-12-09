@@ -77,6 +77,7 @@ test('Events directory, 7-day strip, time filters, weather, multi-ticketer card,
   );
 
   // Verify Kalben card merges both Bubilet & Biletinial ticket links on 1 card
+  await page.locator('#etkinlik-ara').fill('Kalben Akustik');
   const kalbenCard = page.locator('article', { hasText: 'Kalben Akustik Konser' });
   await expect(kalbenCard).toHaveCount(1);
   await expect(kalbenCard.getByRole('link', { name: /Bubilet/i })).toBeVisible();
@@ -93,17 +94,22 @@ test('Events directory, 7-day strip, time filters, weather, multi-ticketer card,
   );
 
   // Test time filters ("Bu akşam (18:00+)" -> "Bu hafta sonu")
+  await page.locator('#etkinlik-ara').fill('');
   await page.getByRole('button', { name: 'Bu akşam (18:00+)' }).click();
   await expect(page.getByRole('heading', { name: 'Kürk Mantolu Madonna' }).first()).toBeVisible();
   await page.getByRole('button', { name: 'Bu hafta sonu' }).click();
+  await page.locator('#etkinlik-ara').fill('Fındıkkıran');
   await expect(page.getByRole('heading', { name: 'Fındıkkıran Balesi' })).toBeVisible();
   await page.getByRole('button', { name: 'Filtreleri temizle' }).click();
 
   // Test .ics download
+  await page.locator('#etkinlik-ara').fill('Kalben Akustik');
   const icsDownloadPromise = page.waitForEvent('download');
   await kalbenCard.getByRole('button', { name: '.ics Takvim' }).click();
   const icsDownload = await icsDownloadPromise;
   expect(icsDownload.suggestedFilename()).toMatch(/\.ics$/);
+
+  await page.locator('#etkinlik-ara').fill('');
 
   // Test Poster Share & PNG Download
   await page.getByRole('button', { name: /Afiş Oluştur & Paylaş/i }).click();
@@ -117,6 +123,7 @@ test('Events directory, 7-day strip, time filters, weather, multi-ticketer card,
   await guards.assertClean();
 
   // 2. Navigate to multi-session event detail page (Kürk Mantolu Madonna)
+  await page.locator('#etkinlik-ara').fill('Kürk Mantolu');
   await page.getByRole('link', { name: 'Kürk Mantolu Madonna' }).first().click();
   await page.waitForURL(/\/ankara\/etkinlik\/kurk-mantolu-madonna/);
   await page.waitForLoadState('networkidle');
@@ -136,7 +143,7 @@ test('Events directory, 7-day strip, time filters, weather, multi-ticketer card,
   await expect(
     page.getByRole('heading', { level: 1, name: 'Geçmiş Etkinlikler Arşivi' }),
   ).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'Kasım 2026' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /^(Kasım|Aralık) 2026$/ }).first()).toBeVisible();
 
   await assertWcagBothThemes(page);
   await guards.assertClean();

@@ -8,14 +8,14 @@ export interface PaginationProps {
 }
 
 const BTN =
-  'inline-flex h-10 min-w-10 items-center justify-center rounded-lg px-3 text-sm font-medium transition-colors';
+  'inline-flex h-10 min-w-9 items-center justify-center rounded-lg px-1.5 text-sm sm:min-w-10 font-medium transition-colors';
 
 export default function Pagination({ page, pages, onChange, label = 'Sayfalar' }: PaginationProps) {
   if (pages <= 1) return null;
   const items = buildPageList(page, pages);
 
   return (
-    <nav aria-label={label} class="flex items-center justify-center gap-1">
+    <nav aria-label={label} class="flex items-center flex-wrap justify-center gap-0.5 sm:gap-1">
       <button
         type="button"
         onClick={() => onChange(page - 1)}
@@ -27,7 +27,7 @@ export default function Pagination({ page, pages, onChange, label = 'Sayfalar' }
       </button>
       {items.map((item, i) =>
         item === 'ellipsis' ? (
-          <span key={`e${i}`} aria-hidden="true" class="px-1 text-sm text-[var(--color-muted)]">
+          <span key={`e${i}`} aria-hidden="true" class="px-0.5 text-sm text-[var(--color-muted)]">
             …
           </span>
         ) : (
