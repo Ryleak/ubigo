@@ -2,11 +2,13 @@ import { describe, expect, it } from 'vitest';
 import {
   buildBiletixAnkaraUrl,
   buildPassoAnkaraUrl,
-  buildSevenDayStrip,
+  buildDayStrip,
+  calendarDayCount,
   filterAndSortEvents,
   formatEventDateRangeTr,
   formatEventUntilTr,
   formatPriceRange,
+  groupDaysByMonth,
   isEventNewlyAnnounced,
   type EventItem,
 } from './events';
@@ -68,7 +70,7 @@ describe('Events Filter, 7-Day Strip, Badges & Deep Links', () => {
   ];
 
   it('builds a 7-day horizontal strip with accurate Istanbul-timezone session counts', () => {
-    const strip = buildSevenDayStrip(events, now);
+    const strip = buildDayStrip(events, now, calendarDayCount(events, now));
     expect(strip).toHaveLength(7);
     expect(strip[0]?.dateKey).toBe('2026-12-08');
     expect(strip[0]?.count).toBe(2);
@@ -77,6 +79,24 @@ describe('Events Filter, 7-Day Strip, Badges & Deep Links', () => {
     expect(strip[4]?.dateKey).toBe('2026-12-12');
     expect(strip[4]?.isWeekend).toBe(true);
     expect(strip[4]?.count).toBe(1);
+  });
+
+  it('takvim son seansa kadar uzar, aylara bölünür ve uzun sergiyle uzamaz', () => {
+    const list = [
+      ...events,
+      makeEvent('ocak', '2027-01-15T21:00:00+03:00'),
+      makeEvent('sergi', '2026-12-01T00:00:00+03:00', {
+        allDay: true,
+        endsAt: '2027-06-30T23:59:00+03:00',
+      }),
+    ];
+    const count = calendarDayCount(list, now);
+    const strip = buildDayStrip(list, now, count);
+    expect(strip.at(-1)?.dateKey).toBe('2027-01-15');
+    expect(strip.at(-1)?.count).toBe(2);
+    const months = groupDaysByMonth(strip);
+    expect(months.map((x) => x.label)).toEqual(['Aralık 2026', 'Ocak 2027']);
+    expect(months.map((x) => x.days.length)).toEqual([24, 15]);
   });
 
   it('filters tonight (18:00+), tomorrow, weekend, free, and Turkish normalized search', () => {

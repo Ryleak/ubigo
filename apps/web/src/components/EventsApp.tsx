@@ -4,7 +4,8 @@ import {
   EVENT_TYPE_LABELS,
   buildBiletixAnkaraUrl,
   buildPassoAnkaraUrl,
-  buildSevenDayStrip,
+  buildDayStrip,
+  calendarDayCount,
   filterAndSortEvents,
   formatEventCountdownTr,
   formatEventDateParts,
@@ -12,6 +13,7 @@ import {
   formatPriceRange,
   isEventNew,
   isEventNewlyAnnounced,
+  timeWindowDateKeys,
   type EventItem,
   type TimeWindowFilter,
 } from '../lib/events';
@@ -22,6 +24,7 @@ import { isSafeHttpsUrl } from '../lib/site';
 import { getWeatherForEventHour, type WeatherForecastData } from '../lib/weather';
 import { usePagination } from '../lib/use-pagination';
 import { neighborhoodSlugs, parseNeighborhoodParam } from '../lib/semt';
+import EventCalendar from './EventCalendar';
 import EventPosterShare from './EventPosterShare';
 import { FilterChip, FilterPanel, FilterRail, FilterSelect, ResultBar } from './FilterControls';
 import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
@@ -63,8 +66,6 @@ export default function EventsApp({
   const [gpsStatus, setGpsStatus] = useState('');
   const [icsFeedback, setIcsFeedback] = useState('');
   const [hydrated, setHydrated] = useState(false);
-
-  const sevenDayStrip = useMemo(() => buildSevenDayStrip(events, now), [events, now]);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -134,6 +135,26 @@ export default function EventsApp({
       now,
     ],
   );
+
+  // Takvimdeki sayılar diğer filtrelere uyar; gün sayısı uymaz ki şerit filtreyle kısalmasın.
+  const calendarDays = useMemo(() => {
+    const matching = filterAndSortEvents(
+      events,
+      {
+        timeWindow: 'all',
+        eventType,
+        freeOnly,
+        newlyAnnouncedOnly,
+        neighborhood,
+        query,
+        sort: 'date',
+      },
+      null,
+      now,
+    ).map((r) => r.event);
+    return buildDayStrip(matching, now, calendarDayCount(events, now));
+  }, [events, eventType, freeOnly, newlyAnnouncedOnly, neighborhood, query, now]);
+  const selectedDays = useMemo(() => timeWindowDateKeys(timeWindow, now), [timeWindow, now]);
 
   const { page, rawPage, pages, visible, topRef, goToPage } = usePagination(
     results,
@@ -261,45 +282,8 @@ export default function EventsApp({
       </section>
       {gpsStatus && <p class="-mt-3 text-sm text-[var(--color-muted)]">{gpsStatus}</p>}
 
-      {/* Zaman: hızlı seçimler + 7 gün */}
+      {/* Filtreler, hemen altında listenin takvimi */}
       <section aria-label="Etkinlik filtreleri" class="space-y-3">
-        <FilterRail label="7 günlük etkinlik takvimi">
-          {(
-            [
-              { id: 'all', label: 'Tüm tarihler', aria: 'Tüm tarihler' },
-              { id: 'today', label: 'Bugün', aria: 'Bugün' },
-              { id: 'tonight', label: 'Bu akşam', aria: 'Bu akşam (18:00+)' },
-              { id: 'tomorrow', label: 'Yarın', aria: 'Yarın' },
-              { id: 'weekend', label: 'Hafta sonu', aria: 'Bu hafta sonu' },
-            ] as const
-          ).map((pill) => (
-            <FilterChip
-              key={pill.id}
-              active={timeWindow === pill.id}
-              ariaLabel={pill.aria}
-              onClick={() =>
-                setTimeWindow(timeWindow === pill.id && pill.id !== 'all' ? 'all' : pill.id)
-              }
-            >
-              {pill.label}
-            </FilterChip>
-          ))}
-          {/* İlk iki gün Bugün ve Yarın çiplerinde zaten var */}
-          {sevenDayStrip.slice(2).map((day) => {
-            const key: TimeWindowFilter = `day:${day.dateKey}`;
-            return (
-              <FilterChip
-                key={day.dateKey}
-                active={timeWindow === key}
-                count={day.count}
-                onClick={() => setTimeWindow(timeWindow === key ? 'all' : key)}
-              >
-                {day.weekdayShort} {day.dayNum}
-              </FilterChip>
-            );
-          })}
-        </FilterRail>
-
         <FilterPanel
           activeCount={[freeOnly, newlyAnnouncedOnly, sort !== 'date'].filter(Boolean).length}
           primary={
@@ -342,6 +326,37 @@ export default function EventsApp({
             </FilterChip>
           </div>
         </FilterPanel>
+
+        <FilterRail label="Hızlı tarih seçimi">
+          {(
+            [
+              { id: 'all', label: 'Tüm tarihler', aria: 'Tüm tarihler' },
+              { id: 'today', label: 'Bugün', aria: 'Bugün' },
+              { id: 'tonight', label: 'Bu akşam', aria: 'Bu akşam (18:00+)' },
+              { id: 'tomorrow', label: 'Yarın', aria: 'Yarın' },
+              { id: 'weekend', label: 'Hafta sonu', aria: 'Bu hafta sonu' },
+            ] as const
+          ).map((pill) => (
+            <FilterChip
+              key={pill.id}
+              active={timeWindow === pill.id}
+              ariaLabel={pill.aria}
+              onClick={() =>
+                setTimeWindow(timeWindow === pill.id && pill.id !== 'all' ? 'all' : pill.id)
+              }
+            >
+              {pill.label}
+            </FilterChip>
+          ))}
+        </FilterRail>
+
+        <EventCalendar
+          days={calendarDays}
+          selected={selectedDays}
+          onSelect={(key) =>
+            setTimeWindow(selectedDays.size === 1 && selectedDays.has(key) ? 'all' : `day:${key}`)
+          }
+        />
 
         <ResultBar
           count={results.length}

@@ -68,6 +68,7 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 - Liste ızgarası: mobil 1 sütun, `sm:` 2, `lg:` 3.
 - Ana sayfa: solda başlık, arama ve kısayollar (Yemek, Kahve, Gece); sağda yaklaşan 4 etkinlik. Altta (mobilde aramadan hemen sonra) 9 bölümün simgeli kutucukları: mobil 3x3, masaüstü tek sıra. Açıklama metni ve şerit eklenmez.
 - Yatay şerit (`components/FestivalRail.astro`): az sayıda ayrıntılı kart için; mobilde kart %85 genişlik ve parmakla kaydırma, `sm:` üstü 22rem ve ‹ › düğmeleri. Kendiliğinden kaymaz.
+- Takvim şeridi (`components/EventCalendar.tsx`): etkinlik listesinin hemen üstünde, bugünden son etkinliğe kadar tek sıra gün. Telefonda parmakla, masaüstünde fareyle sürükleyerek ya da ‹ › ile kayar; alt satıra sarmaz. Ay adına basınca o aya gider; etkinliği olmayan gün soluktur.
 - Sayfa genişliği `max-w-6xl`; içerik sola hizalı.
 
 ### Sayfa başlığı
