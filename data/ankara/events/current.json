@@ -9,12 +9,12 @@
         "source": "erimtan-sergi",
         "externalId": "erimtan-sergi-2026-09-26-BOTANICA: Anadolu'nun Bitkileri",
         "url": "https://erimtanmuseum.org/tr/sureli-sergiler",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["tek-basina", "yagmurlu-gun"],
     "verified": false,
@@ -55,12 +55,12 @@
         "source": "cermodern-sergi",
         "externalId": "cermodern-sinasi-bozatli-inside-out",
         "url": "https://www.cermodern.org/sinasi-bozatli-inside-out",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["tek-basina", "yagmurlu-gun"],
     "verified": false,
@@ -106,12 +106,12 @@
         "source": "cermodern",
         "externalId": "cermodern-cercocuk-aralik-atolyeleri",
         "url": "https://www.cermodern.org/cercocuk-aralik-atolyeleri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["aile-dostu"],
     "verified": false,
@@ -143,132 +143,6 @@
       {
         "provider": "CerModern",
         "url": "https://www.cermodern.org/cercocuk-aralik-atolyeleri",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "kontrabas-oda-tiyatrosu-04a4ac",
-    "city": "ankara",
-    "name": "KONTRABAS",
-    "slug": "kontrabas-oda-tiyatrosu-04a4ac",
-    "sources": [
-      {
-        "source": "devtiyatro",
-        "externalId": "devtiyatro-c63820e5",
-        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
-      },
-      {
-        "source": "devtiyatro",
-        "externalId": "devtiyatro-bc2445dd",
-        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
-      },
-      {
-        "source": "devtiyatro",
-        "externalId": "devtiyatro-17f72c68",
-        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
-      },
-      {
-        "source": "devtiyatro",
-        "externalId": "devtiyatro-14f9ac45",
-        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
-    "status": "active",
-    "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
-    "verified": false,
-    "kind": "event",
-    "eventType": "tiyatro",
-    "summary": "Koku romanının yazarı Patrick Süskind’in pek çok dilde oynanan oyunu Kontrabas... Bir müzisyen üzerinden toplumun, bireyin, müziğin, cinselliğin, hiyerarşinin ve pek çok şeyin dedikodusunu yapıyor.",
-    "startsAt": "2026-12-09T18:30:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-09T18:30:00+03:00",
-        "soldOut": false
-      },
-      {
-        "startsAt": "2026-12-10T18:30:00+03:00",
-        "soldOut": false
-      },
-      {
-        "startsAt": "2026-12-11T18:30:00+03:00",
-        "soldOut": false
-      },
-      {
-        "startsAt": "2026-12-12T18:30:00+03:00",
-        "soldOut": false
-      }
-    ],
-    "venue": {
-      "name": "ODA TİYATROSU",
-      "district": "Altındağ",
-      "neighborhood": "ulus"
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Devlet Tiyatroları",
-        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "cagdas-edebiyat-ve-ceviri-bulusmasi-institut-francais-ankara-98ba5c",
-    "city": "ankara",
-    "name": "Çağdaş Edebiyat ve Çeviri Buluşması",
-    "slug": "cagdas-edebiyat-ve-ceviri-bulusmasi-institut-francais-ankara-98ba5c",
-    "sources": [
-      {
-        "source": "ifturquie",
-        "externalId": "if-fransiz-soylesi",
-        "url": "https://www.ifturquie.org/tr/etkinlik/edebiyat-cevirisi-ankara/",
-        "fetchedAt": "2026-12-08T06:39:03.097Z"
-      }
-    ],
-    "firstSeen": "2026-12-08T06:39:03.097Z",
-    "lastSeen": "2026-12-08T06:39:03.097Z",
-    "updatedAt": "2026-12-08T06:39:03.097Z",
-    "status": "active",
-    "tags": ["ekonomik", "tek-basina", "yagmurlu-gun"],
-    "verified": false,
-    "kind": "event",
-    "eventType": "soylesi",
-    "summary": "Tunus Caddesi'ndeki kültür merkezinde ücretsiz söyleşi ve imza günü.",
-    "startsAt": "2026-12-09T19:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-09T19:00:00+03:00",
-        "soldOut": false
-      }
-    ],
-    "venue": {
-      "name": "Institut français Ankara",
-      "district": "Çankaya",
-      "neighborhood": "tunus-bestekar",
-      "geo": {
-        "lat": 39.9065,
-        "lng": 32.8588
-      }
-    },
-    "isFree": true,
-    "priceMin": 0,
-    "priceMax": 0,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Institut français",
-        "url": "https://www.ifturquie.org/tr/etkinlik/edebiyat-cevirisi-ankara/",
-        "priceMin": 0,
-        "priceMax": 0,
         "soldOut": false
       }
     ]
@@ -383,98 +257,237 @@
     ]
   },
   {
-    "id": "frankenstein-32-kisim-tekmili-birden-cso-ada-ankara-ziraat-bankasi-ana-salon-21f84e",
+    "id": "surup-if-performance-hall-tunus-933305",
     "city": "ankara",
-    "name": "FRANKENSTEIN (32 KISIM TEKMİLİ BİRDEN)",
-    "slug": "frankenstein-32-kisim-tekmili-birden-cso-ada-ankara-ziraat-bankasi-ana-salon-21f84e",
+    "name": "Şurup",
+    "slug": "surup-if-performance-hall-tunus-933305",
     "sources": [
       {
-        "source": "devtiyatro",
-        "externalId": "devtiyatro-2c0553aa",
-        "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "source": "ifperformance",
+        "externalId": "ifperformance-4302",
+        "url": "https://www.ifperformance.com/etkinlik/1207/surup/4302",
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
-    "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
+    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
     "kind": "event",
-    "eventType": "tiyatro",
-    "summary": "İki kişilik bir Frankenstein oyunu. Dekor, ışık, müzik tüm konsept mükemmel. Defalarca oynanmış. Ne ters gidebilir ki? Oyuncular oynadıkları rollerin gerçek hayatlarıyla paralelliklerini ne zaman keşfederler dersiniz? Tiyatro temsilleri sadece sahnede gördükle",
-    "startsAt": "2026-12-09T20:00:00+03:00",
+    "eventType": "konser",
+    "startsAt": "2026-12-09T23:59:00+03:00",
     "sessions": [
       {
-        "startsAt": "2026-12-09T20:00:00+03:00",
+        "startsAt": "2026-12-09T23:59:00+03:00",
         "soldOut": false
       }
     ],
     "venue": {
-      "name": "CSO ADA ANKARA ZİRAAT BANKASI ANA SALON",
-      "placeId": "cso-ada-ankara",
-      "district": "Altındağ",
-      "neighborhood": "ulus",
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
       "geo": {
-        "lat": 39.9355,
-        "lng": 32.8498
+        "lat": 39.9102,
+        "lng": 32.8584
       }
     },
     "isFree": false,
     "currency": "TRY",
     "tickets": [
       {
-        "provider": "Devlet Tiyatroları",
-        "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1207/surup/4302",
         "soldOut": false
       }
     ]
   },
   {
-    "id": "kadinlar-filler-ve-saireler-etimesgut-ckm-sahnesi-b53f11",
+    "id": "kontrabas-oda-tiyatrosu-04a4ac",
     "city": "ankara",
-    "name": "KADINLAR, FİLLER VE SAİRELER",
-    "slug": "kadinlar-filler-ve-saireler-etimesgut-ckm-sahnesi-b53f11",
+    "name": "KONTRABAS",
+    "slug": "kontrabas-oda-tiyatrosu-04a4ac",
     "sources": [
       {
         "source": "devtiyatro",
-        "externalId": "devtiyatro-e5cd28f6",
-        "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
+        "externalId": "devtiyatro-c63820e5",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
         "fetchedAt": "2026-12-09T12:23:38.610Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-bc2445dd",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-17f72c68",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-14f9ac45",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
     "kind": "event",
     "eventType": "tiyatro",
-    "summary": "Büyük bir şehirdeki sıradan bir apartmanda birbirine komşu olan üç kadının trajikomik hikâyesi. Bir tarafta evlilik hazırlıkları yaparken on iki yıllık sevgilisi tarafından terkedilen bir kadının hayata tutunma çabası, diğer tarafta hayatı boyunca başkalarının",
-    "startsAt": "2026-12-09T20:00:00+03:00",
+    "summary": "Koku romanının yazarı Patrick Süskind’in pek çok dilde oynanan oyunu Kontrabas... Bir müzisyen üzerinden toplumun, bireyin, müziğin, cinselliğin, hiyerarşinin ve pek çok şeyin dedikodusunu yapıyor.",
+    "startsAt": "2026-12-10T18:30:00+03:00",
     "sessions": [
       {
-        "startsAt": "2026-12-09T20:00:00+03:00",
+        "startsAt": "2026-12-09T18:30:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-10T18:30:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-11T18:30:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-12T18:30:00+03:00",
         "soldOut": false
       }
     ],
     "venue": {
-      "name": "ETİMESGUT CKM SAHNESİ",
-      "district": "Etimesgut",
-      "neighborhood": "etimesgut",
-      "geo": {
-        "lat": 39.9462,
-        "lng": 32.6815
-      }
+      "name": "ODA TİYATROSU",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
     },
     "isFree": false,
     "currency": "TRY",
     "tickets": [
       {
         "provider": "Devlet Tiyatroları",
-        "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cumhuriyet-mimarisi-ve-ankara-soylesisi-dogan-tasdelen-cagdas-sanatlar-merkezi-5d802b",
+    "city": "ankara",
+    "name": "Cumhuriyet Mimarisi ve Ankara Söyleşisi",
+    "slug": "cumhuriyet-mimarisi-ve-ankara-soylesisi-dogan-tasdelen-cagdas-sanatlar-merkezi-5d802b",
+    "sources": [
+      {
+        "source": "cankaya-kultur",
+        "externalId": "cankaya-soylesi",
+        "url": "https://www.cankaya.bel.tr/kultur-sanat/cumhuriyet-mimarisi-soylesi",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-08T06:39:03.097Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "soylesi",
+    "summary": "Ankara'nın erken dönem modern mimarlığı üzerine ücretsiz halka açık söyleşi.",
+    "startsAt": "2026-12-10T18:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T18:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Doğan Taşdelen Çağdaş Sanatlar Merkezi",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9041,
+        "lng": 32.8617
+      }
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Çankaya Kültür",
+        "url": "https://www.cankaya.bel.tr/kultur-sanat/cumhuriyet-mimarisi-soylesi",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "da-vinci-kutu-oyunu-turnuvasi-2026",
+    "city": "ankara",
+    "name": "Hafta Sonu Catan & Strateji Kutu Oyunu Buluşması",
+    "slug": "da-vinci-kutu-oyunu-turnuvasi-2026",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "da-vinci-catan-2026",
+        "url": "https://spotla.com.tr/ankara",
+        "fetchedAt": "2026-12-08T08:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-11-28T10:00:00Z",
+    "lastSeen": "2026-12-08T08:00:00Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "active",
+    "tags": ["grup-uygun", "yagmurlu-gun", "ekonomik"],
+    "verified": true,
+    "kind": "event",
+    "eventType": "atolye",
+    "summary": "Bahçelievler Da Vinci Kutu Oyunu Kafesi'nde yeni başlayanlara da açık masa oyunu buluşması.",
+    "startsAt": "2026-12-10T19:00:00+03:00",
+    "endsAt": "2026-12-14T22:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T19:00:00+03:00",
+        "endsAt": "2026-12-10T22:30:00+03:00",
+        "hall": "Üst Kat Masaları",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-14T19:00:00+03:00",
+        "endsAt": "2026-12-14T22:30:00+03:00",
+        "hall": "Üst Kat Masaları",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Da Vinci Kutu Oyunu Kafesi",
+      "placeId": "da-vinci-board-game-cafe-bahcelievler",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9189,
+        "lng": 32.8261
+      }
+    },
+    "isFree": false,
+    "priceMin": 150,
+    "priceMax": 150,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Spotla",
+        "url": "https://spotla.com.tr/ankara",
+        "priceMin": 150,
+        "priceMax": 150,
         "soldOut": false
       }
     ]
@@ -495,25 +508,25 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-2bf92263",
         "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-badea109",
         "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
     "kind": "event",
     "eventType": "tiyatro",
     "summary": "İngiltere’de en uzun süre aralıksız sahnelenen müzikallerden biri olan Kan Kardeşler , Liverpool’un yoksul mahallelerinde doğan ikiz kardeşler Mickey ve Edward’ın dokunaklı hikayesini anlatıyor. Birbirlerinden ayrılan ve iki farklı dünyada büyüyen bu kardeşler",
-    "startsAt": "2026-12-09T20:00:00+03:00",
+    "startsAt": "2026-12-10T20:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-09T20:00:00+03:00",
@@ -564,61 +577,61 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-4c8e8c77",
         "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-3abd9ce9",
         "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-92a09d4d",
         "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-c4aba4b1",
         "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-10351834",
         "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-8cf0270d",
         "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-29882393",
         "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-1dba0bff",
         "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
     "kind": "event",
     "eventType": "tiyatro",
     "summary": "Halley Kuyruklu Yıldızı dünyaya yaklaşırken, bir kasabada varlıklı bir ailenin küçük kızı öldürülür. Suçlanan çiftin erkeği idam edilir; genç kadın ise hamile olduğunu söyleyerek cezadan kurtulmaya çalışır. Gerçeği öğrenmek için 12 kadından oluşan bir jüri top",
-    "startsAt": "2026-12-09T20:00:00+03:00",
+    "startsAt": "2026-12-10T20:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-09T20:00:00+03:00",
@@ -692,31 +705,31 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-76acce82",
         "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-30dd540f",
         "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-5f939816",
         "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
     "kind": "event",
     "eventType": "tiyatro",
     "summary": "\"Bir burjuva salonu. Bir karı-koca, bir de ikisinden birinin sevgilisi.\" (Kağıdı buruşturur.) Aferin Edmond, böyle giderse eleştirmenleri kendine anca güldürürsün. “Bir kümes. Sabah. Chantecler isimli bir horoz güneşin doğuşunu kutlamaya hazırlanıyordur...” (D",
-    "startsAt": "2026-12-09T20:00:00+03:00",
+    "startsAt": "2026-12-10T20:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-09T20:00:00+03:00",
@@ -770,19 +783,19 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-f252d59b",
         "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
     "kind": "event",
     "eventType": "tiyatro",
     "summary": "Dosya: Kelebek, Alzheimer’ı dramatize etmek yerine, onun yarattığı gündelik kırılmaları, aile içi çatlakları, mesleki kimliğin sarsılışını ve sevmenin yeni biçimlerini incelikle ele alır. Seyirciye şu soruyu sorar: Hatırlamak kimliğimizse, unuttuğumuzda biz ki",
-    "startsAt": "2026-12-09T20:00:00+03:00",
+    "startsAt": "2026-12-10T20:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-09T20:00:00+03:00",
@@ -809,70 +822,6 @@
       {
         "provider": "Devlet Tiyatroları",
         "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "borderline-oda-tiyatrosu-sahnesi-b08c0c",
-    "city": "ankara",
-    "name": "BORDERLİNE",
-    "slug": "borderline-oda-tiyatrosu-sahnesi-b08c0c",
-    "sources": [
-      {
-        "source": "devtiyatro",
-        "externalId": "devtiyatro-f0dc273c",
-        "url": "https://devtiyatro.gov.tr/oyunlar/borderline",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
-      },
-      {
-        "source": "devtiyatro",
-        "externalId": "devtiyatro-3e97a712",
-        "url": "https://devtiyatro.gov.tr/oyunlar/borderline",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
-      },
-      {
-        "source": "devtiyatro",
-        "externalId": "devtiyatro-e80e8e64",
-        "url": "https://devtiyatro.gov.tr/oyunlar/borderline",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
-    "status": "active",
-    "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
-    "verified": false,
-    "kind": "event",
-    "eventType": "tiyatro",
-    "summary": "Uzun süredir tedavi gören Pavel, bir gün doktoruna tamamen iyileştiğini söyler. Ancak Michel, bu ani değişimin ardındaki nedenleri sorgulamaya başladığında gerçek ile algı arasındaki sınırlar giderek bulanıklaşır. Hasta ve doktor arasında dengeleri sürekli değ",
-    "startsAt": "2026-12-09T20:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-09T20:00:00+03:00",
-        "soldOut": false
-      },
-      {
-        "startsAt": "2026-12-15T20:00:00+03:00",
-        "soldOut": false
-      },
-      {
-        "startsAt": "2026-12-16T20:00:00+03:00",
-        "soldOut": false
-      }
-    ],
-    "venue": {
-      "name": "ODA TİYATROSU SAHNESİ",
-      "district": "Altındağ",
-      "neighborhood": "ulus"
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Devlet Tiyatroları",
-        "url": "https://devtiyatro.gov.tr/oyunlar/borderline",
         "soldOut": false
       }
     ]
@@ -917,7 +866,7 @@
     "kind": "event",
     "eventType": "tiyatro",
     "summary": "Hayatın yoksulluk, güvencesizlik ve baskıyla kuşatıldığı; ekranların ise “her şey yolunda” masalını anlattığı bir dünya… Bu dünyanın ortasında, toplumsal krizlerin ve geçim derdinin çevrelediği küçük bir apartman dairesinde Tavşanoğlu Ailesi yaşam mücadelesi v",
-    "startsAt": "2026-12-09T20:00:00+03:00",
+    "startsAt": "2026-12-10T20:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-09T20:00:00+03:00",
@@ -951,457 +900,6 @@
       {
         "provider": "Devlet Tiyatroları",
         "url": "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "hisseli-harikalar-kumpanyasi-cso-ada-ankara-e87df2",
-    "city": "ankara",
-    "name": "Hisseli Harikalar Kumpanyası",
-    "slug": "hisseli-harikalar-kumpanyasi-cso-ada-ankara-e87df2",
-    "sources": [
-      {
-        "source": "csoada",
-        "externalId": "csoada-16026-2026-12-09",
-        "url": "https://csoadaankara.gov.tr/tr/event/detail/16011/16026/hisseli-harikalar-kumpanyasi",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
-    "status": "active",
-    "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
-    "verified": false,
-    "kind": "event",
-    "eventType": "klasik-muzik",
-    "startsAt": "2026-12-09T20:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-09T20:00:00+03:00",
-        "soldOut": false
-      }
-    ],
-    "venue": {
-      "name": "CSO Ada Ankara",
-      "placeId": "cso-ada-ankara",
-      "district": "Altındağ",
-      "neighborhood": "ulus",
-      "geo": {
-        "lat": 39.9355,
-        "lng": 32.8498
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "CSO Ada Ankara",
-        "url": "https://csoadaankara.gov.tr/tr/event/detail/16011/16026/hisseli-harikalar-kumpanyasi",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "frankenstein-32-kisim-tekmili-birden-istanbul-dt-cso-ada-ankara-9ed6c6",
-    "city": "ankara",
-    "name": "Frankenstein (32 Kısım Tekmili Birden) İstanbul DT",
-    "slug": "frankenstein-32-kisim-tekmili-birden-istanbul-dt-cso-ada-ankara-9ed6c6",
-    "sources": [
-      {
-        "source": "csoada",
-        "externalId": "csoada-16049-2026-12-09",
-        "url": "https://csoadaankara.gov.tr/tr/event/detail/16034/16049/frankenstein-32-kisim-tekmili-birden-istanbul-dt",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
-    "status": "active",
-    "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
-    "verified": false,
-    "kind": "event",
-    "eventType": "klasik-muzik",
-    "startsAt": "2026-12-09T20:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-09T20:00:00+03:00",
-        "soldOut": false
-      }
-    ],
-    "venue": {
-      "name": "CSO Ada Ankara",
-      "placeId": "cso-ada-ankara",
-      "district": "Altındağ",
-      "neighborhood": "ulus",
-      "geo": {
-        "lat": 39.9355,
-        "lng": 32.8498
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "CSO Ada Ankara",
-        "url": "https://csoadaankara.gov.tr/tr/event/detail/16034/16049/frankenstein-32-kisim-tekmili-birden-istanbul-dt",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "caz-kuartet-aksami-samm-s-bistro-6df70c",
-    "city": "ankara",
-    "name": "Caz Kuartet Akşamı",
-    "slug": "caz-kuartet-aksami-samm-s-bistro-6df70c",
-    "sources": [
-      {
-        "source": "biletmio",
-        "externalId": "bmio-samm-caz",
-        "url": "https://biletmio.com/ankara/caz-kuartet-samms",
-        "fetchedAt": "2026-12-08T06:39:03.097Z"
-      }
-    ],
-    "firstSeen": "2026-12-08T06:39:03.097Z",
-    "lastSeen": "2026-12-08T06:39:03.097Z",
-    "updatedAt": "2026-12-08T06:39:03.097Z",
-    "status": "active",
-    "tags": ["canli-muzik", "date-uygun", "romantik"],
-    "verified": false,
-    "kind": "event",
-    "eventType": "konser",
-    "summary": "Gaziosmanpaşa'da samimi akustik caz akşamı.",
-    "startsAt": "2026-12-09T20:30:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-09T20:30:00+03:00",
-        "soldOut": false
-      }
-    ],
-    "venue": {
-      "name": "SAMM’s Bistro",
-      "placeId": "samm-bistro-caz-gop",
-      "district": "Çankaya",
-      "neighborhood": "gop-filistin",
-      "geo": {
-        "lat": 39.8919,
-        "lng": 32.8732
-      }
-    },
-    "isFree": false,
-    "priceMin": 450,
-    "priceMax": 700,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Biletmio",
-        "url": "https://biletmio.com/ankara/caz-kuartet-samms",
-        "priceMin": 450,
-        "priceMax": 700,
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "aleksandrov-rus-kizilordu-korosu-ve-dans-toplulugu-ile-hayko-cepkin-congresium-a-2de01c",
-    "city": "ankara",
-    "name": "Aleksandrov Rus Kızılordu Korosu ve Dans Topluluğu İle Hayko Cepkin",
-    "slug": "aleksandrov-rus-kizilordu-korosu-ve-dans-toplulugu-ile-hayko-cepkin-congresium-a-2de01c",
-    "sources": [
-      {
-        "source": "bubilet",
-        "externalId": "bubilet-24431",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/aleksandrov-rus-kizilordu-korosu-ve-dans-toplulugu-ile-hayko-cepkin",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
-    "status": "active",
-    "tags": ["canli-muzik", "date-uygun"],
-    "verified": false,
-    "kind": "event",
-    "eventType": "konser",
-    "startsAt": "2026-12-09T18:00:00+00:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-09T18:00:00+00:00",
-        "soldOut": false
-      }
-    ],
-    "venue": {
-      "name": "Congresium Ankara",
-      "district": "Çankaya",
-      "neighborhood": "balgat",
-      "geo": {
-        "lat": 39.9102,
-        "lng": 32.8091
-      }
-    },
-    "isFree": false,
-    "priceMin": 2354,
-    "priceMax": 2354,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Bubilet",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/aleksandrov-rus-kizilordu-korosu-ve-dans-toplulugu-ile-hayko-cepkin",
-        "priceMin": 2354,
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "soz-muzigin-if-performance-tepe-prime-c6eadb",
-    "city": "ankara",
-    "name": "Söz Müziğin",
-    "slug": "soz-muzigin-if-performance-tepe-prime-c6eadb",
-    "sources": [
-      {
-        "source": "ifperformance",
-        "externalId": "ifperformance-4214",
-        "url": "https://www.ifperformance.com/etkinlik/1587/soz-muzigin/4214",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
-    "status": "active",
-    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
-    "verified": false,
-    "kind": "event",
-    "eventType": "konser",
-    "startsAt": "2026-12-09T21:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-09T21:00:00+03:00",
-        "soldOut": false
-      }
-    ],
-    "venue": {
-      "name": "IF Performance Tepe Prime",
-      "district": "Ankara"
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "IF Performance",
-        "url": "https://www.ifperformance.com/etkinlik/1587/soz-muzigin/4214",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "yayla-trio-if-performance-hall-tunus-12100b",
-    "city": "ankara",
-    "name": "Yayla Trio",
-    "slug": "yayla-trio-if-performance-hall-tunus-12100b",
-    "sources": [
-      {
-        "source": "ifperformance",
-        "externalId": "ifperformance-4263",
-        "url": "https://www.ifperformance.com/etkinlik/1230/yayla-trio/4263",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
-    "status": "active",
-    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
-    "verified": false,
-    "kind": "event",
-    "eventType": "konser",
-    "startsAt": "2026-12-09T21:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-09T21:00:00+03:00",
-        "soldOut": false
-      }
-    ],
-    "venue": {
-      "name": "IF Performance Hall Tunus",
-      "placeId": "if-performance-hall-tunus",
-      "district": "Çankaya",
-      "neighborhood": "tunus-bestekar",
-      "geo": {
-        "lat": 39.9102,
-        "lng": 32.8584
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "IF Performance",
-        "url": "https://www.ifperformance.com/etkinlik/1230/yayla-trio/4263",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "surup-if-performance-hall-tunus-933305",
-    "city": "ankara",
-    "name": "Şurup",
-    "slug": "surup-if-performance-hall-tunus-933305",
-    "sources": [
-      {
-        "source": "ifperformance",
-        "externalId": "ifperformance-4302",
-        "url": "https://www.ifperformance.com/etkinlik/1207/surup/4302",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
-    "status": "active",
-    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
-    "verified": false,
-    "kind": "event",
-    "eventType": "konser",
-    "startsAt": "2026-12-09T23:59:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-09T23:59:00+03:00",
-        "soldOut": false
-      }
-    ],
-    "venue": {
-      "name": "IF Performance Hall Tunus",
-      "placeId": "if-performance-hall-tunus",
-      "district": "Çankaya",
-      "neighborhood": "tunus-bestekar",
-      "geo": {
-        "lat": 39.9102,
-        "lng": 32.8584
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "IF Performance",
-        "url": "https://www.ifperformance.com/etkinlik/1207/surup/4302",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "cumhuriyet-mimarisi-ve-ankara-soylesisi-dogan-tasdelen-cagdas-sanatlar-merkezi-5d802b",
-    "city": "ankara",
-    "name": "Cumhuriyet Mimarisi ve Ankara Söyleşisi",
-    "slug": "cumhuriyet-mimarisi-ve-ankara-soylesisi-dogan-tasdelen-cagdas-sanatlar-merkezi-5d802b",
-    "sources": [
-      {
-        "source": "cankaya-kultur",
-        "externalId": "cankaya-soylesi",
-        "url": "https://www.cankaya.bel.tr/kultur-sanat/cumhuriyet-mimarisi-soylesi",
-        "fetchedAt": "2026-12-08T06:39:03.097Z"
-      }
-    ],
-    "firstSeen": "2026-12-08T06:39:03.097Z",
-    "lastSeen": "2026-12-08T06:39:03.097Z",
-    "updatedAt": "2026-12-08T06:39:03.097Z",
-    "status": "active",
-    "tags": ["ekonomik", "tek-basina", "yagmurlu-gun"],
-    "verified": false,
-    "kind": "event",
-    "eventType": "soylesi",
-    "summary": "Ankara'nın erken dönem modern mimarlığı üzerine ücretsiz halka açık söyleşi.",
-    "startsAt": "2026-12-10T18:30:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-10T18:30:00+03:00",
-        "soldOut": false
-      }
-    ],
-    "venue": {
-      "name": "Doğan Taşdelen Çağdaş Sanatlar Merkezi",
-      "district": "Çankaya",
-      "neighborhood": "tunali-kavaklidere",
-      "geo": {
-        "lat": 39.9041,
-        "lng": 32.8617
-      }
-    },
-    "isFree": true,
-    "priceMin": 0,
-    "priceMax": 0,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Çankaya Kültür",
-        "url": "https://www.cankaya.bel.tr/kultur-sanat/cumhuriyet-mimarisi-soylesi",
-        "priceMin": 0,
-        "priceMax": 0,
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "da-vinci-kutu-oyunu-turnuvasi-2026",
-    "city": "ankara",
-    "name": "Hafta Sonu Catan & Strateji Kutu Oyunu Buluşması",
-    "slug": "da-vinci-kutu-oyunu-turnuvasi-2026",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "da-vinci-catan-2026",
-        "url": "https://spotla.com.tr/ankara",
-        "fetchedAt": "2026-12-08T08:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-11-28T10:00:00Z",
-    "lastSeen": "2026-12-08T08:00:00Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
-    "status": "active",
-    "tags": ["grup-uygun", "yagmurlu-gun", "ekonomik"],
-    "verified": true,
-    "kind": "event",
-    "eventType": "atolye",
-    "summary": "Bahçelievler Da Vinci Kutu Oyunu Kafesi'nde yeni başlayanlara da açık masa oyunu buluşması.",
-    "startsAt": "2026-12-10T19:00:00+03:00",
-    "endsAt": "2026-12-14T22:30:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-10T19:00:00+03:00",
-        "endsAt": "2026-12-10T22:30:00+03:00",
-        "hall": "Üst Kat Masaları",
-        "soldOut": false
-      },
-      {
-        "startsAt": "2026-12-14T19:00:00+03:00",
-        "endsAt": "2026-12-14T22:30:00+03:00",
-        "hall": "Üst Kat Masaları",
-        "soldOut": false
-      }
-    ],
-    "venue": {
-      "name": "Da Vinci Kutu Oyunu Kafesi",
-      "placeId": "da-vinci-board-game-cafe-bahcelievler",
-      "district": "Çankaya",
-      "neighborhood": "bahcelievler",
-      "geo": {
-        "lat": 39.9189,
-        "lng": 32.8261
-      }
-    },
-    "isFree": false,
-    "priceMin": 150,
-    "priceMax": 150,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Spotla",
-        "url": "https://spotla.com.tr/ankara",
-        "priceMin": 150,
-        "priceMax": 150,
         "soldOut": false
       }
     ]
@@ -1492,18 +990,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-8ccab9da",
         "url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "csoada",
         "externalId": "csoada-16051-2026-12-10",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16036/16051/gun-eksilmesin-penceremden-diyarbakir-dt",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -1552,12 +1050,12 @@
         "source": "csoada",
         "externalId": "csoada-16094-2026-12-10",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16079/16094/gonul-cografyamizdan",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -1600,12 +1098,12 @@
         "source": "abb-kultur",
         "externalId": "abb-asik-mahzuni-serif-turkuleri-konseri",
         "url": "https://kultursanat.ankara.bel.tr/event/asik-mahzuni-serif-turkuleri-konseri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["ekonomik", "canli-muzik", "date-uygun"],
     "verified": false,
@@ -1642,12 +1140,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4051",
         "url": "https://www.ifperformance.com/etkinlik/885/touche/4051",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -1684,12 +1182,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4233",
         "url": "https://www.ifperformance.com/etkinlik/717/joker/4233",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -1732,12 +1230,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-3682",
         "url": "https://www.ifperformance.com/etkinlik/18/gecmise-donus-90-s-00-s/3682",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -1833,18 +1331,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-6f69ae27",
         "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-40e633b4",
         "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -1891,12 +1389,12 @@
         "source": "operabale",
         "externalId": "dob-liszt-lied-konseri-3420-2026-12-11",
         "url": "https://biletinial.com/opera-bale/11-aralik-konseri-ankara-dob",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -1939,12 +1437,12 @@
         "source": "bubilet",
         "externalId": "bubilet-13396",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/altin-saatler",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -1984,12 +1482,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4229",
         "url": "https://www.ifperformance.com/etkinlik/324/christmas-party-ankara-tepe/4229",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -2018,6 +1516,55 @@
       {
         "provider": "IF Performance",
         "url": "https://www.ifperformance.com/etkinlik/324/christmas-party-ankara-tepe/4229",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sefa-doganay-tek-mi-sandiniz-meb-sura-salonu-85797e",
+    "city": "ankara",
+    "name": "Sefa Doğanay - Tek Mi Sandınız?",
+    "slug": "sefa-doganay-tek-mi-sandiniz-meb-sura-salonu-85797e",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-4987",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/sefa-doganay-show",
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T18:06:03.065Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-11T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T17:00:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "MEB Şura Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9311,
+        "lng": 32.8258
+      }
+    },
+    "isFree": false,
+    "priceMin": 850,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/sefa-doganay-show",
+        "priceMin": 850,
         "soldOut": false
       }
     ]
@@ -2083,12 +1630,12 @@
         "source": "mambo-dance",
         "externalId": "https://mambo.dance/ankara/#ev3",
         "url": "https://mambo.dance/ankara/",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["dans", "date-uygun", "gece-acik"],
     "verified": false,
@@ -2126,18 +1673,18 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4242",
         "url": "https://www.ifperformance.com/etkinlik/1602/90-lar-turkce-pop-partisi-11-aralik/4242",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "ifperformance",
         "externalId": "ifperformance-4238",
         "url": "https://www.ifperformance.com/etkinlik/1598/90-lar-turkce-pop-partisi-12-aralik-cumartesi/4238",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -2312,12 +1859,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-GM19G-2026-12-11",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/GM19G/serdar-ortac/2026-12-11",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -2413,12 +1960,12 @@
         "source": "bugece",
         "externalId": "pixel-presents-istanbul-modular-ensemble-12-11-26--8bafb468",
         "url": "https://bugece.co/tr/event/pixel-presents-istanbul-modular-ensemble-12-11-26--8bafb468",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["gece-acik", "dans", "alkollu", "grup-uygun", "canli-muzik", "date-uygun"],
     "verified": true,
@@ -2473,12 +2020,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4303",
         "url": "https://www.ifperformance.com/etkinlik/1592/pop-stop/4303",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -2521,18 +2068,18 @@
         "source": "operabale",
         "externalId": "dob-cocuklar-icin-muzik-ve-opera-2865-2026-12-12",
         "url": "https://biletinial.com/opera-bale/cocuklar-icin-muzik-ve-opera",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "csoada",
         "externalId": "csoada-16108-2026-12-26",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16093/16108/cocuklar-icin-muzik-ve-opera-ankara-dob",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin", "aile-dostu"],
     "verified": false,
@@ -2584,12 +2131,12 @@
         "source": "erimtan",
         "externalId": "erimtan-antik-romanin-kucuk-imparatorlari-2026-12-12",
         "url": "https://erimtanmuseum.org/tr/antik-romanin-kucuk-imparatorlari",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["tek-basina", "yagmurlu-gun"],
     "verified": false,
@@ -2627,12 +2174,12 @@
         "source": "erimtan",
         "externalId": "erimtan-yeni-yila-bir-kolaj-sanat-tarihinde-kis-ruhu-2026-12-12",
         "url": "https://erimtanmuseum.org/tr/yeni-yila-bir-kolaj-sanat-tarihinde-kis-ruhu",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["tek-basina", "yagmurlu-gun"],
     "verified": false,
@@ -2776,18 +2323,18 @@
         "source": "operabale",
         "externalId": "dob-hekimoglu-3377-2026-12-12",
         "url": "https://biletinial.com/opera-bale/hekimoglu-ankara-dob",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "operabale",
         "externalId": "dob-hekimoglu-3377-2026-12-14",
         "url": "https://biletinial.com/opera-bale/hekimoglu-ankara-dob",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -2910,12 +2457,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-SR42X-2026-12-12",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/SR42X/pinhani/2026-12-12",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -2970,12 +2517,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4245",
         "url": "https://www.ifperformance.com/etkinlik/1605/turkce-pop-partisi-12-aralik/4245",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -3120,12 +2667,12 @@
         "source": "bugece",
         "externalId": "no-more-silence-presents-luciid-ankara-12-12-26--41e9b532",
         "url": "https://bugece.co/tr/event/no-more-silence-presents-luciid-ankara-12-12-26--41e9b532",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["gece-acik", "dans", "alkollu", "grup-uygun", "canli-muzik", "date-uygun"],
     "verified": true,
@@ -3180,12 +2727,12 @@
         "source": "bugece",
         "externalId": "312-invites-art-143-showcase-12-12-26--96295218",
         "url": "https://bugece.co/tr/event/312-invites-art-143-showcase-12-12-26--96295218",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["gece-acik", "dans", "alkollu", "grup-uygun", "canli-muzik", "date-uygun"],
     "verified": true,
@@ -3240,12 +2787,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4304",
         "url": "https://www.ifperformance.com/etkinlik/12/fresh/4304",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -3293,7 +2840,7 @@
     ],
     "firstSeen": "2026-12-01T10:00:00Z",
     "lastSeen": "2026-12-08T08:00:00Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["ekonomik", "grup-uygun", "aile-dostu", "manzarali"],
     "verified": true,
@@ -3344,12 +2891,12 @@
         "source": "operabale",
         "externalId": "dob-baris-ormani-3165-2026-12-13",
         "url": "https://biletinial.com/opera-bale/baris-orman-ankara-dob",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -3500,12 +3047,12 @@
         "source": "bubilet",
         "externalId": "bubilet-22486",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/harry-potter-ve-ates-kadehi-in-concert",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -3559,7 +3106,7 @@
     ],
     "firstSeen": "2026-12-07T16:00:00Z",
     "lastSeen": "2026-12-08T08:00:00Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "romantik", "misafir-icin"],
     "verified": true,
@@ -3618,18 +3165,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-9eacc7fa",
         "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-bec1bfff",
         "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -3676,12 +3223,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4286",
         "url": "https://www.ifperformance.com/etkinlik/1624/red-tie-melankoli/4286",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -3718,12 +3265,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4254",
         "url": "https://www.ifperformance.com/etkinlik/1610/murloc-studio-acilis-partisi/4254",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -3766,12 +3313,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-RI94M-2026-12-13",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/RI94M/sevcan-orhan/2026-12-13",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -3814,12 +3361,12 @@
         "source": "cermodern",
         "externalId": "cermodern-ispanya-ve-latin-amerika-klasikleri",
         "url": "https://www.cermodern.org/ispanya-ve-latin-amerika-klasikleri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -3862,12 +3409,12 @@
         "source": "csoada",
         "externalId": "csoada-15975-2026-12-14",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/15960/15975/sihirli-flut-sefika-kutluer-ricardo-moyano-anadolu-endulus-latin-kulturlerinin-bulusmasi",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -3910,12 +3457,12 @@
         "source": "csoada",
         "externalId": "csoada-16115-2026-12-14",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16100/16115/kalandar",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -3958,12 +3505,12 @@
         "source": "csoada",
         "externalId": "csoada-16132-2026-12-14",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16117/16132/sakarya-meydan-muharebesi-nin-105-inci-yili-kahraman-190-inci-alay-anisina",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -4006,12 +3553,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4259",
         "url": "https://www.ifperformance.com/etkinlik/1614/winter-party/4259",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -4104,12 +3651,12 @@
         "source": "operabale",
         "externalId": "dob-cocuklar-icin-muzik-ve-opera-2865-2026-12-15",
         "url": "https://biletinial.com/opera-bale/cocuklar-icin-muzik-ve-opera",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin", "aile-dostu"],
     "verified": false,
@@ -4147,36 +3694,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-281eca43",
         "url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-9d097dee",
         "url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-d96dcc78",
         "url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-4a99110d",
         "url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-71987cf9",
         "url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -4217,6 +3764,70 @@
       {
         "provider": "Devlet Tiyatroları",
         "url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "borderline-oda-tiyatrosu-sahnesi-b08c0c",
+    "city": "ankara",
+    "name": "BORDERLİNE",
+    "slug": "borderline-oda-tiyatrosu-sahnesi-b08c0c",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-f0dc273c",
+        "url": "https://devtiyatro.gov.tr/oyunlar/borderline",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-3e97a712",
+        "url": "https://devtiyatro.gov.tr/oyunlar/borderline",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-e80e8e64",
+        "url": "https://devtiyatro.gov.tr/oyunlar/borderline",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T12:23:38.610Z",
+    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "status": "active",
+    "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Uzun süredir tedavi gören Pavel, bir gün doktoruna tamamen iyileştiğini söyler. Ancak Michel, bu ani değişimin ardındaki nedenleri sorgulamaya başladığında gerçek ile algı arasındaki sınırlar giderek bulanıklaşır. Hasta ve doktor arasında dengeleri sürekli değ",
+    "startsAt": "2026-12-15T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:00:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "ODA TİYATROSU SAHNESİ",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/borderline",
         "soldOut": false
       }
     ]
@@ -4283,18 +3894,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-d1c4233b",
         "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-102d8bd7",
         "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -4341,24 +3952,24 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-1dbb6f90",
         "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-1208803a",
         "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-cd5da8df",
         "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -4409,36 +4020,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-7b0bc89c",
         "url": "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-034fcb4b",
         "url": "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-b3d72bb0",
         "url": "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-a6469672",
         "url": "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-4753f801",
         "url": "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -4497,36 +4108,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-648d476e",
         "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-4d1ed3bf",
         "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-f3d96266",
         "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-b347a598",
         "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-0df576c3",
         "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -4585,24 +4196,24 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-3b278010",
         "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-5e015140",
         "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-ee32de54",
         "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -4654,48 +4265,48 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-a7191799",
         "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-3cc46bc9",
         "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-89ec98d3",
         "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-08a149e2",
         "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-6015a5b3",
         "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-0670e770",
         "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-915aae65",
         "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -4762,12 +4373,12 @@
         "source": "csoada",
         "externalId": "csoada-16081-2026-12-15",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16066/16081/bir-omurluk-sarkilar-sevdanin-izinde-hatiralarin-pesinde",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -4810,12 +4421,12 @@
         "source": "abb-kultur",
         "externalId": "abb-sefika-kutluer-kocatepe-kultur-merkezinde-sanatseverlerle-bulusuyor",
         "url": "https://kultursanat.ankara.bel.tr/event/sefika-kutluer-kocatepe-kultur-merkezinde-sanatseverlerle-bulusuyor",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["ekonomik", "canli-muzik", "date-uygun"],
     "verified": false,
@@ -4853,12 +4464,12 @@
         "source": "erimtan",
         "externalId": "erimtan-kerem-gorsev-engin-recepogullari-2026-12-15",
         "url": "https://erimtanmuseum.org/tr/kerem-gorsev-engin-recepogullari",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -4896,12 +4507,12 @@
         "source": "cermodern",
         "externalId": "cermodern-fareler-ve-insanlar",
         "url": "https://www.cermodern.org/fareler-ve-insanlar",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -5046,12 +4657,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4250",
         "url": "https://www.ifperformance.com/etkinlik/1609/cansu-cavus/4250",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -5088,12 +4699,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4178",
         "url": "https://www.ifperformance.com/etkinlik/1561/soul-shaker-and-the-brass-brothers/4178",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -5136,12 +4747,12 @@
         "source": "cermodern",
         "externalId": "cermodern-simyaci",
         "url": "https://www.cermodern.org/simyaci",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -5190,12 +4801,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3587",
         "url": "https://ticket.bilkent.edu.tr/bilet/3587",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "misafir-icin", "alkolsuz", "canli-muzik"],
     "verified": true,
@@ -5245,18 +4856,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-fc396cf6",
         "url": "https://devtiyatro.gov.tr/oyunlar/olume-mahkum-seyirci",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "csoada",
         "externalId": "csoada-16053-2026-12-16",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16038/16053/olume-mahkum-seyirci-diyarbakir-dt",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -5305,12 +4916,12 @@
         "source": "operabale",
         "externalId": "dob-frekans-3288-2026-12-16",
         "url": "https://biletinial.com/opera-bale/frekans-ankara-dob",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -5352,18 +4963,18 @@
         "source": "csoada",
         "externalId": "csoada-16101-2026-12-16",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16086/16101/cso-sanatcilariyla-bankkart-mavi-salon-konserleri-violog-quartet-bach-tan-walton-a-dort-viyola",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "csoada",
         "externalId": "csoada-16097-2026-12-23",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16082/16097/cso-sanatcilariyla-bankkart-mavi-salon-konserleri-trio-ism-haydn-sostakovic-jalbert",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -5415,12 +5026,12 @@
         "source": "csoada",
         "externalId": "csoada-16104-2026-12-16",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16089/16104/lumera-film-muzikleri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -5463,12 +5074,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4179",
         "url": "https://www.ifperformance.com/etkinlik/1265/basar-keklik/4179",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -5511,12 +5122,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4296",
         "url": "https://www.ifperformance.com/etkinlik/1630/crowd-control/4296",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -5553,12 +5164,12 @@
         "source": "cermodern",
         "externalId": "cermodern-etkinlikler-hisseli-harikalar-kumpanyasi",
         "url": "https://www.cermodern.org/etkinlikler-hisseli-harikalar-kumpanyasi",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -5601,18 +5212,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-9b19d205",
         "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "csoada",
         "externalId": "csoada-16055-2026-12-17",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16040/16055/cephede-piknik-ankara-dt",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -5661,12 +5272,12 @@
         "source": "operabale",
         "externalId": "dob-findikkiran-114-2026-12-17",
         "url": "https://biletinial.com/opera-bale/findikkiran-adob",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -5709,12 +5320,12 @@
         "source": "csoada",
         "externalId": "csoada-16072-2026-12-17",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16057/16072/rumeli-den-balkanlar-a-ortak-mirasin-ezgileri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -5757,12 +5368,12 @@
         "source": "csoada",
         "externalId": "csoada-16116-2026-12-17",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16101/16116/sedat-yuce-ile-buyuk-yeni-yil-konseri-her-telden-en-sevdigimiz-sarkilar",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -5805,12 +5416,12 @@
         "source": "bubilet",
         "externalId": "bubilet-2763",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/amadeus",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -5859,12 +5470,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4193",
         "url": "https://www.ifperformance.com/etkinlik/47/ayna/4193",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -5906,7 +5517,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["aile-dostu", "grup-uygun", "yagmurlu-gun"],
     "verified": true,
@@ -5951,24 +5562,24 @@
         "source": "csoada",
         "externalId": "csoada-16098-2026-12-18",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16083/16098/cumhurbaskanligi-senfoni-orkestrasi-konserleri-brahms-ismet-inonu-nun-anisina",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "csoada",
         "externalId": "csoada-16130-2026-12-24",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16115/16130/cumhurbaskanligi-senfoni-orkestrasi-denizbank-konserleri-yeni-yil-ozel-konseri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "csoada",
         "externalId": "csoada-16131-2026-12-25",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16116/16131/cumhurbaskanligi-senfoni-orkestrasi-denizbank-konserleri-yeni-yil-ozel-konseri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -6029,12 +5640,12 @@
         "source": "csoada",
         "externalId": "csoada-16106-2026-12-18",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16091/16106/selva-erdener-turkuvaz-beslisi-konseri-ankara-dob",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:41:22.541Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -6077,12 +5688,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-PU91B-2026-12-18",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/PU91B/cem-adrian/2026-12-18",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -6125,12 +5736,12 @@
         "source": "bugece",
         "externalId": "berlin-frequency-12-18-26--8e25cc1d",
         "url": "https://bugece.co/tr/event/berlin-frequency-12-18-26--8e25cc1d",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["gece-acik", "dans", "alkollu", "grup-uygun", "canli-muzik", "date-uygun"],
     "verified": true,
@@ -6185,12 +5796,12 @@
         "source": "cermodern",
         "externalId": "cermodern-esikler-turkcenin-yazarlari-sabahattin-ali-okumalari",
         "url": "https://www.cermodern.org/esikler-turkcenin-yazarlari-sabahattin-ali-okumalari",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["tek-basina", "yagmurlu-gun"],
     "verified": false,
@@ -6236,12 +5847,12 @@
         "source": "erimtan",
         "externalId": "erimtan-suslu-camlar-yeni-yila-hazir-2026-12-19",
         "url": "https://erimtanmuseum.org/tr/suslu-camlar-yeni-yila-hazir",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["tek-basina", "yagmurlu-gun"],
     "verified": false,
@@ -6279,12 +5890,12 @@
         "source": "csoada",
         "externalId": "csoada-16045-2026-12-19",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16030/16045/bremen-mizikacilari-sarkilar-ulkesinde",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -6327,12 +5938,12 @@
         "source": "erimtan",
         "externalId": "erimtan-yeni-yil-temali-antik-comlekler-2026-12-19",
         "url": "https://erimtanmuseum.org/tr/yeni-yil-temali-antik-comlekler",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["tek-basina", "yagmurlu-gun"],
     "verified": false,
@@ -6370,12 +5981,12 @@
         "source": "csoada",
         "externalId": "csoada-16090-2026-12-19",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16075/16090/anadolu-uygarliklarina-zamanda-yolculuk-seramik-ve-keramik-bezemelerini-kesfedelim",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -6418,12 +6029,12 @@
         "source": "csoada",
         "externalId": "csoada-16111-2026-12-19",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16096/16111/kucuk-kurbaga",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -6466,12 +6077,12 @@
         "source": "csoada",
         "externalId": "csoada-15995-2026-12-19",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/15980/15995/serdar-ceylan-bateri-cocuk-orkestrasi-yeni-yil-90-lar-konseri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["aile-dostu"],
     "verified": false,
@@ -6519,7 +6130,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "misafir-icin", "alkolsuz"],
     "verified": true,
@@ -6565,12 +6176,12 @@
         "source": "csoada",
         "externalId": "csoada-16001-2026-12-19",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/15986/16001/erdem-ozkan-sinatra-ile-bir-gece",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -6613,12 +6224,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3374",
         "url": "https://ticket.bilkent.edu.tr/bilet/3374",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -6660,12 +6271,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-VQ74T-2026-12-19",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/VQ74T/berkay/2026-12-19",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -6708,12 +6319,12 @@
         "source": "bugece",
         "externalId": "basswell-kite-ankara-12-19-26--a115ebc6",
         "url": "https://bugece.co/tr/event/basswell-kite-ankara-12-19-26--a115ebc6",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["gece-acik", "dans", "alkollu", "grup-uygun", "canli-muzik", "date-uygun"],
     "verified": true,
@@ -6768,12 +6379,12 @@
         "source": "cermodern",
         "externalId": "cermodern-ceredebiyat-kitap-kulubu",
         "url": "https://www.cermodern.org/ceredebiyat-kitap-kulubu",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["tek-basina", "yagmurlu-gun"],
     "verified": false,
@@ -6819,12 +6430,12 @@
         "source": "erimtan",
         "externalId": "erimtan-henri-matisse-ile-kes-yapistir-kolaj-atolyesi-2026-12-20",
         "url": "https://erimtanmuseum.org/tr/henri-matisse-ile-kes-yapistir-kolaj-atolyesi",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["tek-basina", "yagmurlu-gun"],
     "verified": false,
@@ -6862,12 +6473,12 @@
         "source": "csoada",
         "externalId": "csoada-16069-2026-12-20",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16054/16069/findikkiran-muzikali",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -6910,12 +6521,12 @@
         "source": "cermodern",
         "externalId": "cermodern-sanat-tarihinde-cinler-periler-ve-hayaletler",
         "url": "https://www.cermodern.org/sanat-tarihinde-cinler-periler-ve-hayaletler",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["tek-basina", "yagmurlu-gun"],
     "verified": false,
@@ -6958,12 +6569,12 @@
         "source": "csoada",
         "externalId": "csoada-16035-2026-12-20",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16020/16035/bogaz-dan-broadway-e-senfonik-bir-yilbasi",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -7006,12 +6617,12 @@
         "source": "csoada",
         "externalId": "csoada-16124-2026-12-20",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16109/16124/flutlerin-buyusu",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -7054,12 +6665,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-US53V-2026-12-20",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/US53V/dolu-kadehi-ters-tut/2026-12-20",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -7102,12 +6713,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-f029b024",
         "url": "https://devtiyatro.gov.tr/oyunlar/parla",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -7150,12 +6761,12 @@
         "source": "csoada",
         "externalId": "csoada-16066-2026-12-21",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16051/16066/sarikamis-destani",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -7198,12 +6809,12 @@
         "source": "csoada",
         "externalId": "csoada-16082-2026-12-21",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16067/16082/vuslatin-753.-yilinda-sem-muk-belesi",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -7246,18 +6857,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-bd0401b7",
         "url": "https://devtiyatro.gov.tr/oyunlar/sihirli-ayna",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-9fbc1b45",
         "url": "https://devtiyatro.gov.tr/oyunlar/sihirli-ayna",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -7304,36 +6915,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-3b24c245",
         "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-454508ea",
         "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-c9a105bf",
         "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-c883c31a",
         "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-a89aaa64",
         "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -7388,24 +6999,24 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-3c1f9660",
         "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-cd384783",
         "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-3664b1e7",
         "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -7456,18 +7067,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-a7100261",
         "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-2d529609",
         "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -7514,24 +7125,24 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-f76a65f6",
         "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-cee17f09",
         "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-22702e1b",
         "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -7583,36 +7194,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-86c901a4",
         "url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-7045b9a9",
         "url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-f9f55998",
         "url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-d98aace1",
         "url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-7f4dd029",
         "url": "https://devtiyatro.gov.tr/oyunlar/devlet-ana",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -7671,36 +7282,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-61cbefc7",
         "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-eb051f1a",
         "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-93f8c48a",
         "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-20601130",
         "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-4415876a",
         "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -7759,36 +7370,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-0dd0d76c",
         "url": "https://devtiyatro.gov.tr/oyunlar/uc-kiz-kardesi-beklerken-1",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-b1514b1a",
         "url": "https://devtiyatro.gov.tr/oyunlar/uc-kiz-kardesi-beklerken-1",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-1080ad7d",
         "url": "https://devtiyatro.gov.tr/oyunlar/uc-kiz-kardesi-beklerken-1",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-2a19abda",
         "url": "https://devtiyatro.gov.tr/oyunlar/uc-kiz-kardesi-beklerken-1",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-c4b63d57",
         "url": "https://devtiyatro.gov.tr/oyunlar/uc-kiz-kardesi-beklerken-1",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -7921,12 +7532,12 @@
         "source": "csoada",
         "externalId": "csoada-16027-2026-12-22",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16012/16027/3-basses-ayca-varlier-yeni-yil-konseri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -7969,12 +7580,12 @@
         "source": "csoada",
         "externalId": "csoada-16142-2026-12-22",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16127/16142/-ikrar-sah-hatayi-ozel-konseri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -8017,12 +7628,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-465ed314",
         "url": "https://devtiyatro.gov.tr/oyunlar/hepyek",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -8066,12 +7677,12 @@
         "source": "csoada",
         "externalId": "csoada-16056-2026-12-23",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16041/16056/hepyek",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -8114,12 +7725,12 @@
         "source": "csoada",
         "externalId": "csoada-16102-2026-12-23",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16087/16102/musikimizin-saheserleri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -8162,12 +7773,12 @@
         "source": "bubilet",
         "externalId": "bubilet-1470",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/dogu-demirkol",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -8212,12 +7823,12 @@
         "source": "cermodern",
         "externalId": "cermodern-cermodern-yilbasi-pazari",
         "url": "https://www.cermodern.org/cermodern-yilbasi-pazari",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["tek-basina", "yagmurlu-gun"],
     "verified": false,
@@ -8263,18 +7874,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-9951a2a5",
         "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-8ea09888",
         "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -8321,18 +7932,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-62c273f8",
         "url": "https://devtiyatro.gov.tr/oyunlar/gise",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "csoada",
         "externalId": "csoada-16052-2026-12-24",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16037/16052/gise-ankara-dt",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -8381,12 +7992,12 @@
         "source": "csoada",
         "externalId": "csoada-16140-2026-12-24",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16125/16140/devlet-coksesli-korosu-orkestra-akademik-baskent-denizbank-konserleri-dona-nobis-pacem",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -8429,12 +8040,12 @@
         "source": "bubilet",
         "externalId": "bubilet-21299",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/boru-cevap-ali-bicim-mesut-can-tomay",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -8529,12 +8140,12 @@
         "source": "cermodern",
         "externalId": "cermodern-pasa-konagina-kac-talip-sigar",
         "url": "https://www.cermodern.org/pasa-konagina-kac-talip-sigar",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -8585,7 +8196,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "misafir-icin", "alkolsuz"],
     "verified": true,
@@ -8631,18 +8242,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-48407436",
         "url": "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-c7125148",
         "url": "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -8689,12 +8300,12 @@
         "source": "csoada",
         "externalId": "csoada-16073-2026-12-25",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16058/16073/ask-ozunden-erol-parlak-ozel-konseri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -8737,12 +8348,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3626",
         "url": "https://ticket.bilkent.edu.tr/bilet/3626",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -8784,12 +8395,12 @@
         "source": "csoada",
         "externalId": "csoada-16107-2026-12-25",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16092/16107/kadin-aski-ve-hayat-ankara-dob",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:41:22.541Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -8832,12 +8443,12 @@
         "source": "bubilet",
         "externalId": "bubilet-23276",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/afife",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -8894,12 +8505,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-QU56F-2026-12-25",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/QU56F/celik/2026-12-25",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -8942,12 +8553,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-0b07284d",
         "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -8990,12 +8601,12 @@
         "source": "cermodern",
         "externalId": "cermodern-kugu-golu-muzikali",
         "url": "https://www.cermodern.org/kugu-golu-muzikali",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -9038,12 +8649,12 @@
         "source": "csoada",
         "externalId": "csoada-16089-2026-12-26",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16074/16089/yeni-yili-kapimizda-karsilayalim",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -9086,12 +8697,12 @@
         "source": "csoada",
         "externalId": "csoada-16088-2026-12-26",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16073/16088/interaktif-bilim-show",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -9134,12 +8745,12 @@
         "source": "csoada",
         "externalId": "csoada-16113-2026-12-26",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16098/16113/ayaz-ata-goklerin-kanatlari",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -9182,12 +8793,12 @@
         "source": "csoada",
         "externalId": "csoada-16146-2026-12-26",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16131/16146/trt-sanatcisi-bahadir-ozusen-30.-sanat-yili-vefa-konseri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -9230,12 +8841,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-QH25Z-2026-12-26",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/QH25Z/yuzyuzeyken-konusuruz/2026-12-26",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -9278,12 +8889,12 @@
         "source": "bugece",
         "externalId": "jayron-ankara-12-26-26--244285e4",
         "url": "https://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["gece-acik", "dans", "alkollu", "grup-uygun", "canli-muzik", "date-uygun"],
     "verified": true,
@@ -9338,12 +8949,12 @@
         "source": "cermodern",
         "externalId": "cermodern-etkinlikler-entrikali-dolap-komedyasi",
         "url": "https://www.cermodern.org/etkinlikler-entrikali-dolap-komedyasi",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -9389,12 +9000,12 @@
         "source": "erimtan",
         "externalId": "erimtan-yeni-yil-karti-tasarimi-2026-12-27",
         "url": "https://erimtanmuseum.org/tr/yeni-yil-karti-tasarimi",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["tek-basina", "yagmurlu-gun"],
     "verified": false,
@@ -9437,7 +9048,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["aile-dostu", "misafir-icin", "alkolsuz"],
     "verified": true,
@@ -9489,12 +9100,12 @@
         "source": "u-concert",
         "externalId": "u-concert-4f8a8f92",
         "url": "https://u-concert.com/lords-of-the-sound-the-music-of-hans-zimmer_ankara/",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -9543,18 +9154,18 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3375",
         "url": "https://ticket.bilkent.edu.tr/bilet/3375",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "bilkent-ticket",
         "externalId": "bilet-3376",
         "url": "https://ticket.bilkent.edu.tr/bilet/3376",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -9605,18 +9216,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-c354ac94",
         "url": "https://devtiyatro.gov.tr/oyunlar/gise",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-b97ef927",
         "url": "https://devtiyatro.gov.tr/oyunlar/gise",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -9659,18 +9270,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-3ecc014b",
         "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-258383e9",
         "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -9717,18 +9328,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-073e6327",
         "url": "https://devtiyatro.gov.tr/oyunlar/izafiyet",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-a86bf94b",
         "url": "https://devtiyatro.gov.tr/oyunlar/izafiyet",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -9775,18 +9386,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-63470bbb",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-1e42d2be",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -9833,12 +9444,12 @@
         "source": "csoada",
         "externalId": "csoada-16126-2026-12-29",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16111/16126/yeni-yil-konseri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -9881,12 +9492,12 @@
         "source": "csoada",
         "externalId": "csoada-16143-2026-12-29",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16128/16143/musa-gocmen-senfoni-orkestrasi-yeni-yil-konseri-yilin-en-eglenceli-finali",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -9929,18 +9540,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-d6c666e3",
         "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       },
       {
         "source": "csoada",
         "externalId": "csoada-12556-2026-12-30",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/12541/12556/sen-de-gitme-triyandafilis-ankara-dt",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -9989,12 +9600,12 @@
         "source": "bubilet",
         "externalId": "bubilet-27077",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/jw-marriottta-yeni-yil",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -10034,12 +9645,12 @@
         "source": "bugece",
         "externalId": "undercatt-new-years-eve-12-31-26--63b5622e",
         "url": "https://bugece.co/tr/event/undercatt-new-years-eve-12-31-26--63b5622e",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["gece-acik", "dans", "alkollu", "grup-uygun", "canli-muzik", "date-uygun"],
     "verified": true,
@@ -10093,12 +9704,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-FG65B-2026-12-31",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/FG65B/redd-yilbasi-ozel/2026-12-31",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -10141,12 +9752,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-HU91S-2027-01-02",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/HU91S/kerimcan-durmaz/2027-01-02",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -10189,12 +9800,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-7cb43c18",
         "url": "https://devtiyatro.gov.tr/oyunlar/12-ofkeli",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -10238,12 +9849,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-028b876d",
         "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -10287,12 +9898,12 @@
         "source": "bubilet",
         "externalId": "bubilet-22858",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/duman-ankara",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -10337,12 +9948,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-RW19Z-2027-01-08",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/RW19Z/90lar-kafasi-nihat-sirdar/2027-01-08",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -10385,12 +9996,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-XG32R-2027-01-09",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/XG32R/ersay-uner/2027-01-09",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -10424,6 +10035,56 @@
     ]
   },
   {
+    "id": "ilker-ayrik-la-gercekler-acidir-ataturk-sanat-merkezi-cdafa9",
+    "city": "ankara",
+    "name": "İlker Ayrık'la Gerçekler Acıdır",
+    "slug": "ilker-ayrik-la-gercekler-acidir-ataturk-sanat-merkezi-cdafa9",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-4523",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ilker-ayrikla-gercekler-acidir-",
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T18:06:03.065Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2027-01-10T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-10T17:30:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Atatürk Sanat Merkezi",
+      "placeId": "ataturk-sanat-merkezi-7c9d51",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.908664,
+        "lng": 32.766953
+      }
+    },
+    "isFree": false,
+    "priceMin": 1500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ilker-ayrikla-gercekler-acidir-",
+        "priceMin": 1500,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "aida-garifullina-murat-karahan-yeni-yil-konseri-congresium-ankara-bcaa08",
     "city": "ankara",
     "name": "Aida Garifullina & Murat Karahan: Yeni Yıl Konseri",
@@ -10433,12 +10094,12 @@
         "source": "bubilet",
         "externalId": "bubilet-25100",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/aida-garifullina-murat-karahan-yeni-yil-konseri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -10483,12 +10144,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-6764f9a4",
         "url": "https://devtiyatro.gov.tr/oyunlar/oteki-ankara-muzikali",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -10532,12 +10193,12 @@
         "source": "cermodern",
         "externalId": "cermodern-cimri",
         "url": "https://www.cermodern.org/cimri",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -10580,12 +10241,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-1e26a03e",
         "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -10629,12 +10290,12 @@
         "source": "bubilet",
         "externalId": "bubilet-1695",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/tahsin-hasoglu",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -10683,12 +10344,12 @@
         "source": "bubilet",
         "externalId": "bubilet-15466",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/hande-bizi-sezene-gotur",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -10733,12 +10394,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-ZS23B-2027-01-14",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/ZS23B/kid-francescoli/2027-01-14",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -10781,12 +10442,12 @@
         "source": "bugece",
         "externalId": "afterphase-and-crow-present-kaai-01-15-27--352d657e",
         "url": "https://bugece.co/tr/event/afterphase-and-crow-present-kaai-01-15-27--352d657e",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["gece-acik", "dans", "alkollu", "grup-uygun", "canli-muzik", "date-uygun"],
     "verified": true,
@@ -10841,12 +10502,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-HI69Z-2027-01-15",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/HI69Z/adamlar/2027-01-15",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -10889,12 +10550,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-AB35S-2027-01-16",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/AB35S/yasar/2027-01-16",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -10937,12 +10598,12 @@
         "source": "cermodern",
         "externalId": "cermodern-ceza-kanunu",
         "url": "https://www.cermodern.org/ceza-kanunu",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -10988,12 +10649,12 @@
         "source": "bubilet",
         "externalId": "bubilet-9132",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/tolgshow",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -11046,12 +10707,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-e84cdb6a",
         "url": "https://devtiyatro.gov.tr/oyunlar/anne-boleyn",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -11095,12 +10756,12 @@
         "source": "u-concert",
         "externalId": "u-concert-3abb6802",
         "url": "https://u-concert.com/magnifique_concert_ludovico_zonguldak/",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -11150,12 +10811,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-007ae80e",
         "url": "https://devtiyatro.gov.tr/oyunlar/sen-istanbuldan-daha-guzelsin",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -11199,12 +10860,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-UP68I-2027-01-22",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/UP68I/oguzhan-koc/2027-01-22",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -11247,12 +10908,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3627",
         "url": "https://ticket.bilkent.edu.tr/bilet/3627",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -11294,12 +10955,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-GU64Y-2027-01-23",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/GU64Y/emir-can-igrek/2027-01-23",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -11333,6 +10994,55 @@
     ]
   },
   {
+    "id": "jekyll-hyde-congresium-ankara-9352ee",
+    "city": "ankara",
+    "name": "Jekyll & Hyde",
+    "slug": "jekyll-hyde-congresium-ankara-9352ee",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-3436",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/jekyll-hyde",
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T18:06:03.065Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2027-01-25T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-25T18:00:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 1300,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/jekyll-hyde",
+        "priceMin": 1300,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "magnifique-concert-dizi-muzikleri-meb-sura-salonu-7540d5",
     "city": "ankara",
     "name": "MAGNIFIQUE CONCERT: DİZİ MÜZİKLERİ",
@@ -11342,12 +11052,12 @@
         "source": "u-concert",
         "externalId": "u-concert-60fbdf41",
         "url": "https://u-concert.com/magnifique_karagece_ankara/",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -11387,6 +11097,55 @@
     ]
   },
   {
+    "id": "serdar-ortac-konseri-congresium-ankara-959c8d",
+    "city": "ankara",
+    "name": "Serdar Ortaç Konseri",
+    "slug": "serdar-ortac-konseri-congresium-ankara-959c8d",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-981",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/serdar-ortac-konseri",
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T18:06:03.065Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2027-01-26T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-26T18:00:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 1568,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/serdar-ortac-konseri",
+        "priceMin": 1568,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "kuslar-cso-ada-ankara-ziraat-bankasi-ana-salon-e42395",
     "city": "ankara",
     "name": "KUŞLAR",
@@ -11396,12 +11155,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-a665d887",
         "url": "https://devtiyatro.gov.tr/oyunlar/kuslar",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -11445,12 +11204,12 @@
         "source": "bubilet",
         "externalId": "bubilet-1005",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/zengin-mutfagi",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -11495,12 +11254,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-bc840334",
         "url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
-        "fetchedAt": "2026-12-09T12:23:38.610Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T12:23:38.610Z",
-    "updatedAt": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
     "verified": false,
@@ -11544,12 +11303,12 @@
         "source": "bubilet",
         "externalId": "bubilet-26034",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/candles-and-echoes-sezen-aksu-sarkilari",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -11595,12 +11354,12 @@
         "source": "bubilet",
         "externalId": "bubilet-13205",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/mahsun-kirmizigul-",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -11645,12 +11404,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-EA31P-2027-01-29",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/EA31P/koray-avci/2027-01-29",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -11693,12 +11452,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-QV71K-2027-01-30",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/QV71K/soner-arica/2027-01-30",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -11741,12 +11500,12 @@
         "source": "u-concert",
         "externalId": "u-concert-fbe760b6",
         "url": "https://u-concert.com/sergio-cortes-the-michael-jackson-experience_ankara/",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -11795,12 +11554,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-NK99M-2027-01-31",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/NK99M/sagopa-kajmer/2027-01-31",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -11834,6 +11593,55 @@
     ]
   },
   {
+    "id": "zulfu-livaneli-congresium-ankara-338be6",
+    "city": "ankara",
+    "name": "Zülfü Livaneli",
+    "slug": "zulfu-livaneli-congresium-ankara-338be6",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-25902",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/zulfu-livaneli",
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T18:06:03.065Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "active",
+    "tags": ["canli-muzik", "date-uygun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2027-02-03T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-02-03T18:00:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 2240,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/zulfu-livaneli",
+        "priceMin": 2240,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "kibariye-husnu-senlendirici-jolly-joker-ankara-ab70ad",
     "city": "ankara",
     "name": "Kibariye & Hüsnü Şenlendirici",
@@ -11843,12 +11651,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-LM33Z-2027-02-03",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/LM33Z/kibariye-husnu-senlendirici/2027-02-03",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -11891,12 +11699,12 @@
         "source": "u-concert",
         "externalId": "u-concert-7363515d",
         "url": "https://u-concert.com/rock-sympho-show-prime-orchestra_ankara/",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -11945,12 +11753,12 @@
         "source": "bubilet",
         "externalId": "bubilet-493",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/anadolu-atesi-gosterisi",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -11995,12 +11803,12 @@
         "source": "bubilet",
         "externalId": "bubilet-3712",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/selda-bagcan",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -12045,12 +11853,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-HT56B-2027-02-05",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/HT56B/kalben/2027-02-05",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -12093,12 +11901,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3526",
         "url": "https://ticket.bilkent.edu.tr/bilet/3526",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -12140,12 +11948,12 @@
         "source": "bubilet",
         "externalId": "bubilet-3029",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/ajda-pekkan",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun"],
     "verified": false,
@@ -12190,12 +11998,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-MT55D-2027-02-06",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/MT55D/derya-bedavaci/2027-02-06",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -12238,12 +12046,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-GC53S-2027-02-07",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/GC53S/gokhan-turkmen/2027-02-07",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -12286,12 +12094,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-GK16W-2027-02-12",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/GK16W/yuksek-sadakat/2027-02-12",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -12334,12 +12142,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3527",
         "url": "https://ticket.bilkent.edu.tr/bilet/3527",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -12381,12 +12189,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-YR86W-2027-02-13",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/YR86W/ceylan-ertem--sezen-aksu-tribute/2027-02-13",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -12429,12 +12237,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-KJ66K-2027-02-20",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/KJ66K/rafet-el-roman/2027-02-20",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -12477,12 +12285,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-LR33R-2027-03-06",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/LR33R/dedubluman/2027-03-06",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -12525,12 +12333,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-FA87Z-2027-03-13",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/FA87Z/ayna/2027-03-13",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -12573,12 +12381,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-ZD57Z-2027-03-19",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/ZD57Z/hande-yener/2027-03-19",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,
@@ -12621,12 +12429,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3529",
         "url": "https://ticket.bilkent.edu.tr/bilet/3529",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -12668,12 +12476,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3530",
         "url": "https://ticket.bilkent.edu.tr/bilet/3530",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -12715,12 +12523,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3546",
         "url": "https://ticket.bilkent.edu.tr/bilet/3546",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -12762,12 +12570,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3532",
         "url": "https://ticket.bilkent.edu.tr/bilet/3532",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -12809,12 +12617,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3533",
         "url": "https://ticket.bilkent.edu.tr/bilet/3533",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
     "verified": false,
@@ -12856,12 +12664,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-KO02A-2027-05-06",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/KO02A/camp-claude/2027-05-06",
-        "fetchedAt": "2026-12-09T13:41:22.541Z"
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-09T13:41:22.541Z",
-    "updatedAt": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": ["canli-muzik", "date-uygun", "gece-acik"],
     "verified": false,

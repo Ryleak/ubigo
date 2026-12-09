@@ -190,6 +190,8 @@ async function handleStaleWhileRevalidate(event) {
 
 self.addEventListener('fetch', (event) => {
   if (!isSameOriginGet(event.request)) return;
+  // Sürüm denetimi her zaman ağdan gelir
+  if (event.request.cache === 'no-store') return;
   if (event.request.mode === 'navigate') {
     event.respondWith(handleNavigation(event.request));
     return;

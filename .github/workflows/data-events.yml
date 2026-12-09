@@ -1,8 +1,8 @@
-name: Data Pipeline — Events & Weather (6h)
+name: Data Pipeline — Events & Weather
 
 on:
   schedule:
-    - cron: '17 */6 * * *' # 03:17, 09:17, 15:17, 21:17 TR (UTC+3)
+    - cron: '17 5,15 * * *' # Sabah 08:17, akşam 18:17 TR (UTC+3)
   workflow_dispatch:
     inputs:
       dry_run:

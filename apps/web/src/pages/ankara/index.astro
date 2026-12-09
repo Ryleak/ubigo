@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import QuickSearchBar from '../../components/QuickSearchBar';
 import { ankaraEvents, ankaraNeighborhoods } from '../../lib/data';
 import { EVENT_TYPE_LABELS, formatEventDateParts, formatPriceRange } from '../../lib/events';
+import { sessionCutoffMs } from '../../lib/live';
 import { buildCanonicalUrl, buildWebsiteJsonLd } from '../../lib/seo';
 import { getSuggestFormUrl } from '../../lib/site';
 
@@ -146,7 +147,7 @@ const sessions = ankaraEvents
           {sessions.map(({ ev, startsAt, endsAt }) => {
             const d = formatEventDateParts(startsAt, ev.allDay);
             return (
-              <li data-event={ev.slug} data-until={endsAt ?? startsAt} hidden>
+              <li data-event={ev.slug} data-until={sessionCutoffMs(startsAt, endsAt)} hidden>
                 <a href={`${base}/ankara/etkinlik/${ev.slug}/`} class="group flex gap-4 py-3.5">
                   <span class="flex h-14 w-12 shrink-0 flex-col items-center justify-center rounded-xl bg-[var(--color-accent-soft)] text-[var(--color-accent-ink)]">
                     <span class="text-2xl leading-none font-semibold">{d.day}</span>
@@ -201,15 +202,21 @@ const sessions = ankaraEvents
   )}
 
   <script>
-    const shown = new Set<string>();
-    document.querySelectorAll<HTMLLIElement>('[data-until]').forEach((li) => {
-      const slug = li.dataset.event ?? '';
-      if (shown.size >= 4 || shown.has(slug)) return;
-      if (Date.parse(li.dataset.until ?? '') < Date.now()) return;
-      shown.add(slug);
-      li.hidden = false;
-    });
-    const empty = document.getElementById('etkinlik-bos');
-    if (empty) empty.hidden = shown.size > 0;
+    import { onEveryMinute } from '../../lib/live';
+
+    // Başlayan etkinlik listeden düşer, sıradaki onun yerine gelir
+    const refresh = () => {
+      const now = Date.now();
+      const shown = new Set<string>();
+      document.querySelectorAll<HTMLLIElement>('[data-until]').forEach((li) => {
+        const slug = li.dataset.event ?? '';
+        li.hidden = shown.size >= 4 || shown.has(slug) || Number(li.dataset.until) <= now;
+        if (!li.hidden) shown.add(slug);
+      });
+      const empty = document.getElementById('etkinlik-bos');
+      if (empty) empty.hidden = shown.size > 0;
+    };
+    refresh();
+    onEveryMinute(refresh);
   </script>
 </BaseLayout>

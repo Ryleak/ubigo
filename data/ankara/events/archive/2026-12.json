@@ -1,5 +1,443 @@
 [
   {
+    "id": "aleksandrov-rus-kizilordu-korosu-ve-dans-toplulugu-ile-hayko-cepkin-congresium-a-2de01c",
+    "city": "ankara",
+    "name": "Aleksandrov Rus Kızılordu Korosu ve Dans Topluluğu İle Hayko Cepkin",
+    "slug": "aleksandrov-rus-kizilordu-korosu-ve-dans-toplulugu-ile-hayko-cepkin-congresium-a-2de01c",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-24431",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/aleksandrov-rus-kizilordu-korosu-ve-dans-toplulugu-ile-hayko-cepkin",
+        "fetchedAt": "2026-12-09T13:41:22.541Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T13:41:22.541Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "past",
+    "tags": ["canli-muzik", "date-uygun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-09T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T18:00:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 2354,
+    "priceMax": 2354,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/aleksandrov-rus-kizilordu-korosu-ve-dans-toplulugu-ile-hayko-cepkin",
+        "priceMin": 2354,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "soz-muzigin-if-performance-tepe-prime-c6eadb",
+    "city": "ankara",
+    "name": "Söz Müziğin",
+    "slug": "soz-muzigin-if-performance-tepe-prime-c6eadb",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4214",
+        "url": "https://www.ifperformance.com/etkinlik/1587/soz-muzigin/4214",
+        "fetchedAt": "2026-12-09T13:41:22.541Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-09T13:41:22.541Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "past",
+    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-09T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T21:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Tepe Prime",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1587/soz-muzigin/4214",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yayla-trio-if-performance-hall-tunus-12100b",
+    "city": "ankara",
+    "name": "Yayla Trio",
+    "slug": "yayla-trio-if-performance-hall-tunus-12100b",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4263",
+        "url": "https://www.ifperformance.com/etkinlik/1230/yayla-trio/4263",
+        "fetchedAt": "2026-12-09T13:41:22.541Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-09T13:41:22.541Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "past",
+    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-09T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T21:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1230/yayla-trio/4263",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "caz-kuartet-aksami-samm-s-bistro-6df70c",
+    "city": "ankara",
+    "name": "Caz Kuartet Akşamı",
+    "slug": "caz-kuartet-aksami-samm-s-bistro-6df70c",
+    "sources": [
+      {
+        "source": "biletmio",
+        "externalId": "bmio-samm-caz",
+        "url": "https://biletmio.com/ankara/caz-kuartet-samms",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "past",
+    "tags": ["canli-muzik", "date-uygun", "romantik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "summary": "Gaziosmanpaşa'da samimi akustik caz akşamı.",
+    "startsAt": "2026-12-09T20:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "SAMM’s Bistro",
+      "placeId": "samm-bistro-caz-gop",
+      "district": "Çankaya",
+      "neighborhood": "gop-filistin",
+      "geo": {
+        "lat": 39.8919,
+        "lng": 32.8732
+      }
+    },
+    "isFree": false,
+    "priceMin": 450,
+    "priceMax": 700,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Biletmio",
+        "url": "https://biletmio.com/ankara/caz-kuartet-samms",
+        "priceMin": 450,
+        "priceMax": 700,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "frankenstein-32-kisim-tekmili-birden-cso-ada-ankara-ziraat-bankasi-ana-salon-21f84e",
+    "city": "ankara",
+    "name": "FRANKENSTEIN (32 KISIM TEKMİLİ BİRDEN)",
+    "slug": "frankenstein-32-kisim-tekmili-birden-cso-ada-ankara-ziraat-bankasi-ana-salon-21f84e",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-2c0553aa",
+        "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T12:23:38.610Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "past",
+    "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "İki kişilik bir Frankenstein oyunu. Dekor, ışık, müzik tüm konsept mükemmel. Defalarca oynanmış. Ne ters gidebilir ki? Oyuncular oynadıkları rollerin gerçek hayatlarıyla paralelliklerini ne zaman keşfederler dersiniz? Tiyatro temsilleri sadece sahnede gördükle",
+    "startsAt": "2026-12-09T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "CSO ADA ANKARA ZİRAAT BANKASI ANA SALON",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kadinlar-filler-ve-saireler-etimesgut-ckm-sahnesi-b53f11",
+    "city": "ankara",
+    "name": "KADINLAR, FİLLER VE SAİRELER",
+    "slug": "kadinlar-filler-ve-saireler-etimesgut-ckm-sahnesi-b53f11",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-e5cd28f6",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T12:23:38.610Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "past",
+    "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Büyük bir şehirdeki sıradan bir apartmanda birbirine komşu olan üç kadının trajikomik hikâyesi. Bir tarafta evlilik hazırlıkları yaparken on iki yıllık sevgilisi tarafından terkedilen bir kadının hayata tutunma çabası, diğer tarafta hayatı boyunca başkalarının",
+    "startsAt": "2026-12-09T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "ETİMESGUT CKM SAHNESİ",
+      "district": "Etimesgut",
+      "neighborhood": "etimesgut",
+      "geo": {
+        "lat": 39.9462,
+        "lng": 32.6815
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "hisseli-harikalar-kumpanyasi-cso-ada-ankara-e87df2",
+    "city": "ankara",
+    "name": "Hisseli Harikalar Kumpanyası",
+    "slug": "hisseli-harikalar-kumpanyasi-cso-ada-ankara-e87df2",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16026-2026-12-09",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16011/16026/hisseli-harikalar-kumpanyasi",
+        "fetchedAt": "2026-12-09T13:41:22.541Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T13:41:22.541Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "past",
+    "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-09T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16011/16026/hisseli-harikalar-kumpanyasi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "frankenstein-32-kisim-tekmili-birden-istanbul-dt-cso-ada-ankara-9ed6c6",
+    "city": "ankara",
+    "name": "Frankenstein (32 Kısım Tekmili Birden) İstanbul DT",
+    "slug": "frankenstein-32-kisim-tekmili-birden-istanbul-dt-cso-ada-ankara-9ed6c6",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16049-2026-12-09",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16034/16049/frankenstein-32-kisim-tekmili-birden-istanbul-dt",
+        "fetchedAt": "2026-12-09T13:41:22.541Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T13:41:22.541Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "past",
+    "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-09T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16034/16049/frankenstein-32-kisim-tekmili-birden-istanbul-dt",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cagdas-edebiyat-ve-ceviri-bulusmasi-institut-francais-ankara-98ba5c",
+    "city": "ankara",
+    "name": "Çağdaş Edebiyat ve Çeviri Buluşması",
+    "slug": "cagdas-edebiyat-ve-ceviri-bulusmasi-institut-francais-ankara-98ba5c",
+    "sources": [
+      {
+        "source": "ifturquie",
+        "externalId": "if-fransiz-soylesi",
+        "url": "https://www.ifturquie.org/tr/etkinlik/edebiyat-cevirisi-ankara/",
+        "fetchedAt": "2026-12-08T06:39:03.097Z"
+      }
+    ],
+    "firstSeen": "2026-12-08T06:39:03.097Z",
+    "lastSeen": "2026-12-08T06:39:03.097Z",
+    "updatedAt": "2026-12-09T18:06:03.065Z",
+    "status": "past",
+    "tags": ["ekonomik", "tek-basina", "yagmurlu-gun"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "soylesi",
+    "summary": "Tunus Caddesi'ndeki kültür merkezinde ücretsiz söyleşi ve imza günü.",
+    "startsAt": "2026-12-09T19:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T19:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Institut français Ankara",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9065,
+        "lng": 32.8588
+      }
+    },
+    "isFree": true,
+    "priceMin": 0,
+    "priceMax": 0,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Institut français",
+        "url": "https://www.ifturquie.org/tr/etkinlik/edebiyat-cevirisi-ankara/",
+        "priceMin": 0,
+        "priceMax": 0,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "sali-latin-dans-gecesi-salsa-bachata-alamut-cocktail-bar-fa7e20",
     "city": "ankara",
     "name": "Salı Latin Dans Gecesi (Salsa & Bachata)",

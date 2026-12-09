@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { getIstanbulDateKey } from '../lib/events';
+import { liveShowtimes, useNow } from '../lib/live';
 import {
   ANKARA_CINEMA_HALLS,
   FORMAT_OPTIONS,
@@ -20,9 +21,15 @@ import SearchField from './SearchField';
 export interface MoviesAppProps {
   movies: readonly MovieItem[];
   base: string;
+  builtAt: string;
 }
 
-export default function MoviesApp({ movies, base }: MoviesAppProps) {
+export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAppProps) {
+  const now = useNow(builtAt);
+  const movies = useMemo(
+    () => allMovies.map((m) => ({ ...m, showtimes: liveShowtimes(m.showtimes, now) })),
+    [allMovies, now],
+  );
   const [section, setSection] = useState<MovieSectionTab>('all');
   const [genre, setGenre] = useState('tumu');
   const [cinemaId, setCinemaId] = useState('tumu');
@@ -32,7 +39,6 @@ export default function MoviesApp({ movies, base }: MoviesAppProps) {
   const [sort, setSort] = useState<MovieSortOption>('featured');
   const [hydrated, setHydrated] = useState(false);
 
-  const now = useMemo(() => new Date(), []);
   const todayKey = useMemo(() => getIstanbulDateKey(now) || now.toISOString().slice(0, 10), [now]);
 
   useEffect(() => {
@@ -291,7 +297,10 @@ export default function MoviesApp({ movies, base }: MoviesAppProps) {
             const firstShowtime = movie.showtimes[0];
 
             return (
-              <article class="relative flex h-full gap-4 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-3 transition-colors hover:border-[var(--color-ink)] sm:p-4">
+              <article
+                key={movie.id}
+                class="relative flex h-full gap-4 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-3 transition-colors hover:border-[var(--color-ink)] sm:p-4"
+              >
                 <div class="w-[84px] shrink-0 sm:w-24">
                   <MoviePoster
                     title={movie.name}
@@ -345,8 +354,10 @@ export default function MoviesApp({ movies, base }: MoviesAppProps) {
                           ? ` (+${movie.showtimes.length - 1} seans)`
                           : ''}
                       </>
-                    ) : (
+                    ) : upcoming ? (
                       'Seanslar vizyon haftasında eklenir'
+                    ) : (
+                      'Şu an listede seansı yok'
                     )}
                   </p>
                 </div>

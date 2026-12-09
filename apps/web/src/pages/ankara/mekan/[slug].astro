@@ -18,6 +18,7 @@ import {
   type PlaceItem,
 } from '../../../lib/data';
 import { formatEventDateParts, formatPriceRange } from '../../../lib/events';
+import { liveEvents } from '../../../lib/live';
 import { buildDirectionsLinks, formatDistance, haversineKm } from '../../../lib/geo';
 import { formatOpeningHoursTurkish } from '../../../lib/opening-hours';
 import { LANGUAGE_LABELS } from '../../../lib/movies';
@@ -74,7 +75,7 @@ const nearbyPlaces = ankaraPlaces
   .sort((a, b) => a.distKm - b.distKm)
   .slice(0, 3);
 
-const venueEvents = getEventsForVenue(place.id);
+const venueEvents = liveEvents(getEventsForVenue(place.id), new Date());
 const venueMovies = getMoviesForCinemaVenue(place.id);
 // Gün seçici için: seçilen günün seansları filme göre gruplanır.
 const venueDayPickerShowtimes: DayPickerShowtime[] = venueMovies.map(({ movie, showtime }) => ({
@@ -292,6 +293,7 @@ const headlineBadges = place.badges
 
     {venueEvents.length > 0 && (
       <section
+        data-seans-bolum
         aria-labelledby="etkinlik-programi-baslik"
         class="border-t border-[var(--color-border)] pt-6"
       >
@@ -304,11 +306,16 @@ const headlineBadges = place.badges
         <ol class="mt-4 divide-y divide-[var(--color-border)]">
           {venueEvents.map((ev) => {
             const d = formatEventDateParts(ev.startsAt, ev.allDay);
+            const last = ev.sessions[ev.sessions.length - 1];
             const firstTicket = ev.tickets[0];
             const safeTicketUrl =
               firstTicket && isSafeHttpsUrl(firstTicket.url) ? firstTicket.url : undefined;
             return (
-              <li class="flex items-center gap-3 py-3">
+              <li
+                data-seans={ev.allDay ? undefined : (last?.startsAt ?? ev.startsAt)}
+                data-bitis={last?.endsAt}
+                class="flex items-center gap-3 py-3"
+              >
                 <div class="flex w-12 shrink-0 flex-col items-center rounded-xl bg-[var(--color-accent-soft)] py-1.5 text-[var(--color-accent-ink)]">
                   <span class="text-xl leading-none font-bold">{d.day}</span>
                   <span class="text-xs font-medium">{d.month}</span>
@@ -356,6 +363,7 @@ const headlineBadges = place.badges
         </h2>
         <div class="mt-4">
           <ShowtimeDayPicker
+            builtAt={new Date().toISOString()}
             client:load
             label="Seans günü seç"
             showtimes={venueDayPickerShowtimes}

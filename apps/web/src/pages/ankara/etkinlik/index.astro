@@ -37,6 +37,7 @@ const suggestEventUrl = getSuggestFormUrl();
     </PageHeader>
 
     <EventsApp
+      builtAt={new Date().toISOString()}
       client:load
       events={ankaraEvents}
       weather={ankaraWeather}

@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useState } from 'preact/hooks';
+import { useMemo, useState } from 'preact/hooks';
+import { liveShowtimes, useNow } from '../lib/live';
 
 /** Gün seçicide gösterilen tek seans. Gruplama alanları (salon ya da film) sayfaya göre değişir. */
 export interface DayPickerShowtime {
@@ -18,6 +19,7 @@ interface Props {
   showtimes: DayPickerShowtime[];
   /** Erişilebilir ad: gün seçici şeridi için. */
   label: string;
+  builtAt: string;
 }
 
 const ISTANBUL_OFFSET_MS = 3 * 60 * 60 * 1000;
@@ -50,16 +52,14 @@ function dayLabel(key: string, todayKey: string): string {
   return `${WEEKDAYS[d.getUTCDay()] ?? ''} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()] ?? ''}`;
 }
 
-export default function ShowtimeDayPicker({ showtimes, label }: Props) {
-  // Derleme anındaki "bugün" bayatlayabilir; istemcide gerçek bugüne göre yeniden hesaplanır.
-  const [todayKey, setTodayKey] = useState(() => dayKeyOf(Date.now()));
-  useEffect(() => setTodayKey(dayKeyOf(Date.now())), []);
+export default function ShowtimeDayPicker({ showtimes: all, label, builtAt }: Props) {
+  const now = useNow(builtAt);
+  const todayKey = dayKeyOf(now.getTime());
+  const showtimes = useMemo(() => liveShowtimes(all, now), [all, now]);
 
   const days = useMemo(() => {
-    const keys = [...new Set(showtimes.map((s) => dayKeyOf(s.startsAt)).filter(Boolean))].sort();
-    const upcoming = keys.filter((k) => k >= todayKey);
-    return upcoming.length > 0 ? upcoming : keys;
-  }, [showtimes, todayKey]);
+    return [...new Set(showtimes.map((s) => dayKeyOf(s.startsAt)).filter(Boolean))].sort();
+  }, [showtimes]);
 
   const [selected, setSelected] = useState<string>('');
   const activeDay = days.includes(selected) ? selected : (days[0] ?? '');
@@ -85,7 +85,9 @@ export default function ShowtimeDayPicker({ showtimes, label }: Props) {
     return c;
   }, [showtimes]);
 
-  if (days.length === 0) return null;
+  if (days.length === 0) {
+    return <p class="text-sm text-[var(--color-muted)]">Listede yaklaşan seans kalmadı.</p>;
+  }
 
   return (
     <div class="space-y-4">

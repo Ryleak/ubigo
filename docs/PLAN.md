@@ -247,7 +247,7 @@ Aynı mekan farklı kaynaklardan gelir → **ad benzerliği (Türkçe normalize 
 
 | Workflow | Cron (UTC) | TR saati | İş |
 |---|---|---|---|
-| `data-events.yml` | `17 */6 * * *` | 03:17, 09:17, 15:17, 21:17 | Tiyatro/opera/konser/bilet kaynakları + Open-Meteo 7 günlük saatlik hava durumu (`weather.json`) |
+| `data-events.yml` | `17 5,15 * * *` | 08:17, 18:17 | Tiyatro/opera/konser/bilet kaynakları + Open-Meteo 7 günlük saatlik hava durumu (`weather.json`) |
 | `data-cinema.yml` | `23 3 * * *` + `41 9 * * 4,5` | 06:23 her gün, Per/Cuma 12:41 | TMDB + seanslar |
 | `data-places.yml` | `7 1 * * 1` | Pzt 04:07 | OSM (+Foursquare) mekanlar |
 | `data-archive.yml` | `11 21 * * *` | 00:11 | Biten etkinlikleri arşivle, `stale` işaretle |

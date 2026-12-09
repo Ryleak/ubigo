@@ -4,6 +4,7 @@ import '../styles/global.css';
 import BottomNav from '../components/BottomNav.astro';
 import CitySelector from '../components/CitySelector';
 import ThemeToggle from '../components/ThemeToggle';
+import { BUILD_ID } from '../lib/build';
 import { getCitySummaries } from '../lib/data';
 import { buildCanonicalUrl } from '../lib/seo';
 import { getSuggestFormUrl } from '../lib/site';
@@ -94,7 +95,7 @@ const suggestFormUrl = getSuggestFormUrl();
 ---
 
 <!doctype html>
-<html lang="tr">
+<html lang="tr" data-build={BUILD_ID}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -281,9 +282,12 @@ const suggestFormUrl = getSuggestFormUrl();
     </footer>
 
     <script>
+      import { hidePastSessions, reloadOnNewBuild } from '../lib/auto-refresh';
       import { registerServiceWorker } from '../lib/pwa';
 
       registerServiceWorker(import.meta.env.BASE_URL);
+      hidePastSessions();
+      reloadOnNewBuild(import.meta.env.BASE_URL);
 
       // "Daha fazla" menüsünü dışarı tıklayınca ya da Esc ile kapat
       const more = document.querySelector<HTMLDetailsElement>('[data-nav-more]');

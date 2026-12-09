@@ -175,7 +175,7 @@ const primarySourceUrl = movie.sources.find((src) => isSafeHttpsUrl(src.url))?.u
             id="seanslar-baslik"
             class="text-[1.375rem] leading-tight font-semibold tracking-tight"
           >
-            Ankara Salonları &amp; Seans Saatleri ({movie.showtimes.length} seans)
+            Ankara Salonları &amp; Seans Saatleri
           </h2>
           <a
             href={`${base}/ankara/sinema/`}
@@ -197,7 +197,12 @@ const primarySourceUrl = movie.sources.find((src) => isSafeHttpsUrl(src.url))?.u
             </p>
           </div>
         ) : (
-          <ShowtimeDayPicker client:load label="Seans günü seç" showtimes={dayPickerShowtimes} />
+          <ShowtimeDayPicker
+            client:load
+            builtAt={new Date().toISOString()}
+            label="Seans günü seç"
+            showtimes={dayPickerShowtimes}
+          />
         )}
       </section>
 

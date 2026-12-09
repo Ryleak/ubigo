@@ -16,6 +16,7 @@ import {
   type TimeWindowFilter,
 } from '../lib/events';
 import { formatDistance, type Geo } from '../lib/geo';
+import { liveEvents, useNow } from '../lib/live';
 import { downloadIcsFile } from '../lib/ics';
 import { isSafeHttpsUrl } from '../lib/site';
 import { getWeatherForEventHour, type WeatherForecastData } from '../lib/weather';
@@ -29,9 +30,18 @@ export interface EventsAppProps {
   weather: WeatherForecastData | null;
   neighborhoods: readonly NeighborhoodItem[];
   base: string;
+  builtAt: string;
 }
 
-export default function EventsApp({ events, weather, neighborhoods, base }: EventsAppProps) {
+export default function EventsApp({
+  events: allEvents,
+  weather,
+  neighborhoods,
+  base,
+  builtAt,
+}: EventsAppProps) {
+  const now = useNow(builtAt);
+  const events = useMemo(() => liveEvents(allEvents, now), [allEvents, now]);
   const [timeWindow, setTimeWindow] = useState<TimeWindowFilter>('all');
   const [eventType, setEventType] = useState('tumu');
   const [freeOnly, setFreeOnly] = useState(false);
@@ -52,7 +62,6 @@ export default function EventsApp({ events, weather, neighborhoods, base }: Even
   const [icsFeedback, setIcsFeedback] = useState('');
   const [hydrated, setHydrated] = useState(false);
 
-  const now = useMemo(() => new Date(), []);
   const sevenDayStrip = useMemo(() => buildSevenDayStrip(events, now), [events, now]);
 
   useEffect(() => {

@@ -38,7 +38,7 @@ const festivals = getSortedFestivals(ankaraFestivals, getIstanbulDateKey(new Dat
       )}
     </PageHeader>
 
-    <MoviesApp client:load movies={ankaraMovies} base={base} />
+    <MoviesApp client:load builtAt={new Date().toISOString()} movies={ankaraMovies} base={base} />
 
     <section aria-labelledby="festivaller-baslik" class="space-y-4">
       <div class="flex flex-wrap items-baseline justify-between gap-2">
