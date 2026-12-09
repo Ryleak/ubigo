@@ -24,7 +24,9 @@ const shortcuts = [
 ];
 
 // Tüm seanslar basılır; saati geçenleri alttaki betik tarayıcıda eler
+// Saatsiz, süren sergiler "yaklaşan" sayılmaz; onlar Etkinlik sayfasında tarih aralığıyla görünür.
 const sessions = ankaraEvents
+  .filter((ev) => !ev.allDay)
   .flatMap((ev) => ev.sessions.map((s) => ({ ev, startsAt: s.startsAt, endsAt: s.endsAt })))
   .sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt));
 ---
