@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
+import { FilterChip, FilterRail, ResultBar } from './FilterControls';
 import Pagination from './Pagination';
 import SearchField from './SearchField';
 import type { ExplorePlace, NeighborhoodItem } from '../lib/data';
@@ -262,101 +263,53 @@ export default function PlaceGridFilterApp({
             />
           )}
         </div>
-        <div class="rail -mx-4 items-center gap-2 px-4 sm:mx-0 sm:px-0">
-          <button
-            type="button"
-            aria-pressed={selected === 'tumu'}
+        <FilterRail label="Tür">
+          <FilterChip
+            active={selected === 'tumu'}
             onClick={() => setSelected('tumu')}
-            class={`inline-flex min-h-10 shrink-0 items-center rounded-full border px-3.5 text-sm font-medium transition-colors ${
-              selected === 'tumu'
-                ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                : 'border-[var(--color-border)] bg-[var(--color-surface-alt)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-            }`}
+            count={places.length}
           >
-            Tümü ({places.length.toLocaleString('tr-TR')})
-          </button>
-
-          {liveOptions.map((opt) => {
-            const active = selected === opt.key;
-            return (
-              <button
-                key={opt.key}
-                type="button"
-                aria-pressed={active}
-                onClick={() => setSelected(active ? 'tumu' : opt.key)}
-                class={`inline-flex min-h-10 shrink-0 items-center rounded-full border px-3.5 text-sm font-medium transition-colors ${
-                  active
-                    ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                    : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-                }`}
-              >
-                {opt.label} ({opt.count})
-              </button>
-            );
-          })}
-        </div>
-
-        <div class="flex flex-wrap items-center justify-between gap-3 border-y border-[var(--color-border)] py-3">
-          {showQuickToggles && (
-            <div class="flex flex-wrap items-center gap-2">
-              <button
-                type="button"
-                aria-pressed={freeOnly}
-                onClick={() => setFreeOnly((v) => !v)}
-                class={`inline-flex min-h-10 shrink-0 items-center rounded-xl border px-3 text-sm font-medium transition-colors ${
-                  freeOnly
-                    ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                    : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-muted)] hover:border-[var(--color-ink)] hover:text-[var(--color-ink)]'
-                }`}
-              >
-                Ücretsiz
-              </button>
-              <button
-                type="button"
-                aria-pressed={guestOnly}
-                onClick={() => setGuestOnly((v) => !v)}
-                class={`inline-flex min-h-10 shrink-0 items-center rounded-xl border px-3 text-sm font-medium transition-colors ${
-                  guestOnly
-                    ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                    : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-muted)] hover:border-[var(--color-ink)] hover:text-[var(--color-ink)]'
-                }`}
-              >
-                Misafir İçin
-              </button>
-              {showRainyToggle && (
-                <button
-                  type="button"
-                  aria-pressed={rainyOnly}
-                  onClick={() => setRainyOnly((v) => !v)}
-                  class={`inline-flex min-h-10 shrink-0 items-center rounded-xl border px-3 text-sm font-medium transition-colors ${
-                    rainyOnly
-                      ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                      : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-muted)] hover:border-[var(--color-ink)] hover:text-[var(--color-ink)]'
-                  }`}
-                >
-                  Yağmurlu Gün (Kapalı Alan)
-                </button>
-              )}
-            </div>
-          )}
-
-          <div class="flex items-center gap-3 text-xs text-[var(--color-muted)]">
-            <span role="status" aria-live="polite">
-              <strong class="font-semibold text-[var(--color-ink)]">{filtered.length}</strong> kayıt
-              {catalogStatus === 'loading' && ' · tüm Ankara yükleniyor…'}
-              {catalogStatus === 'error' && ' · geniş katalog yüklenemedi'}
-            </span>
-            {hasFilter && (
-              <button
-                type="button"
-                onClick={resetFilters}
-                class="font-semibold text-[var(--color-accent-ink)] hover:underline"
-              >
-                Temizle
-              </button>
+            Tümü
+          </FilterChip>
+          {liveOptions.map((opt) => (
+            <FilterChip
+              key={opt.key}
+              active={selected === opt.key}
+              onClick={() => setSelected(selected === opt.key ? 'tumu' : opt.key)}
+              count={opt.count}
+            >
+              {opt.label}
+            </FilterChip>
+          ))}
+        </FilterRail>
+        {showQuickToggles && (
+          <FilterRail label="Özellik">
+            <FilterChip active={freeOnly} onClick={() => setFreeOnly((v) => !v)}>
+              Ücretsiz
+            </FilterChip>
+            <FilterChip active={guestOnly} onClick={() => setGuestOnly((v) => !v)}>
+              Misafir İçin
+            </FilterChip>
+            {showRainyToggle && (
+              <FilterChip active={rainyOnly} onClick={() => setRainyOnly((v) => !v)}>
+                Yağmurlu Gün (Kapalı Alan)
+              </FilterChip>
             )}
-          </div>
-        </div>
+          </FilterRail>
+        )}
+        <ResultBar
+          count={filtered.length}
+          noun="kayıt"
+          hasFilter={hasFilter}
+          onReset={resetFilters}
+          note={
+            catalogStatus === 'loading'
+              ? ' · tüm Ankara yükleniyor…'
+              : catalogStatus === 'error'
+                ? ' · geniş katalog yüklenemedi'
+                : ''
+          }
+        />
       </section>
 
       {filtered.length === 0 ? (

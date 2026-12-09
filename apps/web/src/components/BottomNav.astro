@@ -24,7 +24,7 @@ const items = [
   { id: 'etkinlik', label: 'Etkinlik', href: `${base}/${city}/etkinlik/` },
   { id: 'plan', label: 'Plan', href: `${base}/${city}/plan/` },
   { id: 'rotalar', label: 'Rotalar', href: `${base}/${city}/rotalar/` },
-  { id: 'favoriler', label: 'Favoriler', href: `${base}/${city}/favoriler/` },
+  { id: 'aktivite', label: 'Aktiviteler', href: `${base}/${city}/aktivite/` },
 ] as const;
 ---
 
@@ -64,8 +64,8 @@ const items = [
               {item.id === 'rotalar' && (
                 <path d="M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM8 17h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6" />
               )}
-              {item.id === 'favoriler' && (
-                <path d="M12 20s-7.5-4.5-7.5-10A4.2 4.2 0 0 1 12 7.4 4.2 4.2 0 0 1 19.5 10c0 5.5-7.5 10-7.5 10Z" />
+              {item.id === 'aktivite' && (
+                <path d="M5 5h14v14H5zM9 9h.01M15 9h.01M12 12h.01M9 15h.01M15 15h.01" />
               )}
             </svg>
             <span>{item.label}</span>

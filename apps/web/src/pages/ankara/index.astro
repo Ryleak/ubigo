@@ -16,12 +16,49 @@ const websiteJsonLd = buildWebsiteJsonLd(
   buildCanonicalUrl(siteOrigin, rawBase, '/og/ankara.png'),
 );
 
-// Yalnız menüde karşılığı olmayan kısayollar; diğer bölümlere üst/alt menüden gidilir
+// Arama kısayolları: bölüm değil, Keşfet kategorileri
 const shortcuts = [
   { label: 'Yemek', href: `${base}/ankara/kesfet/?kategori=yemek` },
   { label: 'Kahve', href: `${base}/ankara/kesfet/?kategori=kahve` },
   { label: 'Gece', href: `${base}/ankara/kesfet/?kategori=gece-hayati` },
 ];
+
+// Menüyü açmayanlar da her bölümü görsün: mobil 3x3, masaüstü tek sıra
+const sections = [
+  { label: 'Keşfet', path: 'kesfet', icon: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM20 20l-4-4' },
+  { label: 'Etkinlik', path: 'etkinlik', icon: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4' },
+  {
+    label: 'Sinema',
+    path: 'sinema',
+    icon: 'M4 5h16v14H4zM8 5v14M16 5v14M4 9.5h4M4 14.5h4M16 9.5h4M16 14.5h4',
+  },
+  {
+    label: 'Aktiviteler',
+    path: 'aktivite',
+    icon: 'M5 5h14v14H5zM9 9h.01M15 9h.01M12 12h.01M9 15h.01M15 15h.01',
+  },
+  {
+    label: 'Plan yap',
+    path: 'plan',
+    icon: 'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7L12 3Z',
+  },
+  {
+    label: 'Rotalar',
+    path: 'rotalar',
+    icon: 'M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM8 17h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6',
+  },
+  {
+    label: 'Gezilecek',
+    path: 'gezilecek',
+    icon: 'M4 20h16M4 9l8-5 8 5zM6 9v8M10 9v8M14 9v8M18 9v8M5 17h14',
+  },
+  { label: 'Günübirlik', path: 'gunubirlik', icon: 'M3 19 9.5 7l4 7.2L15.5 11 21 19z' },
+  {
+    label: 'Gizli cevher',
+    path: 'gizli-cevherler',
+    icon: 'M7 4h10l4 5-9 11L3 9zM3 9h18M9 9l3 11 3-11',
+  },
+].map((x) => ({ ...x, href: `${base}/ankara/${x.path}/` }));
 
 // Tüm seanslar basılır; saati geçenleri alttaki betik tarayıcıda eler
 // Saatsiz, süren sergiler "yaklaşan" sayılmaz; onlar Etkinlik sayfasında tarih aralığıyla görünür.
@@ -37,7 +74,7 @@ const sessions = ankaraEvents
   jsonLd={websiteJsonLd}
   activeNav="ana"
 >
-  <div class="grid gap-10 pt-2 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-center lg:gap-16 lg:py-8">
+  <div class="grid gap-8 pt-2 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-center lg:gap-x-16 lg:gap-y-10 lg:py-8">
     <section aria-labelledby="ana-baslik" class="min-w-0">
       <h1
         id="ana-baslik"
@@ -61,6 +98,33 @@ const sessions = ankaraEvents
         ))}
       </nav>
     </section>
+
+    <nav aria-label="Bölümler" class="min-w-0 lg:col-span-2 lg:row-start-2">
+      <ul class="grid grid-cols-3 gap-2 lg:grid-cols-9">
+        {sections.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              class="flex h-[5.5rem] flex-col items-center justify-center gap-2 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] px-1 text-center text-sm font-medium transition-colors hover:border-[var(--color-ink)]"
+            >
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                class="h-6 w-6 text-[var(--color-accent)]"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d={item.icon} />
+              </svg>
+              <span>{item.label}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
 
     {sessions.length > 0 && (
       <section

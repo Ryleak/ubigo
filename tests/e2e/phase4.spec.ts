@@ -207,8 +207,10 @@ test('Gezilecek Yerler, Günübirlik & Gizli Cevherler pages, filters, links, CS
   await page.getByRole('button', { name: 'Tüm kaçamaklar' }).click();
 
   // Filter by Kış + ≤ 60 km
-  await page.getByRole('button', { name: /^Kış \(/i }).click();
-  await page.getByRole('button', { name: '≤ 60 km (Yakın)' }).click();
+  const moreFilters = page.getByRole('button', { name: 'Filtreler', exact: true });
+  if (await moreFilters.isVisible()) await moreFilters.click();
+  await page.getByLabel('Mevsim', { exact: true }).selectOption('kis');
+  await page.getByLabel('Mesafe', { exact: true }).selectOption('60');
   await expect(
     page.getByRole('heading', { name: 'Elmadağ Kayak Merkezi & Kargasekmez' }),
   ).toBeVisible();

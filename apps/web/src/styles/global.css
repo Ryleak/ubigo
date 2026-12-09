@@ -157,7 +157,8 @@ html {
   display: flex;
   gap: 0.75rem;
   overflow-x: auto;
-  scroll-snap-type: x mandatory;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: 1rem;
   scrollbar-width: none;
   overscroll-behavior-x: contain;
 }
@@ -166,6 +167,13 @@ html {
 }
 .rail > * {
   scroll-snap-align: start;
+}
+/* Sağ kenarda solan geçiş: şeridin devamı olduğunu belli eder. */
+@media (max-width: 639px) {
+  .rail-fade {
+    padding-right: 2.5rem;
+    mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
+  }
 }
 /* Masaüstünde fare tekerleği yatay kaydırmaz: şerit alt satıra sarar, hiçbir çip gizli kalmaz. */
 @media (min-width: 640px) {

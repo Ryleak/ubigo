@@ -66,13 +66,19 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 
 ### Izgara ve şeritler
 - Liste ızgarası: mobil 1 sütun, `sm:` 2, `lg:` 3.
-- Ana sayfa menüyü tekrar etmez: solda başlık, arama ve yalnız menüde olmayan kısayollar (Yemek, Kahve, Gece); sağda yaklaşan 4 etkinlik (mobilde alt alta). Bölüm vitrini ve şerit eklenmez.
+- Ana sayfa: solda başlık, arama ve kısayollar (Yemek, Kahve, Gece); sağda yaklaşan 4 etkinlik. Altta (mobilde aramadan hemen sonra) 9 bölümün simgeli kutucukları: mobil 3x3, masaüstü tek sıra. Açıklama metni ve şerit eklenmez.
 - Sayfa genişliği `max-w-6xl`; içerik sola hizalı.
 
 ### Sayfa başlığı
 - Tüm liste sayfaları `components/PageHeader.astro` kullanır: başlık + tek cümlelik açıklama + en fazla 2 metin bağlantısı. Rozet satırı, sayaç rozetleri ve uzun paragraf yok.
 
+### Filtreler
+- Her liste sayfasında aynı parçalar (`components/FilterControls.tsx`): arama, çip sırası, açılır seçimler, sonuç satırı.
+- En önemli ayrım çip sırasıdır; az kullanılanlar (dil, format, mevsim, sıralama) adı içinde yazan açılır seçimdir ve mobilde "Filtreler" düğmesinin ardında durur.
+- Sonuç satırı kaç kayıt kaldığını gösterir; filtre varsa "Filtreleri temizle" çıkar.
+
 ### Gezinme
+- Mobil alt menü: Keşfet, Etkinlik, Plan, Rotalar, Aktiviteler. Favoriler üst çubuktaki kalptedir.
 - Üst menü (`lg:` üstü): tüm bölümler açıkta, "Daha fazla" yok; sonda "Öneri ↗". Mobilde alt menüde olmayanlar "Menü" açılırında. Mobilde üst menü yerine **alt menü** (5 simgeli sekme, `safe-area` boşluklu).
 - Uzun listelerde numaralı sayfalama (`components/Pagination.tsx`, sayfa başı 12, `?s=` URL'de).
 

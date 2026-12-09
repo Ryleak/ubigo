@@ -1,6 +1,7 @@
 import type { ComponentType } from 'preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import BottomSheet from './BottomSheet';
+import { FilterChip, FilterRail } from './FilterControls';
 import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
 import Pagination from './Pagination';
 import type { PlacesMapProps } from './PlacesMap';
@@ -457,13 +458,9 @@ export default function ExploreApp({
   const pageStart = (currentPage - 1) * PAGE_SIZE;
   const visibleResults = results.slice(pageStart, pageStart + PAGE_SIZE);
 
-  const chipBase =
-    'inline-flex h-9 shrink-0 items-center rounded-full px-3.5 text-sm font-medium transition-colors';
-  const chipIdle =
-    'text-[var(--color-muted)] hover:bg-[var(--color-surface-alt)] hover:text-[var(--color-ink)]';
   const chipActive = 'bg-[var(--color-ink)] text-[var(--color-canvas)]';
   const toolBtn =
-    'inline-flex h-9 items-center gap-1.5 rounded-lg border px-3 text-sm font-medium transition-colors';
+    'inline-flex h-10 items-center gap-1.5 rounded-full border px-4 text-sm font-medium transition-colors';
   const toolIdle =
     'border-[var(--color-border)] text-[var(--color-ink)] hover:bg-[var(--color-surface-alt)]';
 
@@ -549,41 +546,30 @@ export default function ExploreApp({
         )}
       </section>
 
-      {/* Kategoriler — mobilde tek satır yatay kaydırma, masaüstünde alt satıra sarar */}
-      <section
-        aria-label="Kategori filtreleri"
-        class="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:overflow-visible sm:px-0"
-      >
-        <div class="flex gap-1 sm:flex-wrap">
-          <button
-            type="button"
-            aria-pressed={filters.category === 'tumu'}
+      <section aria-label="Kategori filtreleri">
+        <FilterRail label="Kategoriler">
+          <FilterChip
+            active={filters.category === 'tumu'}
             onClick={() => updateFilters((p) => ({ ...p, category: 'tumu', subcategory: '' }))}
-            class={`${chipBase} ${filters.category === 'tumu' ? chipActive : chipIdle}`}
           >
             Tümü
-          </button>
-          {Object.entries(CATEGORY_LABELS).map(([id, label]) => {
-            const active = filters.category === id;
-            return (
-              <button
-                key={id}
-                type="button"
-                aria-pressed={active}
-                onClick={() =>
-                  updateFilters((p) => ({
-                    ...p,
-                    category: p.category === id ? 'tumu' : id,
-                    subcategory: '',
-                  }))
-                }
-                class={`${chipBase} ${active ? chipActive : chipIdle}`}
-              >
-                {label}
-              </button>
-            );
-          })}
-        </div>
+          </FilterChip>
+          {Object.entries(CATEGORY_LABELS).map(([id, label]) => (
+            <FilterChip
+              key={id}
+              active={filters.category === id}
+              onClick={() =>
+                updateFilters((p) => ({
+                  ...p,
+                  category: p.category === id ? 'tumu' : id,
+                  subcategory: '',
+                }))
+              }
+            >
+              {label}
+            </FilterChip>
+          ))}
+        </FilterRail>
       </section>
 
       {/* Araç çubuğu */}
@@ -632,7 +618,7 @@ export default function ExploreApp({
               const value = (e.currentTarget as HTMLSelectElement).value as SortMode;
               updateFilters((p) => ({ ...p, sort: value }));
             }}
-            class="h-9 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 text-sm text-[var(--color-ink)]"
+            class="h-10 rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] px-3.5 text-sm text-[var(--color-ink)]"
           >
             <option value="akilli">Önerilen</option>
             <option value="mesafe">En yakın</option>
@@ -666,13 +652,13 @@ export default function ExploreApp({
           <div
             role="group"
             aria-label="Görünüm seçimi"
-            class="inline-flex h-9 rounded-lg border border-[var(--color-border)] p-0.5"
+            class="inline-flex h-10 rounded-full border border-[var(--color-border)] p-0.5"
           >
             <button
               type="button"
               aria-pressed={viewMode === 'list'}
               onClick={() => setViewMode('list')}
-              class={`rounded-md px-3 text-sm font-medium ${
+              class={`rounded-full px-3.5 text-sm font-medium ${
                 viewMode === 'list'
                   ? chipActive
                   : 'text-[var(--color-muted)] hover:text-[var(--color-ink)]'
@@ -684,7 +670,7 @@ export default function ExploreApp({
               type="button"
               aria-pressed={viewMode === 'map'}
               onClick={handleSwitchToMap}
-              class={`rounded-md px-3 text-sm font-medium ${
+              class={`rounded-full px-3.5 text-sm font-medium ${
                 viewMode === 'map'
                   ? chipActive
                   : 'text-[var(--color-muted)] hover:text-[var(--color-ink)]'
@@ -705,7 +691,7 @@ export default function ExploreApp({
               type="button"
               onClick={chip.onRemove}
               aria-label={`${chip.label} filtresini kaldır`}
-              class="inline-flex h-8 items-center gap-1.5 rounded-full bg-[var(--color-surface-alt)] px-3 text-xs font-medium text-[var(--color-ink)] hover:bg-[var(--color-border)]"
+              class="inline-flex h-10 items-center gap-1.5 rounded-full bg-[var(--color-surface-alt)] px-3 text-xs font-medium text-[var(--color-ink)] hover:bg-[var(--color-border)]"
             >
               <span>{chip.label}</span>
               <span aria-hidden="true" class="text-[var(--color-muted)]">

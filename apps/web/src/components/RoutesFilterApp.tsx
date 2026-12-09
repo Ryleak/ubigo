@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { RouteItem } from '../lib/data';
 import { matchesQuery } from '../lib/search';
+import { FilterChip, FilterRail, FilterSelect, ResultBar } from './FilterControls';
 import SearchField from './SearchField';
 import { TRAVEL_MODE_LABELS, formatDuration } from '../lib/labels';
 import {
@@ -92,99 +93,55 @@ export default function RoutesFilterApp({ routes, base, city = 'ankara' }: Route
   return (
     <div class="space-y-6">
       <section aria-label="Rota filtreleri" class="space-y-3">
-        <SearchField
-          id="rota-ara"
-          label="Rotalarda ara"
-          value={query}
-          onInput={setQuery}
-          placeholder="Rota, durak ya da semt ara (Ulus, Hamamönü…)"
-        />
-        <div class="rail -mx-4 items-center gap-2 px-4 sm:mx-0 sm:px-0">
-          <button
-            type="button"
-            aria-pressed={theme === 'tumu'}
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-center">
+          <SearchField
+            id="rota-ara"
+            label="Rotalarda ara"
+            value={query}
+            onInput={setQuery}
+            placeholder="Rota, durak ya da semt ara"
+            class="flex-1"
+          />
+          <FilterSelect
+            id="rota-ulasim"
+            label="Ulaşım"
+            value={mode}
+            onChange={(v) => setMode(v as 'tumu' | RouteTravelMode)}
+            options={(['tumu', 'walking', 'transit', 'driving'] as const).map((m) => ({
+              value: m,
+              label: m === 'tumu' ? 'Hepsi' : TRAVEL_MODE_LABELS[m],
+            }))}
+            class="sm:w-56"
+          />
+        </div>
+        <FilterRail label="Tema">
+          <FilterChip
+            active={theme === 'tumu'}
             onClick={() => setTheme('tumu')}
-            class={`inline-flex min-h-10 shrink-0 items-center rounded-full border px-3.5 text-sm font-medium transition-colors ${
-              theme === 'tumu'
-                ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                : 'border-[var(--color-border)] bg-[var(--color-surface-alt)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-            }`}
+            count={routes.length}
           >
-            Tüm Temalar ({routes.length})
-          </button>
-
-          {availableThemes.map((t) => {
-            const count = routes.filter((r) => r.theme === t).length;
-            const active = theme === t;
-            return (
-              <button
-                key={t}
-                type="button"
-                aria-pressed={active}
-                onClick={() => setTheme(active ? 'tumu' : t)}
-                class={`inline-flex min-h-10 shrink-0 items-center rounded-full border px-3.5 text-sm font-medium transition-colors ${
-                  active
-                    ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                    : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-                }`}
-              >
-                {ROUTE_THEME_LABELS[t]} ({count})
-              </button>
-            );
-          })}
-        </div>
-
-        <div class="flex flex-wrap items-center justify-between gap-3 border-y border-[var(--color-border)] py-3">
-          <div class="rail -mx-4 items-center gap-2 px-4 sm:mx-0 sm:px-0 -mx-0 w-full sm:w-auto">
-            {(['tumu', 'walking', 'transit', 'driving'] as const).map((m) => {
-              const active = mode === m;
-              const label = m === 'tumu' ? 'Tüm Ulaşım' : TRAVEL_MODE_LABELS[m];
-              return (
-                <button
-                  key={m}
-                  type="button"
-                  aria-pressed={active}
-                  onClick={() => setMode(m)}
-                  class={`inline-flex min-h-10 shrink-0 items-center rounded-xl border px-3 text-sm font-medium transition-colors ${
-                    active
-                      ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                      : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-muted)] hover:border-[var(--color-ink)] hover:text-[var(--color-ink)]'
-                  }`}
-                >
-                  {label}
-                </button>
-              );
-            })}
-
-            <button
-              type="button"
-              aria-pressed={guestOnly}
-              onClick={() => setGuestOnly((v) => !v)}
-              class={`inline-flex min-h-10 shrink-0 items-center rounded-xl border px-3 text-sm font-medium transition-colors ${
-                guestOnly
-                  ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                  : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-muted)] hover:border-[var(--color-ink)] hover:text-[var(--color-ink)]'
-              }`}
+            Tümü
+          </FilterChip>
+          <FilterChip active={guestOnly} onClick={() => setGuestOnly((v) => !v)}>
+            İlk Kez Gelenler
+          </FilterChip>
+          {availableThemes.map((t) => (
+            <FilterChip
+              key={t}
+              active={theme === t}
+              onClick={() => setTheme(theme === t ? 'tumu' : t)}
+              count={routes.filter((r) => r.theme === t).length}
             >
-              İlk Kez Gelenler
-            </button>
-          </div>
-
-          <div class="flex items-center gap-3 text-xs text-[var(--color-muted)]">
-            <span role="status" aria-live="polite">
-              <strong class="font-semibold text-[var(--color-ink)]">{filtered.length}</strong> rota
-            </span>
-            {hasActiveFilter && (
-              <button
-                type="button"
-                onClick={resetFilters}
-                class="font-semibold text-[var(--color-accent-ink)] hover:underline"
-              >
-                Temizle
-              </button>
-            )}
-          </div>
-        </div>
+              {ROUTE_THEME_LABELS[t]}
+            </FilterChip>
+          ))}
+        </FilterRail>
+        <ResultBar
+          count={filtered.length}
+          noun="rota"
+          hasFilter={hasActiveFilter}
+          onReset={resetFilters}
+        />
       </section>
 
       {filtered.length === 0 ? (

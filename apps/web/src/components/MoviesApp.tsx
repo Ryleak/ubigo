@@ -13,7 +13,9 @@ import {
   type MovieSectionTab,
   type MovieSortOption,
 } from '../lib/movies';
+import { FilterChip, FilterPanel, FilterRail, FilterSelect, ResultBar } from './FilterControls';
 import MoviePoster from './MoviePoster';
+import SearchField from './SearchField';
 
 export interface MoviesAppProps {
   movies: readonly MovieItem[];
@@ -147,6 +149,13 @@ export default function MoviesApp({ movies, base }: MoviesAppProps) {
     language !== 'tumu' ||
     query.trim().length > 0;
 
+  // Seansı çok olan salon listenin başında; seansı olmayanlar sonda.
+  const sortedHalls = [...ANKARA_CINEMA_HALLS].sort(
+    (a, b) =>
+      (hallCounts.get(b.cinemaId) ?? 0) - (hallCounts.get(a.cinemaId) ?? 0) ||
+      a.name.localeCompare(b.name, 'tr'),
+  );
+
   const sectionTabs: Array<{ id: MovieSectionTab; label: string; count: number }> = [
     { id: 'all', label: 'Tümü', count: counts.all },
     { id: 'vizyonda', label: 'Vizyondakiler', count: counts.vizyonda },
@@ -157,164 +166,104 @@ export default function MoviesApp({ movies, base }: MoviesAppProps) {
 
   return (
     <div class="space-y-8">
-      {/* Section Tabs + Search & Filters */}
-      <section aria-label="Sinema filtreleri" class="space-y-4">
-        <div
-          class="rail -mx-4 items-center gap-2 px-4 sm:mx-0 sm:px-0"
-          role="group"
-          aria-label="Vizyon bölümleri"
-        >
-          {sectionTabs.map((tab) => {
-            const active = section === tab.id;
-            return (
-              <button
-                type="button"
-                aria-pressed={active}
-                onClick={() => setSection(tab.id)}
-                class={`inline-flex min-h-10 items-center gap-1.5 rounded-full border px-3.5 text-sm font-semibold transition-colors ${
-                  active
-                    ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                    : 'border-[var(--color-border)] bg-[var(--color-surface-alt)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-                }`}
-              >
-                <span>{tab.label}</span>
-                <span class={active ? '' : 'text-[var(--color-muted)]'}>({tab.count})</span>
-              </button>
-            );
-          })}
-        </div>
-
-        <div class="grid grid-cols-2 gap-2 lg:grid-cols-4">
-          <div class="col-span-2 lg:col-span-1">
-            <label for="film-ara" class="sr-only">
-              Film veya salon ara
-            </label>
-            <input
-              id="film-ara"
-              type="search"
-              value={query}
-              onInput={(e) => setQuery((e.currentTarget as HTMLInputElement).value)}
-              placeholder="Film veya salon ara"
-              class="h-12 w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-3 text-sm text-[var(--color-ink)]"
-            />
-          </div>
-
-          <div>
-            <label for="film-salon" class="sr-only">
-              Sinema Salonu
-            </label>
-            <select
+      <section aria-label="Sinema filtreleri" class="space-y-3">
+        <SearchField
+          id="film-ara"
+          label="Film veya salon ara"
+          value={query}
+          onInput={setQuery}
+          placeholder="Film veya salon ara"
+        />
+        <FilterRail label="Vizyon bölümleri">
+          {sectionTabs.map((tab) => (
+            <FilterChip
+              key={tab.id}
+              active={section === tab.id}
+              onClick={() => setSection(tab.id)}
+              count={tab.count}
+            >
+              {tab.label}
+            </FilterChip>
+          ))}
+        </FilterRail>
+        <FilterPanel
+          activeCount={
+            [genre !== 'tumu', language !== 'tumu', format !== 'tumu', sort !== 'featured'].filter(
+              Boolean,
+            ).length
+          }
+          primary={
+            <FilterSelect
               id="film-salon"
+              label="Salon"
               value={cinemaId}
-              onChange={(e) => setCinemaId((e.currentTarget as HTMLSelectElement).value)}
-              class="h-12 w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-3 text-sm text-[var(--color-ink)]"
-            >
-              <option value="tumu">Tüm salonlar</option>
-              {ANKARA_CINEMA_HALLS.map((h) => (
-                <option value={h.cinemaId}>
-                  {h.name} ({hallCounts.get(h.cinemaId) ?? 0})
-                </option>
-              ))}
-            </select>
-          </div>
-
-          <div>
-            <label for="film-tur" class="sr-only">
-              Tür
-            </label>
-            <select
-              id="film-tur"
-              value={genre}
-              onChange={(e) => setGenre((e.currentTarget as HTMLSelectElement).value)}
-              class="h-12 w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-3 text-sm text-[var(--color-ink)]"
-            >
-              <option value="tumu">Tüm Türler</option>
-              {counts.genres.map((g) => (
-                <option value={g}>{g}</option>
-              ))}
-            </select>
-          </div>
-
-          <div class="col-span-2 lg:col-span-1">
-            <label for="film-sirala" class="sr-only">
-              Sıralama
-            </label>
-            <select
-              id="film-sirala"
-              value={sort}
-              onChange={(e) =>
-                setSort((e.currentTarget as HTMLSelectElement).value as MovieSortOption)
-              }
-              class="h-12 w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-3 text-sm text-[var(--color-ink)]"
-            >
-              <option value="featured">Önerilen</option>
-              <option value="rating">En yüksek puan</option>
-              <option value="release">En yeni</option>
-              <option value="title">A–Z</option>
-            </select>
-          </div>
-        </div>
-
-        {/* Format & Language Quick Chips */}
-        <div class="rail -mx-4 items-center gap-2 px-4 sm:mx-0 sm:px-0">
-          <span class="text-xs font-semibold text-[var(--color-muted)]">Format:</span>
-          {FORMAT_OPTIONS.map((fmt) => {
-            const active = format === fmt;
-            return (
-              <button
-                type="button"
-                aria-pressed={active}
-                onClick={() => setFormat(active ? 'tumu' : fmt)}
-                class={`inline-flex min-h-10 items-center rounded-lg border px-2.5 text-sm font-medium ${
-                  active
-                    ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                    : 'border-[var(--color-border)] bg-[var(--color-surface-alt)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-                }`}
-              >
-                {fmt}
-              </button>
-            );
-          })}
-
-          <span class="ml-1 text-xs font-semibold text-[var(--color-muted)]">Dil:</span>
-          {(Object.entries(LANGUAGE_LABELS) as Array<[keyof typeof LANGUAGE_LABELS, string]>).map(
-            ([langKey, langLabel]) => {
-              const active = language === langKey;
-              return (
-                <button
-                  type="button"
-                  aria-pressed={active}
-                  onClick={() => setLanguage(active ? 'tumu' : langKey)}
-                  class={`inline-flex min-h-10 items-center rounded-lg border px-2.5 text-sm font-medium ${
-                    active
-                      ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                      : 'border-[var(--color-border)] bg-[var(--color-surface-alt)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-                  }`}
-                >
-                  {langLabel}
-                </button>
-              );
-            },
-          )}
-
-          {hasFilters && (
-            <button
-              type="button"
-              onClick={resetAll}
-              class="ml-auto inline-flex min-h-10 items-center rounded-lg border border-[var(--color-border)] px-3 text-sm font-medium text-[var(--color-accent-ink)] hover:border-[var(--color-ink)]"
-            >
-              Filtreleri temizle
-            </button>
-          )}
-        </div>
+              onChange={setCinemaId}
+              options={[
+                { value: 'tumu', label: 'Tüm salonlar' },
+                ...sortedHalls.map((h) => ({
+                  value: h.cinemaId,
+                  label: `${h.name} (${hallCounts.get(h.cinemaId) ?? 0})`,
+                })),
+              ]}
+              class="sm:w-56"
+            />
+          }
+        >
+          <FilterSelect
+            id="film-tur"
+            class="sm:w-44"
+            label="Tür"
+            value={genre}
+            onChange={setGenre}
+            options={[
+              { value: 'tumu', label: 'Tüm türler' },
+              ...counts.genres.map((g) => ({ value: g, label: g })),
+            ]}
+          />
+          <FilterSelect
+            id="film-dil"
+            class="sm:w-44"
+            label="Dil"
+            value={language}
+            onChange={setLanguage}
+            options={[
+              { value: 'tumu', label: 'Hepsi' },
+              ...Object.entries(LANGUAGE_LABELS).map(([value, label]) => ({ value, label })),
+            ]}
+          />
+          <FilterSelect
+            id="film-format"
+            class="sm:w-44"
+            label="Format"
+            value={format}
+            onChange={setFormat}
+            options={[
+              { value: 'tumu', label: 'Hepsi' },
+              ...FORMAT_OPTIONS.map((f) => ({ value: f, label: f })),
+            ]}
+          />
+          <FilterSelect
+            id="film-sirala"
+            class="sm:w-44"
+            label="Sırala"
+            value={sort}
+            defaultValue="featured"
+            onChange={(v) => setSort(v as MovieSortOption)}
+            options={[
+              { value: 'featured', label: 'Önerilen' },
+              { value: 'rating', label: 'En yüksek puan' },
+              { value: 'release', label: 'En yeni' },
+              { value: 'title', label: 'A’dan Z’ye' },
+            ]}
+          />
+        </FilterPanel>
+        <ResultBar
+          count={results.length}
+          noun="film listeleniyor"
+          hasFilter={hasFilters}
+          onReset={resetAll}
+        />
       </section>
-
-      {/* Live Status Bar */}
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <p role="status" aria-live="polite" class="text-sm font-semibold text-[var(--color-ink)]">
-          {results.length} film listeleniyor
-        </p>
-      </div>
 
       {/* Movie Grid */}
       {results.length === 0 ? (

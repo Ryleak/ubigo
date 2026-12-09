@@ -4,6 +4,7 @@ import { SEASON_LABELS } from '../lib/labels';
 import { buildDirectionsLinks } from '../lib/geo';
 import { matchesQuery } from '../lib/search';
 import { isSafeHttpsUrl } from '../lib/site';
+import { FilterChip, FilterPanel, FilterRail, FilterSelect, ResultBar } from './FilterControls';
 import SearchField from './SearchField';
 import {
   CAMP_DOG_LABELS,
@@ -36,12 +37,6 @@ const DEFAULT_ANKARA_ROUTE_LINKS: Record<string, string> = {
   beypazari: 'beypazari-gunubirlik-rotasi',
   'golbasi-eymir-mogan': 'golbasi-mogan-eymir-rotasi',
 };
-
-const CHIP_BASE =
-  'inline-flex min-h-10 shrink-0 items-center rounded-full border px-3.5 text-sm font-medium transition-colors';
-const CHIP_ON = 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]';
-const CHIP_OFF =
-  'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-ink)] hover:border-[var(--color-ink)]';
 
 function officialLinkLabel(url: string): string {
   return new URL(url).hostname.endsWith('wikipedia.org') ? 'Bilgi ↗' : 'Resmî sayfa ↗';
@@ -126,161 +121,99 @@ export default function DaytripsFilterApp({
           label="Günübirlik yerlerde ara"
           value={query}
           onInput={setQuery}
-          placeholder="Yer, ilçe ya da etkinlik ara (göl, kamp, termal…)"
+          placeholder="Göl, kamp, termal ya da ilçe ara"
         />
-        <div class="rail -mx-4 items-center gap-2 px-4 sm:mx-0 sm:px-0">
-          <span class="mr-1 text-sm font-medium text-[var(--color-muted)]">Tür:</span>
-          <button
-            type="button"
-            aria-pressed={!isCamp}
+        <FilterPanel
+          activeCount={[filter.season !== 'tumu', sortBy !== 'distance'].filter(Boolean).length}
+          primary={
+            <FilterSelect
+              id="gunubirlik-mesafe"
+              class="sm:w-48"
+              label="Mesafe"
+              value={filter.distance}
+              onChange={(v) => update({ distance: v as DaytripDistanceBucket })}
+              options={[
+                { value: 'tumu', label: 'Hepsi' },
+                { value: '60', label: 'En fazla 60 km' },
+                { value: '100', label: 'En fazla 100 km' },
+                { value: '101', label: '100 km’den uzak' },
+              ]}
+            />
+          }
+        >
+          <FilterSelect
+            id="gunubirlik-mevsim"
+            class="sm:w-48"
+            label="Mevsim"
+            value={filter.season}
+            onChange={(v) => update({ season: v as 'tumu' | DaytripSeason })}
+            options={[
+              { value: 'tumu', label: 'Hepsi' },
+              ...(Object.keys(SEASON_LABELS) as DaytripSeason[]).map((key) => ({
+                value: key,
+                label: `${SEASON_LABELS[key]} (${daytrips.filter((t) => t.bestSeasons.includes(key)).length})`,
+              })),
+            ]}
+          />
+          <FilterSelect
+            id="gunubirlik-sirala"
+            label="Sırala"
+            value={sortBy}
+            defaultValue="distance"
+            onChange={(v) => setSortBy(v as DaytripSort)}
+            options={[
+              { value: 'distance', label: 'En yakın' },
+              { value: 'drive', label: 'En kısa yol' },
+            ]}
+            class="sm:w-48"
+          />
+        </FilterPanel>
+        <FilterRail label="Tür">
+          <FilterChip
+            active={!isCamp}
             onClick={() => update({ mode: 'tumu', campType: 'tumu', freeOnly: false })}
-            class={`${CHIP_BASE} ${!isCamp ? CHIP_ON : CHIP_OFF}`}
           >
             Tüm kaçamaklar
-          </button>
-          <button
-            type="button"
-            aria-pressed={isCamp}
+          </FilterChip>
+          <FilterChip
+            active={isCamp}
+            count={campTrips.length}
             onClick={() =>
               isCamp
                 ? update({ mode: 'tumu', campType: 'tumu', freeOnly: false })
                 : update({ mode: 'kamp' })
             }
-            class={`${CHIP_BASE} ${isCamp ? CHIP_ON : CHIP_OFF}`}
           >
-            Kamp ({campTrips.length})
-          </button>
-        </div>
-
+            Kamp
+          </FilterChip>
+        </FilterRail>
         {isCamp && (
-          <div class="rail -mx-4 items-center gap-2 px-4 sm:mx-0 sm:px-0">
-            <span class="mr-1 text-sm font-medium text-[var(--color-muted)]">Kamp türü:</span>
-            <button
-              type="button"
-              aria-pressed={filter.campType === 'tumu'}
-              onClick={() => update({ campType: 'tumu' })}
-              class={`${CHIP_BASE} ${filter.campType === 'tumu' ? CHIP_ON : CHIP_OFF}`}
-            >
-              Hepsi
-            </button>
-            {campTypeCounts.map(([type, count]) => {
-              const active = filter.campType === type;
-              return (
-                <button
-                  key={type}
-                  type="button"
-                  aria-pressed={active}
-                  onClick={() => update({ campType: active ? 'tumu' : type })}
-                  class={`${CHIP_BASE} ${active ? CHIP_ON : CHIP_OFF}`}
-                >
-                  {CAMP_TYPE_LABELS[type]} ({count})
-                </button>
-              );
-            })}
-            <button
-              type="button"
-              aria-pressed={filter.freeOnly}
+          <FilterRail label="Kamp türü">
+            <FilterChip
+              active={filter.freeOnly}
+              count={freeCampCount}
               onClick={() => update({ freeOnly: !filter.freeOnly })}
-              class={`${CHIP_BASE} ${filter.freeOnly ? CHIP_ON : CHIP_OFF}`}
             >
-              Ücretsiz ({freeCampCount})
-            </button>
-          </div>
+              Ücretsiz
+            </FilterChip>
+            {campTypeCounts.map(([type, count]) => (
+              <FilterChip
+                key={type}
+                active={filter.campType === type}
+                count={count}
+                onClick={() => update({ campType: filter.campType === type ? 'tumu' : type })}
+              >
+                {CAMP_TYPE_LABELS[type]}
+              </FilterChip>
+            ))}
+          </FilterRail>
         )}
-
-        <div class="rail -mx-4 items-center gap-2 px-4 sm:mx-0 sm:px-0">
-          <span class="mr-1 text-sm font-medium text-[var(--color-muted)]">Mevsim:</span>
-          <button
-            type="button"
-            aria-pressed={filter.season === 'tumu'}
-            onClick={() => update({ season: 'tumu' })}
-            class={`${CHIP_BASE} ${
-              filter.season === 'tumu'
-                ? CHIP_ON
-                : 'border-[var(--color-border)] bg-[var(--color-surface-alt)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-            }`}
-          >
-            Tümü ({daytrips.length})
-          </button>
-
-          {(Object.keys(SEASON_LABELS) as DaytripSeason[]).map((key) => {
-            const count = daytrips.filter((t) => t.bestSeasons.includes(key)).length;
-            const active = filter.season === key;
-            return (
-              <button
-                key={key}
-                type="button"
-                aria-pressed={active}
-                onClick={() => update({ season: active ? 'tumu' : key })}
-                class={`${CHIP_BASE} ${active ? CHIP_ON : CHIP_OFF}`}
-              >
-                {SEASON_LABELS[key]} ({count})
-              </button>
-            );
-          })}
-        </div>
-
-        <div class="flex flex-wrap items-center justify-between gap-3 border-y border-[var(--color-border)] py-3">
-          <div class="flex flex-wrap items-center gap-2">
-            <span class="mr-1 text-sm font-medium text-[var(--color-muted)]">Mesafe:</span>
-            {(
-              [
-                ['tumu', 'Tümü'],
-                ['60', '≤ 60 km (Yakın)'],
-                ['100', '≤ 100 km'],
-                ['101', '100+ km (Tam Gün)'],
-              ] as [DaytripDistanceBucket, string][]
-            ).map(([val, label]) => {
-              const active = filter.distance === val;
-              return (
-                <button
-                  key={val}
-                  type="button"
-                  aria-pressed={active}
-                  onClick={() => update({ distance: val })}
-                  class={`inline-flex min-h-10 shrink-0 items-center rounded-xl border px-3 text-sm font-medium transition-colors ${
-                    active
-                      ? CHIP_ON
-                      : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-muted)] hover:border-[var(--color-ink)] hover:text-[var(--color-ink)]'
-                  }`}
-                >
-                  {label}
-                </button>
-              );
-            })}
-          </div>
-
-          <div class="flex flex-wrap items-center gap-3 text-xs">
-            <label class="flex items-center gap-2 text-[var(--color-muted)]">
-              <span>Sırala:</span>
-              <select
-                value={sortBy}
-                onChange={(e) =>
-                  setSortBy((e.currentTarget as HTMLSelectElement).value as DaytripSort)
-                }
-                class="min-h-10 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 text-sm font-medium text-[var(--color-ink)]"
-              >
-                <option value="distance">Mesafe (km)</option>
-                <option value="drive">Sürüş süresi (dk)</option>
-              </select>
-            </label>
-
-            <span role="status" aria-live="polite" class="text-[var(--color-muted)]">
-              <strong class="font-semibold text-[var(--color-ink)]">{filtered.length}</strong>{' '}
-              {isCamp ? 'kamp yeri' : 'kaçamak'}
-            </span>
-
-            {hasFilter && (
-              <button
-                type="button"
-                onClick={resetFilters}
-                class="font-semibold text-[var(--color-accent-ink)] hover:underline"
-              >
-                Temizle
-              </button>
-            )}
-          </div>
-        </div>
+        <ResultBar
+          count={filtered.length}
+          noun={isCamp ? 'kamp yeri' : 'kaçamak'}
+          hasFilter={hasFilter}
+          onReset={resetFilters}
+        />
 
         {isCamp && (
           <p class="text-xs leading-relaxed text-[var(--color-muted)]">

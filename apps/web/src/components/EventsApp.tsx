@@ -21,6 +21,7 @@ import { isSafeHttpsUrl } from '../lib/site';
 import { getWeatherForEventHour, type WeatherForecastData } from '../lib/weather';
 import { neighborhoodSlugs, parseNeighborhoodParam } from '../lib/semt';
 import EventPosterShare from './EventPosterShare';
+import { FilterChip, FilterPanel, FilterRail, FilterSelect, ResultBar } from './FilterControls';
 import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
 
 export interface EventsAppProps {
@@ -198,7 +199,7 @@ export default function EventsApp({ events, weather, neighborhoods, base }: Even
             type="search"
             value={query}
             onInput={(e) => setQuery((e.target as HTMLInputElement).value)}
-            placeholder="Tiyatro, konser, CSO, salsa…"
+            placeholder="Etkinlik, sanatçı ya da mekan ara"
             class="h-12 w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] pr-3.5 pl-10 text-[var(--color-ink)] placeholder:text-[var(--color-muted)] focus:border-[var(--color-ink)] focus:outline-none"
           />
         </div>
@@ -234,159 +235,96 @@ export default function EventsApp({ events, weather, neighborhoods, base }: Even
       </section>
       {gpsStatus && <p class="-mt-3 text-sm text-[var(--color-muted)]">{gpsStatus}</p>}
 
-      {/* Zaman: hızlı seçimler + 7 gün, tek kaydırmalı şerit */}
-      <section aria-label="7 günlük etkinlik takvimi" class="rail -mx-4 gap-2 px-4 sm:mx-0 sm:px-0">
-        {(
-          [
-            { id: 'all', label: 'Tümü', aria: 'Tümü' },
-            { id: 'today', label: 'Bugün', aria: 'Bugün' },
-            { id: 'tonight', label: 'Bu akşam', aria: 'Bu akşam (18:00+)' },
-            { id: 'tomorrow', label: 'Yarın', aria: 'Yarın' },
-            { id: 'weekend', label: 'Hafta sonu', aria: 'Bu hafta sonu' },
-          ] as const
-        ).map((pill) => {
-          const active = timeWindow === pill.id;
-          return (
-            <button
+      {/* Zaman: hızlı seçimler + 7 gün */}
+      <section aria-label="Etkinlik filtreleri" class="space-y-3">
+        <FilterRail label="7 günlük etkinlik takvimi">
+          {(
+            [
+              { id: 'all', label: 'Tüm tarihler', aria: 'Tüm tarihler' },
+              { id: 'today', label: 'Bugün', aria: 'Bugün' },
+              { id: 'tonight', label: 'Bu akşam', aria: 'Bu akşam (18:00+)' },
+              { id: 'tomorrow', label: 'Yarın', aria: 'Yarın' },
+              { id: 'weekend', label: 'Hafta sonu', aria: 'Bu hafta sonu' },
+            ] as const
+          ).map((pill) => (
+            <FilterChip
               key={pill.id}
-              type="button"
-              aria-pressed={active}
-              aria-label={pill.aria}
-              onClick={() => setTimeWindow(active && pill.id !== 'all' ? 'all' : pill.id)}
-              class={`inline-flex h-10 shrink-0 items-center rounded-full px-4 text-sm font-medium transition-colors ${
-                active
-                  ? 'bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                  : 'border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-              }`}
+              active={timeWindow === pill.id}
+              ariaLabel={pill.aria}
+              onClick={() =>
+                setTimeWindow(timeWindow === pill.id && pill.id !== 'all' ? 'all' : pill.id)
+              }
             >
               {pill.label}
-            </button>
-          );
-        })}
-        <span aria-hidden="true" class="my-2 w-px shrink-0 bg-[var(--color-border)]" />
-        {sevenDayStrip.map((day) => {
-          const key: TimeWindowFilter = `day:${day.dateKey}`;
-          const active = timeWindow === key;
-          return (
-            <button
-              key={day.dateKey}
-              type="button"
-              aria-pressed={active}
-              onClick={() => setTimeWindow(active ? 'all' : key)}
-              class={`flex h-10 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-sm transition-colors ${
-                active
-                  ? 'bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                  : 'border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-              }`}
-            >
-              <span class="font-medium">
-                {day.weekdayShort} {day.dayNum}
-              </span>
-              <span class={active ? 'opacity-70' : 'text-[var(--color-muted)]'}>{day.count}</span>
-            </button>
-          );
-        })}
-      </section>
-
-      {/* Türler + ücretsiz/yeni */}
-      <section aria-label="Etkinlik türleri" class="rail -mx-4 -mt-2 gap-1 px-4 sm:mx-0 sm:px-0">
-        <button
-          type="button"
-          aria-pressed={eventType === 'tumu'}
-          onClick={() => setEventType('tumu')}
-          class={`inline-flex h-9 shrink-0 items-center rounded-full px-3.5 text-sm font-medium ${
-            eventType === 'tumu'
-              ? 'bg-[var(--color-surface-alt)] text-[var(--color-ink)]'
-              : 'text-[var(--color-muted)] hover:text-[var(--color-ink)]'
-          }`}
-        >
-          Tüm Türler
-        </button>
-        {typeCounts.map((t) => {
-          const active = eventType === t.id;
-          return (
-            <button
-              key={t.id}
-              type="button"
-              aria-pressed={active}
-              onClick={() => setEventType(active ? 'tumu' : t.id)}
-              class={`inline-flex h-9 shrink-0 items-center rounded-full px-3.5 text-sm font-medium ${
-                active
-                  ? 'bg-[var(--color-surface-alt)] text-[var(--color-ink)]'
-                  : 'text-[var(--color-muted)] hover:text-[var(--color-ink)]'
-              }`}
-            >
-              {t.label} ({t.count})
-            </button>
-          );
-        })}
-      </section>
-
-      {/* Araç çubuğu */}
-      <section
-        aria-label="Sonuçlar ve sıralama"
-        class="flex flex-wrap items-center justify-between gap-2 border-y border-[var(--color-border)] py-3"
-      >
-        <p role="status" aria-live="polite" class="text-sm text-[var(--color-muted)]">
-          <strong class="font-semibold text-[var(--color-ink)]">{results.length}</strong> etkinlik
-          listeleniyor
-        </p>
-        <div class="flex flex-wrap items-center gap-2">
-          <button
-            type="button"
-            aria-pressed={freeOnly}
-            onClick={() => setFreeOnly((v) => !v)}
-            class={`inline-flex h-9 items-center rounded-lg border px-3 text-sm font-medium ${
-              freeOnly
-                ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                : 'border-[var(--color-border)] text-[var(--color-ink)] hover:bg-[var(--color-surface-alt)]'
-            }`}
-          >
-            Ücretsiz
-          </button>
-          <button
-            type="button"
-            aria-pressed={newlyAnnouncedOnly}
-            onClick={() => setNewlyAnnouncedOnly((v) => !v)}
-            aria-label="Yeni duyuruldu (48 sa)"
-            class={`inline-flex h-9 items-center rounded-lg border px-3 text-sm font-medium ${
-              newlyAnnouncedOnly
-                ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                : 'border-[var(--color-border)] text-[var(--color-ink)] hover:bg-[var(--color-surface-alt)]'
-            }`}
-          >
-            Yeni
-          </button>
-          <label for="etkinlik-sirala" class="sr-only">
-            Sırala
-          </label>
-          <select
-            id="etkinlik-sirala"
-            value={sort}
-            onChange={(e) =>
-              setSort((e.target as HTMLSelectElement).value as 'date' | 'distance' | 'price')
-            }
-            class="h-9 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 text-sm text-[var(--color-ink)]"
-          >
-            <option value="date">Tarihe göre</option>
-            <option value="price">En uygun</option>
-            <option value="distance">En yakın</option>
-          </select>
-        </div>
-        {(icsFeedback || hasFilters) && (
-          <div class="flex w-full flex-wrap items-center gap-3 text-sm">
-            {icsFeedback && <span class="text-[var(--color-free-ink)]">{icsFeedback}</span>}
-            {hasFilters && (
-              <button
-                type="button"
-                onClick={resetAll}
-                class="font-medium text-[var(--color-accent-ink)] hover:underline"
+            </FilterChip>
+          ))}
+          {/* İlk iki gün Bugün ve Yarın çiplerinde zaten var */}
+          {sevenDayStrip.slice(2).map((day) => {
+            const key: TimeWindowFilter = `day:${day.dateKey}`;
+            return (
+              <FilterChip
+                key={day.dateKey}
+                active={timeWindow === key}
+                count={day.count}
+                onClick={() => setTimeWindow(timeWindow === key ? 'all' : key)}
               >
-                Filtreleri temizle
-              </button>
-            )}
+                {day.weekdayShort} {day.dayNum}
+              </FilterChip>
+            );
+          })}
+        </FilterRail>
+
+        <FilterPanel
+          activeCount={[freeOnly, newlyAnnouncedOnly, sort !== 'date'].filter(Boolean).length}
+          primary={
+            <FilterSelect
+              id="etkinlik-tur"
+              label="Tür"
+              value={eventType}
+              onChange={setEventType}
+              options={[
+                { value: 'tumu', label: 'Tüm türler' },
+                ...typeCounts.map((t) => ({ value: t.id, label: `${t.label} (${t.count})` })),
+              ]}
+              class="sm:w-56"
+            />
+          }
+        >
+          <FilterSelect
+            id="etkinlik-sirala"
+            label="Sırala"
+            value={sort}
+            defaultValue="date"
+            onChange={(v) => setSort(v as 'date' | 'distance' | 'price')}
+            options={[
+              { value: 'date', label: 'Tarihe göre' },
+              { value: 'price', label: 'En uygun' },
+              { value: 'distance', label: 'En yakın' },
+            ]}
+            class="sm:w-44"
+          />
+          <div class="col-span-2 flex gap-2">
+            <FilterChip active={freeOnly} onClick={() => setFreeOnly((v) => !v)}>
+              Ücretsiz
+            </FilterChip>
+            <FilterChip
+              active={newlyAnnouncedOnly}
+              ariaLabel="Yeni duyurulan (48 sa)"
+              onClick={() => setNewlyAnnouncedOnly((v) => !v)}
+            >
+              Yeni duyurulan
+            </FilterChip>
           </div>
-        )}
+        </FilterPanel>
+
+        <ResultBar
+          count={results.length}
+          noun="etkinlik listeleniyor"
+          hasFilter={hasFilters}
+          onReset={resetAll}
+        >
+          {icsFeedback && <span class="text-sm text-[var(--color-free-ink)]">{icsFeedback}</span>}
+        </ResultBar>
       </section>
 
       {/* Results list */}
