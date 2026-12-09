@@ -82,6 +82,13 @@ const moreNav = [
   { id: 'gizli', label: 'Gizli Cevherler', href: `${base}/${city}/gizli-cevherler/` },
   { id: 'gunubirlik', label: 'Günübirlik', href: `${base}/${city}/gunubirlik/` },
 ] as const;
+// Mobil menü tüm sayfaları listeler; alt çubuktakiler de burada bulunur.
+const mobileMenuNav = [
+  { id: 'anasayfa', label: 'Ana Sayfa', href: `${base}/${city}/` },
+  ...primaryNav,
+  ...moreNav,
+  { id: 'favoriler', label: 'Favoriler', href: `${base}/${city}/favoriler/` },
+] as const;
 const moreActive = moreNav.some((item) => item.id === activeNav);
 const suggestFormUrl = getSuggestFormUrl();
 ---
@@ -201,8 +208,8 @@ const suggestFormUrl = getSuggestFormUrl();
                 <path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </summary>
-            <ul class="absolute right-0 z-50 mt-2 w-52 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-1.5 shadow-lg">
-              {moreNav.map((item) => (
+            <ul class="absolute right-0 z-50 mt-2 max-h-[70vh] w-56 overflow-y-auto rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-1.5 shadow-lg">
+              {mobileMenuNav.map((item) => (
                 <li>
                   <a
                     href={item.href}
