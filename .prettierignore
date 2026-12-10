@@ -9,3 +9,15 @@ AGENTS.md
 tools/google-form/oneri-formu.gs
 pipeline/fixtures/
 apps/web/public/google*.html
+
+# Veri akışlarının kendiliğinden yazdığı dosyalar (elle düzenlenenler denetimde kalır)
+data/*/changelog/
+data/*/community-metrics.json
+data/*/events/archive/
+data/*/events/current.json
+data/*/meta.json
+data/*/movies/current.json
+data/*/pipeline-state.json
+data/*/places/
+data/*/weather.json
+pipeline/review/
