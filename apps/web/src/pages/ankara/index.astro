@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import QuickSearchBar from '../../components/QuickSearchBar';
 import { ankaraEvents, ankaraNeighborhoods } from '../../lib/data';
 import { EVENT_TYPE_LABELS, formatEventDateParts, formatPriceRange } from '../../lib/events';
+import { FEATURED_GUIDES } from '../../lib/guides';
 import { sessionCutoffMs } from '../../lib/live';
 import { buildCanonicalUrl, buildWebsiteJsonLd } from '../../lib/seo';
 import { getSuggestFormUrl } from '../../lib/site';
@@ -128,6 +129,32 @@ const sessions = ankaraEvents
         ))}
       </ul>
     </nav>
+
+    <section aria-labelledby="rehber-baslik" class="min-w-0 lg:col-span-2 lg:row-start-3">
+      <div class="flex items-center justify-between gap-4">
+        <h2 id="rehber-baslik" class="text-xl font-semibold tracking-tight">
+          Ankara rehberi
+        </h2>
+        <a
+          href={`${base}/ankara/rehber/`}
+          class="shrink-0 py-2 text-sm font-medium text-[var(--color-accent-ink)] underline-offset-4 hover:underline"
+        >
+          Tümünü gör
+        </a>
+      </div>
+      <ul class="mt-2 grid grid-cols-2 gap-2 lg:grid-cols-3">
+        {FEATURED_GUIDES.map((guide) => (
+          <li>
+            <a
+              href={`${base}/ankara/rehber/${guide.slug}/`}
+              class="flex h-full min-h-16 items-center rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-3 leading-snug font-semibold transition-colors hover:border-[var(--color-ink)]"
+            >
+              {guide.title}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
 
     {sessions.length > 0 && (
       <section

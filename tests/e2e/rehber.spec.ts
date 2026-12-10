@@ -29,3 +29,18 @@ for (const path of PAGES) {
     expect(axe.violations).toEqual([]);
   });
 }
+
+test('rehber: arama, konu çipi ve sayfalama çalışır', async ({ page }) => {
+  await page.goto('/ankara/rehber/', { waitUntil: 'networkidle' });
+  const cards = page.locator('main li:visible a');
+  await expect(cards).toHaveCount(9);
+  await page.getByRole('button', { name: 'Sayfa 2' }).click();
+  await expect(page).toHaveURL(/s=2/);
+  await page.getByRole('searchbox', { name: 'Rehberde ara' }).fill('ankara gece hayatı meyhane');
+  await expect(cards.first()).toContainText('gece hayatı');
+  await page.getByRole('searchbox', { name: 'Rehberde ara' }).fill('');
+  await page.getByRole('button', { name: 'Semtler' }).click();
+  await expect(page).toHaveURL(/konu=semt/);
+  await cards.first().click();
+  await expect(page.locator('main article:visible').first()).toBeVisible();
+});

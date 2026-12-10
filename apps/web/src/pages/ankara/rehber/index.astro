@@ -1,47 +1,25 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import GuidesApp from '../../../components/GuidesApp';
 import PageHeader from '../../../components/PageHeader.astro';
-import { GUIDES, GUIDE_GROUP_LABELS, type GuideDef } from '../../../lib/guides';
+import { FEATURED_GUIDES, GUIDES, GUIDE_TOPICS, toGuideCard } from '../../../lib/guides';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const groups = (['etkinlik', 'mekan', 'semt'] as GuideDef['group'][]).map((key) => ({
-  key,
-  label: GUIDE_GROUP_LABELS[key],
-  items: GUIDES.filter((g) => g.group === key),
-}));
+const now = new Date();
+const guides = [...new Set([...FEATURED_GUIDES, ...GUIDES])].map((g) => toGuideCard(g, now));
 ---
 
 <BaseLayout
   title="Ankara Rehberi: Nereye Gidilir, Ne Yapılır? — Ubigo"
   description="Ankara’da date mekanları, hafta sonu etkinlikleri, konserler, kahvaltı, kafeler, gece hayatı ve semt semt mekan önerileri."
+  activeNav="rehber"
   canonicalPath="/ankara/rehber/"
 >
-  <div class="space-y-8">
+  <div class="space-y-6">
     <PageHeader
       title="Ankara rehberi"
-      lede="Ne aradığına göre seç: etkinlik, mekan önerisi ya da semt."
+      lede="Ne aradığını yaz ya da konusunu seç: gece hayatı, etkinlik, yemek, semt."
     />
-    {groups.map((g) => (
-      <section aria-labelledby={`grup-${g.key}`} class="space-y-4">
-        <h2 id={`grup-${g.key}`} class="text-xl font-semibold tracking-tight">
-          {g.label}
-        </h2>
-        <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {g.items.map((guide) => (
-            <li>
-              <a
-                href={`${base}/ankara/rehber/${guide.slug}/`}
-                class="flex h-full flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 transition-colors hover:border-[var(--color-ink)]"
-              >
-                <span class="text-lg leading-snug font-semibold">{guide.title}</span>
-                <span class="mt-2 line-clamp-2 text-sm text-[var(--color-muted)]">
-                  {guide.lede}
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
-    ))}
+    <GuidesApp client:load guides={guides} topics={GUIDE_TOPICS} base={base} />
   </div>
 </BaseLayout>

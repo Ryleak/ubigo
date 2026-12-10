@@ -323,7 +323,15 @@ function loadCityBundle(config: CityConfig): CityBundle {
   const routes =
     findCityModule(routesModules, slug, routesSuffix) ?? findCityModule(routesModules, slug) ?? [];
   const daytrips = findCityModule(daytripsModules, slug) ?? [];
-  const events = (findCityModule(eventsModules, slug) ?? []).filter((e) => e.status === 'active');
+  // Bar ve kulüpteki konser kaynağında yalnız "konser" yazar; mekanından gece etkinliği olduğu anlaşılır.
+  const nightVenues = new Set(places.filter((p) => p.category === 'gece-hayati').map((p) => p.id));
+  const events = (findCityModule(eventsModules, slug) ?? [])
+    .filter((e) => e.status === 'active')
+    .map((e) =>
+      e.venue.placeId && nightVenues.has(e.venue.placeId) && !e.tags.includes('gece-acik')
+        ? { ...e, tags: [...e.tags, 'gece-acik'] }
+        : e,
+    );
   const movies = (findCityModule(moviesModules, slug) ?? []).filter((m) => m.status === 'active');
   const weather = findCityModule(weatherModules, slug) ?? {
     city: slug,

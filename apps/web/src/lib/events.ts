@@ -289,6 +289,13 @@ export interface EventFilterState {
   sort: 'date' | 'distance' | 'price';
 }
 
+/** Tür seçimindeki "Gece hayatı": kulüp, bar ve dans geceleri (türü konser olanlar dahil). */
+export const NIGHT_EVENT_FILTER = 'gece';
+
+export function isNightEvent(ev: EventItem): boolean {
+  return ev.eventType === 'dans-gecesi' || ev.tags.includes('gece-acik');
+}
+
 export function isEventNewlyAnnounced(ev: EventItem, now = new Date()): boolean {
   if (!ev.announcedAt) return false;
   const ms = Date.parse(ev.announcedAt);
@@ -517,7 +524,9 @@ export function filterAndSortEvents(
 
   const matched: EventWithDistance[] = [];
   for (const ev of events.flatMap((item) => eventDays(item, filters.timeWindow, now))) {
-    if (filters.eventType !== 'tumu' && ev.eventType !== filters.eventType) continue;
+    if (filters.eventType === NIGHT_EVENT_FILTER) {
+      if (!isNightEvent(ev)) continue;
+    } else if (filters.eventType !== 'tumu' && ev.eventType !== filters.eventType) continue;
     if (filters.freeOnly && !ev.isFree) continue;
     if (filters.newlyAnnouncedOnly && !isEventNewlyAnnounced(ev, now)) continue;
     if (!matchesNeighborhood(filters.neighborhood, ev.venue.neighborhood)) continue;

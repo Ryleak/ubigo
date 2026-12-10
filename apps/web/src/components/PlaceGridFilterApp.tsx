@@ -12,6 +12,7 @@ import {
   type CatalogManifest,
 } from '../lib/place-catalog';
 import { BADGE_LABELS, CATEGORY_LABELS, formatPriceLevel } from '../lib/labels';
+import { formatFixMenuFrom } from '../lib/offers';
 import { scoreSearchMatch, tokenizeQuery } from '../lib/search';
 import { matchesNeighborhood, parseNeighborhoodParam } from '../lib/semt';
 
@@ -36,6 +37,12 @@ export interface PlaceGridFilterAppProps {
   catalogManifest?: CatalogManifest;
   catalogCategories?: readonly string[];
   neighborhoods?: readonly NeighborhoodItem[];
+  /** Sonuç satırındaki ad. */
+  noun?: string;
+  /** Verilen sıra korunur (ör. fiyata göre); yoksa skora göre sıralanır. */
+  keepOrder?: boolean;
+  /** Öteki sayfaların kartları da gizli basılır; arama motoru tüm bağlantıları görür. */
+  renderAll?: boolean;
 }
 
 const BADGE_VARIANT_CLASS: Record<string, string> = {
@@ -89,6 +96,9 @@ export default function PlaceGridFilterApp({
   catalogCategories,
   neighborhoods = [],
   searchPlaceholder = 'Ad, tür ya da semt ara',
+  noun = 'kayıt',
+  keepOrder = false,
+  renderAll = false,
 }: PlaceGridFilterAppProps) {
   const [catalogPlaces, setCatalogPlaces] = useState<ExplorePlace[]>([]);
   const [catalogStatus, setCatalogStatus] = useState<'idle' | 'loading' | 'error'>('idle');
@@ -188,8 +198,23 @@ export default function PlaceGridFilterApp({
         if (rainyOnly && !place.tags.includes('yagmurlu-gun')) return false;
         return true;
       })
-      .sort((a, b) => (searchScore.get(b) ?? 0) - (searchScore.get(a) ?? 0) || b.score - a.score);
-  }, [places, selected, freeOnly, guestOnly, rainyOnly, query, neighborhood, filterBy, options]);
+      .sort(
+        (a, b) =>
+          (searchScore.get(b) ?? 0) - (searchScore.get(a) ?? 0) ||
+          (keepOrder ? 0 : b.score - a.score),
+      );
+  }, [
+    places,
+    selected,
+    freeOnly,
+    guestOnly,
+    rainyOnly,
+    query,
+    neighborhood,
+    filterBy,
+    options,
+    keepOrder,
+  ]);
 
   const { page, rawPage, pages, visible, topRef, goToPage } = usePagination(
     filtered,
@@ -253,25 +278,27 @@ export default function PlaceGridFilterApp({
             />
           )}
         </div>
-        <FilterRail label="Tür">
-          <FilterChip
-            active={selected === 'tumu'}
-            onClick={() => setSelected('tumu')}
-            count={places.length}
-          >
-            Tümü
-          </FilterChip>
-          {liveOptions.map((opt) => (
+        {liveOptions.length > 0 && (
+          <FilterRail label="Tür">
             <FilterChip
-              key={opt.key}
-              active={selected === opt.key}
-              onClick={() => setSelected(selected === opt.key ? 'tumu' : opt.key)}
-              count={opt.count}
+              active={selected === 'tumu'}
+              onClick={() => setSelected('tumu')}
+              count={places.length}
             >
-              {opt.label}
+              Tümü
             </FilterChip>
-          ))}
-        </FilterRail>
+            {liveOptions.map((opt) => (
+              <FilterChip
+                key={opt.key}
+                active={selected === opt.key}
+                onClick={() => setSelected(selected === opt.key ? 'tumu' : opt.key)}
+                count={opt.count}
+              >
+                {opt.label}
+              </FilterChip>
+            ))}
+          </FilterRail>
+        )}
         {showQuickToggles && (
           <FilterRail label="Özellik">
             <FilterChip active={freeOnly} onClick={() => setFreeOnly((v) => !v)}>
@@ -289,7 +316,7 @@ export default function PlaceGridFilterApp({
         )}
         <ResultBar
           count={filtered.length}
-          noun="kayıt"
+          noun={noun}
           hasFilter={hasFilter}
           onReset={resetFilters}
           note={
@@ -318,13 +345,14 @@ export default function PlaceGridFilterApp({
       ) : (
         <div ref={topRef} class="scroll-mt-24 space-y-8">
           <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {visible.map((place) => {
+            {(renderAll ? filtered : visible).map((place) => {
               const detailUrl = placeDetailHref(base, city, place);
               const categoryLabel = CATEGORY_LABELS[place.category] ?? place.category;
 
               return (
                 <article
                   key={place.slug}
+                  hidden={renderAll && !visible.includes(place)}
                   class="relative flex h-full flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 transition-colors hover:border-[var(--color-ink)]"
                 >
                   <p class="truncate text-sm text-[var(--color-muted)]">
@@ -340,9 +368,11 @@ export default function PlaceGridFilterApp({
                   </p>
                   <div class="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1.5 pt-4 text-sm">
                     <span class="font-medium text-[var(--color-ink)]">
-                      {formatPriceLevel(place.priceLevel)}
+                      {place.fixMenuFrom === undefined
+                        ? formatPriceLevel(place.priceLevel)
+                        : formatFixMenuFrom(place.fixMenuFrom)}
                     </span>
-                    {place.subcategories[0] && (
+                    {place.fixMenuFrom === undefined && place.subcategories[0] && (
                       <span class="text-[var(--color-muted)]">{place.subcategories[0]}</span>
                     )}
                     {place.badges.slice(0, 1).map((b) => {

@@ -1,7 +1,24 @@
 import { ankaraEvents, ankaraNeighborhoods, ankaraPlaces, type PlaceItem } from './data';
-import { getIstanbulDateKey, getWeekendDateKeys, type EventItem, type EventType } from './events';
+import {
+  getIstanbulDateKey,
+  getWeekendDateKeys,
+  isNightEvent,
+  type EventItem,
+  type EventType,
+} from './events';
+import type { GuideCard } from './guide-search';
 import { liveEvents } from './live';
 import { lowestFixMenuPrice } from './offers';
+
+export const GUIDE_TOPICS = [
+  { key: 'gece', label: 'Gece hayatı' },
+  { key: 'etkinlik', label: 'Etkinlik' },
+  { key: 'yemek', label: 'Yeme içme' },
+  { key: 'kahve', label: 'Kahve' },
+  { key: 'bulusma', label: 'Buluşma' },
+  { key: 'semt', label: 'Semtler' },
+] as const;
+export type GuideTopic = (typeof GUIDE_TOPICS)[number]['key'];
 
 /** Arama motorundan gelen aramaya karşılık gelen rehber sayfası (`/ankara/rehber/[slug]/`). */
 export interface GuideDef {
@@ -11,6 +28,8 @@ export interface GuideDef {
   seoTitle: string;
   lede: string;
   group: 'mekan' | 'etkinlik' | 'semt';
+  /** Rehber sayfasındaki konu çipleri. */
+  topics: GuideTopic[];
   /** Alt bilgide, her sayfada listelenir. */
   popular?: boolean;
   /** İlgili filtreli sayfa; "tümünü gör" bağlantısı. */
@@ -54,6 +73,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara Date Mekanları: Buluşma Önerileri',
     lede: 'İlk buluşma, akşam yemeği ya da sakin bir kahve için mekanlar ve birlikte yapılacak aktiviteler.',
     group: 'mekan',
+    topics: ['bulusma'],
     popular: true,
     more: { path: 'plan/', label: 'Date planı hazırla' },
     places: (p) => p.category !== 'sinema' && tagged('date-uygun', 'romantik')(p),
@@ -64,6 +84,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Bu Hafta Sonu Ankara Etkinlikleri',
     lede: 'Cumartesi ve pazar günkü konser, tiyatro, sergi ve dans geceleri.',
     group: 'etkinlik',
+    topics: ['etkinlik'],
     popular: true,
     more: calendar,
     events: isOnWeekend,
@@ -74,6 +95,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara Konser Takvimi: Yaklaşan Konserler',
     lede: 'Yaklaşan konserler, tarih sırasıyla; salon, saat ve bilet bilgisiyle.',
     group: 'etkinlik',
+    topics: ['etkinlik', 'gece'],
     popular: true,
     more: calendar,
     events: ofType('konser', 'klasik-muzik'),
@@ -84,6 +106,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara Tiyatro Oyunları, Opera ve Bale Takvimi',
     lede: 'Yaklaşan tiyatro, opera ve bale temsilleri, tarih sırasıyla.',
     group: 'etkinlik',
+    topics: ['etkinlik'],
     popular: true,
     more: calendar,
     events: ofType('tiyatro', 'opera-bale'),
@@ -94,6 +117,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara Sergileri, Atölyeler ve Söyleşiler',
     lede: 'Süren sergiler ve katılabileceğin atölye ve söyleşiler.',
     group: 'etkinlik',
+    topics: ['etkinlik'],
     more: calendar,
     events: ofType('sergi', 'atolye', 'soylesi'),
   },
@@ -103,6 +127,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara Kahvaltı Mekanları',
     lede: 'Serpme kahvaltıdan fırın ve gözlemeye, kahvaltı edilecek yerler.',
     group: 'mekan',
+    topics: ['yemek', 'kahve'],
     popular: true,
     more: explore,
     places: (p) => p.subcategories.some((s) => /kahvaltı/i.test(s)),
@@ -113,6 +138,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara’da Ucuz ve Güzel Yemek Yerleri',
     lede: 'Esnaf lokantası, dönerci, pideci: bütçeyi yormayan yemek adresleri.',
     group: 'mekan',
+    topics: ['yemek'],
     popular: true,
     more: explore,
     places: (p) => p.category === 'yemek' && tagged('ekonomik')(p),
@@ -123,6 +149,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara Kafe ve Kahveci Önerileri',
     lede: 'Üçüncü dalga kahvecilerden bahçeli ve kitaplı kafelere.',
     group: 'mekan',
+    topics: ['kahve'],
     more: explore,
     places: (p) => p.category === 'kahve',
   },
@@ -132,6 +159,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara’da Ders Çalışılacak Sessiz Kafeler',
     lede: 'Bilgisayarla çalışmaya ya da kitap okumaya uygun sakin kafeler.',
     group: 'mekan',
+    topics: ['kahve'],
     popular: true,
     more: explore,
     places: tagged('sessiz-calisma'),
@@ -142,6 +170,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara Bahçeli Kafe ve Teraslı Mekanlar',
     lede: 'Açık havada oturulacak bahçeli kafeler, teraslı restoran ve barlar.',
     group: 'mekan',
+    topics: ['yemek', 'kahve'],
     more: explore,
     places: (p) => FOOD.has(p.category) && tagged('bahce-teras')(p),
   },
@@ -151,9 +180,31 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara Gece Hayatı: Bar, Pub ve Canlı Müzik',
     lede: 'Barlar, publar, meyhaneler, canlı müzik ve dans mekanları.',
     group: 'mekan',
+    topics: ['gece'],
     popular: true,
     more: explore,
     places: (p) => p.category === 'gece-hayati',
+  },
+  {
+    slug: 'meyhaneler',
+    title: 'Ankara’da meyhaneler',
+    seoTitle: 'Ankara Meyhaneleri: Fasıl, Meze ve Fix Menü',
+    lede: 'Mezesi, fasılı ve canlı müziğiyle bilinen meyhaneler.',
+    group: 'mekan',
+    topics: ['gece', 'yemek'],
+    more: { path: 'kesfet/?kategori=gece-hayati&alttur=Meyhane', label: 'Keşfet’te filtrele' },
+    places: (p) => p.subcategories.includes('Meyhane'),
+  },
+  {
+    slug: 'ankara-gece-etkinlikleri',
+    title: 'Ankara’da gece etkinlikleri',
+    seoTitle: 'Ankara Gece Etkinlikleri: Konser, DJ ve Dans Geceleri',
+    lede: 'Kulüp ve bar konserleri, DJ geceleri, salsa ve bachata; tarih sırasıyla.',
+    group: 'etkinlik',
+    topics: ['gece', 'etkinlik'],
+    popular: true,
+    more: { path: 'etkinlik/?tur=gece', label: 'Tüm etkinlik takvimi' },
+    events: isNightEvent,
   },
   {
     slug: 'fix-menu-fiyatlari',
@@ -161,6 +212,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara Fix Menü Fiyatları: Meyhane ve Restoranlar',
     lede: 'Kişi başı fiyatı bilinen fix menülü meyhane ve restoranlar, ucuzdan pahalıya.',
     group: 'mekan',
+    topics: ['gece', 'yemek'],
     popular: true,
     more: { path: 'kesfet/?kategori=gece-hayati&etiket=fix-menu', label: 'Keşfet’te filtrele' },
     places: (p) => lowestFixMenuPrice(p.offers) !== undefined,
@@ -172,6 +224,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara Gece Kulüpleri ve Dans Edilecek Yerler',
     lede: 'Gece kulüpleri, DJ geceleri, salsa ve bachata yapılan mekanlar.',
     group: 'mekan',
+    topics: ['gece'],
     popular: true,
     more: { path: 'kesfet/?kategori=gece-hayati&etiket=dans', label: 'Keşfet’te filtrele' },
     places: (p) => p.category === 'gece-hayati' && tagged('dans')(p),
@@ -182,6 +235,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara Canlı Müzik Mekanları: Fasıl, Rock, Caz',
     lede: 'Fasıl, rock, caz ve akustik: canlı müzik dinlenecek meyhane, bar ve sahneler.',
     group: 'mekan',
+    topics: ['gece'],
     popular: true,
     more: { path: 'kesfet/?kategori=gece-hayati&etiket=canli-muzik', label: 'Keşfet’te filtrele' },
     places: (p) => p.category === 'gece-hayati' && tagged('canli-muzik')(p),
@@ -192,6 +246,7 @@ const THEME_GUIDES: GuideDef[] = [
     seoTitle: 'Ankara’da Arkadaşlarla Gidilecek Yerler',
     lede: 'Kalabalık gruba uygun kafe, bar ve aktivite mekanları.',
     group: 'mekan',
+    topics: ['bulusma'],
     more: { path: 'aktivite/', label: 'Tüm aktiviteler' },
     places: (p) =>
       ['kahve', 'gece-hayati', 'aktivite'].includes(p.category) && tagged('grup-uygun')(p),
@@ -215,6 +270,7 @@ function buildNeighborhoodGuides(): GuideDef[] {
         seoTitle: `${name} Mekanları: Yemek, Kafe ve Bar`,
         lede: n.vibe,
         group: 'semt' as const,
+        topics: ['semt'],
         more: { path: `kesfet/?semt=${n.slug}`, label: 'Keşfet’te filtrele' },
         places: (p: PlaceItem) => p.neighborhood === n.slug,
       };
@@ -223,11 +279,55 @@ function buildNeighborhoodGuides(): GuideDef[] {
 
 export const GUIDES: GuideDef[] = [...THEME_GUIDES, ...buildNeighborhoodGuides()];
 export const POPULAR_GUIDES = GUIDES.filter((g) => g.popular);
-export const GUIDE_GROUP_LABELS: Record<GuideDef['group'], string> = {
-  etkinlik: 'Etkinlikler',
-  mekan: 'Mekan önerileri',
-  semt: 'Semt semt Ankara',
-};
+/** Ana sayfada öne çıkanlar; sıra görünüm sırasıdır. */
+const FEATURED_SLUGS = [
+  'gece-hayati',
+  'fix-menu-fiyatlari',
+  'bu-hafta-sonu-ankara-etkinlikleri',
+  'date-mekanlari',
+  'canli-muzik-mekanlari',
+  'kahvalti-mekanlari',
+];
+export const FEATURED_GUIDES = FEATURED_SLUGS.flatMap((s) => GUIDES.filter((g) => g.slug === s));
+
+/** Rehber sayfasındaki aranabilir kart. */
+export function toGuideCard(guide: GuideDef, now: Date): GuideCard {
+  const places = getGuidePlaces(guide);
+  const count = guide.events ? getGuideEvents(guide, now).length : places.length;
+  const label = GUIDE_TOPICS.find((t) => t.key === guide.topics[0])?.label ?? '';
+  return {
+    slug: guide.slug,
+    title: guide.title,
+    lede: guide.lede,
+    meta: count > 0 ? `${label} · ${count} ${guide.events ? 'etkinlik' : 'mekan'}` : label,
+    topics: guide.topics,
+    keywords: [
+      ...guide.topics.map((k) => GUIDE_TOPICS.find((t) => t.key === k)?.label ?? ''),
+      ...new Set(places.flatMap((p) => p.subcategories)),
+    ].join(' '),
+  };
+}
+
+/** Konusu ortak rehberler; en çok ortak konu önde. */
+export function relatedGuides(guide: GuideDef, limit = 6): GuideDef[] {
+  const shared = (g: GuideDef): number => g.topics.filter((t) => guide.topics.includes(t)).length;
+  return GUIDES.filter((g) => g.slug !== guide.slug && shared(g) > 0)
+    .sort((a, b) => shared(b) - shared(a))
+    .slice(0, limit);
+}
+
+/** Tek kategorili rehberde çip olacak mekan türleri; hepsinde ortak olan tür ayırt etmez. */
+export function commonSubcategories(places: readonly PlaceItem[], limit = 7): string[] {
+  const counts = new Map<string, number>();
+  for (const p of places) {
+    for (const s of p.subcategories) counts.set(s, (counts.get(s) ?? 0) + 1);
+  }
+  return [...counts]
+    .filter(([, n]) => n >= 3 && n < places.length * 0.9)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, limit)
+    .map(([s]) => s);
+}
 
 export function getGuidePlaces(guide: GuideDef): PlaceItem[] {
   if (!guide.places) return [];
