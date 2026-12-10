@@ -12,4 +12,6 @@ Ziyaretçi fix menü fiyatı, kulüp ve canlı müzik yeri arıyor. Fiyatlar ça
 - İçki markası ve içki kampanyası yazılmaz; yalnız menünün içkili olup olmadığı belirtilir.
 
 ## Sonuçlar
-- Fiyatlar kendiliğinden güncellenmez; `data/ankara/curated/` içinde elle yenilenir. Haftalık mekan akışı bu bilgiyi korur.
+- Haftalık mekan akışı kaynak sayfaları yeniden okur (`pnpm pipeline:offers`): teklifteki `match` ifadelerinden sonra gelen fiyatı alır. Bulamazsa ya da fiyat 2,5 kattan çok oynadıysa eskisini korur ve uyarı yazar.
+- Fiyat tarihi 12 ayı geçerse sitede görünmez.
+- `match` olmayan teklif (yılbaşı gibi tek seferlik) tazelenmez, süresi dolunca kalkar. Yeni mekan ve kampanya elle eklenir.

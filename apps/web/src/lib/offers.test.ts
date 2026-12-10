@@ -19,6 +19,10 @@ describe('fix menü ve kampanyalar', () => {
     expect(activeOffers(list, new Date('2027-01-01T00:10:00+03:00'))).toHaveLength(0);
   });
 
+  it('bir yıldan eski fiyatı göstermez', () => {
+    expect(activeOffers([offer({ priceDate: '2025-12-30' })], now)).toHaveLength(0);
+  });
+
   it('en düşük fix menü fiyatına kampanyayı katmaz', () => {
     const list = [offer({ price: 1500 }), offer({ price: 900, kind: 'kampanya' })];
     expect(lowestFixMenuPrice(list, now)).toBe(1500);

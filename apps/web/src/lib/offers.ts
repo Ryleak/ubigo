@@ -19,6 +19,9 @@ export interface PlaceOffer {
 /** Veride tutulmaz; fix menü fiyatı olan mekana keşif süzgeci için eklenir. */
 export const FIX_MENU_TAG = 'fix-menu';
 
+/** Bundan eski fiyat yanıltır, gösterilmez. */
+const MAX_PRICE_AGE_MS = 365 * 24 * 60 * 60 * 1000;
+
 export const DRINK_LABELS: Record<NonNullable<PlaceOffer['drink']>, string> = {
   dahil: 'İçki dahil',
   haric: 'İçki hariç',
@@ -27,7 +30,10 @@ export const DRINK_LABELS: Record<NonNullable<PlaceOffer['drink']>, string> = {
 
 export function activeOffers(offers: readonly PlaceOffer[] | undefined, now: Date): PlaceOffer[] {
   const today = getIstanbulDateKey(now.toISOString());
-  return (offers ?? []).filter((o) => !o.validUntil || o.validUntil >= today);
+  const oldest = getIstanbulDateKey(new Date(now.getTime() - MAX_PRICE_AGE_MS).toISOString());
+  return (offers ?? []).filter(
+    (o) => (!o.validUntil || o.validUntil >= today) && o.priceDate >= oldest,
+  );
 }
 
 export function lowestFixMenuPrice(

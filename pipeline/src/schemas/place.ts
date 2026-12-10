@@ -47,6 +47,8 @@ export const PlaceOfferSchema = z
     priceDate: z.iso.date(),
     /** Son geçerlilik günü; geçince sitede görünmez. */
     validUntil: z.iso.date().optional(),
+    /** Kaynak sayfada sırayla aranan ifadeler; sonuncudan sonraki fiyat haftalık tazelenir. */
+    match: z.array(SafeTextSchema(80)).min(1).max(3).optional(),
   })
   .refine((o) => o.kind !== 'fix-menu' || o.price !== undefined, 'Fix menüde fiyat zorunlu')
   .refine((o) => o.priceMax === undefined || (o.price ?? Infinity) < o.priceMax, 'Geçersiz aralık');

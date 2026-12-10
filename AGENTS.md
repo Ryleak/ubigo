@@ -44,7 +44,7 @@ GitHub zamanlanmış işleri saatlerce geciktirip atlayabildiği için sabit saa
 | `data-events.yml` | 9 saat | 6 saat | Tüm etkinlik kaynakları + MET Norway hava durumu |
 | `data-cinema.yml` | 20 saat | 6 saat | TMDB, Başka Sinema, salon seansları |
 | `data-archive.yml` | 20 saat | 6 saat | Biten etkinlikleri arşivler (veri çekmez) |
-| `data-places.yml` | 156 saat (6,5 gün) | 24 saat | OpenStreetMap mekanları + hava durumu |
+| `data-places.yml` | 156 saat (6,5 gün) | 24 saat | OpenStreetMap mekanları + fix menü fiyatları + hava durumu |
 | `health.yml` | 22 saat (ayrıca 07.37 TR) | 22 saat | Bayat/bozuk kaynağı denetler, akışları açık tutar |
 
 Veri akışları `data-main` kuyruğunda sırayla yazar.

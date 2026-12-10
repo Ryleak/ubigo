@@ -16,11 +16,18 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "grup-uygun", "ekonomik"],
+    "tags": [
+      "alkollu",
+      "grup-uygun",
+      "ekonomik"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Meze"],
+    "subcategories": [
+      "Meyhane",
+      "Meze"
+    ],
     "summary": "7 Kapı’da küçük ve salaş bir meyhane; içkini kendin getirip fix menüye oturuyorsun.",
     "district": "Çankaya",
     "neighborhood": "bahcelievler",
@@ -45,35 +52,47 @@
     "offers": [
       {
         "kind": "fix-menu",
-        "unit": "kisi",
-        "sourceName": "Nazende Meyhane",
-        "sourceUrl": "https://nazendemeyhane.com/ankara-meyhane-fiyatlari/",
-        "priceDate": "2026-11-11",
         "title": "İçkini Al Gel",
         "price": 1250,
-        "drink": "kendin-getir",
-        "includes": "2 meze, çiğ köfte, mevsim salata, kaşarlı mantar güveç, meyve"
-      },
-      {
-        "kind": "fix-menu",
         "unit": "kisi",
+        "drink": "kendin-getir",
+        "includes": "2 meze, çiğ köfte, mevsim salata, kaşarlı mantar güveç, meyve",
         "sourceName": "Nazende Meyhane",
         "sourceUrl": "https://nazendemeyhane.com/ankara-meyhane-fiyatlari/",
         "priceDate": "2026-11-11",
+        "match": [
+          "Fix menüler",
+          "İçkini Al Gel"
+        ]
+      },
+      {
+        "kind": "fix-menu",
         "title": "Yemekli Kendin Getir",
         "price": 1500,
-        "drink": "kendin-getir"
-      },
-      {
-        "kind": "fix-menu",
         "unit": "kisi",
+        "drink": "kendin-getir",
         "sourceName": "Nazende Meyhane",
         "sourceUrl": "https://nazendemeyhane.com/ankara-meyhane-fiyatlari/",
         "priceDate": "2026-11-11",
+        "match": [
+          "Fix menüler",
+          "Yemekli Kendin Getir"
+        ]
+      },
+      {
+        "kind": "fix-menu",
         "title": "Öğrenci menüsü",
         "price": 800,
+        "unit": "kisi",
         "days": "Cuma ve cumartesi hariç",
-        "includes": "2 meze, çiğ köfte, mevsim salata, meyve"
+        "includes": "2 meze, çiğ köfte, mevsim salata, meyve",
+        "sourceName": "Nazende Meyhane",
+        "sourceUrl": "https://nazendemeyhane.com/ankara-meyhane-fiyatlari/",
+        "priceDate": "2026-11-11",
+        "match": [
+          "Fix menüler",
+          "Öğrenci Menüsü"
+        ]
       }
     ]
   },
@@ -94,11 +113,20 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun", "dans"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun",
+      "dans"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Fasıl", "Canlı Müzik"],
+    "subcategories": [
+      "Meyhane",
+      "Fasıl",
+      "Canlı Müzik"
+    ],
     "summary": "Haftanın yedi günü fasıl ve canlı müzik olan, gecenin sonu DJ ve dansla süren meyhane.",
     "district": "Çankaya",
     "neighborhood": "bahcelievler",
@@ -122,23 +150,31 @@
     "offers": [
       {
         "kind": "fix-menu",
+        "title": "Fix menü",
+        "price": 1100,
         "unit": "kisi",
+        "days": "Pazar–perşembe",
         "sourceName": "PlumeMag",
         "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
         "priceDate": "2026-06-13",
-        "title": "Fix menü",
-        "price": 1100,
-        "days": "Pazar–perşembe"
+        "match": [
+          "@ankaragediklimeyhane",
+          "diğer günler"
+        ]
       },
       {
         "kind": "fix-menu",
+        "title": "Fix menü",
+        "price": 1300,
         "unit": "kisi",
+        "days": "Cuma ve cumartesi",
         "sourceName": "PlumeMag",
         "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
         "priceDate": "2026-06-13",
-        "title": "Fix menü",
-        "price": 1300,
-        "days": "Cuma ve cumartesi"
+        "match": [
+          "@ankaragediklimeyhane",
+          "cuma-cumartesi:"
+        ]
       }
     ]
   },
@@ -159,11 +195,20 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun", "ekonomik"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun",
+      "ekonomik"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Fasıl", "Canlı Müzik"],
+    "subcategories": [
+      "Meyhane",
+      "Fasıl",
+      "Canlı Müzik"
+    ],
     "summary": "Her gece canlı fasıl olan, içkini kendin getirdiğin Aşkabat Caddesi meyhanesi.",
     "district": "Çankaya",
     "neighborhood": "bahcelievler",
@@ -192,7 +237,10 @@
         "drink": "kendin-getir",
         "sourceName": "Pera Bahçeli",
         "sourceUrl": "https://perabahceli.com/",
-        "priceDate": "2026-04-19"
+        "priceDate": "2026-04-19",
+        "match": [
+          "Fix Menü · Kişi Başı"
+        ]
       }
     ]
   },
@@ -213,11 +261,16 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane"],
+    "subcategories": [
+      "Meyhane"
+    ],
     "summary": "90’lar müzikleri eşliğinde fix menülü, kutlamalara uygun Çayyolu meyhanesi.",
     "district": "Çankaya",
     "neighborhood": "konutkent",
@@ -240,36 +293,48 @@
     "offers": [
       {
         "kind": "fix-menu",
-        "unit": "kisi",
-        "sourceName": "PlumeMag",
-        "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
-        "priceDate": "2026-06-13",
         "title": "İçkili fix menü",
         "price": 1750,
-        "days": "Hafta içi",
-        "drink": "dahil"
-      },
-      {
-        "kind": "fix-menu",
         "unit": "kisi",
+        "drink": "dahil",
+        "days": "Hafta içi",
         "sourceName": "PlumeMag",
         "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
         "priceDate": "2026-06-13",
+        "match": [
+          "@olsunvarsinofficial",
+          "Hafta içi:"
+        ]
+      },
+      {
+        "kind": "fix-menu",
         "title": "İçkili fix menü",
         "price": 1900,
-        "days": "Cuma",
-        "drink": "dahil"
-      },
-      {
-        "kind": "fix-menu",
         "unit": "kisi",
+        "drink": "dahil",
+        "days": "Cuma",
         "sourceName": "PlumeMag",
         "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
         "priceDate": "2026-06-13",
+        "match": [
+          "@olsunvarsinofficial",
+          "Cuma:"
+        ]
+      },
+      {
+        "kind": "fix-menu",
         "title": "İçkili fix menü",
         "price": 2250,
+        "unit": "kisi",
+        "drink": "dahil",
         "days": "Cumartesi",
-        "drink": "dahil"
+        "sourceName": "PlumeMag",
+        "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
+        "priceDate": "2026-06-13",
+        "match": [
+          "@olsunvarsinofficial",
+          "Cumartesi:"
+        ]
       }
     ]
   },
@@ -290,11 +355,20 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "manzarali", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "manzarali",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Teras", "Canlı Müzik"],
+    "subcategories": [
+      "Meyhane",
+      "Teras",
+      "Canlı Müzik"
+    ],
     "summary": "Tunalı’da şehir manzaralı meyhane; çarşamba, cuma ve cumartesi canlı müzik var.",
     "district": "Çankaya",
     "neighborhood": "tunali-kavaklidere",
@@ -317,23 +391,31 @@
     "offers": [
       {
         "kind": "fix-menu",
+        "title": "İçkili fix menü",
+        "price": 1800,
         "unit": "kisi",
+        "drink": "dahil",
         "sourceName": "PlumeMag",
         "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
         "priceDate": "2026-06-13",
-        "title": "İçkili fix menü",
-        "price": 1800,
-        "drink": "dahil"
+        "match": [
+          "@terastatunali",
+          "Alkollü Fix Menü:"
+        ]
       },
       {
         "kind": "fix-menu",
+        "title": "İçkisiz fix menü",
+        "price": 1400,
         "unit": "kisi",
+        "drink": "haric",
         "sourceName": "PlumeMag",
         "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
         "priceDate": "2026-06-13",
-        "title": "İçkisiz fix menü",
-        "price": 1400,
-        "drink": "haric"
+        "match": [
+          "@terastatunali",
+          "Alkolsüz Fix Menü:"
+        ]
       }
     ]
   },
@@ -354,11 +436,20 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun", "gece-acik"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun",
+      "gece-acik"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Meze", "Canlı Müzik"],
+    "subcategories": [
+      "Meyhane",
+      "Meze",
+      "Canlı Müzik"
+    ],
     "summary": "GOP’ta mezeleri sevilen meyhane; çarşamba, cuma ve cumartesi canlı müzik, pazartesi kapalı.",
     "district": "Çankaya",
     "neighborhood": "gop-filistin",
@@ -397,11 +488,20 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "dans", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "dans",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Canlı Müzik", "Dans"],
+    "subcategories": [
+      "Meyhane",
+      "Canlı Müzik",
+      "Dans"
+    ],
     "summary": "90’lar Türkçe popuyla başlayıp canlı müzik ve dansla süren samimi bir akşam yemeği mekanı.",
     "district": "Çankaya",
     "neighborhood": "ayranci",
@@ -425,14 +525,18 @@
     "offers": [
       {
         "kind": "fix-menu",
+        "title": "Fix menü",
+        "price": 1650,
         "unit": "kisi",
+        "drink": "haric",
+        "includes": "İçecekler mekandaki bakkaldan ayrıca alınıyor",
         "sourceName": "PlumeMag",
         "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
         "priceDate": "2026-06-13",
-        "title": "Fix menü",
-        "price": 1650,
-        "drink": "haric",
-        "includes": "İçecekler mekandaki bakkaldan ayrıca alınıyor"
+        "match": [
+          "@komsurestoran",
+          "Fix Menü:"
+        ]
       }
     ]
   },
@@ -453,11 +557,19 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Meze", "Canlı Müzik"],
+    "subcategories": [
+      "Meyhane",
+      "Meze",
+      "Canlı Müzik"
+    ],
     "summary": "Kalabalık gruplar için hareketli Bestekar meyhanesi; salı 90’lar ve Türkçe pop gecesi.",
     "district": "Çankaya",
     "neighborhood": "tunus-bestekar",
@@ -481,13 +593,17 @@
     "offers": [
       {
         "kind": "fix-menu",
+        "title": "Fix menü seçenekleri",
+        "price": 2000,
+        "priceMax": 5000,
         "unit": "kisi",
         "sourceName": "PlumeMag",
         "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
         "priceDate": "2026-06-13",
-        "title": "Fix menü seçenekleri",
-        "price": 2000,
-        "priceMax": 5000
+        "match": [
+          "@meyhane_mujgan",
+          "kişi başı"
+        ]
       }
     ]
   },
@@ -508,11 +624,18 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "grup-uygun", "bahce-teras"],
+    "tags": [
+      "alkollu",
+      "grup-uygun",
+      "bahce-teras"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Teras"],
+    "subcategories": [
+      "Meyhane",
+      "Teras"
+    ],
     "summary": "Maidan’da terası olan, mezeleriyle anılan, sohbetlik meyhane.",
     "district": "Çankaya",
     "neighborhood": "sogutozu",
@@ -535,14 +658,18 @@
     "offers": [
       {
         "kind": "fix-menu",
-        "unit": "kisi",
-        "sourceName": "PlumeMag",
-        "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
-        "priceDate": "2026-06-13",
         "title": "Fix menü",
         "price": 1500,
         "priceMax": 3000,
-        "includes": "Fiyat şubeye göre değişiyor"
+        "unit": "kisi",
+        "includes": "Fiyat şubeye göre değişiyor",
+        "sourceName": "PlumeMag",
+        "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
+        "priceDate": "2026-06-13",
+        "match": [
+          "@kupelimeyhane",
+          "fix menü fiyatları"
+        ]
       }
     ]
   },
@@ -563,11 +690,17 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "date-uygun"],
+    "tags": [
+      "alkollu",
+      "date-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Meze"],
+    "subcategories": [
+      "Meyhane",
+      "Meze"
+    ],
     "summary": "Yüksek sesli eğlence yerine sohbet ve meze isteyenlere Filistin Caddesi’nde şık meyhane.",
     "district": "Çankaya",
     "neighborhood": "gop-filistin",
@@ -605,11 +738,19 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Fasıl", "Canlı Müzik"],
+    "subcategories": [
+      "Meyhane",
+      "Fasıl",
+      "Canlı Müzik"
+    ],
     "summary": "Beytepe’de haftanın birkaç gecesi fasıl ve canlı müzik olan meyhane.",
     "district": "Çankaya",
     "neighborhood": "cayyolu-umitkoy",
@@ -635,7 +776,10 @@
         "title": "AnkaraRestoranları’ndan gelene %10 indirim",
         "sourceName": "AnkaraRestoranları",
         "sourceUrl": "https://www.ankararestoranlari.com/restoran/botka-meyhane-beytepe",
-        "priceDate": "2026-12-10"
+        "priceDate": "2026-12-10",
+        "match": [
+          "sitesinden gelenlere %10 indirim"
+        ]
       }
     ]
   },
@@ -656,11 +800,19 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Fasıl", "Canlı Müzik"],
+    "subcategories": [
+      "Meyhane",
+      "Fasıl",
+      "Canlı Müzik"
+    ],
     "summary": "Ümitköy’de pazar dışında hemen her gece fasıl programı olan meyhane.",
     "district": "Çankaya",
     "neighborhood": "cayyolu-umitkoy",
@@ -698,11 +850,19 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Fasıl", "Canlı Müzik"],
+    "subcategories": [
+      "Meyhane",
+      "Fasıl",
+      "Canlı Müzik"
+    ],
     "summary": "7 Kapı’da her akşam canlı müzik ve fasıl olan meyhane.",
     "district": "Çankaya",
     "neighborhood": "bahcelievler",
@@ -740,11 +900,19 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Fasıl", "Canlı Müzik"],
+    "subcategories": [
+      "Meyhane",
+      "Fasıl",
+      "Canlı Müzik"
+    ],
     "summary": "7 Kapı meyhaneler sokağında fasıl ve canlı müzik; yılbaşı gecesi özel programı var.",
     "district": "Çankaya",
     "neighborhood": "bahcelievler",
@@ -782,11 +950,19 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Meyhane", "Balık", "Canlı Müzik"],
+    "subcategories": [
+      "Meyhane",
+      "Balık",
+      "Canlı Müzik"
+    ],
     "summary": "GOP’ta her akşam canlı müzikli meyhane; 10 kişi ve üzerine fix menü seçeneği sunuyor.",
     "district": "Çankaya",
     "neighborhood": "gop-filistin",
@@ -824,11 +1000,21 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "dans", "gece-acik", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "dans",
+      "gece-acik",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Konser Salonu", "Canlı Müzik", "Dans"],
+    "subcategories": [
+      "Konser Salonu",
+      "Canlı Müzik",
+      "Dans"
+    ],
     "summary": "Tunus’ta konserlerin ve DJ partilerinin yapıldığı sahne.",
     "district": "Çankaya",
     "neighborhood": "tunus-bestekar",
@@ -866,11 +1052,19 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Konser Salonu", "Canlı Müzik", "Rock"],
+    "subcategories": [
+      "Konser Salonu",
+      "Canlı Müzik",
+      "Rock"
+    ],
     "summary": "Rap, rock ve alternatif konserlerin sahnesi; 18 yaş sınırı var.",
     "district": "Çankaya",
     "neighborhood": "tunali-kavaklidere",
@@ -907,11 +1101,18 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Konser Salonu", "Canlı Müzik"],
+    "subcategories": [
+      "Konser Salonu",
+      "Canlı Müzik"
+    ],
     "summary": "Eskişehir Yolu tarafında konser ve parti geceleri yapılan sahne.",
     "district": "Çankaya",
     "neighborhood": "sogutozu",
@@ -949,11 +1150,18 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Konser Salonu", "Canlı Müzik"],
+    "subcategories": [
+      "Konser Salonu",
+      "Canlı Müzik"
+    ],
     "summary": "Bestekar’da Kulüp Müjgan’la aynı binada, şehrin bilinen konser sahnelerinden.",
     "district": "Çankaya",
     "neighborhood": "tunus-bestekar",
@@ -990,11 +1198,17 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["canli-muzik", "grup-uygun"],
+    "tags": [
+      "canli-muzik",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Konser Salonu", "Canlı Müzik"],
+    "subcategories": [
+      "Konser Salonu",
+      "Canlı Müzik"
+    ],
     "summary": "Beşevler tarafında konser ve etkinlik gecelerinin sahnesi.",
     "district": "Çankaya",
     "neighborhood": "anittepe",
@@ -1029,11 +1243,19 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "dans", "gece-acik", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "dans",
+      "gece-acik",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Gece Kulübü", "Club"],
+    "subcategories": [
+      "Gece Kulübü",
+      "Club"
+    ],
     "summary": "Çukurambar’da 23.00’ten sabaha kadar açık gece kulübü; girişte ücret olabilir.",
     "district": "Çankaya",
     "neighborhood": "cukurambar",
@@ -1071,11 +1293,18 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "date-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "date-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Caz Bar", "Canlı Müzik"],
+    "subcategories": [
+      "Caz Bar",
+      "Canlı Müzik"
+    ],
     "summary": "Hafta sonu akşamları canlı caz programı olan küçük kulüp.",
     "district": "Çankaya",
     "neighborhood": "ayranci",
@@ -1112,11 +1341,20 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "dans", "grup-uygun"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "dans",
+      "grup-uygun"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Bar", "Canlı Müzik", "Türkü"],
+    "subcategories": [
+      "Bar",
+      "Canlı Müzik",
+      "Türkü"
+    ],
     "summary": "Sakarya’da pop, rock ve akustik sahne; bazı akşamlar türkü ve halay gecesi.",
     "district": "Çankaya",
     "neighborhood": "kizilay",
@@ -1153,11 +1391,19 @@
     "lastSeen": "2026-12-10T10:00:00Z",
     "updatedAt": "2026-12-10T10:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "canli-muzik", "grup-uygun", "gece-acik"],
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun",
+      "gece-acik"
+    ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Rock Bar", "Canlı Müzik"],
+    "subcategories": [
+      "Rock Bar",
+      "Canlı Müzik"
+    ],
     "summary": "Konur Sokak’ta sahne programı olan rock bar.",
     "district": "Çankaya",
     "neighborhood": "kizilay",
