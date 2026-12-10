@@ -283,6 +283,10 @@ export async function runFullSecurityVerification(repoRoot: string): Promise<{
   for (const htmlFile of htmlFiles) {
     const rel = path.relative(distDir, htmlFile).replace(/\\/g, '/');
     const content = await readFile(htmlFile, 'utf8');
+    // Search Console doğrulama dosyası sayfa değildir; yalnız beklenen tek satırla kabul edilir.
+    if (/^google[0-9a-f]{16}\.html$/.test(rel) && content === `google-site-verification: ${rel}`) {
+      continue;
+    }
     findings.push(...auditBuiltHtmlContent(rel, content));
   }
 

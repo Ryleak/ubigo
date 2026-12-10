@@ -7,6 +7,7 @@ import ThemeToggle from '../components/ThemeToggle';
 import { BUILD_ID } from '../lib/build';
 import { getCitySummaries } from '../lib/data';
 import { buildCanonicalUrl } from '../lib/seo';
+import { POPULAR_GUIDES } from '../lib/guides';
 import { getSuggestFormUrl } from '../lib/site';
 
 export interface Props {
@@ -271,6 +272,22 @@ const suggestFormUrl = getSuggestFormUrl();
     </main>
 
     <footer class="no-print mt-16 border-t border-[var(--color-border)]">
+      <nav
+        aria-label="Rehber"
+        class="mx-auto flex max-w-6xl flex-wrap gap-x-5 px-4 pt-4 text-sm text-[var(--color-muted)] sm:px-6"
+      >
+        {[
+          ...POPULAR_GUIDES.map((g) => ({ href: `${g.slug}/`, label: g.title })),
+          { href: '', label: 'Tüm rehber' },
+        ].map((item) => (
+          <a
+            href={`${base}/ankara/rehber/${item.href}`}
+            class="inline-flex min-h-10 items-center hover:text-[var(--color-ink)]"
+          >
+            {item.label}
+          </a>
+        ))}
+      </nav>
       <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-xs text-[var(--color-muted)] sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <p>Ubigo · {cityName} · Reklamsız, üyeliksiz, çerezsiz.</p>
         <div class="flex flex-wrap items-center gap-4">

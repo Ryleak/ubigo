@@ -170,8 +170,9 @@ test('PWA manifest, Service Worker offline fallback, sitemap, RSS/Atom, JSON-LD,
 
     const jsonLdRaw = await page.locator('script[type="application/ld+json"]').textContent();
     expect(jsonLdRaw).toBeTruthy();
-    const parsedLd = JSON.parse(jsonLdRaw ?? '{}') as { '@type'?: string };
-    expect(parsedLd['@type']).toBe(item.expectedType);
+    // Detay sayfaları dizi basar: önce kayıt, sonra sayfa yolu (BreadcrumbList)
+    const [parsedLd] = [JSON.parse(jsonLdRaw ?? '{}')].flat() as Array<{ '@type'?: string }>;
+    expect(parsedLd?.['@type']).toBe(item.expectedType);
   }
 
   // 4. Verify Service Worker registration, activation & offline fallback

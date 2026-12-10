@@ -22,7 +22,7 @@ import {
 import { buildDirectionsLinks, formatDistance } from '../../../lib/geo';
 import { buildGoogleCalendarUrl } from '../../../lib/ics';
 import { buildReportFormUrl, isSafeHttpsUrl } from '../../../lib/site';
-import { buildCanonicalUrl, buildEventJsonLd } from '../../../lib/seo';
+import { buildBreadcrumbJsonLd, buildCanonicalUrl, buildEventJsonLd } from '../../../lib/seo';
 import { getWeatherForEventHour } from '../../../lib/weather';
 
 export function getStaticPaths() {
@@ -48,6 +48,7 @@ const eventJsonLd = buildEventJsonLd(
   buildCanonicalUrl(siteOrigin, rawBase, `/${ogImagePath}`),
 );
 const typeLabel = EVENT_TYPE_LABELS[event.eventType] ?? event.eventType;
+const eventWhen = formatEventDateTimeTr(event.startsAt, event.allDay, event.endsAt);
 const priceLabel = formatPriceRange(event);
 const wx = getWeatherForEventHour(ankaraWeather, event.startsAt);
 const isNewlyAnnounced = isEventNewlyAnnounced(event);
@@ -63,15 +64,23 @@ const passoSearchUrl = buildPassoAnkaraUrl(event.name);
 ---
 
 <BaseLayout
-  title={`${event.name} — Ubigo Ankara Etkinlikleri`}
+  title={`${event.name}, ${eventWhen} — Ankara`}
   description={
-    event.summary ?? `${event.name} (${event.venue.name}) tarih, bilet ve takvim bilgileri.`
+    event.summary ??
+    `${event.name}: ${eventWhen}, ${event.venue.name}, Ankara. ${typeLabel} bileti, saat ve yol tarifi.`
   }
   activeNav="etkinlik"
   canonicalPath={eventPath}
   ogImage={ogImagePath}
   ogType="article"
-  jsonLd={eventJsonLd}
+  jsonLd={[
+    eventJsonLd,
+    buildBreadcrumbJsonLd([
+      { name: 'Ubigo Ankara', url: buildCanonicalUrl(siteOrigin, rawBase, '/ankara/') },
+      { name: 'Etkinlikler', url: buildCanonicalUrl(siteOrigin, rawBase, '/ankara/etkinlik/') },
+      { name: event.name, url: buildCanonicalUrl(siteOrigin, rawBase, eventPath) },
+    ]),
+  ]}
 >
   <article class="space-y-10">
     <a

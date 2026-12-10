@@ -24,7 +24,7 @@ import { buildDirectionsLinks, formatDistance, haversineKm } from '../../../lib/
 import { formatOpeningHoursTurkish } from '../../../lib/opening-hours';
 import { LANGUAGE_LABELS } from '../../../lib/movies';
 import { buildReportFormUrl, getSuggestFormUrl, isSafeHttpsUrl } from '../../../lib/site';
-import { buildCanonicalUrl, buildPlaceJsonLd } from '../../../lib/seo';
+import { buildBreadcrumbJsonLd, buildCanonicalUrl, buildPlaceJsonLd } from '../../../lib/seo';
 
 export function getStaticPaths() {
   return ankaraPlaces.map((place) => ({
@@ -112,13 +112,20 @@ const headlineBadges = place.badges
 ---
 
 <BaseLayout
-  title={`${place.name} (${place.neighborhoodLabel}) — Ubigo Ankara`}
+  title={`${place.name}, ${place.neighborhoodLabel} Ankara — Ubigo`}
   description={`${place.name}: ${place.summary}`}
   activeNav="kesfet"
   canonicalPath={placePath}
   ogImage={ogImagePath}
   ogType="article"
-  jsonLd={placeJsonLd}
+  jsonLd={[
+    placeJsonLd,
+    buildBreadcrumbJsonLd([
+      { name: 'Ubigo Ankara', url: buildCanonicalUrl(siteOrigin, rawBase, '/ankara/') },
+      { name: 'Keşfet', url: buildCanonicalUrl(siteOrigin, rawBase, '/ankara/kesfet/') },
+      { name: place.name, url: buildCanonicalUrl(siteOrigin, rawBase, placePath) },
+    ]),
+  ]}
 >
   <article class="space-y-10">
     <header class="space-y-4">
