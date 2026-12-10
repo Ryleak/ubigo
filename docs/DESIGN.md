@@ -75,6 +75,10 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 ### Sayfa başlığı
 - Tüm liste sayfaları `components/PageHeader.astro` kullanır: başlık + tek cümlelik açıklama + en fazla 2 metin bağlantısı. Rozet satırı, sayaç rozetleri ve uzun paragraf yok.
 
+### Rehber sayfaları
+- Arama motorundan gelenler için `/ankara/rehber/` altında hazır listeler (`lib/guides.ts`). Filtre ve istemci kodu yok; tüm kayıtlar sayfada bağlantılı durur.
+- Alt bilgide en çok aranan rehberler listelenir; ana sayfa gövdesine eklenmez.
+
 ### Filtreler
 - Her liste sayfasında aynı parçalar (`components/FilterControls.tsx`): arama, çip sırası, açılır seçimler, sonuç satırı.
 - En önemli ayrım çip sırasıdır; az kullanılanlar (dil, format, mevsim, sıralama) adı içinde yazan açılır seçimdir ve mobilde "Filtreler" düğmesinin ardında durur.

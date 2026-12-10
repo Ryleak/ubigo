@@ -1,5 +1,4 @@
 import {
-  ankaraMeta,
   getCityBundle,
   getCityBundles,
   type CityBundle,
@@ -8,6 +7,7 @@ import {
   type PlaceItem,
   type RouteItem,
 } from './data';
+import { GUIDES } from './guides';
 import { EVENT_TYPE_LABELS, formatEventDateTimeTr, formatPriceRange } from './events';
 import { isSafeTmdbPosterUrl } from './movies';
 import { normalizeBasePath } from './pwa';
@@ -162,10 +162,13 @@ export function buildEventJsonLd(
       '@type': 'Offer',
       url: t.url,
       priceCurrency: 'TRY',
-      price: event.isFree ? 0 : (t.priceMin ?? 0),
-      availability: event.lowStock
-        ? 'https://schema.org/LimitedAvailability'
-        : 'https://schema.org/InStock',
+      // Fiyat bilinmiyorsa yazılmaz; 0 yazmak arama sonucunda "ücretsiz" gösterir.
+      ...(event.isFree ? { price: 0 } : t.priceMin !== undefined ? { price: t.priceMin } : {}),
+      availability: t.soldOut
+        ? 'https://schema.org/SoldOut'
+        : event.lowStock
+          ? 'https://schema.org/LimitedAvailability'
+          : 'https://schema.org/InStock',
     }));
 
   return {
@@ -265,6 +268,50 @@ export function buildMovieJsonLd(
   };
 }
 
+export interface NamedUrl {
+  name: string;
+  url: string;
+}
+
+/** Arama sonucunda adres yerine "Ubigo › Rehber › …" yolu gösterilmesini sağlar. */
+export function buildBreadcrumbJsonLd(trail: readonly NamedUrl[]): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: trail.map((t, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: cleanText(t.name, 160),
+      item: t.url,
+    })),
+  };
+}
+
+/** Rehber sayfası: sayfa yolu ve sayfadaki kayıtların sıralı listesi. */
+export function buildGuideJsonLd(
+  title: string,
+  canonicalUrl: string,
+  trail: readonly NamedUrl[],
+  items: readonly NamedUrl[],
+): Array<Record<string, unknown>> {
+  return [
+    buildBreadcrumbJsonLd(trail),
+    {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: cleanText(title, 160),
+      url: canonicalUrl,
+      numberOfItems: items.length,
+      itemListElement: items.map((item, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: cleanText(item.name, 160),
+        url: item.url,
+      })),
+    },
+  ];
+}
+
 export function buildContributionPageJsonLd(
   canonicalUrl: string,
   ogImageUrl: string,
@@ -362,13 +409,18 @@ function buildCitySitemapEntries(
       changefreq: 'weekly',
       priority: '0.6',
     },
-    {
-      loc: buildCanonicalUrl(siteOrigin, baseUrl, `/${citySlug}/favoriler/`),
-      lastmod: defaultMod,
-      changefreq: 'monthly',
-      priority: '0.5',
-    },
   ];
+
+  if (citySlug === 'ankara') {
+    for (const path of ['', ...GUIDES.map((g) => `${g.slug}/`)]) {
+      entries.push({
+        loc: buildCanonicalUrl(siteOrigin, baseUrl, `/ankara/rehber/${path}`),
+        lastmod: defaultMod,
+        changefreq: 'daily',
+        priority: '0.9',
+      });
+    }
+  }
 
   for (const place of bundle.places) {
     entries.push({
@@ -411,29 +463,12 @@ function buildCitySitemapEntries(
 
 /** Collects indexable static routes for Ankara (preserved for unit tests). */
 export function getAnkaraSitemapEntries(siteOrigin: string, baseUrl: string): SitemapEntry[] {
-  const defaultMod = toIsoDate(ankaraMeta.updatedAt, '2026-12-08');
-  return [
-    {
-      loc: buildCanonicalUrl(siteOrigin, baseUrl, '/'),
-      lastmod: defaultMod,
-      changefreq: 'daily',
-      priority: '1.0',
-    },
-    ...buildCitySitemapEntries(getCityBundle('ankara'), siteOrigin, baseUrl),
-  ];
+  return buildCitySitemapEntries(getCityBundle('ankara'), siteOrigin, baseUrl);
 }
 
 /** Collects all indexable static routes across all enabled cities for `sitemap.xml`. */
 export function getAllSitemapEntries(siteOrigin: string, baseUrl: string): SitemapEntry[] {
-  const defaultMod = toIsoDate(ankaraMeta.updatedAt, '2026-12-08');
-  const entries: SitemapEntry[] = [
-    {
-      loc: buildCanonicalUrl(siteOrigin, baseUrl, '/'),
-      lastmod: defaultMod,
-      changefreq: 'daily',
-      priority: '1.0',
-    },
-  ];
+  const entries: SitemapEntry[] = [];
   for (const bundle of getCityBundles()) {
     entries.push(...buildCitySitemapEntries(bundle, siteOrigin, baseUrl));
   }
@@ -589,7 +624,7 @@ export function buildRssXml(
     <title>Ubigo — Yeni Mekanlar, Etkinlikler ve Sinema</title>
     <link>${escapeXml(homeUrl)}</link>
     <atom:link href="${escapeXml(feedUrl)}" rel="self" type="application/rss+xml" />
-    <description>Ankara, İstanbul ve İzmir için sıfır reklamlı, sıfır üyelikli şehir keşif ve etkinlik akışı.</description>
+    <description>Ankara için reklamsız, sıfır üyelikli şehir keşif ve etkinlik akışı.</description>
     <language>tr</language>
     <lastBuildDate>${escapeXml(lastBuild)}</lastBuildDate>
 ${itemsXml}
@@ -625,7 +660,7 @@ export function buildAtomXml(
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="tr">
   <id>${escapeXml(feedUrl)}</id>
   <title>Ubigo — Yeni Mekanlar, Etkinlikler ve Sinema</title>
-  <subtitle>Ankara, İstanbul ve İzmir için sıfır reklamlı şehir keşif, etkinlik ve vizyon akışı.</subtitle>
+  <subtitle>Ankara için reklamsız şehir keşif, etkinlik ve vizyon akışı.</subtitle>
   <link href="${escapeXml(feedUrl)}" rel="self" type="application/atom+xml" />
   <link href="${escapeXml(homeUrl)}" rel="alternate" type="text/html" />
   <updated>${escapeXml(updatedIso)}</updated>

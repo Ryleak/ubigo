@@ -1,0 +1,189 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import PlaceCard from '../../../components/PlaceCard.astro';
+import { CATEGORY_LABELS } from '../../../lib/data';
+import {
+  EVENT_TYPE_LABELS,
+  formatEventDateParts,
+  formatEventUntilTr,
+  formatPriceRange,
+  getIstanbulDateKey,
+  getWeekendDateKeys,
+} from '../../../lib/events';
+import {
+  GUIDES,
+  buildGuideDescription,
+  compareEvents,
+  getGuideEvents,
+  getGuidePlaces,
+  type GuideDef,
+} from '../../../lib/guides';
+import { buildCanonicalUrl, buildGuideJsonLd } from '../../../lib/seo';
+
+export function getStaticPaths() {
+  return GUIDES.map((guide) => ({ params: { slug: guide.slug }, props: { guide } }));
+}
+
+export interface Props {
+  guide: GuideDef;
+}
+
+const { guide } = Astro.props;
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.replace(/\/$/, '');
+const siteOrigin = (Astro.site?.toString() ?? 'https://ubigo.github.io').replace(/\/$/, '');
+const url = (path: string) => buildCanonicalUrl(siteOrigin, rawBase, path);
+const guidePath = `/ankara/rehber/${guide.slug}/`;
+const now = new Date();
+
+const places = getGuidePlaces(guide);
+const groups = Object.keys(CATEGORY_LABELS)
+  .map((key) => ({
+    key,
+    label: CATEGORY_LABELS[key] ?? key,
+    items: places.filter((p) => p.category === key),
+  }))
+  .filter((g) => g.items.length > 0);
+
+// Hafta sonu sayfasında kart, etkinliğin hafta sonundaki seansını gösterir
+const weekend =
+  guide.slug === 'bu-hafta-sonu-ankara-etkinlikleri' ? getWeekendDateKeys(now) : undefined;
+const rows = getGuideEvents(guide, now)
+  .map((ev) => {
+    const session = weekend
+      ? ev.sessions.find((s) => weekend.has(getIstanbulDateKey(s.startsAt)))
+      : undefined;
+    return {
+      ev,
+      startsAt: session?.startsAt ?? ev.startsAt,
+      endsAt: session ? session.endsAt : ev.endsAt,
+    };
+  })
+  .sort((a, b) =>
+    compareEvents(
+      { allDay: a.ev.allDay, startsAt: a.startsAt },
+      { allDay: b.ev.allDay, startsAt: b.startsAt },
+    ),
+  );
+
+const items = guide.events
+  ? rows.map(({ ev }) => ({ name: ev.name, path: `/ankara/etkinlik/${ev.slug}/` }))
+  : groups.flatMap((g) => g.items.map((p) => ({ name: p.name, path: `/ankara/mekan/${p.slug}/` })));
+const description = buildGuideDescription(
+  guide,
+  items.length,
+  guide.events ? rows.map((r) => r.ev.name) : places.map((p) => p.name),
+);
+const related = GUIDES.filter((g) => g.slug !== guide.slug && g.group === guide.group);
+---
+
+<BaseLayout
+  title={`${guide.seoTitle} — Ubigo`}
+  description={description}
+  activeNav={guide.events ? 'etkinlik' : 'kesfet'}
+  canonicalPath={guidePath}
+  ogImage={guide.events ? 'og/etkinlik.png' : 'og/ankara.png'}
+  jsonLd={buildGuideJsonLd(
+    guide.title,
+    url(guidePath),
+    [
+      { name: 'Ubigo Ankara', url: url('/ankara/') },
+      { name: 'Rehber', url: url('/ankara/rehber/') },
+      { name: guide.title, url: url(guidePath) },
+    ],
+    items.map((i) => ({ name: i.name, url: url(i.path) })),
+  )}
+>
+  <div class="space-y-8">
+    <PageHeader
+      title={guide.title}
+      lede={guide.lede}
+      back={{ href: `${base}/ankara/rehber/`, label: 'Rehber' }}
+    >
+      <a
+        href={`${base}/ankara/${guide.more.path}`}
+        class="font-medium text-[var(--color-accent-ink)] underline-offset-4 hover:underline"
+      >
+        {guide.more.label}
+      </a>
+    </PageHeader>
+
+    {guide.events && rows.length === 0 && (
+      <p class="text-[var(--color-muted)]">Şu an listede etkinlik yok. Tüm takvime bak.</p>
+    )}
+
+    {rows.length > 0 && (
+      <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {rows.map(({ ev, startsAt, endsAt }) => {
+          const d = formatEventDateParts(startsAt, ev.allDay);
+          return (
+            <li
+              data-seans={ev.allDay ? (ev.endsAt ?? ev.startsAt) : startsAt}
+              data-bitis={ev.allDay ? undefined : endsAt}
+            >
+              <article class="relative flex h-full gap-4 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 transition-colors hover:border-[var(--color-ink)]">
+                {!ev.allDay && (
+                  <p class="flex h-14 w-12 shrink-0 flex-col items-center justify-center rounded-xl bg-[var(--color-accent-soft)] text-[var(--color-accent-ink)]">
+                    <span class="text-2xl leading-none font-semibold">{d.day}</span>
+                    <span class="text-xs font-medium">{d.month}</span>
+                  </p>
+                )}
+                <div class="min-w-0 flex-1">
+                  <p class="truncate text-xs text-[var(--color-muted)]">
+                    {ev.allDay ? formatEventUntilTr(ev.endsAt) : `${d.weekday} ${d.time}`},{' '}
+                    {EVENT_TYPE_LABELS[ev.eventType] ?? ev.eventType}
+                  </p>
+                  <h2 class="line-clamp-2 min-h-[2lh] leading-snug font-semibold">
+                    <a
+                      href={`${base}/ankara/etkinlik/${ev.slug}/`}
+                      class="after:absolute after:inset-0 after:rounded-2xl"
+                    >
+                      {ev.name}
+                    </a>
+                  </h2>
+                  <p class="truncate text-sm text-[var(--color-muted)]">
+                    {ev.venue.name} · {formatPriceRange(ev)}
+                  </p>
+                </div>
+              </article>
+            </li>
+          );
+        })}
+      </ul>
+    )}
+
+    {groups.map((g) => (
+      <section aria-labelledby={`grup-${g.key}`} class="space-y-4">
+        <h2 id={`grup-${g.key}`} class="text-xl font-semibold tracking-tight">
+          {g.label}
+        </h2>
+        <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {g.items.map((place) => (
+            <li>
+              <PlaceCard place={place} />
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    <nav aria-labelledby="ilgili-baslik" class="space-y-3">
+      <h2 id="ilgili-baslik" class="text-xl font-semibold tracking-tight">
+        Bunlara da bak
+      </h2>
+      <ul class="flex flex-wrap gap-2">
+        {related.map((g) => (
+          <li>
+            <a
+              href={`${base}/ankara/rehber/${g.slug}/`}
+              class="inline-flex min-h-11 items-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] px-4 text-sm font-medium hover:border-[var(--color-ink)]"
+            >
+              {g.title}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</BaseLayout>

@@ -16,6 +16,7 @@ import {
   getAnkaraSitemapEntries,
   serializeSafeJsonLd,
 } from './seo';
+import { GUIDES } from './guides';
 
 describe('SEO, safe JSON-LD, sitemap & RSS/Atom builders', () => {
   it('neutralizes </script>, HTML tags, and line separators in serializeSafeJsonLd', () => {
@@ -102,7 +103,12 @@ describe('SEO, safe JSON-LD, sitemap & RSS/Atom builders', () => {
   it('builds complete sitemap & sitemap-index excluding offline fallback', () => {
     const entries = getAnkaraSitemapEntries('https://ubigo.github.io', '/find-place/');
     expect(entries.length).toBe(
-      13 + ankaraPlaces.length + ankaraEvents.length + ankaraMovies.length + ankaraRoutes.length,
+      12 +
+        GUIDES.length +
+        ankaraPlaces.length +
+        ankaraEvents.length +
+        ankaraMovies.length +
+        ankaraRoutes.length,
     );
     expect(entries.some((e) => e.loc.includes('/ankara/katki/'))).toBe(false);
     expect(entries.some((e) => e.loc.includes('/ankara/cevrimdisi/'))).toBe(false);
