@@ -405,7 +405,7 @@ describe('tek mekânlı / çok şubeli kaynaklar', () => {
     );
     const tepe = res.items.find((e) => e.name === 'Örnek Gece');
     expect(tepe?.venue.name).toBe('IF Performance Tepe Prime');
-    expect(tepe?.venue.placeId).toBeUndefined();
+    expect(tepe?.venue.placeId).toBe('if-performance-hall-tepe-prime');
   });
 
   it('csoada sonraki ayları, ifperformance sonraki sayfaları da okur; boş sayfada durur', async () => {

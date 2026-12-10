@@ -19,6 +19,7 @@ export interface Props {
     | 'ana'
     | 'kesfet'
     | 'etkinlik'
+    | 'rehber'
     | 'aktivite'
     | 'sinema'
     | 'plan'
@@ -74,6 +75,7 @@ const cityOptions = getCitySummaries().map((c) => ({
 const primaryNav = [
   { id: 'kesfet', label: 'Keşfet', href: `${base}/${city}/kesfet/` },
   { id: 'etkinlik', label: 'Etkinlik', href: `${base}/${city}/etkinlik/` },
+  { id: 'rehber', label: 'Rehber', href: `${base}/${city}/rehber/` },
   { id: 'plan', label: 'Plan Yap', href: `${base}/${city}/plan/` },
   { id: 'rotalar', label: 'Rotalar', href: `${base}/${city}/rotalar/` },
 ] as const;

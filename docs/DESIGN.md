@@ -67,7 +67,7 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 
 ### Izgara ve şeritler
 - Liste ızgarası: mobil 1 sütun, `sm:` 2, `lg:` 3.
-- Ana sayfa: solda başlık, arama ve kısayollar (Yemek, Kahve, Gece); sağda yaklaşan 4 etkinlik. Altta (mobilde aramadan hemen sonra) 9 bölümün simgeli kutucukları: mobil 3x3, masaüstü tek sıra. Açıklama metni ve şerit eklenmez.
+- Ana sayfa: solda başlık, arama ve kısayollar (Yemek, Kahve, Gece); sağda yaklaşan 4 etkinlik. Altta (mobilde aramadan hemen sonra) 9 bölümün simgeli kutucukları: mobil 3x3, masaüstü tek sıra; onun altında öne çıkan 6 rehber. Açıklama metni ve şerit eklenmez.
 - Yatay şerit (`components/FestivalRail.astro`): az sayıda ayrıntılı kart için; mobilde kart %85 genişlik ve parmakla kaydırma, `sm:` üstü 22rem ve ‹ › düğmeleri. Kendiliğinden kaymaz.
 - Takvim şeridi (`components/EventCalendar.tsx`): etkinlik listesinin hemen üstünde, bugünden son etkinliğe kadar tek sıra gün. Telefonda parmakla, masaüstünde fareyle sürükleyerek ya da ‹ › ile kayar; alt satıra sarmaz. Ay adına basınca o aya gider; etkinliği olmayan gün soluktur. Çerçeve ve dolgu yalnız seçili gündedir; bugün yalnız "Bugün" yazısıyla belli olur.
 - Sayfa genişliği `max-w-6xl`; içerik sola hizalı.
@@ -76,8 +76,8 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 - Tüm liste sayfaları `components/PageHeader.astro` kullanır: başlık + tek cümlelik açıklama + en fazla 2 metin bağlantısı. Rozet satırı, sayaç rozetleri ve uzun paragraf yok.
 
 ### Rehber sayfaları
-- Arama motorundan gelenler için `/ankara/rehber/` altında hazır listeler (`lib/guides.ts`). Filtre ve istemci kodu yok; tüm kayıtlar sayfada bağlantılı durur.
-- Alt bilgide en çok aranan rehberler listelenir; ana sayfa gövdesine eklenmez.
+- Arama motorundan gelenler için `/ankara/rehber/` altında hazır listeler (`lib/guides.ts`). Öteki liste sayfaları gibi arama, çip ve sayfalama vardır; uzun tek sayfa olmaz. Görünmeyen sayfaların kartları da gizli basılır ki arama motoru bağlantıları görsün.
+- `/ankara/rehber/` arama ve konu çipleriyle açılır (sayfa başı 9 rehber). Menüdedir; ana sayfada öne çıkan 6 rehber, alt bilgide en çok arananlar listelenir.
 
 ### Filtreler
 - Her liste sayfasında aynı parçalar (`components/FilterControls.tsx`): arama, çip sırası, açılır seçimler, sonuç satırı.

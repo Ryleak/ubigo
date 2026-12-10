@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { NeighborhoodItem } from '../lib/data';
 import {
   EVENT_TYPE_LABELS,
+  NIGHT_EVENT_FILTER,
   buildBiletixAnkaraUrl,
   buildPassoAnkaraUrl,
   buildDayStrip,
@@ -15,6 +16,7 @@ import {
   formatSessionTimesTr,
   getIstanbulDateKey,
   isEventNew,
+  isNightEvent,
   isEventNewlyAnnounced,
   timeWindowDateKeys,
   type EventItem,
@@ -39,6 +41,8 @@ export interface EventsAppProps {
   neighborhoods: readonly NeighborhoodItem[];
   base: string;
   builtAt: string;
+  /** Rehberde yalnız liste görünür; afiş ve dış arama bölümleri gizlenir. */
+  compact?: boolean;
 }
 
 export default function EventsApp({
@@ -47,6 +51,7 @@ export default function EventsApp({
   neighborhoods,
   base,
   builtAt,
+  compact = false,
 }: EventsAppProps) {
   const now = useNow(builtAt);
   const events = useMemo(() => liveEvents(allEvents, now), [allEvents, now]);
@@ -81,7 +86,7 @@ export default function EventsApp({
       setTimeWindow(zaman as `day:${string}`);
     }
     const tur = params.get('tur');
-    if (tur && tur in EVENT_TYPE_LABELS) setEventType(tur);
+    if (tur && (tur === NIGHT_EVENT_FILTER || tur in EVENT_TYPE_LABELS)) setEventType(tur);
     if (params.get('ucretsiz') === '1') setFreeOnly(true);
     if (params.get('yeni') === '1') setNewlyAnnouncedOnly(true);
     setNeighborhood(
@@ -106,7 +111,8 @@ export default function EventsApp({
     for (const ev of dayCards) {
       counts.set(ev.eventType, (counts.get(ev.eventType) ?? 0) + 1);
     }
-    return Object.entries(EVENT_TYPE_LABELS)
+    counts.set(NIGHT_EVENT_FILTER, dayCards.filter(isNightEvent).length);
+    return Object.entries({ [NIGHT_EVENT_FILTER]: 'Gece hayatı', ...EVENT_TYPE_LABELS })
       .map(([id, label]) => ({ id, label, count: counts.get(id) ?? 0 }))
       .filter((t) => t.count > 0);
   }, [dayCards]);
@@ -533,40 +539,44 @@ export default function EventsApp({
         </div>
       )}
 
-      <section class="border-t border-[var(--color-border)] pt-6">
-        <EventPosterShare events={events} weather={weather} base={base} />
-      </section>
+      {!compact && (
+        <section class="border-t border-[var(--color-border)] pt-6">
+          <EventPosterShare events={events} weather={weather} base={base} />
+        </section>
+      )}
 
       {/* Tier 3 Deep-Link Box (no scraping, direct login-free search links) */}
-      <aside class="flex flex-col justify-between gap-4 border-t border-[var(--color-border)] pt-6 sm:flex-row sm:items-center">
-        <div class="space-y-1">
-          <h2 class="text-sm font-semibold text-[var(--color-ink)]">
-            Diğer Bilet Platformlarında Ankara Aramaları
-          </h2>
-          <p class="text-xs text-[var(--color-muted)]">
-            Biletix ve Passo otomatik kazınmaz; ToS uyumu gereği doğrudan resmi Ankara arama
-            sayfasına yönlendirilirsin (üyelik duvarı yok).
-          </p>
-        </div>
-        <div class="flex shrink-0 flex-wrap gap-2 text-xs font-semibold">
-          <a
-            href={buildBiletixAnkaraUrl(query)}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex min-h-10 items-center rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-4 text-[var(--color-ink)] hover:border-[var(--color-ink)]"
-          >
-            Biletix Ankara’da Ara ↗
-          </a>
-          <a
-            href={buildPassoAnkaraUrl(query)}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex min-h-10 items-center rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-4 text-[var(--color-ink)] hover:border-[var(--color-ink)]"
-          >
-            Passo Ankara’da Ara ↗
-          </a>
-        </div>
-      </aside>
+      {!compact && (
+        <aside class="flex flex-col justify-between gap-4 border-t border-[var(--color-border)] pt-6 sm:flex-row sm:items-center">
+          <div class="space-y-1">
+            <h2 class="text-sm font-semibold text-[var(--color-ink)]">
+              Diğer Bilet Platformlarında Ankara Aramaları
+            </h2>
+            <p class="text-xs text-[var(--color-muted)]">
+              Biletix ve Passo otomatik kazınmaz; ToS uyumu gereği doğrudan resmi Ankara arama
+              sayfasına yönlendirilirsin (üyelik duvarı yok).
+            </p>
+          </div>
+          <div class="flex shrink-0 flex-wrap gap-2 text-xs font-semibold">
+            <a
+              href={buildBiletixAnkaraUrl(query)}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex min-h-10 items-center rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-4 text-[var(--color-ink)] hover:border-[var(--color-ink)]"
+            >
+              Biletix Ankara’da Ara ↗
+            </a>
+            <a
+              href={buildPassoAnkaraUrl(query)}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex min-h-10 items-center rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-4 text-[var(--color-ink)] hover:border-[var(--color-ink)]"
+            >
+              Passo Ankara’da Ara ↗
+            </a>
+          </div>
+        </aside>
+      )}
     </div>
   );
 }
