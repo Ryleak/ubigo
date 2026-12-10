@@ -1,7 +1,7 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-10T00:44:01.828Z",
+  "updatedAt": "2026-12-10T01:07:10.656Z",
   "counts": {
     "places": 4760,
     "activities": 265,
@@ -24,7 +24,7 @@
     {
       "name": "devtiyatro",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 112
     },
     {
@@ -36,71 +36,73 @@
     },
     {
       "name": "csoada",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-10T00:44:01.828Z",
-      "itemCount": 67
+      "itemCount": 67,
+      "error": "Ağ hatası: fetch failed"
     },
     {
       "name": "abb-kultur",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 2
     },
     {
       "name": "cankaya-kultur",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 0
     },
     {
       "name": "cermodern",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 14
     },
     {
       "name": "ifturquie",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 7,
       "lastModified": "Wed, 09 Dec 2026 09:02:49 GMT"
     },
     {
       "name": "dansara",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-10T00:44:01.828Z",
-      "itemCount": 7
+      "itemCount": 7,
+      "error": "HTTP 403 yanıtı alındı: https://dansara.app/dans-gecesi/ankara"
     },
     {
       "name": "mambo-dance",
       "status": "not-modified",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 1,
       "etag": "W/\"05b5520d350a6e2ee7c4960328fa4632-ssl\""
     },
     {
       "name": "bachatahub",
       "status": "not-modified",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 0,
       "etag": "\"12dhphmv09n1kix\""
     },
     {
       "name": "u-concert",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 5
     },
     {
       "name": "bubilet",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 20
     },
     {
       "name": "biletmio",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 0
     },
     {
@@ -167,50 +169,51 @@
     {
       "name": "cermodern-sergi",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 1
     },
     {
       "name": "jollyjoker",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 31,
-      "etag": "\"e51o7ev8a233z3\""
+      "etag": "\"guxgjfojeb33y3\""
     },
     {
       "name": "ifperformance",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-10T00:44:01.828Z",
-      "itemCount": 77
+      "itemCount": 77,
+      "error": "robots.txt tarafından engellendi: /api/v1/event/calendars?page=1"
     },
     {
       "name": "erimtan",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 7
     },
     {
       "name": "erimtan-sergi",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 1
     },
     {
       "name": "bugece",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 8
     },
     {
       "name": "bilkent-ticket",
       "status": "ok",
-      "lastFetchedAt": "2026-12-10T00:44:01.828Z",
+      "lastFetchedAt": "2026-12-10T01:00:37.207Z",
       "itemCount": 13
     },
     {
       "name": "met-norway",
       "status": "ok",
-      "lastFetchedAt": "2026-12-09T21:09:55.866Z",
+      "lastFetchedAt": "2026-12-10T01:07:10.656Z",
       "itemCount": 200
     }
   ]
