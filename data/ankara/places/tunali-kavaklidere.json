@@ -1,5 +1,63 @@
 [
   {
+    "id": "sobali-kosk-tunali-kavaklidere",
+    "city": "ankara",
+    "name": "Sobalı Köşk",
+    "slug": "sobali-kosk-tunali-kavaklidere",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kahvalti#sobali-kosk-tunali-kavaklidere",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tunali-k#sobali-kosk-tunali-kavaklidere",
+        "url": "https://yemek.com/tunali-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "yagmurlu-gun",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Serpme Kahvaltı"
+    ],
+    "summary": "Kavaklıdere’de sobalı eski ev atmosferinde menemen ve pişili serpme kahvaltı.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "John F. Kennedy Caddesi No:31, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90672,
+      "lng": 32.86403
+    },
+    "priceLevel": 2,
+    "score": 96,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sobal%C4%B1%20K%C3%B6%C5%9Fk%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
     "id": "meshur-ozcelik-aspava-tunali-kavaklidere",
     "city": "ankara",
     "name": "Meşhur Özçelik Aspava",
@@ -33,12 +91,12 @@
         "source": "osm-overpass",
         "externalId": "node/4620215909",
         "url": "https://www.openstreetmap.org/node/4620215909",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -94,12 +152,12 @@
         "source": "osm-overpass",
         "externalId": "node/4621621597",
         "url": "https://www.openstreetmap.org/node/4621621597",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -152,12 +210,12 @@
         "source": "osm-overpass",
         "externalId": "node/1706179745",
         "url": "https://www.openstreetmap.org/node/1706179745",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "bahce-teras",
@@ -211,12 +269,12 @@
         "source": "osm-overpass",
         "externalId": "node/1706279072",
         "url": "https://www.openstreetmap.org/node/1706279072",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -270,12 +328,12 @@
         "source": "osm-overpass",
         "externalId": "node/6315712786",
         "url": "https://www.openstreetmap.org/node/6315712786",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "evcil-hayvan",
@@ -332,12 +390,12 @@
         "source": "osm-overpass",
         "externalId": "node/4739267240",
         "url": "https://www.openstreetmap.org/node/4739267240",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -392,12 +450,12 @@
         "source": "osm-overpass",
         "externalId": "node/5492875922",
         "url": "https://www.openstreetmap.org/node/5492875922",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -448,12 +506,12 @@
         "source": "osm-overpass",
         "externalId": "node/1706181788",
         "url": "https://www.openstreetmap.org/node/1706181788",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "bahce-teras",
@@ -496,64 +554,6 @@
     }
   },
   {
-    "id": "sobali-kosk-tunali-kavaklidere",
-    "city": "ankara",
-    "name": "Sobalı Köşk",
-    "slug": "sobali-kosk-tunali-kavaklidere",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kahvalti#sobali-kosk-tunali-kavaklidere",
-        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tunali-k#sobali-kosk-tunali-kavaklidere",
-        "url": "https://yemek.com/tunali-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "yagmurlu-gun",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kahvaltı",
-      "Serpme Kahvaltı"
-    ],
-    "summary": "Kavaklıdere’de sobalı eski ev atmosferinde menemen ve pişili serpme kahvaltı.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "John F. Kennedy Caddesi No:31, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90672,
-      "lng": 32.86403
-    },
-    "priceLevel": 2,
-    "score": 94,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sobal%C4%B1%20K%C3%B6%C5%9Fk%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-    }
-  },
-  {
     "id": "kizilirmak-sinemasi",
     "city": "ankara",
     "name": "Kült Kavaklıdere Sineması",
@@ -569,12 +569,12 @@
         "source": "osm-overpass",
         "externalId": "node/75313934",
         "url": "https://www.openstreetmap.org/node/75313934",
-        "fetchedAt": "2026-12-09T03:00:00Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -629,12 +629,12 @@
         "source": "osm-overpass",
         "externalId": "relation/15262208",
         "url": "https://www.openstreetmap.org/relation/15262208",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -693,7 +693,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -747,12 +747,12 @@
         "source": "osm-overpass",
         "externalId": "way/10126955",
         "url": "https://www.openstreetmap.org/way/10126955",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -807,7 +807,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -875,12 +875,12 @@
         "source": "osm-overpass",
         "externalId": "node/4617561925",
         "url": "https://www.openstreetmap.org/node/4617561925",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -932,12 +932,12 @@
         "source": "osm-overpass",
         "externalId": "node/93807636",
         "url": "https://www.openstreetmap.org/node/93807636",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -993,7 +993,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1044,7 +1044,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -1097,7 +1097,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1152,7 +1152,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -1205,7 +1205,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1241,6 +1241,103 @@
     }
   },
   {
+    "id": "lungo-espresso-bar-bulten",
+    "city": "ankara",
+    "name": "Lungo Espresso Bar",
+    "slug": "lungo-espresso-bar-bulten",
+    "sources": [
+      {
+        "source": "yemek.com",
+        "externalId": "bulten-sokak",
+        "url": "https://yemek.com/ankara-bulten-sokak-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Espresso Bar",
+      "Demleme Kahve"
+    ],
+    "summary": "Bülten Sokak’ta personelin önerisiyle demleme kahve seçilebilen küçük espresso barı; smoothie ve çay da var.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Bülten Sok. No:26, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9067,
+      "lng": 32.8619
+    },
+    "priceLevel": 2,
+    "score": 89,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Lungo%20Espresso%20Bar%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "sobali-kosk-kennedy",
+    "city": "ankara",
+    "name": "Sobalı Köşk",
+    "slug": "sobali-kosk-kennedy",
+    "sources": [
+      {
+        "source": "yemek.com",
+        "externalId": "ankara-kahvalti#sobali-kosk-kennedy",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "yagmurlu-gun",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahvaltı",
+      "Ev Usulü"
+    ],
+    "summary": "Eski bir evde, kışın yanan sobası başında acuka, pişi ve menemenle uzun kahvaltılar yapılan sıcak bir köşk.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "John F. Kennedy Cad. No:31/E, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90928,
+      "lng": 32.86082
+    },
+    "priceLevel": 2,
+    "score": 89,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sobal%C4%B1%20K%C3%B6%C5%9Fk%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
     "id": "rasa-brasserie-cumartesi-dans",
     "city": "ankara",
     "name": "The Rasa Brasserie & Cumartesi Dans",
@@ -1255,7 +1352,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "dans",
@@ -1310,7 +1407,7 @@
     ],
     "firstSeen": "2026-12-09T03:00:00Z",
     "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1360,12 +1457,12 @@
         "source": "osm-overpass",
         "externalId": "node/13112065755",
         "url": "https://www.openstreetmap.org/node/13112065755",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1415,7 +1512,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1465,7 +1562,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1523,12 +1620,12 @@
         "source": "osm-overpass",
         "externalId": "node/247208555",
         "url": "https://www.openstreetmap.org/node/247208555",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1588,12 +1685,12 @@
         "source": "osm-overpass",
         "externalId": "node/600501148",
         "url": "https://www.openstreetmap.org/node/600501148",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1652,12 +1749,12 @@
         "source": "osm-overpass",
         "externalId": "node/4617717381",
         "url": "https://www.openstreetmap.org/node/4617717381",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -1719,12 +1816,12 @@
         "source": "osm-overpass",
         "externalId": "node/4617561933",
         "url": "https://www.openstreetmap.org/node/4617561933",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1762,103 +1859,6 @@
     }
   },
   {
-    "id": "lungo-espresso-bar-bulten",
-    "city": "ankara",
-    "name": "Lungo Espresso Bar",
-    "slug": "lungo-espresso-bar-bulten",
-    "sources": [
-      {
-        "source": "yemek.com",
-        "externalId": "bulten-sokak",
-        "url": "https://yemek.com/ankara-bulten-sokak-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Espresso Bar",
-      "Demleme Kahve"
-    ],
-    "summary": "Bülten Sokak’ta personelin önerisiyle demleme kahve seçilebilen küçük espresso barı; smoothie ve çay da var.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Bülten Sok. No:26, Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9067,
-      "lng": 32.8619
-    },
-    "priceLevel": 2,
-    "score": 87,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Lungo%20Espresso%20Bar%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-    }
-  },
-  {
-    "id": "sobali-kosk-kennedy",
-    "city": "ankara",
-    "name": "Sobalı Köşk",
-    "slug": "sobali-kosk-kennedy",
-    "sources": [
-      {
-        "source": "yemek.com",
-        "externalId": "ankara-kahvalti#sobali-kosk-kennedy",
-        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "yagmurlu-gun",
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahvaltı",
-      "Ev Usulü"
-    ],
-    "summary": "Eski bir evde, kışın yanan sobası başında acuka, pişi ve menemenle uzun kahvaltılar yapılan sıcak bir köşk.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "John F. Kennedy Cad. No:31/E, Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90928,
-      "lng": 32.86082
-    },
-    "priceLevel": 2,
-    "score": 87,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sobal%C4%B1%20K%C3%B6%C5%9Fk%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-    }
-  },
-  {
     "id": "varuna-gezgin-tunali-kavaklidere",
     "city": "ankara",
     "name": "Varuna Gezgin",
@@ -1880,12 +1880,12 @@
         "source": "osm-overpass",
         "externalId": "node/4773890221",
         "url": "https://www.openstreetmap.org/node/4773890221",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1941,7 +1941,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1964,7 +1964,7 @@
       "lng": 32.85983
     },
     "priceLevel": 3,
-    "score": 84,
+    "score": 86,
     "badges": [
       "topluluk-onerisi",
       "yeni"

@@ -27,12 +27,12 @@
         "source": "osm-overpass",
         "externalId": "node/12851080208",
         "url": "https://www.openstreetmap.org/node/12851080208",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -71,6 +71,64 @@
     }
   },
   {
+    "id": "gaziantepli-erol-usta-dikmen",
+    "city": "ankara",
+    "name": "Gaziantepli Erol Usta",
+    "slug": "gaziantepli-erol-usta-dikmen",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-tatli#gaziantepli-erol-usta-dikmen",
+        "url": "https://eksisozluk.com/ankaranin-en-iyi-baklavacisi--7909162",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-katmer#gaziantepli-erol-usta-dikmen",
+        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Künefe",
+      "Katmer"
+    ],
+    "summary": "Dikmen’de forumların şehrin en iyi künefecisi dediği, katmeriyle de övülen tatlıcı.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Dikmen Caddesi No:325, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88832,
+      "lng": 32.84053
+    },
+    "priceLevel": 2,
+    "score": 96,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziantepli%20Erol%20Usta%20Dikmen%20Ankara"
+    }
+  },
+  {
     "id": "bakalim-nolcak-dikmen",
     "city": "ankara",
     "name": "Bakalım N’olcak",
@@ -86,12 +144,12 @@
         "source": "osm-overpass",
         "externalId": "node/11203819569",
         "url": "https://www.openstreetmap.org/node/11203819569",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -132,64 +190,6 @@
     }
   },
   {
-    "id": "gaziantepli-erol-usta-dikmen",
-    "city": "ankara",
-    "name": "Gaziantepli Erol Usta",
-    "slug": "gaziantepli-erol-usta-dikmen",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-tatli#gaziantepli-erol-usta-dikmen",
-        "url": "https://eksisozluk.com/ankaranin-en-iyi-baklavacisi--7909162",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-katmer#gaziantepli-erol-usta-dikmen",
-        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Künefe",
-      "Katmer"
-    ],
-    "summary": "Dikmen’de forumların şehrin en iyi künefecisi dediği, katmeriyle de övülen tatlıcı.",
-    "district": "Çankaya",
-    "neighborhood": "dikmen",
-    "neighborhoodLabel": "Dikmen",
-    "address": "Dikmen Caddesi No:325, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.88832,
-      "lng": 32.84053
-    },
-    "priceLevel": 2,
-    "score": 94,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziantepli%20Erol%20Usta%20Dikmen%20Ankara"
-    }
-  },
-  {
     "id": "le-porte-guzeltepe",
     "city": "ankara",
     "name": "Le Porte",
@@ -205,12 +205,12 @@
         "source": "osm-overpass",
         "externalId": "node/12851080201",
         "url": "https://www.openstreetmap.org/node/12851080201",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -262,12 +262,12 @@
         "source": "osm-overpass",
         "externalId": "node/14335895031",
         "url": "https://www.openstreetmap.org/node/14335895031",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -328,12 +328,12 @@
         "source": "osm-overpass",
         "externalId": "node/310402868",
         "url": "https://www.openstreetmap.org/node/310402868",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -381,7 +381,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -432,7 +432,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "manzarali",
@@ -484,7 +484,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -507,7 +507,7 @@
       "lng": 32.84053
     },
     "priceLevel": 2,
-    "score": 81,
+    "score": 83,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -535,12 +535,12 @@
         "source": "osm-overpass",
         "externalId": "node/11335770672",
         "url": "https://www.openstreetmap.org/node/11335770672",
-        "fetchedAt": "2026-12-09T03:00:00Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",

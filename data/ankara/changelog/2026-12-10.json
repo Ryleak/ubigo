@@ -1,0 +1,1405 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T07:47:50.502Z",
+  "city": "ankara",
+  "summary": {
+    "added": 3,
+    "updated": 194,
+    "markedStale": 0,
+    "markedClosed": 0,
+    "reactivated": 0,
+    "total": 5030
+  },
+  "added": [
+    {
+      "id": "turtle-s-pizza-d589df",
+      "name": "Turtle's Pizza",
+      "category": "yemek",
+      "neighborhood": "tunus-bestekar",
+      "sources": [
+        "osm-overpass"
+      ]
+    },
+    {
+      "id": "seyirtepe-parki-93c173",
+      "name": "Seyirtepe Parkı",
+      "category": "gezilecek",
+      "neighborhood": "eryaman",
+      "sources": [
+        "osm-overpass"
+      ]
+    },
+    {
+      "id": "roma-yolu-2693a9",
+      "name": "Roma Yolu",
+      "category": "gezilecek",
+      "neighborhood": "ulus",
+      "sources": [
+        "osm-overpass"
+      ]
+    }
+  ],
+  "updated": [
+    {
+      "id": "babel-pub-kizilay",
+      "name": "Babel Pub",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "cankaya-lokantasi-dikmen",
+      "name": "Çankaya Lokantası",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "hamlakit-karadeniz-yemekleri-golbasi",
+      "name": "Hamlakit Karadeniz Yemekleri",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kirik-oklava-cebeci",
+      "name": "Kırık Oklava",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "konakbay-ciborek-manti-balgat",
+      "name": "Konakbay Çibörek & Mantı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "siyah-beyaz-ayranci",
+      "name": "Siyah Beyaz",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "vinni-the-vegan-witch-ayranci",
+      "name": "Vinni the Vegan Witch",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "bogazici-lokantasi-ulus",
+      "name": "Boğaziçi Lokantası",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kafes-firin-gop-filistin",
+      "name": "Kafes Fırın",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "meshur-ozcelik-aspava-tunali-kavaklidere",
+      "name": "Meşhur Özçelik Aspava",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "muslum-kebap-balgat",
+      "name": "Müslüm Kebap",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "a-la-lune-patisserie-bahcelievler",
+      "name": "À La Lune Patisserie",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "amelies-garden-guvenevler",
+      "name": "Amelie’s Garden",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "bakalim-nolcak-dikmen",
+      "name": "Bakalım N’olcak",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "beymet-beyhan-abla-nin-yeri-incek",
+      "name": "Beymet Beyhan Abla’nın Yeri",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "cafe-bien-bestekar",
+      "name": "Cafe Bien",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "cafe-botanica-barbaros",
+      "name": "Cafe Botanica",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "f451-brew-kennedy",
+      "name": "F451 Brew",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "gaziantepli-erol-usta-dikmen",
+      "name": "Gaziantepli Erol Usta",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "junk-vegan-tunus",
+      "name": "Junk Vegan",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kakule-kahve-kizilirmak",
+      "name": "Kakule Kahve",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kitir-tunali",
+      "name": "Kıtır",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "koala-cafe-bulten-sokak",
+      "name": "Koala Café",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "koc-cag-kebap-ulus",
+      "name": "Koç Cağ Kebap",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kraz-coffeeshop-alacaatli",
+      "name": "Kraz Coffeeshop",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "la-gioia-tahran",
+      "name": "La Gioia",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "leni-artisan-cafe-ayranci",
+      "name": "Leni Artisan Cafe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "mikado-ramen-bahcelievler",
+      "name": "Mikado Ramen",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "nefis-bahce-cankaya-yildiz",
+      "name": "Nefis Bahçe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "padam-coffee-shop-kavaklidere",
+      "name": "Padam Coffee Shop",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "ror-cafe-roastery-bahcelievler",
+      "name": "ROR Cafe & Roastery",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "ruhi-bey-meyhanesi",
+      "name": "Ruhi Bey",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "sardunya-bulten-sokak",
+      "name": "Sardunya",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "sloth-coffee-shop-ayranci",
+      "name": "Sloth Coffee Shop",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "sobali-kosk-tunali-kavaklidere",
+      "name": "Sobalı Köşk",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "verte-coffee-house-kizilay",
+      "name": "Verte Coffee House",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "always-rock-bar-kizilay",
+      "name": "Always Rock Bar",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "ara-sokak-pub-vegan-tas-firin-tunus-bestekar",
+      "name": "Ara Sokak Pub & Vegan Taş Fırın",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "backhouse-grunge-rock-bar-kizilay",
+      "name": "Backhouse Grunge & Rock Bar",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "bizim-kofteci-cebeci",
+      "name": "Bizim Köfteci",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "buta-baku-batikent",
+      "name": "Buta Bakü",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "castello-anittepe",
+      "name": "Castello",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "cigerci-aydin-maltepe",
+      "name": "Ciğerci Aydın",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "dr-falafel-kizilay",
+      "name": "Dr. Falafel",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "goksun-firin-eryaman",
+      "name": "Göksun Fırın",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "harper-s-coffee-incek-incek",
+      "name": "Harper’s Coffee (İncek)",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "helvaci-yakub-efendi-cebeci",
+      "name": "Helvacı Yakub Efendi",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "hypatia-kutuphane-kafe-kizilay",
+      "name": "Hypatia Kütüphane Kafe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "iclal-cafe-ev-yemekleri-ayranci",
+      "name": "İclal Cafe & Ev Yemekleri",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kadir-dayi-piknik-ostim",
+      "name": "Kadir Dayı Piknik",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kafka-bar-bistro-tunus-bestekar",
+      "name": "Kafka Bar & Bistro",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kalender-zebra-ayranci",
+      "name": "Kalender Zebra",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kardesler-uygur-mutfagi-bahcelievler",
+      "name": "Kardeşler Uygur Mutfağı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kayseri-tepsi-manticisi-cankaya-yildiz",
+      "name": "Kayseri Tepsi Mantıcısı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kitapca-kizilay",
+      "name": "Kitapça",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kus-sutu-meze-evi-ayranci",
+      "name": "Kuş Sütü Meze Evi",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "liman-kitap-kafe-emek",
+      "name": "Liman Kitap Kafe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "melekoglu-baklava-etimesgut",
+      "name": "Melekoğlu Baklava",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "meshur-inegol-koftecisi-yenimahalle",
+      "name": "Meşhur İnegöl Köftecisi",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "meshur-kardesler-burma-kadayifcisi-etimesgut",
+      "name": "Meşhur Kardeşler Burma Kadayıfçısı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "net-piknik-kizilay",
+      "name": "Net Piknik",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "nry-pub-cankaya-yildiz",
+      "name": "NRY Pub",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "oz-kafeterya-kayseri-manticisi-kizilay",
+      "name": "Öz Kafeterya Kayseri Mantıcısı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "pasam-simit-cafe-mamak",
+      "name": "Paşam Simit Cafe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "retrox-pub-tunus-bestekar",
+      "name": "Retrox Pub",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "tabu-cafe-bahcelievler",
+      "name": "Tabu Cafe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "tahtakale-kahvecisi-hamamonu",
+      "name": "Tahtakale Kahvecisi",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "tarihi-cicek-lokantasi-sihhiye",
+      "name": "Tarihi Çiçek Lokantası",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "tarihi-han-borekcisi-ostim",
+      "name": "Tarihi Han Börekçisi",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "terradan-vegan-pub-mutfak-ayranci",
+      "name": "Terradan Vegan Pub & Mutfak",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "zigana-pide-bahcelievler",
+      "name": "Zigana Pide",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kazan-dede-corba-sincan",
+      "name": "Kazan Dede Çorba",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kocatepe-coffee-1919-bahcelievler",
+      "name": "Kocatepe Coffee 1919 (Bahçelievler 7. Cadde)",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "le-porte-guzeltepe",
+      "name": "Le Porte",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "mujgan-bestekar",
+      "name": "Müjgan Bestekar",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "my-mandolin-cafe-golbasi",
+      "name": "My Mandolin Cafe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "pazar-bakery-aziziye",
+      "name": "Pazar Bakery",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "sungur-bey-cafe-bahcelievler",
+      "name": "Sungur Bey Cafe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "baklavaci-hacibaba-yuzuncuyil",
+      "name": "Baklavacı Hacıbaba",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "corvus-pub-tunali-kavaklidere",
+      "name": "Corvus Pub",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "cukuraga-sofrasi-bahcelievler",
+      "name": "Çukurağa Sofrası",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "double-zero-pizzeria-gop-filistin",
+      "name": "Double Zero Pizzeria",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "gabo-kitchen-anittepe",
+      "name": "Gabo Kitchen",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "jolt-coffee-cankaya-yildiz",
+      "name": "Jolt Coffee",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kebap-49-tunus-bestekar",
+      "name": "Kebap 49",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "mezzaluna-gaziosmanpasa-ayranci",
+      "name": "Mezzaluna Gaziosmanpaşa",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "sushico-cayyolu-cayyolu-umitkoy",
+      "name": "SushiCo Çayyolu",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "uludag-kebapcisi-ulus",
+      "name": "Uludağ Kebapçısı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "camuzoglu-kunefe-sincan",
+      "name": "Camuzoğlu Künefe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "fabien-bistronomy-atakule",
+      "name": "Fabien Bistronomy",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "nakia-restaurant-atakule",
+      "name": "Nakia Restaurant",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "vento-italiano-ristorante-gop",
+      "name": "Vento Italiano Ristorante",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "tarihi-merkez-lokantasi-demetevler",
+      "name": "Tarihi Merkez Lokantası",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "afitap-meyhane-tunus-tunus-bestekar",
+      "name": "Afitap Meyhane Tunus",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "dayi-kunefe-ve-katmer-balgat",
+      "name": "Dayı Künefe ve Katmer",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "farro-artisan-bakery-yasamkent",
+      "name": "Farro Artisan Bakery",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "hatun-pastanesi-gop-filistin",
+      "name": "Hatun Pastanesi",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "koy-cayyolu-cayyolu-umitkoy",
+      "name": "Köy Çayyolu",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "rumeli-iskembecisi-kizilay",
+      "name": "Rumeli İşkembecisi",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "sehir-kebapcisi-beysukent",
+      "name": "Şehir Kebapçısı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "adana-sofrasi-cankaya-yildiz",
+      "name": "Adana Sofrası",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "amarillo-gop-filistin",
+      "name": "Amarillo",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "ankara-agora-meyhane-bahcelievler",
+      "name": "Ankara Agora Meyhane",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "antakya-efsanesi-kizilay",
+      "name": "Antakya Efsanesi",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "bagel-i-manyak-ayranci",
+      "name": "Bagel-i Manyak",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "balikcikoy-fahri-cayyolu-umitkoy",
+      "name": "Balıkçıköy Fahri",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "berins-kafe-cayyolu-umitkoy",
+      "name": "Berins Kafe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "bolulu-hasan-usta-tunali-tunali-kavaklidere",
+      "name": "Bolulu Hasan Usta Tunalı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "burger-station-yasamkent",
+      "name": "Burger Station",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "butcha-steakhouse-odtu",
+      "name": "Butcha Steakhouse",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "butikek-eryaman-eryaman",
+      "name": "Butikek Eryaman",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "cennetkusu-cukurambar-balgat",
+      "name": "Cennetkuşu Çukurambar",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "ceritoglu-konagi-hamamonu",
+      "name": "Ceritoğlu Konağı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "cezzar-steakhouse-balgat",
+      "name": "Cezzar Steakhouse",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "city-wok-ayranci",
+      "name": "City Wok",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "cin-seddi-restaurant-dikmen",
+      "name": "Çin Seddi Restaurant",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "corbaci-nira-polatli-usulu-elvankent",
+      "name": "Çorbacı Nira Polatlı Usulü",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "deli-yengec-gop-filistin",
+      "name": "Deli Yengeç",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "devrez-tunali-kavaklidere",
+      "name": "Devrez",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "eathica-eatery-ayranci",
+      "name": "Eathica Eatery",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "elizinn-tunali-kavaklidere",
+      "name": "Elizinn",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "fess-burger-balgat",
+      "name": "FeSS Burger",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "fevzi-hoca-balik-lokantasi-yenimahalle",
+      "name": "Fevzi Hoca Balık Lokantası",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "firinci-orhan-oran-oran",
+      "name": "Fırıncı Orhan Oran",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "fige-cankaya-yildiz",
+      "name": "Fige",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "franco-burger-cayyolu-umitkoy",
+      "name": "Franco Burger",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "gaga-manjero-gop-filistin",
+      "name": "Gaga Manjero",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "gelidonya-feneri-cankaya-yildiz",
+      "name": "Gelidonya Feneri",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "globica-gop-filistin",
+      "name": "Globica",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "goksu-lokantasi-kizilay",
+      "name": "Göksu Lokantası",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "hill-151-altinel",
+      "name": "Hill 151 (Altınel Ankara)",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "hosta-kizilay",
+      "name": "Hosta",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "karabulut-ayintap-kunefe-etimesgut",
+      "name": "Karabulut Ayıntap Künefe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kokorecci-atilla-ulus",
+      "name": "Kokoreççi Atilla",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "koyuncuoglu-kebap-cayyolu-umitkoy",
+      "name": "Koyuncuoğlu Kebap",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "koroglu-iskembecisi-gop-filistin",
+      "name": "Köroğlu İşkembecisi",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kruvasante-umitkoy",
+      "name": "Kruvasante",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "leman-kultur-tunali-kavaklidere",
+      "name": "Leman Kültür",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "leni-artisan-cafe-uskup",
+      "name": "Leni Artisan Cafe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "lungo-espresso-bar-bulten",
+      "name": "Lungo Espresso Bar",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "maharet-manti-gop-filistin",
+      "name": "Maharet Mantı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "maziden-cafe-batikent",
+      "name": "Maziden Cafe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "merhabalik-batikent",
+      "name": "MerhaBalık",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "meshur-ankara-simitcisi-ayranci",
+      "name": "Meşhur Ankara Simitçisi",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "metin-usta-cag-kebap-bahcelievler",
+      "name": "Metin Usta Cağ Kebap",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "mevlana-pide-kebap-salonu-sincan",
+      "name": "Mevlana Pide & Kebap Salonu",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "meydan-1957-doner-hamamonu",
+      "name": "Meydan 1957 Döner",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "muddy-waters-pub-kizilay",
+      "name": "Muddy Waters Pub",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "neo-foods-kizilay",
+      "name": "Neo Foods",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "nico-la-pizza-tunus-bestekar",
+      "name": "Nico La Pizza",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "palet-oran",
+      "name": "Palet",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "pizzaci-altan-tunus-bestekar",
+      "name": "Pizzacı Altan",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "route-selanik-kizilay",
+      "name": "Route Selanik",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "sakal-pub-tunus-bestekar",
+      "name": "Sakal Pub",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "sipse-manti-evi-konutkent",
+      "name": "Sipse Mantı Evi",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "sobali-kosk-kennedy",
+      "name": "Sobalı Köşk",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "studyo-pizza-ayranci",
+      "name": "Stüdyo Pizza",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "tadim-pizza-ayranci-ayranci",
+      "name": "Tadım Pizza Ayrancı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "telwe-kizilay",
+      "name": "Telwe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "teras-bar-kizilay",
+      "name": "Teras Bar",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "that-s-burger-yenimahalle",
+      "name": "That's Burger",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "the-italian-cut-bahcelievler",
+      "name": "The Italian Cut",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "tuna-firin-cafe-eryaman",
+      "name": "Tuna Fırın & Cafe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "urfali-hayrag-in-yeri-kizilay",
+      "name": "Urfalı Hayrağ’ın Yeri",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "unvermis-baklava-ulus",
+      "name": "Ünvermiş Baklava",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "van-kahvalti-sarayi-oran",
+      "name": "Van Kahvaltı Sarayı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "varuna-gezgin-tunali-kavaklidere",
+      "name": "Varuna Gezgin",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "volkan-piknik-cayyolu-yasamkent",
+      "name": "Volkan Piknik Çayyolu",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "ye-an-balgat",
+      "name": "YE-AN",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "yelken-balik-gop-filistin",
+      "name": "Yelken Balık",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "zahire-pastanesi-yasamkent",
+      "name": "Zahire Pastanesi",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "ayvaz-ege-den-tunali-kavaklidere",
+      "name": "Ayvaz Ege’den",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "gaziantepli-durdu-usta-katmer-kunefe-bahcelievler",
+      "name": "Gaziantepli Durdu Usta Katmer Künefe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "muslum-waffle-kizilay",
+      "name": "Müslüm Waffle",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "sogutalti-cafe-kahvalti-golbasi",
+      "name": "Söğütaltı Cafe & Kahvaltı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "ayazaga-corbacisi-maltepe",
+      "name": "Ayazağa Çorbacısı",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "bahce-miss-eymir-oran",
+      "name": "Bahçe Miss Eymir",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "bayram-usta-yaprak-kebap-balgat",
+      "name": "Bayram Usta Yaprak Kebap",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "fiore-kokorec-eryaman",
+      "name": "Fiore Kokoreç",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kokorec-piro-bahcelievler",
+      "name": "Kokoreç Piro",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kokorecci-haci-anittepe-maltepe",
+      "name": "Kokoreççi Hacı Anıttepe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kuyu-kokorec-recep-usta-umitkoy-cayyolu-umitkoy",
+      "name": "Kuyu Kokoreç Recep Usta Ümitköy",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "le-pain-eatery-yasamkent",
+      "name": "Le Pain Eatery",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "mantihor-kizilay",
+      "name": "Mantıhor",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "meshur-kebapci-cahit-usta-balgat",
+      "name": "Meşhur Kebapçı Cahit Usta",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "mesrep-yasamkent",
+      "name": "Meşrep",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "nil-s-artisan-bakery-cayyolu-umitkoy",
+      "name": "Nil’s Artisan Bakery",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "noah-s-coffee-factory-dikmen",
+      "name": "Noah’s Coffee Factory",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "ozikizler-kunefe-cukurambar",
+      "name": "Özikizler Künefe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "retro-cafe-batikent-batikent",
+      "name": "Retro Cafe Batıkent",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "salincak-cafe-eryaman",
+      "name": "Salıncak Cafe",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "versando-bahcelievler-anittepe",
+      "name": "Versando Bahçelievler",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "veyona-coffee-house-batikent",
+      "name": "Veyona Coffee House",
+      "changedFields": [
+        "score"
+      ]
+    },
+    {
+      "id": "kalealti-restorant-f5e38c",
+      "name": "Aspava",
+      "changedFields": [
+        "name",
+        "address",
+        "score"
+      ]
+    }
+  ],
+  "statusChanged": []
+}

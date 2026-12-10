@@ -15,12 +15,12 @@
         "source": "osm-overpass",
         "externalId": "way/363095473",
         "url": "https://www.openstreetmap.org/way/363095473",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -72,12 +72,12 @@
         "source": "osm-overpass",
         "externalId": "way/879793992",
         "url": "https://www.openstreetmap.org/way/879793992",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -116,6 +116,64 @@
     }
   },
   {
+    "id": "koc-cag-kebap-ulus",
+    "city": "ankara",
+    "name": "Koç Cağ Kebap",
+    "slug": "koc-cag-kebap-ulus",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kebap#koc-cag-kebap-ulus",
+        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "haber-listesi",
+        "externalId": "mg-kebap",
+        "url": "https://www.milligazete.com.tr/ankaradaki-en-iyi-10-kebapci",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Cağ Kebabı",
+      "Kebap"
+    ],
+    "summary": "Ulus tarafında odun ateşinde yatay şişte pişen cağ kebabını Ankara’da yaşatan mekan.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Demir Caddesi No:72, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.94895,
+      "lng": 32.85411
+    },
+    "priceLevel": 2,
+    "score": 96,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ko%C3%A7%20Ca%C4%9F%20Kebap%20Ulus%20Ankara"
+    }
+  },
+  {
     "id": "bogazici-lokantasi-ulus",
     "city": "ankara",
     "name": "Boğaziçi Lokantası",
@@ -149,12 +207,12 @@
         "source": "osm-overpass",
         "externalId": "node/12057076369",
         "url": "https://www.openstreetmap.org/node/12057076369",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -209,12 +267,12 @@
         "source": "osm-overpass",
         "externalId": "way/435399786",
         "url": "https://www.openstreetmap.org/way/435399786",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -268,12 +326,12 @@
         "source": "osm-overpass",
         "externalId": "way/871035195",
         "url": "https://www.openstreetmap.org/way/871035195",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -328,12 +386,12 @@
         "source": "osm-overpass",
         "externalId": "way/318274938",
         "url": "https://www.openstreetmap.org/way/318274938",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -386,7 +444,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -424,64 +482,6 @@
     }
   },
   {
-    "id": "koc-cag-kebap-ulus",
-    "city": "ankara",
-    "name": "Koç Cağ Kebap",
-    "slug": "koc-cag-kebap-ulus",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kebap#koc-cag-kebap-ulus",
-        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "haber-listesi",
-        "externalId": "mg-kebap",
-        "url": "https://www.milligazete.com.tr/ankaradaki-en-iyi-10-kebapci",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Cağ Kebabı",
-      "Kebap"
-    ],
-    "summary": "Ulus tarafında odun ateşinde yatay şişte pişen cağ kebabını Ankara’da yaşatan mekan.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Demir Caddesi No:72, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.94895,
-      "lng": 32.85411
-    },
-    "priceLevel": 2,
-    "score": 94,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ko%C3%A7%20Ca%C4%9F%20Kebap%20Ulus%20Ankara"
-    }
-  },
-  {
     "id": "arslanhane-camii-unesco",
     "city": "ankara",
     "name": "Arslanhane (Ahi Şerafettin) Camii",
@@ -496,7 +496,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -547,7 +547,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -603,12 +603,12 @@
         "source": "osm-overpass",
         "externalId": "way/469691342",
         "url": "https://www.openstreetmap.org/way/469691342",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -659,7 +659,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -712,7 +712,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -779,12 +779,12 @@
         "source": "osm-overpass",
         "externalId": "node/824237315",
         "url": "https://www.openstreetmap.org/node/824237315",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -836,7 +836,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "manzarali",
@@ -876,6 +876,107 @@
     }
   },
   {
+    "id": "kokorecci-atilla-ulus",
+    "city": "ankara",
+    "name": "Kokoreççi Atilla",
+    "slug": "kokorecci-atilla-ulus",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kokorec#kokorecci-atilla-ulus",
+        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "ekonomik",
+      "gizli-cevher"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kokoreç"
+    ],
+    "summary": "İtfaiye Meydanı tarafında 24 saat açık kokoreççi.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Kazım Karabekir Caddesi No:112, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.94499,
+      "lng": 32.84737
+    },
+    "priceLevel": 1,
+    "score": 89,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kokore%C3%A7%C3%A7i%20Atilla%20Ulus%20Ankara"
+    }
+  },
+  {
+    "id": "unvermis-baklava-ulus",
+    "city": "ankara",
+    "name": "Ünvermiş Baklava",
+    "slug": "unvermis-baklava-ulus",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tatli#unvermis-baklava-ulus",
+        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Baklava"
+    ],
+    "summary": "Ulus çarşısının içinde eski usul baklavasıyla tatlıcı listelerine giren dükkan.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Çantacılar Sokak, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.94114,
+      "lng": 32.85978
+    },
+    "priceLevel": 2,
+    "score": 89,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%9Cnvermi%C5%9F%20Baklava%20Ulus%20Ankara"
+    }
+  },
+  {
     "id": "bozoglu-pide-ulus",
     "city": "ankara",
     "name": "Bozoğlu Pide",
@@ -890,7 +991,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -923,107 +1024,6 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bozo%C4%9Flu%20Pide%20Ulus%20Ankara"
-    }
-  },
-  {
-    "id": "kokorecci-atilla-ulus",
-    "city": "ankara",
-    "name": "Kokoreççi Atilla",
-    "slug": "kokorecci-atilla-ulus",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kokorec#kokorecci-atilla-ulus",
-        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "gece-acik",
-      "ekonomik",
-      "gizli-cevher"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kokoreç"
-    ],
-    "summary": "İtfaiye Meydanı tarafında 24 saat açık kokoreççi.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Kazım Karabekir Caddesi No:112, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.94499,
-      "lng": 32.84737
-    },
-    "priceLevel": 1,
-    "score": 87,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kokore%C3%A7%C3%A7i%20Atilla%20Ulus%20Ankara"
-    }
-  },
-  {
-    "id": "unvermis-baklava-ulus",
-    "city": "ankara",
-    "name": "Ünvermiş Baklava",
-    "slug": "unvermis-baklava-ulus",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tatli#unvermis-baklava-ulus",
-        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Baklava"
-    ],
-    "summary": "Ulus çarşısının içinde eski usul baklavasıyla tatlıcı listelerine giren dükkan.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Çantacılar Sokak, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.94114,
-      "lng": 32.85978
-    },
-    "priceLevel": 2,
-    "score": 87,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%9Cnvermi%C5%9F%20Baklava%20Ulus%20Ankara"
     }
   }
 ]

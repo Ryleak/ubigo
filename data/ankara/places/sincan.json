@@ -1,5 +1,63 @@
 [
   {
+    "id": "camuzoglu-kunefe-sincan",
+    "city": "ankara",
+    "name": "Camuzoğlu Künefe",
+    "slug": "camuzoglu-kunefe-sincan",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-tatli#camuzoglu-kunefe-sincan",
+        "url": "https://eksisozluk.com/ankaranin-en-iyi-baklavacisi--7909162",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12051506353",
+        "url": "https://www.openstreetmap.org/node/12051506353",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "gizli-cevher",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Künefe",
+      "Baklava"
+    ],
+    "summary": "Sincan’da künefe ve baklavasıyla forumlarda uygun fiyatlı tatlıcı olarak geçen dükkan.",
+    "district": "Sincan",
+    "neighborhood": "sincan",
+    "neighborhoodLabel": "Sincan",
+    "address": "Vatan Caddesi, Pınarbaşı Mahallesi, Sincan/Ankara",
+    "geo": {
+      "lat": 39.95189,
+      "lng": 32.57718
+    },
+    "priceLevel": 1,
+    "score": 92,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Camuzo%C4%9Flu%20K%C3%BCnefe%20P%C4%B1narba%C5%9F%C4%B1%20Mahallesi%20Ankara"
+    }
+  },
+  {
     "id": "kazan-dede-corba-sincan",
     "city": "ankara",
     "name": "Kazan Dede Çorba",
@@ -15,12 +73,12 @@
         "source": "osm-overpass",
         "externalId": "node/14121402305",
         "url": "https://www.openstreetmap.org/node/14121402305",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -59,64 +117,6 @@
     }
   },
   {
-    "id": "camuzoglu-kunefe-sincan",
-    "city": "ankara",
-    "name": "Camuzoğlu Künefe",
-    "slug": "camuzoglu-kunefe-sincan",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-tatli#camuzoglu-kunefe-sincan",
-        "url": "https://eksisozluk.com/ankaranin-en-iyi-baklavacisi--7909162",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/12051506353",
-        "url": "https://www.openstreetmap.org/node/12051506353",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "gizli-cevher",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Künefe",
-      "Baklava"
-    ],
-    "summary": "Sincan’da künefe ve baklavasıyla forumlarda uygun fiyatlı tatlıcı olarak geçen dükkan.",
-    "district": "Sincan",
-    "neighborhood": "sincan",
-    "neighborhoodLabel": "Sincan",
-    "address": "Vatan Caddesi, Pınarbaşı Mahallesi, Sincan/Ankara",
-    "geo": {
-      "lat": 39.95189,
-      "lng": 32.57718
-    },
-    "priceLevel": 1,
-    "score": 90,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Camuzo%C4%9Flu%20K%C3%BCnefe%20P%C4%B1narba%C5%9F%C4%B1%20Mahallesi%20Ankara"
-    }
-  },
-  {
     "id": "mevlana-pide-kebap-salonu-sincan",
     "city": "ankara",
     "name": "Mevlana Pide & Kebap Salonu",
@@ -138,12 +138,12 @@
         "source": "osm-overpass",
         "externalId": "node/4435581790",
         "url": "https://www.openstreetmap.org/node/4435581790",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",

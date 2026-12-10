@@ -21,12 +21,12 @@
         "source": "osm-overpass",
         "externalId": "node/5327387722",
         "url": "https://www.openstreetmap.org/node/5327387722",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -81,12 +81,12 @@
         "source": "osm-overpass",
         "externalId": "way/420319692",
         "url": "https://www.openstreetmap.org/way/420319692",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -124,6 +124,59 @@
     }
   },
   {
+    "id": "ceritoglu-konagi-hamamonu",
+    "city": "ankara",
+    "name": "Ceritoğlu Konağı",
+    "slug": "ceritoglu-konagi-hamamonu",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-manti#ceritoglu-konagi-hamamonu",
+        "url": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "manzarali",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Mantı",
+      "Gözleme",
+      "Konak"
+    ],
+    "summary": "Kale içindeki tarihi konakta mantı ve gözleme.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Kale Kapısı Sokak No:19, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93824,
+      "lng": 32.86412
+    },
+    "priceLevel": 2,
+    "score": 89,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cerito%C4%9Flu%20Kona%C4%9F%C4%B1%20Hamam%C3%B6n%C3%BC%20Ankara"
+    }
+  },
+  {
     "id": "hamamonu-kumda-kahve",
     "city": "ankara",
     "name": "Hamamönü Kumda Türk Kahvesi",
@@ -138,7 +191,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -177,59 +230,6 @@
     }
   },
   {
-    "id": "ceritoglu-konagi-hamamonu",
-    "city": "ankara",
-    "name": "Ceritoğlu Konağı",
-    "slug": "ceritoglu-konagi-hamamonu",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-manti#ceritoglu-konagi-hamamonu",
-        "url": "https://yemek.com/ankaranin-en-iyi-manticilari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "manzarali",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Mantı",
-      "Gözleme",
-      "Konak"
-    ],
-    "summary": "Kale içindeki tarihi konakta mantı ve gözleme.",
-    "district": "Altındağ",
-    "neighborhood": "hamamonu",
-    "neighborhoodLabel": "Hamamönü",
-    "address": "Kale Kapısı Sokak No:19, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.93824,
-      "lng": 32.86412
-    },
-    "priceLevel": 2,
-    "score": 87,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cerito%C4%9Flu%20Kona%C4%9F%C4%B1%20Hamam%C3%B6n%C3%BC%20Ankara"
-    }
-  },
-  {
     "id": "meydan-1957-doner-hamamonu",
     "city": "ankara",
     "name": "Meydan 1957 Döner",
@@ -251,12 +251,12 @@
         "source": "osm-overpass",
         "externalId": "node/11111952610",
         "url": "https://www.openstreetmap.org/node/11111952610",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -306,7 +306,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",

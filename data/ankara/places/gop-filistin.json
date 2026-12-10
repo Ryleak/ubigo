@@ -33,12 +33,12 @@
         "source": "osm-overpass",
         "externalId": "node/4081598561",
         "url": "https://www.openstreetmap.org/node/4081598561",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -93,12 +93,12 @@
         "source": "osm-overpass",
         "externalId": "node/112585692",
         "url": "https://www.openstreetmap.org/node/112585692",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -157,12 +157,12 @@
         "source": "osm-overpass",
         "externalId": "node/4773895921",
         "url": "https://www.openstreetmap.org/node/4773895921",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -214,7 +214,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -255,6 +255,64 @@
     }
   },
   {
+    "id": "vento-italiano-ristorante-gop",
+    "city": "ankara",
+    "name": "Vento Italiano Ristorante",
+    "slug": "vento-italiano-ristorante-gop",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "way/10267349",
+        "url": "https://www.openstreetmap.org/way/10267349",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "yemek.com",
+        "externalId": "ankara-makarna",
+        "url": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "romantik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Makarna",
+      "Risotto"
+    ],
+    "summary": "Gaziosmanpaşa’da şömineli salonuyla özel akşam yemeklerine yönelik, el yapımı makarna ve risotto sunan İtalyan restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Attar Sok. No:10, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89671,
+      "lng": 32.86557
+    },
+    "priceLevel": 4,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vento%20Italiano%20Ristorante%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    }
+  },
+  {
     "id": "botanik-parki-atakule",
     "city": "ankara",
     "name": "Botanik Parkı & Atakule Terası",
@@ -270,12 +328,12 @@
         "source": "osm-overpass",
         "externalId": "way/10132501",
         "url": "https://www.openstreetmap.org/way/10132501",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-09T02:28:29.803Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -334,7 +392,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -402,12 +460,12 @@
         "source": "osm-overpass",
         "externalId": "node/11262892676",
         "url": "https://www.openstreetmap.org/node/11262892676",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -456,7 +514,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -510,7 +568,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -550,61 +608,59 @@
     }
   },
   {
-    "id": "vento-italiano-ristorante-gop",
+    "id": "hatun-pastanesi-gop-filistin",
     "city": "ankara",
-    "name": "Vento Italiano Ristorante",
-    "slug": "vento-italiano-ristorante-gop",
+    "name": "Hatun Pastanesi",
+    "slug": "hatun-pastanesi-gop-filistin",
     "sources": [
       {
-        "source": "openstreetmap",
-        "externalId": "way/10267349",
-        "url": "https://www.openstreetmap.org/way/10267349",
+        "source": "blog-listesi",
+        "externalId": "y-tatli#hatun-pastanesi-gop-filistin",
+        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
         "fetchedAt": "2026-12-09T15:00:00Z"
       },
       {
-        "source": "yemek.com",
-        "externalId": "ankara-makarna",
-        "url": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+        "source": "blog-listesi",
+        "externalId": "y-tatli2#hatun-pastanesi-gop-filistin",
+        "url": "https://yemek.com/ankara-tatlicilari/",
         "fetchedAt": "2026-12-09T15:00:00Z"
       }
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
-      "romantik",
-      "date-uygun",
-      "misafir-icin"
+      "aile-dostu",
+      "alkolsuz"
     ],
     "verified": true,
     "kind": "place",
-    "category": "yemek",
+    "category": "kahve",
     "subcategories": [
-      "İtalyan",
-      "Makarna",
-      "Risotto"
+      "Pastane",
+      "Dondurma"
     ],
-    "summary": "Gaziosmanpaşa’da şömineli salonuyla özel akşam yemeklerine yönelik, el yapımı makarna ve risotto sunan İtalyan restoranı.",
+    "summary": "Gaziosmanpaşa’da Alman pastası, sütlaç ve dondurmasıyla köklü mahalle pastanesi.",
     "district": "Çankaya",
     "neighborhood": "gop-filistin",
     "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Attar Sok. No:10, Gaziosmanpaşa, Çankaya/Ankara",
+    "address": "Nenehatun Caddesi No:28, Çankaya/Ankara",
     "geo": {
-      "lat": 39.89671,
-      "lng": 32.86557
+      "lat": 39.8988,
+      "lng": 32.868
     },
-    "priceLevel": 4,
+    "priceLevel": 2,
     "score": 90,
     "badges": [
       "topluluk-onerisi",
       "yeni"
     ],
     "features": {
-      "alcohol": true
+      "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vento%20Italiano%20Ristorante%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hatun%20Pastanesi%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
     }
   },
   {
@@ -622,7 +678,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -661,6 +717,57 @@
     }
   },
   {
+    "id": "leni-artisan-cafe-uskup",
+    "city": "ankara",
+    "name": "Leni Artisan Cafe",
+    "slug": "leni-artisan-cafe-uskup",
+    "sources": [
+      {
+        "source": "yemek.com",
+        "externalId": "ankara-kahvalti#leni-artisan-cafe-uskup",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras",
+      "date-uygun",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahvaltı",
+      "Artizan Kafe"
+    ],
+    "summary": "Küçük bahçesinde kahvaltı tabağı ve hafta sonu sınırlı masalı serpmesiyle bilinen artizan kafe; hafta sonu rezervasyon önerilir.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Üsküp Cad. No:37/A, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8935,
+      "lng": 32.85774
+    },
+    "priceLevel": 3,
+    "score": 89,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Leni%20Artisan%20Cafe%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    }
+  },
+  {
     "id": "quick-china-gop",
     "city": "ankara",
     "name": "Quick China & Sushi",
@@ -675,7 +782,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -716,62 +823,6 @@
     }
   },
   {
-    "id": "hatun-pastanesi-gop-filistin",
-    "city": "ankara",
-    "name": "Hatun Pastanesi",
-    "slug": "hatun-pastanesi-gop-filistin",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tatli#hatun-pastanesi-gop-filistin",
-        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tatli2#hatun-pastanesi-gop-filistin",
-        "url": "https://yemek.com/ankara-tatlicilari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Pastane",
-      "Dondurma"
-    ],
-    "summary": "Gaziosmanpaşa’da Alman pastası, sütlaç ve dondurmasıyla köklü mahalle pastanesi.",
-    "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Nenehatun Caddesi No:28, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8988,
-      "lng": 32.868
-    },
-    "priceLevel": 2,
-    "score": 88,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hatun%20Pastanesi%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
-    }
-  },
-  {
     "id": "amarillo-gop-filistin",
     "city": "ankara",
     "name": "Amarillo",
@@ -793,12 +844,12 @@
         "source": "osm-overpass",
         "externalId": "node/122487904",
         "url": "https://www.openstreetmap.org/node/122487904",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -858,12 +909,12 @@
         "source": "osm-overpass",
         "externalId": "node/4619031443",
         "url": "https://www.openstreetmap.org/node/4619031443",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -921,12 +972,12 @@
         "source": "osm-overpass",
         "externalId": "node/321719294",
         "url": "https://www.openstreetmap.org/node/321719294",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -986,12 +1037,12 @@
         "source": "osm-overpass",
         "externalId": "node/4999877121",
         "url": "https://www.openstreetmap.org/node/4999877121",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1053,12 +1104,12 @@
         "source": "osm-overpass",
         "externalId": "node/813136269",
         "url": "https://www.openstreetmap.org/node/813136269",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -1097,57 +1148,6 @@
     }
   },
   {
-    "id": "leni-artisan-cafe-uskup",
-    "city": "ankara",
-    "name": "Leni Artisan Cafe",
-    "slug": "leni-artisan-cafe-uskup",
-    "sources": [
-      {
-        "source": "yemek.com",
-        "externalId": "ankara-kahvalti#leni-artisan-cafe-uskup",
-        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "bahce-teras",
-      "date-uygun",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahvaltı",
-      "Artizan Kafe"
-    ],
-    "summary": "Küçük bahçesinde kahvaltı tabağı ve hafta sonu sınırlı masalı serpmesiyle bilinen artizan kafe; hafta sonu rezervasyon önerilir.",
-    "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Üsküp Cad. No:37/A, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8935,
-      "lng": 32.85774
-    },
-    "priceLevel": 3,
-    "score": 87,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "outdoor": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Leni%20Artisan%20Cafe%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
-    }
-  },
-  {
     "id": "maharet-manti-gop-filistin",
     "city": "ankara",
     "name": "Maharet Mantı",
@@ -1169,12 +1169,12 @@
         "source": "osm-overpass",
         "externalId": "way/228487007",
         "url": "https://www.openstreetmap.org/way/228487007",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1233,12 +1233,12 @@
         "source": "osm-overpass",
         "externalId": "node/12435281567",
         "url": "https://www.openstreetmap.org/node/12435281567",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",

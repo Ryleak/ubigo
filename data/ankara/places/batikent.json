@@ -21,12 +21,12 @@
         "source": "osm-overpass",
         "externalId": "way/429586467",
         "url": "https://www.openstreetmap.org/way/429586467",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -66,6 +66,58 @@
     }
   },
   {
+    "id": "maziden-cafe-batikent",
+    "city": "ankara",
+    "name": "Maziden Cafe",
+    "slug": "maziden-cafe-batikent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-batikent-k#maziden-cafe-batikent",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahvaltı",
+      "Nostalji"
+    ],
+    "summary": "Kentkoop’ta eski Türk filmi temalı, parkın içinde serpme kahvaltı.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "Başkent Bulvarı No:203, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.96709,
+      "lng": 32.73067
+    },
+    "priceLevel": 2,
+    "score": 89,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Maziden%20Cafe%20Bat%C4%B1kent%20Ankara"
+    }
+  },
+  {
     "id": "batikent-meshur-etli-ekmek",
     "city": "ankara",
     "name": "Batıkent Konya Etli Ekmek & Bıçakarası",
@@ -80,7 +132,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -120,58 +172,6 @@
     }
   },
   {
-    "id": "maziden-cafe-batikent",
-    "city": "ankara",
-    "name": "Maziden Cafe",
-    "slug": "maziden-cafe-batikent",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-batikent-k#maziden-cafe-batikent",
-        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahvaltı",
-      "Nostalji"
-    ],
-    "summary": "Kentkoop’ta eski Türk filmi temalı, parkın içinde serpme kahvaltı.",
-    "district": "Yenimahalle",
-    "neighborhood": "batikent",
-    "neighborhoodLabel": "Batıkent",
-    "address": "Başkent Bulvarı No:203, Yenimahalle/Ankara",
-    "geo": {
-      "lat": 39.96709,
-      "lng": 32.73067
-    },
-    "priceLevel": 2,
-    "score": 87,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Maziden%20Cafe%20Bat%C4%B1kent%20Ankara"
-    }
-  },
-  {
     "id": "merhabalik-batikent",
     "city": "ankara",
     "name": "MerhaBalık",
@@ -193,12 +193,12 @@
         "source": "osm-overpass",
         "externalId": "node/13059147422",
         "url": "https://www.openstreetmap.org/node/13059147422",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -250,7 +250,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -273,7 +273,7 @@
       "lng": 32.6902
     },
     "priceLevel": 2,
-    "score": 81,
+    "score": 83,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -300,7 +300,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -323,7 +323,7 @@
       "lng": 32.69459
     },
     "priceLevel": 2,
-    "score": 81,
+    "score": 83,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -351,12 +351,12 @@
         "source": "osm-overpass",
         "externalId": "node/5282119305",
         "url": "https://www.openstreetmap.org/node/5282119305",
-        "fetchedAt": "2026-12-09T03:00:00Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",

@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "bahce-teras",
@@ -45,7 +45,7 @@
       "lng": 32.87187
     },
     "priceLevel": 2,
-    "score": 94,
+    "score": 96,
     "badges": [
       "gizli-cevher",
       "topluluk-onerisi",
@@ -81,12 +81,12 @@
         "source": "osm-overpass",
         "externalId": "node/4588953558",
         "url": "https://www.openstreetmap.org/node/4588953558",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -147,12 +147,12 @@
         "source": "osm-overpass",
         "externalId": "node/10152567642",
         "url": "https://www.openstreetmap.org/node/10152567642",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -192,6 +192,123 @@
     }
   },
   {
+    "id": "fabien-bistronomy-atakule",
+    "city": "ankara",
+    "name": "Fabien Bistronomy",
+    "slug": "fabien-bistronomy-atakule",
+    "sources": [
+      {
+        "source": "yemek.com",
+        "externalId": "atakule-fabien",
+        "url": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "way/72079962#fabien-bistronomy-atakule",
+        "url": "https://www.openstreetmap.org/way/72079962",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "manzarali",
+      "romantik",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Bistro",
+      "Manzaralı Restoran"
+    ],
+    "summary": "Atakule’nin restoran katında şehir manzarasına bakan, bistronomi çizgisinde makarna ve et tabakları sunan şık bistro.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Atakule, Çankaya Cad. No:1, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88614,
+      "lng": 32.85614
+    },
+    "priceLevel": 4,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fabien%20Bistronomy%20Y%C4%B1ld%C4%B1z%20Ankara"
+    }
+  },
+  {
+    "id": "nakia-restaurant-atakule",
+    "city": "ankara",
+    "name": "Nakia Restaurant",
+    "slug": "nakia-restaurant-atakule",
+    "sources": [
+      {
+        "source": "nakia.com.tr",
+        "externalId": "nakia-atakule",
+        "url": "https://nakia.com.tr/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "way/72079962#nakia-restaurant-atakule",
+        "url": "https://www.openstreetmap.org/way/72079962",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "manzarali",
+      "romantik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Manzaralı Restoran",
+      "Türk Mutfağı",
+      "Suşi"
+    ],
+    "summary": "Atakule’nin tepesinde dönen platformda şehir manzarası eşliğinde Türk mutfağı ve suşi sunan özel gün restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Atakule, Çankaya Cad. No:1, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88614,
+      "lng": 32.85614
+    },
+    "priceLevel": 4,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nakia%20Restaurant%20Y%C4%B1ld%C4%B1z%20Ankara",
+      "website": "https://nakia.com.tr/"
+    }
+  },
+  {
     "id": "jolt-coffee-cankaya-yildiz",
     "city": "ankara",
     "name": "Jolt Coffee",
@@ -219,12 +336,12 @@
         "source": "osm-overpass",
         "externalId": "node/13428978601",
         "url": "https://www.openstreetmap.org/node/13428978601",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -269,123 +386,6 @@
     }
   },
   {
-    "id": "fabien-bistronomy-atakule",
-    "city": "ankara",
-    "name": "Fabien Bistronomy",
-    "slug": "fabien-bistronomy-atakule",
-    "sources": [
-      {
-        "source": "yemek.com",
-        "externalId": "atakule-fabien",
-        "url": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "openstreetmap-bina",
-        "externalId": "way/72079962#fabien-bistronomy-atakule",
-        "url": "https://www.openstreetmap.org/way/72079962",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "manzarali",
-      "romantik",
-      "date-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Bistro",
-      "Manzaralı Restoran"
-    ],
-    "summary": "Atakule’nin restoran katında şehir manzarasına bakan, bistronomi çizgisinde makarna ve et tabakları sunan şık bistro.",
-    "district": "Çankaya",
-    "neighborhood": "cankaya-yildiz",
-    "neighborhoodLabel": "Yıldız",
-    "address": "Atakule, Çankaya Cad. No:1, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.88614,
-      "lng": 32.85614
-    },
-    "priceLevel": 4,
-    "score": 90,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fabien%20Bistronomy%20Y%C4%B1ld%C4%B1z%20Ankara"
-    }
-  },
-  {
-    "id": "nakia-restaurant-atakule",
-    "city": "ankara",
-    "name": "Nakia Restaurant",
-    "slug": "nakia-restaurant-atakule",
-    "sources": [
-      {
-        "source": "nakia.com.tr",
-        "externalId": "nakia-atakule",
-        "url": "https://nakia.com.tr/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "openstreetmap-bina",
-        "externalId": "way/72079962#nakia-restaurant-atakule",
-        "url": "https://www.openstreetmap.org/way/72079962",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "manzarali",
-      "romantik",
-      "date-uygun",
-      "misafir-icin"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Manzaralı Restoran",
-      "Türk Mutfağı",
-      "Suşi"
-    ],
-    "summary": "Atakule’nin tepesinde dönen platformda şehir manzarası eşliğinde Türk mutfağı ve suşi sunan özel gün restoranı.",
-    "district": "Çankaya",
-    "neighborhood": "cankaya-yildiz",
-    "neighborhoodLabel": "Yıldız",
-    "address": "Atakule, Çankaya Cad. No:1, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.88614,
-      "lng": 32.85614
-    },
-    "priceLevel": 4,
-    "score": 90,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nakia%20Restaurant%20Y%C4%B1ld%C4%B1z%20Ankara",
-      "website": "https://nakia.com.tr/"
-    }
-  },
-  {
     "id": "adana-sofrasi-cankaya-yildiz",
     "city": "ankara",
     "name": "Adana Sofrası",
@@ -407,12 +407,12 @@
         "source": "osm-overpass",
         "externalId": "node/4627366897",
         "url": "https://www.openstreetmap.org/node/4627366897",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -469,12 +469,12 @@
         "source": "osm-overpass",
         "externalId": "node/247618857",
         "url": "https://www.openstreetmap.org/node/247618857",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -535,12 +535,12 @@
         "source": "osm-overpass",
         "externalId": "node/247618858",
         "url": "https://www.openstreetmap.org/node/247618858",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -593,7 +593,7 @@
     ],
     "firstSeen": "2026-12-09T03:00:00Z",
     "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "date-uygun",

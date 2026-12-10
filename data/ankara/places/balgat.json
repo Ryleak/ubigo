@@ -27,12 +27,12 @@
         "source": "osm-overpass",
         "externalId": "node/11787074260",
         "url": "https://www.openstreetmap.org/node/11787074260",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -105,12 +105,12 @@
         "source": "osm-overpass",
         "externalId": "node/4436250464",
         "url": "https://www.openstreetmap.org/node/4436250464",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -158,7 +158,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -216,7 +216,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -266,7 +266,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -307,6 +307,61 @@
     }
   },
   {
+    "id": "dayi-kunefe-ve-katmer-balgat",
+    "city": "ankara",
+    "name": "Dayı Künefe ve Katmer",
+    "slug": "dayi-kunefe-ve-katmer-balgat",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-katmer#dayi-kunefe-ve-katmer-balgat",
+        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kunefe#dayi-kunefe-ve-katmer-balgat",
+        "url": "https://yemek.com/ankarada-en-iyi-kunefe-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "status": "active",
+    "tags": [
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Künefe",
+      "Katmer"
+    ],
+    "summary": "Balgat’ta künefe ve katmer listelerinde iki kez anılan tatlıcı.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Ziyabey Caddesi No:45, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91031,
+      "lng": 32.82036
+    },
+    "priceLevel": 2,
+    "score": 90,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Day%C4%B1%20K%C3%BCnefe%20ve%20Katmer%20Balgat%20Ankara"
+    }
+  },
+  {
     "id": "ankara-laser-tag-arena",
     "city": "ankara",
     "name": "Ankara Laser Tag Arena",
@@ -321,7 +376,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -359,61 +414,6 @@
     }
   },
   {
-    "id": "dayi-kunefe-ve-katmer-balgat",
-    "city": "ankara",
-    "name": "Dayı Künefe ve Katmer",
-    "slug": "dayi-kunefe-ve-katmer-balgat",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-katmer#dayi-kunefe-ve-katmer-balgat",
-        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kunefe#dayi-kunefe-ve-katmer-balgat",
-        "url": "https://yemek.com/ankarada-en-iyi-kunefe-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
-    "status": "active",
-    "tags": [
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Künefe",
-      "Katmer"
-    ],
-    "summary": "Balgat’ta künefe ve katmer listelerinde iki kez anılan tatlıcı.",
-    "district": "Çankaya",
-    "neighborhood": "balgat",
-    "neighborhoodLabel": "Balgat",
-    "address": "Ziyabey Caddesi No:45, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91031,
-      "lng": 32.82036
-    },
-    "priceLevel": 2,
-    "score": 88,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Day%C4%B1%20K%C3%BCnefe%20ve%20Katmer%20Balgat%20Ankara"
-    }
-  },
-  {
     "id": "cennetkusu-cukurambar-balgat",
     "city": "ankara",
     "name": "Cennetkuşu Çukurambar",
@@ -435,12 +435,12 @@
         "source": "osm-overpass",
         "externalId": "node/9443897632",
         "url": "https://www.openstreetmap.org/node/9443897632",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -498,12 +498,12 @@
         "source": "osm-overpass",
         "externalId": "node/14380927805",
         "url": "https://www.openstreetmap.org/node/14380927805",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -558,12 +558,12 @@
         "source": "osm-overpass",
         "externalId": "node/14171050101",
         "url": "https://www.openstreetmap.org/node/14171050101",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -621,12 +621,12 @@
         "source": "osm-overpass",
         "externalId": "node/854423333",
         "url": "https://www.openstreetmap.org/node/854423333",
-        "fetchedAt": "2026-12-09T02:28:29.803Z"
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -677,7 +677,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -700,7 +700,7 @@
       "lng": 32.81195
     },
     "priceLevel": 2,
-    "score": 81,
+    "score": 83,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -727,7 +727,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T02:28:29.803Z",
+    "updatedAt": "2026-12-10T07:47:50.502Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -749,7 +749,7 @@
       "lng": 32.8161
     },
     "priceLevel": 2,
-    "score": 81,
+    "score": 83,
     "badges": [
       "topluluk-onerisi",
       "yeni"

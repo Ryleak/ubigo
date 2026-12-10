@@ -1,7 +1,7 @@
 {
-  "version": "witrp3",
-  "generatedAt": "2026-12-10T07:45:14.424Z",
-  "total": 5025,
+  "version": "z79ltr",
+  "generatedAt": "2026-12-10T07:47:50.502Z",
+  "total": 5028,
   "featuredTotal": 317,
   "shards": [
     {
@@ -92,7 +92,7 @@
     {
       "file": "gezilecek-1.json",
       "category": "gezilecek",
-      "count": 1492,
+      "count": 1494,
       "neighborhoods": [
         "ayranci",
         "tunali-kavaklidere",
@@ -136,7 +136,7 @@
         "elvankent",
         "baglica"
       ],
-      "gzipBytes": 65841
+      "gzipBytes": 65923
     },
     {
       "file": "gezilecek-2.json",
@@ -234,7 +234,7 @@
     {
       "file": "yemek-1.json",
       "category": "yemek",
-      "count": 1399,
+      "count": 1400,
       "neighborhoods": [
         "ayranci",
         "tunali-kavaklidere",
@@ -275,7 +275,7 @@
         "demetevler",
         "ostim"
       ],
-      "gzipBytes": 60997
+      "gzipBytes": 61108
     },
     {
       "file": "yemek-2.json",
@@ -303,50 +303,50 @@
     }
   ],
   "countsByCategory": {
-    "gezilecek": 1795,
+    "gezilecek": 1797,
     "gece-hayati": 145,
     "etkinlik": 2,
-    "yemek": 1962,
+    "yemek": 1963,
     "kahve": 827,
     "sinema": 29,
     "aktivite": 265
   },
   "countsByNeighborhood": {
     "bahcelievler": 165,
-    "ulus": 98,
+    "ulus": 99,
     "kizilay": 187,
     "dikmen": 83,
     "golbasi": 185,
     "cebeci": 97,
     "balgat": 61,
     "ayranci": 120,
-    "gop-filistin": 91,
-    "tunali-kavaklidere": 107,
     "incek": 52,
-    "tunus-bestekar": 79,
-    "yasamkent": 182,
     "cankaya-yildiz": 126,
+    "tunali-kavaklidere": 107,
+    "gop-filistin": 91,
+    "sihhiye": 32,
+    "tunus-bestekar": 80,
+    "yasamkent": 182,
     "batikent": 181,
     "anittepe": 87,
     "maltepe": 47,
-    "eryaman": 305,
+    "eryaman": 306,
     "ostim": 76,
     "emek": 28,
     "etimesgut": 142,
     "yenimahalle": 205,
     "mamak": 71,
     "hamamonu": 73,
-    "sihhiye": 32,
     "sincan": 162,
     "yuzuncuyil": 113,
     "cayyolu-umitkoy": 121,
-    "beysukent": 31,
     "demetevler": 142,
+    "beysukent": 31,
+    "elvankent": 233,
+    "konutkent": 74,
     "bilkent": 82,
     "odtu": 120,
-    "elvankent": 233,
     "oran": 104,
-    "konutkent": 74,
     "cukurambar": 34,
     "siteler": 80,
     "polatli": 53,
