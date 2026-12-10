@@ -40,7 +40,9 @@
     "verified": true,
     "kind": "place",
     "category": "kahve",
-    "subcategories": ["Kitap Kafe"],
+    "subcategories": [
+      "Kitap Kafe"
+    ],
     "summary": "Balgat’ta kitapevi ile kafeyi birleştiren, gece yarısına kadar açık sakin bir mekan.",
     "district": "Çankaya",
     "neighborhood": "emek",
@@ -53,7 +55,11 @@
     "priceLevel": 1,
     "openingHours": "Mo-Su 09:00-00:00",
     "score": 93,
-    "badges": ["gizli-cevher", "topluluk-onerisi", "yeni"],
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
     "features": {
       "alcohol": false,
       "lateNight": true,
@@ -88,11 +94,18 @@
     "lastSeen": "2026-12-09T03:00:00Z",
     "updatedAt": "2026-12-09T02:28:29.803Z",
     "status": "active",
-    "tags": ["date-uygun", "yagmurlu-gun", "grup-uygun", "aile-dostu"],
+    "tags": [
+      "date-uygun",
+      "yagmurlu-gun",
+      "grup-uygun",
+      "aile-dostu"
+    ],
     "verified": true,
     "kind": "sight",
     "category": "sinema",
-    "subcategories": ["Sinema Salonu"],
+    "subcategories": [
+      "Sinema Salonu"
+    ],
     "summary": "Armada AVM içinde vizyon filmlerinin gösterildiği Paribu Cineverse salonu.",
     "district": "Yenimahalle",
     "neighborhood": "emek",
@@ -104,7 +117,9 @@
     },
     "priceLevel": 2,
     "score": 78,
-    "badges": ["yeni"],
+    "badges": [
+      "yeni"
+    ],
     "features": {
       "parking": true,
       "kids": true

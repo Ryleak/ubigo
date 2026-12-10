@@ -36,16 +36,18 @@
 - [x] Son bakım: her gün ayrı etkinlik kartı, CSO Ada ve IF ileri tarihleri, sinema takvimi, bakımsız çalışan veri akışları (2026-12-10)
 - [ ] Faz 11 — Çoklu Şehir (İstanbul/İzmir şablonu)
 
-## Veri çekme takvimi (Türkiye saati, `.github/workflows/`)
-GitHub cron'u UTC'dir (TR = UTC+3) ve yoğunlukta gecikebilir. Akışlar yalnız `main`'den çalışır; hepsi `data-main` kuyruğunda sırayla yazar, saat eklerken araya en az 30 dk bırak.
+## Veri çekme takvimi (`.github/workflows/`)
+GitHub zamanlanmış işleri saatlerce geciktirip atlayabildiği için sabit saat yoktur. `data-tick.yml` her saat 47 geçe yalnız GitHub çalışma geçmişine bakar (hiçbir kaynağa bağlanmaz) ve vakti geleni başlatır. Yeni veri akışı eklerken oradaki listeye satır eklenir; akışa ayrı `schedule` konmaz. Ayrıntı: [docs/adr/0005](docs/adr/0005-saat-basi-kontrol.md).
 
-| Saat | Akış | Ne yapar |
-|---|---|---|
-| Her gün 08.17 ve 18.17 | `data-events.yml` | Tüm etkinlik kaynakları + MET Norway hava durumu |
-| Her gün 06.23; Per ve Cum ayrıca 12.41 | `data-cinema.yml` | TMDB, Başka Sinema, salon seansları |
-| Pazartesi 04.07 | `data-places.yml` | OpenStreetMap mekanları + hava durumu |
-| Her gün 00.11 | `data-archive.yml` | Biten etkinlikleri arşivler (veri çekmez) |
-| Her gün 07.37 | `health.yml` | Bayat/bozuk kaynağı denetler, akışları açık tutar |
+| Akış | Son başarılıdan sonra bekleme | Hatadan sonra | Ne yapar |
+|---|---|---|---|
+| `data-events.yml` | 9 saat | 6 saat | Tüm etkinlik kaynakları + MET Norway hava durumu |
+| `data-cinema.yml` | 20 saat | 6 saat | TMDB, Başka Sinema, salon seansları |
+| `data-archive.yml` | 20 saat | 6 saat | Biten etkinlikleri arşivler (veri çekmez) |
+| `data-places.yml` | 156 saat (6,5 gün) | 24 saat | OpenStreetMap mekanları + hava durumu |
+| `health.yml` | 22 saat (ayrıca 07.37 TR) | 22 saat | Bayat/bozuk kaynağı denetler, akışları açık tutar |
+
+Veri akışları `data-main` kuyruğunda sırayla yazar.
 
 ## Alınan kararlar
 - **K1 Barındırma:** GitHub Pages (GitHub Actions ile deploy). `<meta>` CSP + Trusted Types + CI güvenlik kapıları.
