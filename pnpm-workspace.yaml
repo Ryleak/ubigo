@@ -4,3 +4,7 @@ packages:
 
 allowBuilds:
   esbuild: true
+
+# Yalnız derlemede kullanılan dolaylı bağımlılık: GHSA-2xp8-p559-r942, GHSA-4x64-245j-54h4, GHSA-9j36-46c5-8qff
+overrides:
+  css-what: ^8.1.0

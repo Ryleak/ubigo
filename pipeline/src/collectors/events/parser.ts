@@ -131,6 +131,15 @@ function extractLayoutCandidates(
   }
 }
 
+const TRAILING_DATE_RE =
+  /[\s\-–|,(]+\d{1,2}\s+(?:Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık)(?:\s+\d{4})?(?:\s+(?:Pazartesi|Salı|Çarşamba|Perşembe|Cuma|Cumartesi|Pazar))?\)?$/iu;
+
+/** Adın sonuna yazılmış tarihi atar; yoksa aynı gecenin başka günkü kartında yanlış tarih yazar. */
+export function stripTrailingDate(name: string): string {
+  const short = name.replace(TRAILING_DATE_RE, '').trim();
+  return short.length >= 3 ? short : name;
+}
+
 export interface EventParseOutcome {
   events: UbigoEvent[];
   rawCount: number;
@@ -1126,7 +1135,7 @@ export function parseEventDocument(html: string, ctx: EventParserContext): Event
   let skippedCount = 0;
 
   for (const raw of rawCandidates) {
-    const cleanName = sanitizeText(raw.name, 140);
+    const cleanName = stripTrailingDate(sanitizeText(raw.name, 140) ?? '');
     if (!cleanName || cleanName.length < 2) {
       skippedCount += 1;
       continue;

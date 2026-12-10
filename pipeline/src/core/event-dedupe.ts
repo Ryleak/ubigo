@@ -163,6 +163,21 @@ function sameVenue(a: UbigoEvent['venue'], b: UbigoEvent['venue']): boolean {
   return false;
 }
 
+/**
+ * Aynı kaynak kendi etkinlik ve salon adlarını hep aynı yazar; küçük fark başka etkinlik ya da başka
+ * şube demektir (ör. IF Tunus / IF Tepe Prime, "90'lar" / "2000'ler" partisi).
+ */
+const SAME_SOURCE_NAME_THRESHOLD = 0.97;
+
+function sharesSource(a: UbigoEvent, b: UbigoEvent): boolean {
+  return a.sources.some((x) => b.sources.some((y) => x.source === y.source));
+}
+
+function sameVenueSpelling(a: UbigoEvent['venue'], b: UbigoEvent['venue']): boolean {
+  if (a.placeId && b.placeId) return a.placeId === b.placeId;
+  return normalizeTurkish(a.name) === normalizeTurkish(b.name);
+}
+
 function withinSessionMergeWindow(a: UbigoEvent, b: UbigoEvent): boolean {
   const maxMs = EVENT_MERGE_WINDOW_DAYS * 24 * 60 * 60 * 1000;
   for (const sa of a.sessions) {
@@ -296,7 +311,7 @@ function mergeTwins(events: readonly UbigoEvent[], nowIso: string): UbigoEvent[]
       (o) =>
         normalizeTurkish(o.name) === name &&
         Boolean(o.allDay) === Boolean(ev.allDay) &&
-        sameVenue(o.venue, ev.venue) &&
+        (sharesSource(o, ev) ? sameVenueSpelling : sameVenue)(o.venue, ev.venue) &&
         o.sessions.some((s) => starts.has(Date.parse(s.startsAt))),
     );
     const twin = out[i];
@@ -340,7 +355,11 @@ export function dedupeEvents(
         const cand = working[i];
         if (!cand) continue;
         const nameSim = normalizedNameSimilarity(cand.name, inc.name);
-        if (nameSim < EVENT_DEDUPE_NAME_THRESHOLD) continue;
+        const oneSource = sharesSource(cand, inc);
+        if (nameSim < (oneSource ? SAME_SOURCE_NAME_THRESHOLD : EVENT_DEDUPE_NAME_THRESHOLD)) {
+          continue;
+        }
+        if (oneSource && !sameVenueSpelling(cand.venue, inc.venue)) continue;
 
         if (sameVenue(cand.venue, inc.venue) && withinSessionMergeWindow(cand, inc)) {
           if (!compatibleEventType(cand.eventType, inc.eventType)) {
