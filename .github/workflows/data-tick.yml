@@ -1,0 +1,69 @@
+name: Data Pipeline — Hourly Due Check
+
+# GitHub zamanlanmış işleri saatlerce geciktirip atlayabiliyor. Bu akış saat başı yalnız GitHub'daki
+# çalışma geçmişine bakar, hiçbir kaynağa bağlanmaz; vakti gelen veri akışını başlatır.
+on:
+  schedule:
+    - cron: '47 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: data-tick
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    name: Start Due Data Workflows
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write # vakti gelen akışı başlatır
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Start due workflows
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          NOW=$(date -u +%s)
+          started=0
+          # dosya | başarılı çalışmadan sonra bekleme (saat) | hatalı çalışmadan sonra bekleme (saat)
+          while read -r WF OK_WAIT FAIL_WAIT; do
+            RUN=$(gh run list --workflow "$WF.yml" --branch main --limit 10 \
+              --json status,conclusion,createdAt \
+              --jq '[.[] | select(.conclusion != "cancelled")][0] // empty
+                | "\(.status) \(.conclusion // "") \(.createdAt | fromdateiso8601)"')
+            if [ -n "$RUN" ]; then
+              STATUS=${RUN%% *}
+              AGE=$(( (NOW - ${RUN##* }) / 3600 ))
+              WAIT=$FAIL_WAIT
+              case "$RUN" in *" success "*) WAIT=$OK_WAIT ;; esac
+              if [ "$STATUS" != completed ] && [ "$AGE" -lt 3 ]; then
+                echo "$WF çalışıyor; sıradaki kontrole bırakıldı."
+                exit 0
+              fi
+              if [ "$AGE" -lt "$WAIT" ]; then
+                echo "$WF güncel ($AGE saat önce)."
+                continue
+              fi
+            fi
+            # Veri akışları sırada tek bekleyen tutabilir: bir seferde en çok ikisi başlar
+            if [ "$started" -lt 2 ]; then
+              echo "$WF başlatılıyor."
+              gh workflow run "$WF.yml" --ref main
+              started=$((started + 1))
+            fi
+          done <<'LIST'
+          data-events 9 6
+          data-cinema 20 6
+          data-archive 20 6
+          data-places 156 24
+          health 22 22
+          LIST
