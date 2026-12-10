@@ -1,14 +1,14 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-10T01:09:03.275Z",
+  "updatedAt": "2026-12-10T05:59:30.638Z",
   "counts": {
     "places": 4760,
     "activities": 265,
     "totalVenues": 5025,
     "hiddenGems": 86,
     "events": 310,
-    "movies": 80,
+    "movies": 82,
     "routes": 34,
     "daytrips": 91,
     "sights": 1823,
@@ -112,33 +112,34 @@
     {
       "name": "baskasinema",
       "status": "ok",
-      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
+      "lastFetchedAt": "2026-12-10T05:59:30.638Z",
       "itemCount": 3
     },
     {
       "name": "buyulu-fener",
       "status": "ok",
-      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
-      "itemCount": 18
+      "lastFetchedAt": "2026-12-10T05:59:30.638Z",
+      "itemCount": 17
     },
     {
       "name": "kult-kizilirmak",
       "status": "ok",
-      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
-      "itemCount": 36
+      "lastFetchedAt": "2026-12-10T05:59:30.638Z",
+      "itemCount": 34
     },
     {
       "name": "paribu-cineverse",
       "status": "ok",
-      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
-      "itemCount": 29,
-      "lastModified": "Wed, 09 Dec 2026 08:02:45 GMT"
+      "lastFetchedAt": "2026-12-10T05:59:30.638Z",
+      "itemCount": 31,
+      "lastModified": "Thu, 10 Dec 2026 05:59:43 GMT"
     },
     {
       "name": "cinemapink",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-09T08:04:07.830Z",
-      "itemCount": 6
+      "itemCount": 6,
+      "error": "cinemapink: hiçbir seans yanıtı alınamadı."
     },
     {
       "name": "osm-overpass",
@@ -149,19 +150,19 @@
     {
       "name": "paribu-salonlar",
       "status": "ok",
-      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
-      "itemCount": 21
+      "lastFetchedAt": "2026-12-10T05:59:30.638Z",
+      "itemCount": 25
     },
     {
       "name": "worldcinezone",
       "status": "ok",
-      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
-      "itemCount": 7
+      "lastFetchedAt": "2026-12-10T05:59:30.638Z",
+      "itemCount": 8
     },
     {
       "name": "cinefora",
       "status": "ok",
-      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
+      "lastFetchedAt": "2026-12-10T05:59:30.638Z",
       "itemCount": 6
     },
     {
@@ -212,6 +213,19 @@
       "status": "ok",
       "lastFetchedAt": "2026-12-10T01:07:10.656Z",
       "itemCount": 200
+    },
+    {
+      "name": "biletiva",
+      "status": "error",
+      "lastFetchedAt": "2026-12-10T05:59:30.638Z",
+      "itemCount": 0,
+      "error": "biletiva: hiçbir seans yanıtı alınamadı."
+    },
+    {
+      "name": "biletinial-salonlar",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-10T05:59:30.638Z",
+      "itemCount": 15
     }
   ]
 }
