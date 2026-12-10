@@ -146,6 +146,6 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
         run: |
-          for WF in data-events data-cinema data-places data-archive health security; do
+          for WF in data-tick data-events data-cinema data-places data-archive health security; do
             gh workflow enable "$WF.yml" || echo "::warning::$WF etkinleştirilemedi"
           done

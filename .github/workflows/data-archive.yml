@@ -1,8 +1,7 @@
 name: Data Pipeline — Daily Archive & Lifecycle
 
 on:
-  schedule:
-    - cron: '11 21 * * *' # Her gün 00:11 TR (UTC+3)
+  # Vakti gelince data-tick.yml başlatır (docs/adr/0005)
   workflow_dispatch:
 
 permissions:
@@ -20,6 +19,8 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: read
+    outputs:
+      sha: ${{ steps.checkout.outputs.commit }}
     steps:
       - name: Harden Runner
         uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
@@ -27,8 +28,11 @@ jobs:
           egress-policy: audit
 
       - name: Checkout
+        id: checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          # Kuyrukta beklerken ana dal ilerlemiş olabilir: dalın son hali alınır
+          ref: ${{ github.ref }}
           persist-credentials: false
 
       - name: Setup pnpm
@@ -68,6 +72,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ needs.archive.outputs.sha }}
           persist-credentials: false
 
       - name: Download archive output
@@ -110,6 +115,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ needs.archive.outputs.sha }}
           persist-credentials: false
 
       - name: Download validated archive output

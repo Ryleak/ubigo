@@ -247,10 +247,11 @@ Aynı mekan farklı kaynaklardan gelir → **ad benzerliği (Türkçe normalize 
 
 | Workflow | Cron (UTC) | TR saati | İş |
 |---|---|---|---|
-| `data-events.yml` | `17 5,15 * * *` | 08:17, 18:17 | Tiyatro/opera/konser/bilet kaynakları + MET Norway saatlik hava durumu (`weather.json`) |
-| `data-cinema.yml` | `23 3 * * *` + `41 9 * * 4,5` | 06:23 her gün, Per/Cuma 12:41 | TMDB + seanslar |
-| `data-places.yml` | `7 1 * * 1` | Pzt 04:07 | OSM (+Foursquare) mekanlar |
-| `data-archive.yml` | `11 21 * * *` | 00:11 | Biten etkinlikleri arşivle, `stale` işaretle |
+| `data-tick.yml` | `47 * * * *` | saat başı | Vakti gelen veri akışını başlatır (ADR 0005) |
+| `data-events.yml` | `data-tick.yml` başlatır | 9 saatte bir | Tiyatro/opera/konser/bilet kaynakları + MET Norway saatlik hava durumu (`weather.json`) |
+| `data-cinema.yml` | `data-tick.yml` başlatır | 20 saatte bir | TMDB + seanslar |
+| `data-places.yml` | `data-tick.yml` başlatır | haftada bir | OSM (+Foursquare) mekanlar |
+| `data-archive.yml` | `data-tick.yml` başlatır | 20 saatte bir | Biten etkinlikleri arşivle, `stale` işaretle |
 | `health.yml` | `37 4 * * *` | 07:37 | Kırık link, bayat kaynak (son başarı > 2× periyot) → otomatik Issue |
 | `security.yml` | `29 2 * * 0` | Pzr 05:29 | CodeQL, OSV, zizmor, ZAP (prod'a pasif tarama) |
 
