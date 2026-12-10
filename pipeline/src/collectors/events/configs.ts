@@ -23,6 +23,14 @@ export interface EventSourceConfig {
   /** Genel ayrıştırıcının tanımadığı, kaynağa özgü sunucu HTML düzeni. */
   readonly htmlLayout?: EventHtmlLayout;
   /**
+   * Listenin sonraki sayfaları (ay ya da sayfa numarası); ilk sayfa `sourceUrl`. İstek tavanı
+   * dizinin uzunluğudur. `stopWhen` ile eşleşen yanıttan sonrası istenmez.
+   */
+  readonly morePages?: {
+    readonly urls: (now: Date) => string[];
+    readonly stopWhen?: RegExp;
+  };
+  /**
    * İndeks sayfasından (liste / sitemap) eşleşen bağlantıları izleyip her birini ayrı belge olarak
    * ayrıştırır. `pattern` mutlak URL'ye uygulanır; `max` istek tavanıdır.
    */
@@ -35,6 +43,15 @@ export interface EventSourceConfig {
     /** Bağlantıdan hemen önceki ~200 karakterde bulunması gereken işaret (ör. kart sınıfı). */
     readonly requireContext?: string;
   };
+}
+
+/** İstanbul saatiyle içinde bulunulan aydan sonraki `count` ay. */
+function nextMonths(now: Date, count: number): { year: number; month: number }[] {
+  const local = new Date(now.getTime() + 3 * 60 * 60 * 1000);
+  return Array.from({ length: count }, (_, i) => {
+    const d = new Date(Date.UTC(local.getUTCFullYear(), local.getUTCMonth() + 1 + i, 1));
+    return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1 };
+  });
 }
 
 export const DISALLOWED_SCRAPER_HOSTS = ['biletix.com', 'passo.com.tr'] as const;
@@ -86,6 +103,14 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     cities: ['ankara'],
     sourceUrl: 'https://csoadaankara.gov.tr/tr/Event',
     htmlLayout: 'csoada-calendar',
+    // Sayfa yalnız içinde bulunulan ayı verir; sonraki aylar takvimin kendi ay adresinden gelir.
+    morePages: {
+      urls: (now) =>
+        nextMonths(now, 6).map(
+          ({ year, month }) =>
+            `https://csoadaankara.gov.tr/tr/Home/ReloadEvents?year=${year}&month=${month}`,
+        ),
+    },
     allowedHosts: ['csoadaankara.gov.tr', 'biletinial.com'],
     ticketProviderLabel: 'CSO Ada Ankara',
     license: 'Kamu Kültür Verisi (robots Allow /)',
@@ -347,13 +372,21 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     name: 'ifperformance',
     tier: 2,
     cities: ['ankara'],
-    // Sunucu yükündeki ilk 20 Ankara kaydı (Tunus + Tepe Prime); İstanbul şubesi elenir.
-    sourceUrl: 'https://www.ifperformance.com/etkinlikler/ankara',
+    // Sitenin kendi listesinin kullandığı herkese açık, sayfalı takvim; İstanbul şubesi elenir.
+    sourceUrl: 'https://api.ifperformance.com/api/v1/event/calendars?page=1',
+    morePages: {
+      urls: () =>
+        Array.from(
+          { length: 14 },
+          (_, i) => `https://api.ifperformance.com/api/v1/event/calendars?page=${i + 2}`,
+        ),
+      stopWhen: /"events"\s*:\s*\[\s*\]/,
+    },
     htmlLayout: 'ifperformance-json',
     allowedHosts: ['ifperformance.com'],
     ticketProviderLabel: 'IF Performance',
     license: 'Mekânın kendi etkinlik listesi (robots Allow /) — olgusal özet + bağlantı',
-    rateLimitPerDay: 8,
+    rateLimitPerDay: 32,
     minDelayMs: 2000,
     defaultEventType: 'konser',
     expectedPeriodHours: 14,

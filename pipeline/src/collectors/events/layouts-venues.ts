@@ -1,4 +1,4 @@
-import { decodeHtmlEntities, sliceBalanced } from './layouts.js';
+import { decodeHtmlEntities } from './layouts.js';
 import type { RawEventCandidate } from './parser.js';
 
 /**
@@ -70,19 +70,14 @@ export function extractJollyJokerCandidates(html: string): RawEventCandidate[] {
 // ---------------------------------------------------------------- IF Performance
 
 /**
- * `ifperformance.com/etkinlikler/ankara` sunucu yükündeki `"eventData":{"events":[…]}` listesi.
+ * `api.ifperformance.com/api/v1/event/calendars?page=N` yanıtındaki `"payload":{"events":[…]}`.
  * `event_location` "… / Ankara" olmayan (İstanbul şubesi) kayıtlar elenir.
  */
-export function extractIfPerformanceCandidates(html: string): RawEventCandidate[] {
-  if (html.length > MAX_HTML_BYTES) return [];
-  const marker = '"eventData":{"events":';
-  const at = html.indexOf(marker);
-  if (at < 0) return [];
-  const arr = sliceBalanced(html, at + marker.length);
-  if (!arr) return [];
+export function extractIfPerformanceCandidates(doc: string): RawEventCandidate[] {
+  if (doc.length > MAX_HTML_BYTES) return [];
   let list: unknown;
   try {
-    list = JSON.parse(arr);
+    list = (JSON.parse(doc) as { payload?: { events?: unknown } } | null)?.payload?.events;
   } catch {
     return [];
   }
@@ -116,7 +111,7 @@ export function extractIfPerformanceCandidates(html: string): RawEventCandidate[
       name,
       eventTypeHint: `${str('type_name')} ${name}`,
       startsAtRaw: `${dt[1]}T${dt[2]}:${dt[3]}:00+03:00`,
-      venueName: /tunus/i.test(branch) ? 'IF Performance Hall Tunus' : `IF Performance ${branch}`,
+      venueName: /^tunu/i.test(branch) ? 'IF Performance Hall Tunus' : `IF Performance ${branch}`,
       venueCity: 'Ankara',
       url: `https://www.ifperformance.com/etkinlik/${eventId}/${slug}/${calendarId}`,
     });

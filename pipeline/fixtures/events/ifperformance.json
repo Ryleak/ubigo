@@ -1,0 +1,12 @@
+{
+  "meta": { "messages": { "success": [], "warning": [], "error": [], "validation_error": [] } },
+  "payload": {
+    "events": [
+      { "event_id": 1230, "calendar_id": 4263, "title": "Örnek Trio", "slug": "ornek-trio", "full_date": "2026-12-12 21:00:00", "event_location": "Tunus / Ankara", "image": "https://example.invalid/a.webp", "type_name": "Konser" },
+      { "event_id": 1587, "calendar_id": 4214, "title": "Örnek Gece", "slug": "ornek-gece", "full_date": "2026-12-13 22:00:00", "event_location": "Tepe Prime / Ankara", "type_name": "Party" },
+      { "event_id": 66, "calendar_id": 4110, "title": "İstanbul Kaydı", "slug": "istanbul-kaydi", "full_date": "2026-12-26 21:30:00", "event_location": "Beşiktaş", "type_name": "Konser" },
+      { "event_id": 9, "calendar_id": 10, "title": "Bozuk Slug", "slug": "../x", "full_date": "2026-12-20 21:00:00", "event_location": "Tunus / Ankara", "type_name": "Konser" }
+    ]
+  },
+  "pagination": { "schema": "page", "total": 5, "limit": 4, "page": 1, "page_count": 2 }
+}

@@ -6,6 +6,9 @@ interface Props {
   /** Seçili günler; hafta sonu gibi seçimlerde birden çok olabilir. */
   selected: ReadonlySet<string>;
   onSelect: (dateKey: string) => void;
+  /** Erişilebilir ad ve gün hücresindeki sayının birimi. */
+  label?: string;
+  noun?: string;
 }
 
 const DRAG_THRESHOLD_PX = 5;
@@ -13,7 +16,13 @@ const ARROW_CLASS =
   'inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] hover:border-[var(--color-ink)] disabled:cursor-default disabled:opacity-40 disabled:hover:border-[var(--color-border)]';
 
 /** Yatay kayan takvim: telefonda parmakla, masaüstünde fareyle sürükleyerek ya da oklarla. */
-export default function EventCalendar({ days, selected, onSelect }: Props) {
+export default function EventCalendar({
+  days,
+  selected,
+  onSelect,
+  label = 'Etkinlik takvimi',
+  noun = 'etkinlik',
+}: Props) {
   const railRef = useRef<HTMLDivElement | null>(null);
   const drag = useRef<{ x: number; left: number; moved: boolean } | null>(null);
   const suppressClick = useRef(false);
@@ -121,7 +130,7 @@ export default function EventCalendar({ days, selected, onSelect }: Props) {
   }
 
   return (
-    <div role="group" aria-label="Etkinlik takvimi" class="space-y-2">
+    <div role="group" aria-label={label} class="space-y-2">
       <div class="flex items-center justify-between gap-2">
         <div class="-mx-2 flex min-w-0 [scrollbar-width:none] overflow-x-auto">
           {months.map((m, i) => {
@@ -213,9 +222,7 @@ export default function EventCalendar({ days, selected, onSelect }: Props) {
                   class={`flex h-20 w-14 shrink-0 flex-col items-center justify-center rounded-xl border transition-colors ${
                     active
                       ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                      : `text-[var(--color-ink)] enabled:hover:border-[var(--color-ink)] disabled:opacity-40 ${
-                          day.isToday ? 'border-[var(--color-ink)]' : 'border-transparent'
-                        }`
+                      : 'border-transparent text-[var(--color-ink)] enabled:hover:border-[var(--color-ink)] disabled:opacity-40'
                   }`}
                 >
                   <span
@@ -229,7 +236,7 @@ export default function EventCalendar({ days, selected, onSelect }: Props) {
                   <span class="sr-only"> {m.name}, </span>
                   <span class={`h-4 text-xs ${active ? '' : 'text-[var(--color-muted)]'}`}>
                     {day.count > 0 ? day.count : ''}
-                    <span class="sr-only">{day.count > 0 ? ' etkinlik' : 'etkinlik yok'}</span>
+                    <span class="sr-only">{day.count > 0 ? ` ${noun}` : `${noun} yok`}</span>
                   </span>
                 </button>
               );

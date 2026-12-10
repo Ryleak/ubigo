@@ -63,12 +63,13 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 - Köşe `rounded-2xl`, iç boşluk `p-4`, çerçeve `border-[var(--color-border)]`, gölge yok.
 - **En/boy:** kartlar içerikle büyür, `aspect-*` ile kare zorlanmaz. Izgara kartları aynı satırda eşit yükseklikte durur (`flex h-full flex-col`). Kutucuk tipi kısayollar sabit yüksekliktedir (mobil `h-[5.5rem]` dikey, `sm:` üstü `h-14` yatay).
 - Rozet kart başına en fazla 2.
+- **Kayma yasak:** aynı satırdaki kartlarda tarih, başlık, mekan, bilgi ve düğme satırları aynı hizada durur. Etkinlik kartında üst bilgi ve mekan tek satırdır (sığmazsa `truncate`), başlığa her zaman 2 satırlık yer ayrılır, düğme satırı alta yaslı ve **tek bilet düğmesi + .ics**'tir; diğer biletler detay sayfasındadır. 375 ve 1280 px'te ölçülmeden teslim edilmez (`tests/e2e/event-calendar.spec.ts`).
 
 ### Izgara ve şeritler
 - Liste ızgarası: mobil 1 sütun, `sm:` 2, `lg:` 3.
 - Ana sayfa: solda başlık, arama ve kısayollar (Yemek, Kahve, Gece); sağda yaklaşan 4 etkinlik. Altta (mobilde aramadan hemen sonra) 9 bölümün simgeli kutucukları: mobil 3x3, masaüstü tek sıra. Açıklama metni ve şerit eklenmez.
 - Yatay şerit (`components/FestivalRail.astro`): az sayıda ayrıntılı kart için; mobilde kart %85 genişlik ve parmakla kaydırma, `sm:` üstü 22rem ve ‹ › düğmeleri. Kendiliğinden kaymaz.
-- Takvim şeridi (`components/EventCalendar.tsx`): etkinlik listesinin hemen üstünde, bugünden son etkinliğe kadar tek sıra gün. Telefonda parmakla, masaüstünde fareyle sürükleyerek ya da ‹ › ile kayar; alt satıra sarmaz. Ay adına basınca o aya gider; etkinliği olmayan gün soluktur.
+- Takvim şeridi (`components/EventCalendar.tsx`): etkinlik listesinin hemen üstünde, bugünden son etkinliğe kadar tek sıra gün. Telefonda parmakla, masaüstünde fareyle sürükleyerek ya da ‹ › ile kayar; alt satıra sarmaz. Ay adına basınca o aya gider; etkinliği olmayan gün soluktur. Çerçeve ve dolgu yalnız seçili gündedir; bugün yalnız "Bugün" yazısıyla belli olur.
 - Sayfa genişliği `max-w-6xl`; içerik sola hizalı.
 
 ### Sayfa başlığı

@@ -101,20 +101,22 @@ test('Events directory, 7-day strip, time filters, weather, multi-ticketer card,
   // 1. /ankara/etkinlik/
   await page.goto('/ankara/etkinlik/', { waitUntil: 'networkidle' });
   await expect(page.getByRole('heading', { level: 1, name: 'Etkinlikler' })).toBeVisible();
-  await expect(page.getByRole('status')).toContainText(
-    `${cityCounts.events} etkinlik listeleniyor`,
-  );
+  // Her gün ayrı kart olduğundan liste, etkinlik sayısından uzundur
+  await expect(page.getByRole('status')).toContainText(/[1-9]\d* etkinlik listeleniyor/);
 
-  // İki biletçide satılan etkinlik tek kartta, iki bilet bağlantısıyla görünür
+  // İki biletçide satılan etkinlik: gününde tek kart, kartta tek bilet; hepsi ayrıntı sayfasında
   if (multiTicket) {
     await page.locator('#etkinlik-ara').fill(multiTicket.name);
-    const card = page.locator('article', { hasText: multiTicket.name });
-    await expect(card).toHaveCount(1);
+    const card = page.locator('article', { hasText: multiTicket.name }).first();
+    await expect(card.getByRole('link', { name: '↗' })).toHaveCount(1);
+    await card.getByRole('link', { name: multiTicket.name }).click();
+    await page.waitForURL(new RegExp(`/ankara/etkinlik/${multiTicket.slug}`));
     for (const provider of new Set(multiTicket.tickets.map((t) => t.provider))) {
       await expect(
-        card.getByRole('link', { name: new RegExp(provider, 'i') }).first(),
+        page.getByRole('link', { name: new RegExp(provider, 'i') }).first(),
       ).toBeVisible();
     }
+    await page.goto('/ankara/etkinlik/', { waitUntil: 'networkidle' });
   }
 
   // Verify Tier 3 deep links exist and use official search URLs

@@ -1,5 +1,53 @@
 [
   {
+    "id": "surup-if-performance-hall-tunus-933305",
+    "city": "ankara",
+    "name": "Şurup",
+    "slug": "surup-if-performance-hall-tunus-933305",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4302",
+        "url": "https://www.ifperformance.com/etkinlik/1207/surup/4302",
+        "fetchedAt": "2026-12-09T20:39:40.417Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-09T20:39:40.417Z",
+    "updatedAt": "2026-12-09T21:35:10.485Z",
+    "status": "past",
+    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-09T23:59:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T23:59:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1207/surup/4302",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "aleksandrov-rus-kizilordu-korosu-ve-dans-toplulugu-ile-hayko-cepkin-congresium-a-2de01c",
     "city": "ankara",
     "name": "Aleksandrov Rus Kızılordu Korosu ve Dans Topluluğu İle Hayko Cepkin",
@@ -135,6 +183,63 @@
       {
         "provider": "IF Performance",
         "url": "https://www.ifperformance.com/etkinlik/1230/yayla-trio/4263",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "eterno-dance-night-pixel-teras-f8f15c",
+    "city": "ankara",
+    "name": "Eterno Dance Night",
+    "slug": "eterno-dance-night-pixel-teras-f8f15c",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-f347fbf9",
+        "url": "https://dansara.app/gece/eterno-dance-night-pixel-teras",
+        "fetchedAt": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:39:40.417Z",
+    "lastSeen": "2026-12-09T21:35:10.485Z",
+    "updatedAt": "2026-12-10T00:44:01.828Z",
+    "status": "past",
+    "tags": ["dans", "date-uygun", "gece-acik"],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Her Çarşamba Ankara'da dans gecesi. Ücretsiz workshop 20:30–21:15.",
+    "startsAt": "2026-12-09T20:30:00+03:00",
+    "endsAt": "2026-12-10T01:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:30:00+03:00",
+        "endsAt": "2026-12-10T01:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": ["https://dansara.app/gece/eterno-dance-night-pixel-teras"],
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "venue": {
+      "name": "Pixel Teras",
+      "placeId": "pixel-ankara-teras-club",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9059722,
+        "lng": 32.8591329
+      }
+    },
+    "isFree": false,
+    "priceMin": 250,
+    "priceMax": 250,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/gece/eterno-dance-night-pixel-teras",
+        "priceMin": 250,
+        "priceMax": 250,
         "soldOut": false
       }
     ]

@@ -1173,8 +1173,8 @@ export function parseEventDocument(html: string, ctx: EventParserContext): Event
       continue;
     }
 
-    const sessions = (raw.sessionsRaw ?? [])
-      .map((s) => {
+    const sessions: UbigoEvent['sessions'] = (raw.sessionsRaw ?? [])
+      .map((s): UbigoEvent['sessions'][number] | null => {
         const sIso = parseEventDateIso(s.startsAtRaw);
         if (!sIso) return null;
         const eIso = parseEventDateIso(s.endsAtRaw);
@@ -1184,6 +1184,7 @@ export function parseEventDocument(html: string, ctx: EventParserContext): Event
           ...(eIso ? { endsAt: eIso } : {}),
           ...(hall ? { hall } : {}),
           soldOut: Boolean(s.soldOut),
+          lastSeen: ctx.fetchedAtIso,
         };
       })
       .filter((s): s is NonNullable<typeof s> => s !== null);
@@ -1193,6 +1194,8 @@ export function parseEventDocument(html: string, ctx: EventParserContext): Event
         startsAt,
         ...(endsAt ? { endsAt } : {}),
         soldOut: Boolean(raw.soldOut),
+        ticketUrls: [urlRes.url],
+        lastSeen: ctx.fetchedAtIso,
       });
     }
 

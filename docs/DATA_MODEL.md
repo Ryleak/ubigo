@@ -30,7 +30,8 @@ Hiçbir kayıt kalıcı olarak silinmez; geçmiş korunur:
    - `links.googleMaps`: Yalnızca `google.com`, `maps.google.com` veya `maps.app.goo.gl` HTTPS linki. **Google puan/yorum metni asla saklanmaz.**
    - `score` (`0–100`): OSM + (uygunsa Foursquare) + editör/topluluk kürasyon skoru.
 2. **Event (`event.ts`)**: Tiyatro, opera/bale, CSO, konser, stand-up, sergi, dans gecesi, festival.
-   - Çoklu seans (`sessions[]`) ve çoklu bilet satıcısı (`tickets[]`) tek kartta birleşir (kopya kart yok).
+   - Çoklu seans (`sessions[]`) ve çoklu bilet satıcısı (`tickets[]`) tek kayıtta birleşir (kopya kayıt yok). Listede her gün ayrı karttır: `docs/adr/0004`.
+   - Seansta `ticketUrls` yalnız o tarihin bilet sayfaları, `lastSeen` seansın kaynakta son görüldüğü andır; 4 gün görünmeyen gelecek seans düşer.
 3. **Movie (`movie.ts`)**: TMDB (TR) + Başka Sinema + salon seansları (`posterUrl` yalnızca `image.tmdb.org`).
 4. **Route (`route.ts`)**: Misafir ve keşif rotaları (`stops[]`, kalış süresi, ipucu). `buildGoogleMapsRouteUrls()` 10 duraktan uzun rotaları otomatik olarak ardışık Google Maps bacaklarına böler.
 5. **Daytrip (`daytrip.ts`)**: Ankara çevresi günübirlik kaçamaklar (mesafe, sürüş süresi, en iyi mevsim, ne yenir, ne yapılır, Komoot/Wikiloc/AllTrails ve Rome2Rio dış linkleri).

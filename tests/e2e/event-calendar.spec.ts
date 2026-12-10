@@ -62,3 +62,38 @@ test('Etkinlik takvimi kayar, gün seçer ve sürükleme tıklama sayılmaz', as
   await day.click();
   await expect(day).toHaveAttribute('aria-pressed', 'false');
 });
+
+test('Etkinlik kartlarında satırlar kaymaz ve seçili gün karta yazılır', async ({ page }) => {
+  if (!firstTimed) throw new Error('current.json içinde saatli etkinlik yok');
+  await page.clock.setFixedTime(new Date(`${firstTimed.startsAt.slice(0, 10)}T08:00:00+03:00`));
+  for (const width of [375, 768, 1280]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/ankara/etkinlik/', { waitUntil: 'networkidle' });
+    const day = page.locator('[data-day]:enabled').nth(1);
+    await day.click();
+    await expect(day).toHaveAttribute('aria-pressed', 'true');
+    const dayNum = String(Number(((await day.getAttribute('data-day')) ?? '').slice(8)));
+
+    const cards = await page.locator('main article').evaluateAll((els) =>
+      els.map((el) => {
+        const top = el.getBoundingClientRect().top;
+        return {
+          row: Math.round(top + window.scrollY),
+          day: el.querySelector('span')?.textContent ?? '',
+          parts: [...el.children].map((c) => Math.round(c.getBoundingClientRect().top - top)),
+          overflow: el.scrollWidth > el.clientWidth + 1,
+        };
+      }),
+    );
+    expect(cards.length).toBeGreaterThan(0);
+    for (const c of cards) {
+      expect(c.day).toBe(dayNum);
+      expect(c.overflow).toBe(false);
+      expect(c.parts).toEqual(cards.find((x) => x.row === c.row)?.parts);
+    }
+    const pageOverflow = await page.evaluate(
+      () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
+    );
+    expect(pageOverflow).toBe(false);
+  }
+});

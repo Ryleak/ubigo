@@ -6,11 +6,14 @@ import {
   buildPassoAnkaraUrl,
   buildDayStrip,
   calendarDayCount,
+  eventDays,
   filterAndSortEvents,
   formatEventCountdownTr,
   formatEventDateParts,
   formatEventUntilTr,
   formatPriceRange,
+  formatSessionTimesTr,
+  getIstanbulDateKey,
   isEventNew,
   isEventNewlyAnnounced,
   timeWindowDateKeys,
@@ -47,6 +50,8 @@ export default function EventsApp({
 }: EventsAppProps) {
   const now = useNow(builtAt);
   const events = useMemo(() => liveEvents(allEvents, now), [allEvents, now]);
+  // Listede her gün ayrı karttır; filtrelerdeki sayılar da kartları sayar.
+  const dayCards = useMemo(() => events.flatMap((ev) => eventDays(ev, 'all', now)), [events, now]);
   const [timeWindow, setTimeWindow] = useState<TimeWindowFilter>('all');
   const [eventType, setEventType] = useState('tumu');
   const [freeOnly, setFreeOnly] = useState(false);
@@ -54,12 +59,12 @@ export default function EventsApp({
   const [neighborhood, setNeighborhood] = useState('tumu');
   const neighborhoodCounts = useMemo(() => {
     const map = new Map<string, number>();
-    for (const ev of events) {
+    for (const ev of dayCards) {
       const slug = ev.venue.neighborhood;
       if (slug) map.set(slug, (map.get(slug) ?? 0) + 1);
     }
     return map;
-  }, [events]);
+  }, [dayCards]);
   const [query, setQuery] = useState('');
   const [sort, setSort] = useState<'date' | 'distance' | 'price'>('date');
   const [gpsGeo, setGpsGeo] = useState<Geo | null>(null);
@@ -98,13 +103,13 @@ export default function EventsApp({
 
   const typeCounts = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const ev of events) {
+    for (const ev of dayCards) {
       counts.set(ev.eventType, (counts.get(ev.eventType) ?? 0) + 1);
     }
     return Object.entries(EVENT_TYPE_LABELS)
       .map(([id, label]) => ({ id, label, count: counts.get(id) ?? 0 }))
       .filter((t) => t.count > 0);
-  }, [events]);
+  }, [dayCards]);
 
   const results = useMemo(
     () =>
@@ -399,8 +404,9 @@ export default function EventsApp({
                 ev.allDay,
               );
               const primaryTicket = ev.tickets[0];
+              const cardKey = `${ev.id}-${getIstanbulDateKey(ev.startsAt)}`;
               const calItem = {
-                id: ev.id,
+                id: cardKey,
                 name: ev.name,
                 ...(ev.summary ? { summary: ev.summary } : {}),
                 startsAt: ev.startsAt,
@@ -414,7 +420,7 @@ export default function EventsApp({
 
               return (
                 <article
-                  key={ev.id}
+                  key={cardKey}
                   class="flex h-full flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4"
                 >
                   <div class="flex items-start gap-3">
@@ -423,14 +429,16 @@ export default function EventsApp({
                       <span class="mt-0.5 text-xs font-medium">{dp.month}</span>
                     </div>
                     <div class="min-w-0 flex-1">
-                      <p class="text-sm text-[var(--color-muted)]">
-                        {ev.allDay ? formatEventUntilTr(ev.endsAt) : `${dp.weekday} ${dp.time}`},{' '}
-                        {EVENT_TYPE_LABELS[ev.eventType]}
+                      <p class="truncate text-sm text-[var(--color-muted)]">
+                        {ev.allDay
+                          ? formatEventUntilTr(ev.endsAt)
+                          : `${dp.weekday} ${formatSessionTimesTr(ev.sessions)}`}
+                        , {EVENT_TYPE_LABELS[ev.eventType]}
                         {countdown ? (
                           <span class="text-[var(--color-accent-ink)]"> · {countdown}</span>
                         ) : null}
                       </p>
-                      <h3 class="mt-0.5 line-clamp-2 text-lg leading-snug font-semibold text-[var(--color-ink)]">
+                      <h3 class="mt-0.5 line-clamp-2 min-h-[3.375rem] text-lg leading-snug font-semibold text-[var(--color-ink)]">
                         <a
                           href={`${base}/ankara/etkinlik/${ev.slug}/`}
                           class="block py-0.5 hover:underline"
@@ -457,7 +465,7 @@ export default function EventsApp({
                     {distanceKm !== undefined ? `, ${formatDistance(distanceKm)}` : ''}
                   </p>
 
-                  <div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm">
+                  <div class="mt-2 flex h-6 items-center gap-x-3 overflow-hidden text-sm whitespace-nowrap">
                     <span
                       class={
                         ev.isFree
@@ -467,9 +475,6 @@ export default function EventsApp({
                     >
                       {ev.isFree ? 'Ücretsiz' : priceLabel}
                     </span>
-                    {ev.sessions.length > 1 && (
-                      <span class="text-[var(--color-muted)]">{ev.sessions.length} seans</span>
-                    )}
                     {wx && (
                       <span
                         title={
@@ -497,23 +502,17 @@ export default function EventsApp({
                     ) : null}
                   </div>
 
-                  <div class="mt-auto flex flex-wrap items-center gap-2 pt-4">
-                    {ev.tickets.map((t, idx) =>
-                      isSafeHttpsUrl(t.url) ? (
-                        <a
-                          key={`${t.provider}-${t.url}`}
-                          href={t.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          class={`inline-flex h-10 items-center rounded-xl px-3.5 text-sm font-medium ${
-                            idx === 0
-                              ? 'bg-[var(--color-accent)] text-[var(--color-on-accent)] hover:bg-[var(--color-accent-hover)]'
-                              : 'border border-[var(--color-border)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-                          }`}
-                        >
-                          {t.provider} ↗
-                        </a>
-                      ) : null,
+                  {/* Tek bilet düğmesi: ikincisi satırı kaydırır; diğerleri detay sayfasında. */}
+                  <div class="mt-auto flex items-center gap-2 pt-4">
+                    {primaryTicket && isSafeHttpsUrl(primaryTicket.url) && (
+                      <a
+                        href={primaryTicket.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex h-10 min-w-0 items-center rounded-xl bg-[var(--color-accent)] px-3.5 text-sm font-medium text-[var(--color-on-accent)] hover:bg-[var(--color-accent-hover)]"
+                      >
+                        <span class="truncate">{primaryTicket.provider} ↗</span>
+                      </a>
                     )}
                     <button
                       type="button"
@@ -521,7 +520,7 @@ export default function EventsApp({
                         downloadIcsFile(ev.slug, [calItem]);
                         setIcsFeedback(`${ev.name} (.ics) indirildi`);
                       }}
-                      class="ml-auto inline-flex h-10 items-center rounded-xl px-2 text-sm font-medium text-[var(--color-muted)] hover:text-[var(--color-ink)]"
+                      class="ml-auto inline-flex h-10 shrink-0 items-center rounded-xl px-2 text-sm font-medium text-[var(--color-muted)] hover:text-[var(--color-ink)]"
                     >
                       .ics Takvim
                     </button>

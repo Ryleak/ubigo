@@ -15,6 +15,8 @@
 - Şehir boyutu her yolda: `/{city}/...`, `data/{city}/...`.
 - Performans bütçesi: LCP < 2 s, ilk JS ≤ 100 KB, Lighthouse ≥ 95.
 - **Tasarım tek ve mobil öncelikli:** her sayfa [docs/DESIGN.md](docs/DESIGN.md) kurallarına uyar; 375 px ve 1280 px'te kontrol edilmeden teslim edilmez.
+- **Etkinlik oynandığı her gün ayrı karttır;** kartın tarihi, saati ve bileti o gününkidir. Yeni kaynak eklerken ya da düzeltirken ileri tarihlerin tamamının geldiği kontrol edilir (yalnız ilk sayfa/bu ay yetmez). Ayrıntı: [docs/adr/0004](docs/adr/0004-her-gun-ayri-kart-ve-veri-cekme.md).
+- **Kartlarda kayma olmaz:** aynı satırdaki kartların satırları hizalı durur ([docs/DESIGN.md](docs/DESIGN.md), Kartlar).
 - Token tasarrufu: gereksiz uzun çıktı üretme, sadece gerekli dosyaları oku.
 
 ## Durum
@@ -31,7 +33,19 @@
 - [x] Faz 9 — Sertleştirme: PWA, Performans, A11y, SEO, Güvenlik Denetimi (v1.0): Web App Manifest (`manifest.webmanifest`) + maskable SVG/PNG ikonlar (`192`/`512`/`apple-touch-icon`), katı CSP uyumlu Service Worker (`sw.js`, stale-while-revalidate + sürüm önbellek temizliği + `/ankara/cevrimdisi/` fallback), saf TS PNG üreticisiyle build zamanında 158 statik 1200×630 OG görseli (`/og/*.png`) + OpenGraph/canonical meta etiketleri, `middleware.ts` üzerinden `</script>`-kaçışlı `schema.org` JSON-LD (`WebSite`/`Restaurant`/`Event`/`TouristTrip`/`Movie`), `sitemap-index.xml`/`sitemap.xml`/`rss.xml`/`atom.xml`/`robots.txt`, istemci paketinden `data.js` JSON yükünün (`labels.ts` ayrımıyla) çıkarılması, `perf:budget` (160 sayfa max ilk JS 52.0 KB gz ≤ 100 KB, CSS 6.8 KB gz ≤ 30 KB, 30 shard ≤ 150 KB gz, 2000 mekan ~13 ms) & `security:verify` (8 workflow SHA-pin + 160 HTML CSP/link kapısı, `pnpm audit` 0 açık), `docs/SECURITY_AUDIT.md`, Vitest 149/149 + Playwright 22/22 (çevrimdışı + 4× CPU kısıtlama + açık/koyu WCAG 2.2 AA & 0 CSP ihlali) (2026-12-08)
 - [x] Faz 10 — Topluluk & Moderasyon Akışı: `pipeline/src/community/` Issue Form ayrıştırıcı + reklam/XSS/güvensiz-URL/yinelenen spam filtresi + `Place` aday/changelog triage (`pnpm community:triage`), Zod 4 `CommunityMetricsSchema` & `data/ankara/community-metrics.json` (`submittedAt` → `publishedAt` ortalama/medyan süre & SLA hesaplayıcı, `pnpm community:metrics`), `score.ts` yasal topluluk/kaynak sinyali entegrasyonu (Instagram/X kazıma olmadan, 5 öneri tavanı & spam cezası), `.github/PULL_REQUEST_TEMPLATE.md` + `.github/CODEOWNERS` + SHA-pin'li `community-digest.yml` (Pazartesi 09:19 TR haftalık özet), `CONTRIBUTING.md`, `/ankara/katki/` şeffaflık & katkı sayfası (OG PNG, `WebPage` JSON-LD, sitemap/SW uyumu), `pnpm audit` 0 açık, Vitest 154/154 + Playwright 24/24 (açık+koyu WCAG 2.2 AA & 0 CSP ihlali) (2026-12-08)
 - [x] Bakım modu: kaynak karantinası (tek kaynak bozulunca akış durmaz), kaynağından kaldırılan etkinliğin yayından çekilmesi, veri akışlarının yalnız `main`'de yazması, testlerin canlı veriden bağımsızlaşması, 34 rota; test verisinden sızan sahte etkinlikler silindi (2026-12-09)
+- [x] Son bakım: her gün ayrı etkinlik kartı, CSO Ada ve IF ileri tarihleri, sinema takvimi, bakımsız çalışan veri akışları (2026-12-10)
 - [ ] Faz 11 — Çoklu Şehir (İstanbul/İzmir şablonu)
+
+## Veri çekme takvimi (Türkiye saati, `.github/workflows/`)
+GitHub cron'u UTC'dir (TR = UTC+3) ve yoğunlukta gecikebilir. Akışlar yalnız `main`'den çalışır; hepsi `data-main` kuyruğunda sırayla yazar, saat eklerken araya en az 30 dk bırak.
+
+| Saat | Akış | Ne yapar |
+|---|---|---|
+| Her gün 08.17 ve 18.17 | `data-events.yml` | Tüm etkinlik kaynakları + MET Norway hava durumu |
+| Her gün 06.23; Per ve Cum ayrıca 12.41 | `data-cinema.yml` | TMDB, Başka Sinema, salon seansları |
+| Pazartesi 04.07 | `data-places.yml` | OpenStreetMap mekanları + hava durumu |
+| Her gün 00.11 | `data-archive.yml` | Biten etkinlikleri arşivler (veri çekmez) |
+| Her gün 07.37 | `health.yml` | Bayat/bozuk kaynağı denetler, akışları açık tutar |
 
 ## Alınan kararlar
 - **K1 Barındırma:** GitHub Pages (GitHub Actions ile deploy). `<meta>` CSP + Trusted Types + CI güvenlik kapıları.

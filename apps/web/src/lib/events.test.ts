@@ -8,9 +8,11 @@ import {
   formatEventDateRangeTr,
   formatEventUntilTr,
   formatPriceRange,
+  formatSessionTimesTr,
   groupDaysByMonth,
   isEventNewlyAnnounced,
   type EventItem,
+  type TimeWindowFilter,
 } from './events';
 
 function makeEvent(id: string, startsAt: string, overrides: Partial<EventItem> = {}): EventItem {
@@ -147,6 +149,51 @@ describe('Events Filter, 7-Day Strip, Badges & Deep Links', () => {
       now,
     );
     expect(weekend.map((r) => r.event.id)).toEqual(['weekend-dance']);
+  });
+
+  it('etkinliği oynandığı her günde ayrı kart, o günün saati ve biletiyle gösterir', () => {
+    const url = (d: string) => `https://example.com/${d}`;
+    const play = makeEvent('oyun', '2026-12-10T18:30:00+03:00', {
+      endsAt: '2026-12-10T20:00:00+03:00',
+      sessions: [
+        {
+          startsAt: '2026-12-10T18:30:00+03:00',
+          endsAt: '2026-12-10T20:00:00+03:00',
+          ticketUrls: [url('10')],
+        },
+        { startsAt: '2026-12-12T20:00:00+03:00', ticketUrls: [url('12')] },
+        { startsAt: '2026-12-12T15:00:00+03:00', ticketUrls: [url('12')] },
+      ],
+      tickets: ['10', '12'].map((d) => ({ provider: 'IF', url: url(d) })),
+    });
+    const single = makeEvent('erken', '2026-12-12T11:00:00+03:00');
+    const cards = (timeWindow: TimeWindowFilter) =>
+      filterAndSortEvents(
+        [play, single],
+        {
+          timeWindow,
+          eventType: 'tumu',
+          freeOnly: false,
+          newlyAnnouncedOnly: false,
+          neighborhood: 'tumu',
+          query: '',
+          sort: 'date',
+        },
+        null,
+        now,
+      ).map(({ event: e }) => [
+        e.id,
+        e.startsAt.slice(0, 10),
+        formatSessionTimesTr(e.sessions),
+        e.endsAt,
+        e.tickets.map((t) => t.url.slice(-2)).join(),
+      ]);
+    const on10 = ['oyun', '2026-12-10', '18:30', '2026-12-10T20:00:00+03:00', '10'];
+    const on12 = ['oyun', '2026-12-12', '15:00 ve 20:00', undefined, '12'];
+    expect(cards('all').filter((c) => c[0] === 'oyun')).toEqual([on10, on12]);
+    expect(cards('day:2026-12-12').map((c) => c[0])).toEqual(['erken', 'oyun']);
+    expect(cards('weekend')[1]).toEqual(on12);
+    expect(cards('day:2026-12-11')).toEqual([]);
   });
 
   it('formats price range, 48h newly announced badge, and Tier 3 deep links', () => {

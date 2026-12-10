@@ -6,6 +6,7 @@ import type { CollectorResult } from '../collectors/base.js';
 import { sourceQuarantineReason, type SourceRunMetric } from '../core/anomaly.js';
 import { evaluateEventAnomalyGate, type EventAnomalyReport } from '../core/event-anomaly.js';
 import {
+  dropWithdrawnSessions,
   mergeAndWriteArchiveMonths,
   partitionEventsForArchive,
   splitWithdrawnEvents,
@@ -214,10 +215,11 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
     }
   }
 
+  const curatedIds = new Set(curatedEvents.map((e) => e.id));
   const { kept, withdrawnByMonth, withdrawnCount } = splitWithdrawnEvents(
-    workingEvents,
+    dropWithdrawnSessions(workingEvents, sourceHorizon, curatedIds, now),
     sourceHorizon,
-    new Set(curatedEvents.map((e) => e.id)),
+    curatedIds,
     now,
   );
   if (withdrawnCount > 0) {

@@ -5,7 +5,11 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { runEventsPipeline } from '../cli/events-runner.js';
 import { evaluateEventAnomalyGate } from '../core/event-anomaly.js';
-import { partitionEventsForArchive, splitWithdrawnEvents } from '../core/event-archive.js';
+import {
+  dropWithdrawnSessions,
+  partitionEventsForArchive,
+  splitWithdrawnEvents,
+} from '../core/event-archive.js';
 import { dedupeEvents } from '../core/event-dedupe.js';
 import { EventSchema, isNewEntity, isNewlyAnnounced, type UbigoEvent } from '../schemas/index.js';
 
@@ -293,5 +297,77 @@ describe('kaynağından kaldırılan etkinlik', () => {
     ).toHaveLength(1);
     expect(splitWithdrawnEvents([fresh], far, new Set(), now).kept).toHaveLength(1);
     expect(splitWithdrawnEvents([old], far, new Set([old.id]), now).kept).toHaveLength(1);
+  });
+});
+
+describe('çok tarihli etkinliğin tek tek seansları', () => {
+  const at = (d: string) => `2026-12-${d}T20:00:00+03:00`;
+  const url = (d: string) => `https://www.ifperformance.com/etkinlik/1/gece/${d}`;
+  const show = (days: string[], seenAt: string) =>
+    makeEvent('gece', {
+      startsAt: at(days[0] ?? '20'),
+      endsAt: undefined,
+      sessions: days.map((d) => ({
+        startsAt: at(d),
+        soldOut: false,
+        ticketUrls: [url(d)],
+        lastSeen: seenAt,
+      })),
+      tickets: days.map((d) => ({ provider: 'IF', url: url(d), soldOut: false })),
+      lastSeen: seenAt,
+    });
+  const days = (e: { sessions: { startsAt: string }[] } | undefined) =>
+    e?.sessions.map((s) => s.startsAt.slice(8, 10));
+
+  it('kaynaktan kalkan tarih 4 gün sonra düşer, kaynak okunmadıysa kalır', () => {
+    const before = show(['20', '21', '28'], '2026-12-10T08:00:00Z');
+    const run = '2026-12-15T08:00:00Z';
+    const merged = dedupeEvents([before], [show(['20', '28'], run)], run).events;
+    expect(days(merged[0])).toEqual(['20', '21', '28']);
+    const horizon = new Map([['bubilet', Date.parse(at('28'))]]);
+    const prune = (h: Map<string, number>) =>
+      days(dropWithdrawnSessions(merged, h, new Set(), new Date(run))[0]);
+    expect(prune(horizon)).toEqual(['20', '28']);
+    expect(prune(new Map())).toEqual(['20', '21', '28']);
+  });
+
+  it('türü farklı yazılmış aynı etkinliği ve salonu eksik aynı seansı tekler', () => {
+    const run = '2026-12-10T08:00:00Z';
+    const s = { startsAt: at('23'), soldOut: false };
+    const base = { name: 'HEPYEK', startsAt: at('23'), endsAt: undefined };
+    const a = makeEvent('hepyek-a', { ...base, eventType: 'tiyatro', sessions: [s] });
+    const b = makeEvent('hepyek-b', {
+      ...base,
+      name: 'Hepyek',
+      eventType: 'sergi',
+      sessions: [{ ...s, hall: 'Ana Salon' }],
+      sources: a.sources.map((x) => ({ ...x, externalId: 'baska' })),
+    });
+    const merged = dedupeEvents([a, b], [], run).events;
+    expect(merged.map((e) => [e.id, e.eventType, e.sessions.length])).toEqual([
+      ['hepyek-a', 'tiyatro', 1],
+    ]);
+  });
+
+  it('geçmiş tarihin biletini düşürür, yeni tarihler eski seanslar yüzünden kaybolmaz', () => {
+    const run = '2026-12-21T08:00:00Z';
+    const merged = dedupeEvents([show(['20'], run)], [show(['28'], run)], run).events[0];
+    expect(days(merged)).toEqual(['20', '28']);
+    expect(merged?.tickets.map((t) => t.url)).toEqual([url('28')]);
+
+    const long = Array.from({ length: 70 }, (_, i) =>
+      new Date(Date.UTC(2026, 9, 1 + i, 17)).toISOString(),
+    );
+    const weekly = makeEvent('uzun', {
+      startsAt: long[0] ?? '',
+      endsAt: undefined,
+      sessions: long.slice(0, 60).map((startsAt) => ({ startsAt, soldOut: false })),
+    });
+    const next = makeEvent('uzun', {
+      startsAt: long[69] ?? '',
+      endsAt: undefined,
+      sessions: [{ startsAt: long[69] ?? '', soldOut: false }],
+    });
+    expect(dedupeEvents([weekly], [next], run).events[0]?.sessions.at(-1)?.startsAt).toBe(long[69]);
   });
 });

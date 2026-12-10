@@ -50,11 +50,11 @@ export function partitionEventsForArchive(
 
     const nextUpcoming = sortedSessions.find((s) => Date.parse(s.endsAt ?? s.startsAt) >= nowMs);
     if (nextUpcoming && nextUpcoming.startsAt !== ev.startsAt) {
-      active.push({
-        ...ev,
-        startsAt: nextUpcoming.startsAt,
-        ...(nextUpcoming.endsAt ? { endsAt: nextUpcoming.endsAt } : {}),
-      });
+      const next: UbigoEvent = { ...ev, startsAt: nextUpcoming.startsAt };
+      // Önceki seansın bitişi sonrakine taşınmasın.
+      if (nextUpcoming.endsAt) next.endsAt = nextUpcoming.endsAt;
+      else delete next.endsAt;
+      active.push(next);
     } else {
       active.push(ev);
     }
@@ -92,6 +92,39 @@ export async function mergeAndWriteArchiveMonths(
 }
 
 const WITHDRAWN_AFTER_MS = 4 * 24 * 60 * 60 * 1000;
+
+/**
+ * Etkinlik sürerken kaynağından kalkan (iptal ya da ertelenmiş) tek tek tarihleri düşürür.
+ * Ölçü etkinliğinkiyle aynıdır: tüm kaynakları okunduğu halde 4 gündür görünmeyen gelecek seans.
+ * Hiç seans kalmayacaksa dokunmaz; o durum `splitWithdrawnEvents`'in işidir.
+ */
+export function dropWithdrawnSessions(
+  events: readonly UbigoEvent[],
+  sourceHorizon: ReadonlyMap<string, number>,
+  curatedIds: ReadonlySet<string>,
+  now: Date,
+): UbigoEvent[] {
+  const nowMs = now.getTime();
+  return events.map((ev) => {
+    if (ev.verified || ev.allDay || curatedIds.has(ev.id) || ev.sessions.length < 2) return ev;
+    const sessions = ev.sessions.filter((s) => {
+      const startMs = Date.parse(s.startsAt);
+      const gone =
+        s.lastSeen !== undefined &&
+        startMs > nowMs &&
+        nowMs - Date.parse(s.lastSeen) > WITHDRAWN_AFTER_MS &&
+        ev.sources.every((src) => startMs <= (sourceHorizon.get(src.source) ?? 0));
+      return !gone;
+    });
+    const upcoming = sessions.find((s) => Date.parse(s.endsAt ?? s.startsAt) >= nowMs);
+    if (sessions.length === ev.sessions.length || !upcoming) return ev;
+    const next: UbigoEvent = { ...ev, sessions, startsAt: upcoming.startsAt };
+    const lastEnd = sessions.at(-1)?.endsAt;
+    if (lastEnd) next.endsAt = lastEnd;
+    else delete next.endsAt;
+    return next;
+  });
+}
 
 /**
  * Kaynağı hâlâ okunduğu halde 4 gündür listesinde görünmeyen gelecek etkinlik iptal edilmiş sayılır:

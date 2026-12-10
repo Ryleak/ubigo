@@ -1,6 +1,8 @@
 import { useMemo, useState } from 'preact/hooks';
 import { liveShowtimes, useNow } from '../lib/live';
+import { buildShowtimeDays } from '../lib/movies';
 import { usePagination } from '../lib/use-pagination';
+import EventCalendar from './EventCalendar';
 import Pagination from './Pagination';
 
 /** Gün seçicide gösterilen tek seans. Gruplama alanları (salon ya da film) sayfaya göre değişir. */
@@ -27,9 +29,6 @@ interface Props {
 /** Seçili günde bir sayfada gösterilen salon (ya da film) sayısı. */
 const GROUPS_PER_PAGE = 6;
 const ISTANBUL_OFFSET_MS = 3 * 60 * 60 * 1000;
-const WEEKDAYS = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
-const MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
-
 function istanbulShift(input: string | number): Date | null {
   const ms = typeof input === 'number' ? input : Date.parse(input);
   if (Number.isNaN(ms)) return null;
@@ -46,19 +45,8 @@ function timeOf(iso: string): string {
   return `${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`;
 }
 
-function dayLabel(key: string, todayKey: string): string {
-  const d = new Date(`${key}T00:00:00Z`);
-  const tomorrowKey = new Date(Date.parse(`${todayKey}T00:00:00Z`) + 86_400_000)
-    .toISOString()
-    .slice(0, 10);
-  if (key === todayKey) return 'Bugün';
-  if (key === tomorrowKey) return 'Yarın';
-  return `${WEEKDAYS[d.getUTCDay()] ?? ''} ${d.getUTCDate()} ${MONTHS[d.getUTCMonth()] ?? ''}`;
-}
-
 export default function ShowtimeDayPicker({ showtimes: all, label, builtAt }: Props) {
   const now = useNow(builtAt);
-  const todayKey = dayKeyOf(now.getTime());
   const showtimes = useMemo(() => liveShowtimes(all, now), [all, now]);
 
   const days = useMemo(() => {
@@ -85,14 +73,14 @@ export default function ShowtimeDayPicker({ showtimes: all, label, builtAt }: Pr
     fromUrl: false,
   });
 
-  const countByDay = useMemo(() => {
-    const c = new Map<string, number>();
-    for (const s of showtimes) {
-      const k = dayKeyOf(s.startsAt);
-      c.set(k, (c.get(k) ?? 0) + 1);
-    }
-    return c;
-  }, [showtimes]);
+  const calendarDays = useMemo(
+    () =>
+      buildShowtimeDays(
+        showtimes.map((x) => [x]),
+        now,
+      ),
+    [showtimes, now],
+  );
 
   if (days.length === 0) {
     return <p class="text-sm text-[var(--color-muted)]">Listede yaklaşan seans kalmadı.</p>;
@@ -100,33 +88,13 @@ export default function ShowtimeDayPicker({ showtimes: all, label, builtAt }: Pr
 
   return (
     <div ref={topRef} class="scroll-mt-24 space-y-4">
-      <div
-        role="group"
-        aria-label={label}
-        class="rail -mx-4 items-center gap-2 px-4 sm:mx-0 sm:px-0"
-      >
-        {days.map((key) => {
-          const active = key === activeDay;
-          return (
-            <button
-              key={key}
-              type="button"
-              aria-pressed={active}
-              onClick={() => setSelected(key)}
-              class={`inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full border px-3.5 text-sm font-medium transition-colors ${
-                active
-                  ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
-                  : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-ink)] hover:border-[var(--color-ink)]'
-              }`}
-            >
-              {dayLabel(key, todayKey)}
-              <span class={active ? 'opacity-80' : 'text-[var(--color-muted)]'}>
-                ({countByDay.get(key) ?? 0})
-              </span>
-            </button>
-          );
-        })}
-      </div>
+      <EventCalendar
+        days={calendarDays}
+        selected={new Set([activeDay])}
+        onSelect={setSelected}
+        label={label}
+        noun="seans"
+      />
 
       <div class="space-y-3" aria-live="polite">
         {visible.map(({ head, items }) => (
