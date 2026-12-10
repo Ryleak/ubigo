@@ -1,83 +1,5 @@
 [
   {
-    "id": "kafes-firin-gop-filistin",
-    "city": "ankara",
-    "name": "Kafes Fırın",
-    "slug": "kafes-firin-gop-filistin",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tatli2#kafes-firin-gop-filistin",
-        "url": "https://yemek.com/ankara-tatlicilari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-ders#kafes-firin-gop-filistin",
-        "url": "https://yemek.com/ankarada-ders-calisilabilecek-kafeler/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kahv16#kafes-firin-gop-filistin",
-        "url": "https://yemek.com/ankara-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4081598561",
-        "url": "https://www.openstreetmap.org/node/4081598561",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4081598561",
-        "url": "https://www.openstreetmap.org/node/4081598561",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "sessiz-calisma",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Fırın",
-      "Kahvaltı",
-      "Ders Çalışma"
-    ],
-    "summary": "El yapımı ekmek ve pastalarıyla kahvaltı ve çalışma listelerine giren fırın-kafe.",
-    "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Filistin Caddesi, 100. Yıl Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89808,
-      "lng": 32.87107
-    },
-    "priceLevel": 2,
-    "score": 95,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false,
-      "wifi": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kafes%20F%C4%B1r%C4%B1n%20100.%20Y%C4%B1l%20Mahallesi%20Ankara"
-    }
-  },
-  {
     "id": "trilye-restoran-gop",
     "city": "ankara",
     "name": "Trilye Restoran",
@@ -98,7 +20,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -142,64 +64,6 @@
     }
   },
   {
-    "id": "ruhi-bey-meyhanesi",
-    "city": "ankara",
-    "name": "Ruhi Bey",
-    "slug": "ruhi-bey-meyhanesi",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4773895921",
-        "url": "https://www.openstreetmap.org/node/4773895921",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4773895921",
-        "url": "https://www.openstreetmap.org/node/4773895921",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "canli-muzik",
-      "grup-uygun",
-      "alkollu"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Meyhane",
-      "Canlı Müzik"
-    ],
-    "summary": "Geleneksel meyhane sofrasını canlı müzikle buluşturan, müzisyen ve tiyatrocuların uğrak yeri sayılan meyhane.",
-    "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Budak Sok. No:5, Gaziosmanpaşa, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89713,
-      "lng": 32.86588
-    },
-    "priceLevel": 3,
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ruhi%20Bey%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
-    }
-  },
-  {
     "id": "samm-bistro-caz-gop",
     "city": "ankara",
     "name": "SAMM’s Bistro (Canlı Caz)",
@@ -214,7 +78,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -255,64 +119,6 @@
     }
   },
   {
-    "id": "vento-italiano-ristorante-gop",
-    "city": "ankara",
-    "name": "Vento Italiano Ristorante",
-    "slug": "vento-italiano-ristorante-gop",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "way/10267349",
-        "url": "https://www.openstreetmap.org/way/10267349",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "yemek.com",
-        "externalId": "ankara-makarna",
-        "url": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "romantik",
-      "date-uygun",
-      "misafir-icin"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "İtalyan",
-      "Makarna",
-      "Risotto"
-    ],
-    "summary": "Gaziosmanpaşa’da şömineli salonuyla özel akşam yemeklerine yönelik, el yapımı makarna ve risotto sunan İtalyan restoranı.",
-    "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Attar Sok. No:10, Gaziosmanpaşa, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89671,
-      "lng": 32.86557
-    },
-    "priceLevel": 4,
-    "score": 92,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vento%20Italiano%20Ristorante%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
-    }
-  },
-  {
     "id": "botanik-parki-atakule",
     "city": "ankara",
     "name": "Botanik Parkı & Atakule Terası",
@@ -333,7 +139,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -392,7 +198,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -433,73 +239,6 @@
     }
   },
   {
-    "id": "double-zero-pizzeria-gop-filistin",
-    "city": "ankara",
-    "name": "Double Zero Pizzeria",
-    "slug": "double-zero-pizzeria-gop-filistin",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-pizza#double-zero-pizzeria-gop-filistin",
-        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "o-rest#double-zero-pizzeria-gop-filistin",
-        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/11262892676",
-        "url": "https://www.openstreetmap.org/node/11262892676",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/11262892676",
-        "url": "https://www.openstreetmap.org/node/11262892676",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Napoli Pizzası",
-      "İtalyan"
-    ],
-    "summary": "Büyükesat’ta odun fırınında Napoli usulü pizzasıyla pizza listelerinin üst sıralarında.",
-    "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Gaziosmanpaşa / Filistin, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89195,
-      "lng": 32.87413
-    },
-    "priceLevel": 3,
-    "openingHours": "Mo-Su 11:30-22:30",
-    "score": 91,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Double%20Zero%20Pizzeria%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
-    }
-  },
-  {
     "id": "louise-cocktail-gop",
     "city": "ankara",
     "name": "Filistin İmza Kokteyl Bar",
@@ -514,7 +253,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -568,7 +307,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -608,62 +347,6 @@
     }
   },
   {
-    "id": "hatun-pastanesi-gop-filistin",
-    "city": "ankara",
-    "name": "Hatun Pastanesi",
-    "slug": "hatun-pastanesi-gop-filistin",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tatli#hatun-pastanesi-gop-filistin",
-        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tatli2#hatun-pastanesi-gop-filistin",
-        "url": "https://yemek.com/ankara-tatlicilari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Pastane",
-      "Dondurma"
-    ],
-    "summary": "Gaziosmanpaşa’da Alman pastası, sütlaç ve dondurmasıyla köklü mahalle pastanesi.",
-    "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Nenehatun Caddesi No:28, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8988,
-      "lng": 32.868
-    },
-    "priceLevel": 2,
-    "score": 90,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hatun%20Pastanesi%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
-    }
-  },
-  {
     "id": "grano-coffee-gop",
     "city": "ankara",
     "name": "Grano Coffee & Bakery",
@@ -678,7 +361,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -717,57 +400,6 @@
     }
   },
   {
-    "id": "leni-artisan-cafe-uskup",
-    "city": "ankara",
-    "name": "Leni Artisan Cafe",
-    "slug": "leni-artisan-cafe-uskup",
-    "sources": [
-      {
-        "source": "yemek.com",
-        "externalId": "ankara-kahvalti#leni-artisan-cafe-uskup",
-        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "bahce-teras",
-      "date-uygun",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahvaltı",
-      "Artizan Kafe"
-    ],
-    "summary": "Küçük bahçesinde kahvaltı tabağı ve hafta sonu sınırlı masalı serpmesiyle bilinen artizan kafe; hafta sonu rezervasyon önerilir.",
-    "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Üsküp Cad. No:37/A, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8935,
-      "lng": 32.85774
-    },
-    "priceLevel": 3,
-    "score": 89,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "outdoor": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Leni%20Artisan%20Cafe%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
-    }
-  },
-  {
     "id": "quick-china-gop",
     "city": "ankara",
     "name": "Quick China & Sushi",
@@ -782,7 +414,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -823,6 +455,530 @@
     }
   },
   {
+    "id": "adiguzel-meyhane-filistin",
+    "city": "ankara",
+    "name": "Adıgüzel Meyhane",
+    "slug": "adiguzel-meyhane-filistin",
+    "sources": [
+      {
+        "source": "gece-rehberi",
+        "externalId": "adiguzel-meyhane-filistin",
+        "url": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
+        "fetchedAt": "2026-12-10T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T10:00:00Z",
+    "lastSeen": "2026-12-10T10:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Meze"
+    ],
+    "summary": "Yüksek sesli eğlence yerine sohbet ve meze isteyenlere Filistin Caddesi’nde şık meyhane.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Filistin Caddesi No:38, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89734,
+      "lng": 32.8673
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ad%C4%B1g%C3%BCzel%20Meyhane%20Filistin%20Caddesi%20No%3A38%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/adiguzelmeyhanesi"
+    }
+  },
+  {
+    "id": "aramizda-meyhane-gop",
+    "city": "ankara",
+    "name": "Aramızda Meyhane",
+    "slug": "aramizda-meyhane-gop",
+    "sources": [
+      {
+        "source": "gece-rehberi",
+        "externalId": "aramizda-meyhane-gop",
+        "url": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
+        "fetchedAt": "2026-12-10T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T10:00:00Z",
+    "lastSeen": "2026-12-10T10:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Meze",
+      "Canlı Müzik"
+    ],
+    "summary": "GOP’ta mezeleri sevilen meyhane; çarşamba, cuma ve cumartesi canlı müzik, pazartesi kapalı.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Beyaz Zambaklar Sokak No:9/1, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89559,
+      "lng": 32.86777
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Aram%C4%B1zda%20Meyhane%20Beyaz%20Zambaklar%20Sokak%20No%3A9%2F1%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/aramizda_meyhane"
+    }
+  },
+  {
+    "id": "kafes-firin-gop-filistin",
+    "city": "ankara",
+    "name": "Kafes Fırın",
+    "slug": "kafes-firin-gop-filistin",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tatli2#kafes-firin-gop-filistin",
+        "url": "https://yemek.com/ankara-tatlicilari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-ders#kafes-firin-gop-filistin",
+        "url": "https://yemek.com/ankarada-ders-calisilabilecek-kafeler/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kahv16#kafes-firin-gop-filistin",
+        "url": "https://yemek.com/ankara-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4081598561",
+        "url": "https://www.openstreetmap.org/node/4081598561",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4081598561",
+        "url": "https://www.openstreetmap.org/node/4081598561",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "sessiz-calisma",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Fırın",
+      "Kahvaltı",
+      "Ders Çalışma"
+    ],
+    "summary": "El yapımı ekmek ve pastalarıyla kahvaltı ve çalışma listelerine giren fırın-kafe.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Filistin Caddesi, 100. Yıl Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89808,
+      "lng": 32.87107
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false,
+      "wifi": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kafes%20F%C4%B1r%C4%B1n%20100.%20Y%C4%B1l%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "mustafa-meyhane-gop",
+    "city": "ankara",
+    "name": "Mustafa Meyhane",
+    "slug": "mustafa-meyhane-gop",
+    "sources": [
+      {
+        "source": "gece-rehberi",
+        "externalId": "mustafa-meyhane-gop",
+        "url": "https://www.ankararestoranlari.com/restoran/mustafa-meyhane-gop",
+        "fetchedAt": "2026-12-10T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T10:00:00Z",
+    "lastSeen": "2026-12-10T10:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Balık",
+      "Canlı Müzik"
+    ],
+    "summary": "GOP’ta her akşam canlı müzikli meyhane; 10 kişi ve üzerine fix menü seçeneği sunuyor.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Kız Kulesi Sokak No:18/1, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89079,
+      "lng": 32.87018
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 12:00-01:00",
+    "score": 82,
+    "badges": [
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mustafa%20Meyhane%20K%C4%B1z%20Kulesi%20Sokak%20No%3A18%2F1%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "ruhi-bey-meyhanesi",
+    "city": "ankara",
+    "name": "Ruhi Bey",
+    "slug": "ruhi-bey-meyhanesi",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4773895921",
+        "url": "https://www.openstreetmap.org/node/4773895921",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4773895921",
+        "url": "https://www.openstreetmap.org/node/4773895921",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "canli-muzik",
+      "grup-uygun",
+      "alkollu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Canlı Müzik"
+    ],
+    "summary": "Geleneksel meyhane sofrasını canlı müzikle buluşturan, müzisyen ve tiyatrocuların uğrak yeri sayılan meyhane.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Budak Sok. No:5, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89713,
+      "lng": 32.86588
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ruhi%20Bey%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    }
+  },
+  {
+    "id": "leni-artisan-cafe-uskup",
+    "city": "ankara",
+    "name": "Leni Artisan Cafe",
+    "slug": "leni-artisan-cafe-uskup",
+    "sources": [
+      {
+        "source": "yemek.com",
+        "externalId": "ankara-kahvalti#leni-artisan-cafe-uskup",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras",
+      "date-uygun",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahvaltı",
+      "Artizan Kafe"
+    ],
+    "summary": "Küçük bahçesinde kahvaltı tabağı ve hafta sonu sınırlı masalı serpmesiyle bilinen artizan kafe; hafta sonu rezervasyon önerilir.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Üsküp Cad. No:37/A, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8935,
+      "lng": 32.85774
+    },
+    "priceLevel": 3,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Leni%20Artisan%20Cafe%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    }
+  },
+  {
+    "id": "vento-italiano-ristorante-gop",
+    "city": "ankara",
+    "name": "Vento Italiano Ristorante",
+    "slug": "vento-italiano-ristorante-gop",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "way/10267349",
+        "url": "https://www.openstreetmap.org/way/10267349",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "yemek.com",
+        "externalId": "ankara-makarna",
+        "url": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "romantik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Makarna",
+      "Risotto"
+    ],
+    "summary": "Gaziosmanpaşa’da şömineli salonuyla özel akşam yemeklerine yönelik, el yapımı makarna ve risotto sunan İtalyan restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Attar Sok. No:10, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89671,
+      "lng": 32.86557
+    },
+    "priceLevel": 4,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vento%20Italiano%20Ristorante%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    }
+  },
+  {
+    "id": "double-zero-pizzeria-gop-filistin",
+    "city": "ankara",
+    "name": "Double Zero Pizzeria",
+    "slug": "double-zero-pizzeria-gop-filistin",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-pizza#double-zero-pizzeria-gop-filistin",
+        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#double-zero-pizzeria-gop-filistin",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/11262892676",
+        "url": "https://www.openstreetmap.org/node/11262892676",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11262892676",
+        "url": "https://www.openstreetmap.org/node/11262892676",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Napoli Pizzası",
+      "İtalyan"
+    ],
+    "summary": "Büyükesat’ta odun fırınında Napoli usulü pizzasıyla pizza listelerinin üst sıralarında.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Gaziosmanpaşa / Filistin, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89195,
+      "lng": 32.87413
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 11:30-22:30",
+    "score": 78,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Double%20Zero%20Pizzeria%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    }
+  },
+  {
+    "id": "hatun-pastanesi-gop-filistin",
+    "city": "ankara",
+    "name": "Hatun Pastanesi",
+    "slug": "hatun-pastanesi-gop-filistin",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tatli#hatun-pastanesi-gop-filistin",
+        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tatli2#hatun-pastanesi-gop-filistin",
+        "url": "https://yemek.com/ankara-tatlicilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Pastane",
+      "Dondurma"
+    ],
+    "summary": "Gaziosmanpaşa’da Alman pastası, sütlaç ve dondurmasıyla köklü mahalle pastanesi.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Nenehatun Caddesi No:28, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8988,
+      "lng": 32.868
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hatun%20Pastanesi%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    }
+  },
+  {
     "id": "amarillo-gop-filistin",
     "city": "ankara",
     "name": "Amarillo",
@@ -849,7 +1005,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -874,7 +1030,7 @@
       "lng": 32.86958
     },
     "priceLevel": 3,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -914,7 +1070,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -938,7 +1094,7 @@
       "lng": 32.86703
     },
     "priceLevel": 3,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -977,7 +1133,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1001,7 +1157,7 @@
       "lng": 32.86986
     },
     "priceLevel": 3,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1042,7 +1198,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1067,7 +1223,7 @@
       "lng": 32.87486
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1109,7 +1265,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -1134,7 +1290,7 @@
       "lng": 32.88075
     },
     "priceLevel": 1,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1174,7 +1330,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1198,7 +1354,7 @@
       "lng": 32.8777
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1238,7 +1394,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1262,7 +1418,7 @@
       "lng": 32.86944
     },
     "priceLevel": 3,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"

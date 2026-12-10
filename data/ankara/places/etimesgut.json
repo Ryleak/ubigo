@@ -1,5 +1,113 @@
 [
   {
+    "id": "etimesgut-karting-pisti",
+    "city": "ankara",
+    "name": "Ankara Go-Kart & Yarış Pisti",
+    "slug": "etimesgut-karting-pisti",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "etimesgut-karting-pisti",
+        "url": "https://www.google.com/maps/search/?api=1&query=Ankara%20Go-Kart%20%26%20Yar%C4%B1%C5%9F%20Pisti%20Etimesgut%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "date-uygun",
+      "otopark"
+    ],
+    "verified": true,
+    "kind": "activity",
+    "category": "aktivite",
+    "subcategories": [
+      "Karting",
+      "Adrenalin"
+    ],
+    "summary": "Zaman turu ölçerlikli geniş pistte arkadaşlarla yüksek adrenalinli yarış.",
+    "district": "Etimesgut",
+    "neighborhood": "etimesgut",
+    "neighborhoodLabel": "Etimesgut",
+    "address": "Etimesgut / Batı Çevre, Ankara",
+    "geo": {
+      "lat": 39.9482,
+      "lng": 32.6891
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 11:00-23:00",
+    "score": 88,
+    "badges": [
+      "mahalle-favorisi",
+      "yeni"
+    ],
+    "features": {
+      "parking": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ankara%20Go-Kart%20%26%20Yar%C4%B1%C5%9F%20Pisti%20Etimesgut%20Ankara"
+    }
+  },
+  {
+    "id": "etimesgut-goksu-balik-mangal",
+    "city": "ankara",
+    "name": "Göksu Göl Kenarı Restoran",
+    "slug": "etimesgut-goksu-balik-mangal",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "etimesgut-goksu-balik-mangal",
+        "url": "https://www.google.com/maps/search/?api=1&query=G%C3%B6ksu%20G%C3%B6l%20Kenar%C4%B1%20Restoran%20Etimesgut%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "manzarali",
+      "bahce-teras",
+      "otopark"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Izgara",
+      "Manzaralı"
+    ],
+    "summary": "Göksu Parkı gölet manzarasına karşı aile kahvaltısı ve akşam ızgara çeşitleri.",
+    "district": "Etimesgut",
+    "neighborhood": "etimesgut",
+    "neighborhoodLabel": "Etimesgut",
+    "address": "Göksu Parkı, Eryaman/Etimesgut, Ankara",
+    "geo": {
+      "lat": 39.9912,
+      "lng": 32.6485
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 09:00-23:00",
+    "score": 85,
+    "badges": [
+      "mahalle-favorisi",
+      "yeni"
+    ],
+    "features": {
+      "outdoor": true,
+      "parking": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%B6ksu%20G%C3%B6l%20Kenar%C4%B1%20Restoran%20Etimesgut%20Ankara"
+    }
+  },
+  {
     "id": "melekoglu-baklava-etimesgut",
     "city": "ankara",
     "name": "Melekoğlu Baklava",
@@ -26,7 +134,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -50,7 +158,7 @@
       "lng": 32.65618
     },
     "priceLevel": 1,
-    "score": 93,
+    "score": 80,
     "badges": [
       "gizli-cevher",
       "topluluk-onerisi",
@@ -90,7 +198,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -115,7 +223,7 @@
       "lng": 32.65659
     },
     "priceLevel": 1,
-    "score": 93,
+    "score": 80,
     "badges": [
       "gizli-cevher",
       "topluluk-onerisi",
@@ -126,58 +234,6 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20Karde%C5%9Fler%20Burma%20Kaday%C4%B1f%C3%A7%C4%B1s%C4%B1%20Kaz%C4%B1m%20Karabekir%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "etimesgut-karting-pisti",
-    "city": "ankara",
-    "name": "Ankara Go-Kart & Yarış Pisti",
-    "slug": "etimesgut-karting-pisti",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "etimesgut-karting-pisti",
-        "url": "https://www.google.com/maps/search/?api=1&query=Ankara%20Go-Kart%20%26%20Yar%C4%B1%C5%9F%20Pisti%20Etimesgut%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "date-uygun",
-      "otopark"
-    ],
-    "verified": true,
-    "kind": "activity",
-    "category": "aktivite",
-    "subcategories": [
-      "Karting",
-      "Adrenalin"
-    ],
-    "summary": "Zaman turu ölçerlikli geniş pistte arkadaşlarla yüksek adrenalinli yarış.",
-    "district": "Etimesgut",
-    "neighborhood": "etimesgut",
-    "neighborhoodLabel": "Etimesgut",
-    "address": "Etimesgut / Batı Çevre, Ankara",
-    "geo": {
-      "lat": 39.9482,
-      "lng": 32.6891
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-23:00",
-    "score": 88,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "features": {
-      "parking": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ankara%20Go-Kart%20%26%20Yar%C4%B1%C5%9F%20Pisti%20Etimesgut%20Ankara"
     }
   },
   {
@@ -207,7 +263,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -232,7 +288,7 @@
       "lng": 32.6517
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -242,62 +298,6 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Karabulut%20Ay%C4%B1ntap%20K%C3%BCnefe%20Kaz%C4%B1m%20Karabekir%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "etimesgut-goksu-balik-mangal",
-    "city": "ankara",
-    "name": "Göksu Göl Kenarı Restoran",
-    "slug": "etimesgut-goksu-balik-mangal",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "etimesgut-goksu-balik-mangal",
-        "url": "https://www.google.com/maps/search/?api=1&query=G%C3%B6ksu%20G%C3%B6l%20Kenar%C4%B1%20Restoran%20Etimesgut%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "manzarali",
-      "bahce-teras",
-      "otopark"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kahvaltı",
-      "Izgara",
-      "Manzaralı"
-    ],
-    "summary": "Göksu Parkı gölet manzarasına karşı aile kahvaltısı ve akşam ızgara çeşitleri.",
-    "district": "Etimesgut",
-    "neighborhood": "etimesgut",
-    "neighborhoodLabel": "Etimesgut",
-    "address": "Göksu Parkı, Eryaman/Etimesgut, Ankara",
-    "geo": {
-      "lat": 39.9912,
-      "lng": 32.6485
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 09:00-23:00",
-    "score": 85,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "features": {
-      "outdoor": true,
-      "parking": true,
-      "kids": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%B6ksu%20G%C3%B6l%20Kenar%C4%B1%20Restoran%20Etimesgut%20Ankara"
     }
   }
 ]

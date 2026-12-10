@@ -29,6 +29,7 @@ Hiçbir kayıt kalıcı olarak silinmez; geçmiş korunur:
 1. **Place / Activity / Sight (`place.ts`)**: Yeme-içme, kahve, gece hayatı/club/dans mekanları, aktiviteler (laser tag, kaçış odası, kutu oyunu…) ve gezilecek yerler / gizli cevherler.
    - `links.googleMaps`: Yalnızca `google.com`, `maps.google.com` veya `maps.app.goo.gl` HTTPS linki. **Google puan/yorum metni asla saklanmaz.**
    - `score` (`0–100`): OSM + (uygunsa Foursquare) + editör/topluluk kürasyon skoru.
+   - `offers[]`: fix menü ve kampanyalar; kaynak bağlantısı ve fiyat tarihi zorunlu, yalnız `curated/` içinde elle yazılır (`docs/adr/0006`).
 2. **Event (`event.ts`)**: Tiyatro, opera/bale, CSO, konser, stand-up, sergi, dans gecesi, festival.
    - Çoklu seans (`sessions[]`) ve çoklu bilet satıcısı (`tickets[]`) tek kayıtta birleşir (kopya kayıt yok). Listede her gün ayrı karttır: `docs/adr/0004`.
    - Seansta `ticketUrls` yalnız o tarihin bilet sayfaları, `lastSeen` seansın kaynakta son görüldüğü andır; 4 gün görünmeyen gelecek seans düşer.

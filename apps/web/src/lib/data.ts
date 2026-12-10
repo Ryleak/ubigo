@@ -1,6 +1,7 @@
 import citiesRaw from '../../../../data/cities.json';
 import { haversineKm, type Geo } from './geo';
 import type { EventItem } from './events';
+import { FIX_MENU_TAG, lowestFixMenuPrice, type PlaceOffer } from './offers';
 import {
   getCinemaHallInfo,
   type CinemaHallInfo,
@@ -132,6 +133,7 @@ export interface PlaceItem {
     instagram?: string;
     menu?: string;
   };
+  offers?: PlaceOffer[];
 }
 
 export interface ExplorePlace {
@@ -161,6 +163,8 @@ export interface ExplorePlace {
   website?: string;
   instagram?: string;
   osmId?: string;
+  /** En düşük fix menü fiyatı (kişi başı, TL). */
+  fixMenuFrom?: number;
 }
 
 export interface RouteStopItem {
@@ -521,6 +525,7 @@ export interface PlanPlace extends ExplorePlace {
 
 /** Converts a full PlaceItem into a lightweight payload for interactive discovery. */
 export function toExplorePlace(place: PlaceItem): ExplorePlace {
+  const fixMenuFrom = lowestFixMenuPrice(place.offers);
   return {
     id: place.id,
     slug: place.slug,
@@ -537,7 +542,8 @@ export function toExplorePlace(place: PlaceItem): ExplorePlace {
     ...(place.openingHours ? { openingHours: place.openingHours } : {}),
     score: place.score,
     badges: place.badges,
-    tags: place.tags,
+    tags: fixMenuFrom === undefined ? place.tags : [...place.tags, FIX_MENU_TAG],
+    ...(fixMenuFrom === undefined ? {} : { fixMenuFrom }),
     firstSeen: place.firstSeen,
     googleMaps: place.links.googleMaps,
   };

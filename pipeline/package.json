@@ -8,6 +8,7 @@
     "validate-data": "tsx src/validate-data.ts",
     "generate-schemas": "tsx src/generate-json-schemas.ts",
     "run:places": "tsx src/cli/run-places.ts",
+    "run:offers": "tsx src/cli/run-offers.ts",
     "run:events": "tsx src/cli/run-events.ts",
     "run:cinema": "tsx src/cli/run-cinema.ts",
     "run:weather": "tsx src/cli/run-weather.ts",

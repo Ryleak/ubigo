@@ -14,6 +14,7 @@ import {
   type CatalogManifest,
 } from '../lib/place-catalog';
 import { BADGE_LABELS, CATEGORY_LABELS, MOOD_LABELS, formatPriceLevel } from '../lib/labels';
+import { formatFixMenuFrom } from '../lib/offers';
 import { readFavorites, toggleFavorite } from '../lib/favorites';
 import { formatDistance, type Geo } from '../lib/geo';
 import { clampPage, parsePageParam, totalPages } from '../lib/pagination';
@@ -44,6 +45,8 @@ export interface ExploreAppProps {
 }
 
 const PAGE_SIZE = 12;
+/** Gece hayatı seçilince kategori sırasının altında görünen süzgeçler. */
+const NIGHT_TAGS = ['fix-menu', 'canli-muzik', 'dans'] as const;
 
 const BADGE_VARIANT_CLASS: Record<string, string> = {
   accent: 'bg-[var(--color-accent-soft)] text-[var(--color-accent-ink)]',
@@ -570,6 +573,32 @@ export default function ExploreApp({
             </FilterChip>
           ))}
         </FilterRail>
+        {filters.category === 'gece-hayati' && (
+          <div class="mt-2">
+            <FilterRail label="Gece hayatı türü">
+              <FilterChip
+                active={filters.subcategory === 'Meyhane'}
+                onClick={() =>
+                  updateFilters((p) => ({
+                    ...p,
+                    subcategory: p.subcategory === 'Meyhane' ? '' : 'Meyhane',
+                  }))
+                }
+              >
+                Meyhane
+              </FilterChip>
+              {NIGHT_TAGS.map((tag) => (
+                <FilterChip
+                  key={tag}
+                  active={filters.tags.includes(tag)}
+                  onClick={() => handleToggleMoodTag(tag)}
+                >
+                  {MOOD_LABELS[tag] ?? tag}
+                </FilterChip>
+              ))}
+            </FilterRail>
+          </div>
+        )}
       </section>
 
       {/* Araç çubuğu */}
@@ -853,7 +882,11 @@ export default function ExploreApp({
                     <span class="font-medium text-[var(--color-ink)]">
                       {formatDistance(distanceKm)}
                     </span>
-                    <span>{formatPriceLevel(place.priceLevel)}</span>
+                    <span>
+                      {place.fixMenuFrom === undefined
+                        ? formatPriceLevel(place.priceLevel)
+                        : formatFixMenuFrom(place.fixMenuFrom)}
+                    </span>
                     {openStatus.status !== 'unknown' && (
                       <span
                         class={

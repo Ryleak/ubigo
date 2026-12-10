@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -44,7 +44,7 @@
       "lng": 32.6884
     },
     "priceLevel": 2,
-    "score": 94,
+    "score": 82,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -78,7 +78,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -101,7 +101,7 @@
       "lng": 32.6851
     },
     "priceLevel": 2,
-    "score": 90,
+    "score": 78,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -140,7 +140,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -163,7 +163,7 @@
       "lng": 32.65592
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -171,6 +171,110 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Burger%20Station%20Alacaatl%C4%B1%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "le-pain-eatery-yasamkent",
+    "city": "ankara",
+    "name": "Le Pain Eatery",
+    "slug": "le-pain-eatery-yasamkent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-umitkoy-k#le-pain-eatery-yasamkent",
+        "url": "https://yemek.com/umitkoy-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Tartin",
+      "Kahvaltı"
+    ],
+    "summary": "Çayyolu’nda tartinler ve hafta sonu serpme kahvaltısıyla bistro-fırın.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "2811. Cadde No:2, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8717,
+      "lng": 32.68917
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Le%20Pain%20Eatery%20Ya%C5%9Famkent%20Ankara"
+    }
+  },
+  {
+    "id": "mesrep-yasamkent",
+    "city": "ankara",
+    "name": "Meşrep",
+    "slug": "mesrep-yasamkent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-yilbasi#mesrep-yasamkent",
+        "url": "https://yemek.com/ankara-yilbasi-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Fasıl",
+      "Canlı Müzik"
+    ],
+    "summary": "Alacaatlı’da hafta içi de fasılla meyhane kültürünü sürdüren, eğlenceli akşamların adresi.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "3313/1. Sokak No:1, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8596,
+      "lng": 32.6854
+    },
+    "priceLevel": 3,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Frep%20Ya%C5%9Famkent%20Ankara"
     }
   },
   {
@@ -200,7 +304,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -225,7 +329,7 @@
       "lng": 32.68574
     },
     "priceLevel": 1,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -264,7 +368,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -290,7 +394,7 @@
       "lng": 32.68709
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -301,110 +405,6 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zahire%20Pastanesi%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "le-pain-eatery-yasamkent",
-    "city": "ankara",
-    "name": "Le Pain Eatery",
-    "slug": "le-pain-eatery-yasamkent",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-umitkoy-k#le-pain-eatery-yasamkent",
-        "url": "https://yemek.com/umitkoy-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Tartin",
-      "Kahvaltı"
-    ],
-    "summary": "Çayyolu’nda tartinler ve hafta sonu serpme kahvaltısıyla bistro-fırın.",
-    "district": "Çankaya",
-    "neighborhood": "yasamkent",
-    "neighborhoodLabel": "Yaşamkent",
-    "address": "2811. Cadde No:2, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8717,
-      "lng": 32.68917
-    },
-    "priceLevel": 2,
-    "score": 83,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Le%20Pain%20Eatery%20Ya%C5%9Famkent%20Ankara"
-    }
-  },
-  {
-    "id": "mesrep-yasamkent",
-    "city": "ankara",
-    "name": "Meşrep",
-    "slug": "mesrep-yasamkent",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-yilbasi#mesrep-yasamkent",
-        "url": "https://yemek.com/ankara-yilbasi-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "canli-muzik",
-      "grup-uygun",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Meyhane",
-      "Fasıl",
-      "Canlı Müzik"
-    ],
-    "summary": "Alacaatlı’da hafta içi de fasılla meyhane kültürünü sürdüren, eğlenceli akşamların adresi.",
-    "district": "Çankaya",
-    "neighborhood": "yasamkent",
-    "neighborhoodLabel": "Yaşamkent",
-    "address": "3313/1. Sokak No:1, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8596,
-      "lng": 32.6854
-    },
-    "priceLevel": 3,
-    "score": 83,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Frep%20Ya%C5%9Famkent%20Ankara"
     }
   }
 ]

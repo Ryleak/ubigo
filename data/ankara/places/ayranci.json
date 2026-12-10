@@ -1,273 +1,5 @@
 [
   {
-    "id": "siyah-beyaz-ayranci",
-    "city": "ankara",
-    "name": "Siyah Beyaz",
-    "slug": "siyah-beyaz-ayranci",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-bar#siyah-beyaz-ayranci",
-        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-12#siyah-beyaz-ayranci",
-        "url": "https://yemek.com/ankara-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/13415264304",
-        "url": "https://www.openstreetmap.org/node/13415264304",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/13415264304",
-        "url": "https://www.openstreetmap.org/node/13415264304",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "date-uygun",
-      "canli-muzik",
-      "gizli-cevher",
-      "yagmurlu-gun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Caz",
-      "Bar",
-      "Sanat Galerisi"
-    ],
-    "summary": "Güvenevler’de sanat galerisiyle iç içe, caz ve blues çalan köklü bar.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Kavaklıdere Caddesi, Güvenevler Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90058,
-      "lng": 32.85855
-    },
-    "priceLevel": 3,
-    "score": 97,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Siyah%20Beyaz%20G%C3%BCvenevler%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "vinni-the-vegan-witch-ayranci",
-    "city": "ankara",
-    "name": "Vinni the Vegan Witch",
-    "slug": "vinni-the-vegan-witch-ayranci",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tatli#vinni-the-vegan-witch-ayranci",
-        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kahvalti#vinni-the-vegan-witch-ayranci",
-        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/12745105000",
-        "url": "https://www.openstreetmap.org/node/12745105000",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/12745105000",
-        "url": "https://www.openstreetmap.org/node/12745105000",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "gizli-cevher",
-      "alkolsuz",
-      "bahce-teras",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Vegan Tatlı",
-      "Glutensiz",
-      "Kahvaltı"
-    ],
-    "summary": "Ayrancı’da vegan, glutensiz ve şekersiz tatlılar; vegan kahvaltısıyla da önerilen butik kafe.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Gerede Sokak No:3/A, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90143,
-      "lng": 32.85504
-    },
-    "priceLevel": 2,
-    "score": 97,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "outdoor": true,
-      "alcohol": false,
-      "wifi": true,
-      "workFriendly": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vinni%20the%20Vegan%20Witch%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara",
-      "website": "https://www.instagram.com/vinni.theveganwitch"
-    }
-  },
-  {
-    "id": "leni-artisan-cafe-ayranci",
-    "city": "ankara",
-    "name": "Leni Artisan Cafe",
-    "slug": "leni-artisan-cafe-ayranci",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kahvalti#leni-artisan-cafe-ayranci",
-        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tunali-k#leni-artisan-cafe-ayranci",
-        "url": "https://yemek.com/tunali-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "tek-basina",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahvaltı",
-      "Fırın"
-    ],
-    "summary": "Üsküp Caddesi’nde kağıtta sucuk ve ev yapımı reçellerle butik kahvaltı.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Üsküp Caddesi No:37, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89648,
-      "lng": 32.85848
-    },
-    "priceLevel": 2,
-    "score": 96,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Leni%20Artisan%20Cafe%20Ayranc%C4%B1%20Ankara"
-    }
-  },
-  {
-    "id": "amelies-garden-guvenevler",
-    "city": "ankara",
-    "name": "Amelie’s Garden",
-    "slug": "amelies-garden-guvenevler",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/6855907479",
-        "url": "https://www.openstreetmap.org/node/6855907479",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/6855907479",
-        "url": "https://www.openstreetmap.org/node/6855907479",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "bahce-teras",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahve",
-      "Bitki Temalı Kafe"
-    ],
-    "summary": "Sukulent ve saksı bitkileriyle donatılmış, filtre kahvesiyle bilinen küçük ve sevimli bir kafe.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Güneş Sok. No:3/A, Güvenevler, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90031,
-      "lng": 32.85756
-    },
-    "priceLevel": 2,
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "outdoor": true,
-      "wifi": true,
-      "workFriendly": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Amelie%E2%80%99s%20Garden%20Ayranc%C4%B1%20Ankara"
-    }
-  },
-  {
     "id": "ayranci-antika-pazari",
     "city": "ankara",
     "name": "Ayrancı Antika Pazarı (Her Ayın İlk Pazarı)",
@@ -282,7 +14,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -321,204 +53,6 @@
     }
   },
   {
-    "id": "sloth-coffee-shop-ayranci",
-    "city": "ankara",
-    "name": "Sloth Coffee Shop",
-    "slug": "sloth-coffee-shop-ayranci",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/9994795817",
-        "url": "https://www.openstreetmap.org/node/9994795817",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/9994795817",
-        "url": "https://www.openstreetmap.org/node/9994795817",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "sessiz-calisma",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahve",
-      "Kahvaltı",
-      "Sandviç"
-    ],
-    "summary": "Renkli, sıcak dekoru; günlük sandviçleri, ev keki ve espressodan Chemex’e uzanan demlemeleriyle mahalle kahvecisi.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Güvenlik Cad. No:36/A, Ayrancı, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90089,
-      "lng": 32.85325
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 07:30-23:00",
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "wifi": true,
-      "workFriendly": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sloth%20Coffee%20Shop%20Ayranc%C4%B1%20Ankara",
-      "instagram": "https://www.instagram.com/slothcoffeeshop"
-    }
-  },
-  {
-    "id": "iclal-cafe-ev-yemekleri-ayranci",
-    "city": "ankara",
-    "name": "İclal Cafe & Ev Yemekleri",
-    "slug": "iclal-cafe-ev-yemekleri-ayranci",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-ev#iclal-cafe-ev-yemekleri-ayranci",
-        "url": "https://yemek.com/ankara-ev-yemegi-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/11203817936",
-        "url": "https://www.openstreetmap.org/node/11203817936",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/11203817936",
-        "url": "https://www.openstreetmap.org/node/11203817936",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "ekonomik",
-      "gizli-cevher",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Ev Yemeği",
-      "Zeytinyağlı"
-    ],
-    "summary": "Ayrancı’da gün boyu ev yemeği ve zeytinyağlı çıkaran, mahallelinin öğle durağı.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Güvenlik Caddesi No:65, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90336,
-      "lng": 32.85292
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Sa 08:00-21:00",
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0clal%20Cafe%20%26%20Ev%20Yemekleri%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "kalender-zebra-ayranci",
-    "city": "ankara",
-    "name": "Kalender Zebra",
-    "slug": "kalender-zebra-ayranci",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "onedio#kalender-zebra-ayranci",
-        "url": "https://onedio.com/haber/ankara-gri-bir-memur-sehri-diye-hayiflananlara-ozel-17-mekan-onerisi-572286",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/12942427410",
-        "url": "https://www.openstreetmap.org/node/12942427410",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/12942427410",
-        "url": "https://www.openstreetmap.org/node/12942427410",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "date-uygun",
-      "gizli-cevher",
-      "bahce-teras",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Meyhane",
-      "Meze"
-    ],
-    "summary": "Güvenevler’de rezervasyonla çalışan, butik ve samimi bir meyhane.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Farabi Sokağı No:32, Güvenevler Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89677,
-      "lng": 32.85723
-    },
-    "priceLevel": 3,
-    "openingHours": "\"Rezervasyon ve talebe göre açılır.\"",
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "outdoor": true,
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kalender%20Zebra%20G%C3%BCvenevler%20Mahallesi%20Ankara",
-      "website": "https://kalenderzebra.com/"
-    }
-  },
-  {
     "id": "kite-ankara-club",
     "city": "ankara",
     "name": "Kite Ankara",
@@ -539,7 +73,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "dans",
@@ -581,131 +115,6 @@
     }
   },
   {
-    "id": "kus-sutu-meze-evi-ayranci",
-    "city": "ankara",
-    "name": "Kuş Sütü Meze Evi",
-    "slug": "kus-sutu-meze-evi-ayranci",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-ev#kus-sutu-meze-evi-ayranci",
-        "url": "https://yemek.com/ankara-ev-yemegi-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/11203817928",
-        "url": "https://www.openstreetmap.org/node/11203817928",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/11203817928",
-        "url": "https://www.openstreetmap.org/node/11203817928",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "gizli-cevher",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Meze",
-      "Ev Yemeği"
-    ],
-    "summary": "Güvenlik Caddesi’nde ev usulü mezeler ve günlük tencere yemekleri sunan sıcak bir köşe.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Güvenlik Caddesi No:53/B, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90457,
-      "lng": 32.85295
-    },
-    "priceLevel": 2,
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ku%C5%9F%20S%C3%BCt%C3%BC%20Meze%20Evi%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "terradan-vegan-pub-mutfak-ayranci",
-    "city": "ankara",
-    "name": "Terradan Vegan Pub & Mutfak",
-    "slug": "terradan-vegan-pub-mutfak-ayranci",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "o-rest#terradan-vegan-pub-mutfak-ayranci",
-        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/12630068514",
-        "url": "https://www.openstreetmap.org/node/12630068514",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/12630068514",
-        "url": "https://www.openstreetmap.org/node/12630068514",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "gizli-cevher"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Pub",
-      "Vegan"
-    ],
-    "summary": "Tamamen bitkisel menülü pub; vegan atıştırmalık ve bira bir arada.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Paris Caddesi No:49B, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90135,
-      "lng": 32.85753
-    },
-    "priceLevel": 2,
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Terradan%20Vegan%20Pub%20%26%20Mutfak%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
-    }
-  },
-  {
     "id": "ayranci-seramik-camur-atolyesi",
     "city": "ankara",
     "name": "Ayrancı Seramik & Çömlek Atölyesi",
@@ -720,7 +129,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -758,76 +167,6 @@
     }
   },
   {
-    "id": "mezzaluna-gaziosmanpasa-ayranci",
-    "city": "ankara",
-    "name": "Mezzaluna Gaziosmanpaşa",
-    "slug": "mezzaluna-gaziosmanpasa-ayranci",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "o-rest#mezzaluna-gaziosmanpasa-ayranci",
-        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-makarna#mezzaluna-gaziosmanpasa-ayranci",
-        "url": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4226492914",
-        "url": "https://www.openstreetmap.org/node/4226492914",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4226492914",
-        "url": "https://www.openstreetmap.org/node/4226492914",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "misafir-icin",
-      "alkollu",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "İtalyan",
-      "Makarna"
-    ],
-    "summary": "Taze makarna ve deniz ürünlü tabaklarıyla klasik İtalyan restoranı.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Turan Emeksiz Caddesi No:1, Gaziosmanpaşa Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89747,
-      "lng": 32.86387
-    },
-    "priceLevel": 4,
-    "score": 91,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mezzaluna%20Gaziosmanpa%C5%9Fa%20Gaziosmanpa%C5%9Fa%20Mahallesi%20Ankara"
-    }
-  },
-  {
     "id": "walkin-coffee-ayranci",
     "city": "ankara",
     "name": "Ayrancı Mahalle Roastery",
@@ -842,7 +181,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -899,7 +238,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -949,7 +288,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1004,7 +343,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1055,7 +394,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1093,6 +432,77 @@
     }
   },
   {
+    "id": "komsu-restoran-guvenevler",
+    "city": "ankara",
+    "name": "Komşu Restoran",
+    "slug": "komsu-restoran-guvenevler",
+    "sources": [
+      {
+        "source": "gece-rehberi",
+        "externalId": "komsu-restoran-guvenevler",
+        "url": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
+        "fetchedAt": "2026-12-10T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T10:00:00Z",
+    "lastSeen": "2026-12-10T10:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Canlı Müzik",
+      "Dans"
+    ],
+    "summary": "90’lar Türkçe popuyla başlayıp canlı müzik ve dansla süren samimi bir akşam yemeği mekanı.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Farabi Sokak No:32/B, Güvenevler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89677,
+      "lng": 32.85723
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 20:00-00:30",
+    "score": 88,
+    "badges": [
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kom%C5%9Fu%20Restoran%20Farabi%20Sokak%20No%3A32%2FB%2C%20G%C3%BCvenevler%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/komsurestoran"
+    },
+    "offers": [
+      {
+        "kind": "fix-menu",
+        "title": "Fix menü",
+        "price": 1650,
+        "unit": "kisi",
+        "drink": "haric",
+        "includes": "İçecekler mekandaki bakkaldan ayrıca alınıyor",
+        "sourceName": "PlumeMag",
+        "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
+        "priceDate": "2026-06-13",
+        "match": [
+          "@komsurestoran",
+          "Fix Menü:"
+        ]
+      }
+    ]
+  },
+  {
     "id": "meshur-tatar-manti-ayranci",
     "city": "ankara",
     "name": "Ayrancı Ev Mantısı & Çibörek",
@@ -1107,7 +517,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1159,7 +569,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1196,6 +606,717 @@
     }
   },
   {
+    "id": "leni-artisan-cafe-ayranci",
+    "city": "ankara",
+    "name": "Leni Artisan Cafe",
+    "slug": "leni-artisan-cafe-ayranci",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kahvalti#leni-artisan-cafe-ayranci",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tunali-k#leni-artisan-cafe-ayranci",
+        "url": "https://yemek.com/tunali-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahvaltı",
+      "Fırın"
+    ],
+    "summary": "Üsküp Caddesi’nde kağıtta sucuk ve ev yapımı reçellerle butik kahvaltı.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Üsküp Caddesi No:37, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89648,
+      "lng": 32.85848
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Leni%20Artisan%20Cafe%20Ayranc%C4%B1%20Ankara"
+    }
+  },
+  {
+    "id": "siyah-beyaz-ayranci",
+    "city": "ankara",
+    "name": "Siyah Beyaz",
+    "slug": "siyah-beyaz-ayranci",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-bar#siyah-beyaz-ayranci",
+        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-12#siyah-beyaz-ayranci",
+        "url": "https://yemek.com/ankara-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13415264304",
+        "url": "https://www.openstreetmap.org/node/13415264304",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13415264304",
+        "url": "https://www.openstreetmap.org/node/13415264304",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "date-uygun",
+      "canli-muzik",
+      "gizli-cevher",
+      "yagmurlu-gun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Caz",
+      "Bar",
+      "Sanat Galerisi"
+    ],
+    "summary": "Güvenevler’de sanat galerisiyle iç içe, caz ve blues çalan köklü bar.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Kavaklıdere Caddesi, Güvenevler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90058,
+      "lng": 32.85855
+    },
+    "priceLevel": 3,
+    "score": 84,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Siyah%20Beyaz%20G%C3%BCvenevler%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "vinni-the-vegan-witch-ayranci",
+    "city": "ankara",
+    "name": "Vinni the Vegan Witch",
+    "slug": "vinni-the-vegan-witch-ayranci",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tatli#vinni-the-vegan-witch-ayranci",
+        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kahvalti#vinni-the-vegan-witch-ayranci",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12745105000",
+        "url": "https://www.openstreetmap.org/node/12745105000",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12745105000",
+        "url": "https://www.openstreetmap.org/node/12745105000",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "gizli-cevher",
+      "alkolsuz",
+      "bahce-teras",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Vegan Tatlı",
+      "Glutensiz",
+      "Kahvaltı"
+    ],
+    "summary": "Ayrancı’da vegan, glutensiz ve şekersiz tatlılar; vegan kahvaltısıyla da önerilen butik kafe.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Gerede Sokak No:3/A, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90143,
+      "lng": 32.85504
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "outdoor": true,
+      "alcohol": false,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vinni%20the%20Vegan%20Witch%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara",
+      "website": "https://www.instagram.com/vinni.theveganwitch"
+    }
+  },
+  {
+    "id": "ahzuita-caz-ayranci",
+    "city": "ankara",
+    "name": "Ahzuita",
+    "slug": "ahzuita-caz-ayranci",
+    "sources": [
+      {
+        "source": "gece-rehberi",
+        "externalId": "ahzuita-caz-ayranci",
+        "url": "https://tripuck.com/blog/ankara-gece-hayati/",
+        "fetchedAt": "2026-12-10T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T10:00:00Z",
+    "lastSeen": "2026-12-10T10:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Caz Bar",
+      "Canlı Müzik"
+    ],
+    "summary": "Hafta sonu akşamları canlı caz programı olan küçük kulüp.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Üsküp Caddesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8934,
+      "lng": 32.85798
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ahzuita%20%C3%9Csk%C3%BCp%20Caddesi%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "amelies-garden-guvenevler",
+    "city": "ankara",
+    "name": "Amelie’s Garden",
+    "slug": "amelies-garden-guvenevler",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/6855907479",
+        "url": "https://www.openstreetmap.org/node/6855907479",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/6855907479",
+        "url": "https://www.openstreetmap.org/node/6855907479",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "bahce-teras",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Bitki Temalı Kafe"
+    ],
+    "summary": "Sukulent ve saksı bitkileriyle donatılmış, filtre kahvesiyle bilinen küçük ve sevimli bir kafe.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Güneş Sok. No:3/A, Güvenevler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90031,
+      "lng": 32.85756
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "outdoor": true,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Amelie%E2%80%99s%20Garden%20Ayranc%C4%B1%20Ankara"
+    }
+  },
+  {
+    "id": "sloth-coffee-shop-ayranci",
+    "city": "ankara",
+    "name": "Sloth Coffee Shop",
+    "slug": "sloth-coffee-shop-ayranci",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/9994795817",
+        "url": "https://www.openstreetmap.org/node/9994795817",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/9994795817",
+        "url": "https://www.openstreetmap.org/node/9994795817",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "sessiz-calisma",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Kahvaltı",
+      "Sandviç"
+    ],
+    "summary": "Renkli, sıcak dekoru; günlük sandviçleri, ev keki ve espressodan Chemex’e uzanan demlemeleriyle mahalle kahvecisi.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Güvenlik Cad. No:36/A, Ayrancı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90089,
+      "lng": 32.85325
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 07:30-23:00",
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sloth%20Coffee%20Shop%20Ayranc%C4%B1%20Ankara",
+      "instagram": "https://www.instagram.com/slothcoffeeshop"
+    }
+  },
+  {
+    "id": "iclal-cafe-ev-yemekleri-ayranci",
+    "city": "ankara",
+    "name": "İclal Cafe & Ev Yemekleri",
+    "slug": "iclal-cafe-ev-yemekleri-ayranci",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-ev#iclal-cafe-ev-yemekleri-ayranci",
+        "url": "https://yemek.com/ankara-ev-yemegi-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/11203817936",
+        "url": "https://www.openstreetmap.org/node/11203817936",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11203817936",
+        "url": "https://www.openstreetmap.org/node/11203817936",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "ekonomik",
+      "gizli-cevher",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Ev Yemeği",
+      "Zeytinyağlı"
+    ],
+    "summary": "Ayrancı’da gün boyu ev yemeği ve zeytinyağlı çıkaran, mahallelinin öğle durağı.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Güvenlik Caddesi No:65, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90336,
+      "lng": 32.85292
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Sa 08:00-21:00",
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0clal%20Cafe%20%26%20Ev%20Yemekleri%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "kalender-zebra-ayranci",
+    "city": "ankara",
+    "name": "Kalender Zebra",
+    "slug": "kalender-zebra-ayranci",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "onedio#kalender-zebra-ayranci",
+        "url": "https://onedio.com/haber/ankara-gri-bir-memur-sehri-diye-hayiflananlara-ozel-17-mekan-onerisi-572286",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12942427410",
+        "url": "https://www.openstreetmap.org/node/12942427410",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12942427410",
+        "url": "https://www.openstreetmap.org/node/12942427410",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "date-uygun",
+      "gizli-cevher",
+      "bahce-teras",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Meze"
+    ],
+    "summary": "Güvenevler’de rezervasyonla çalışan, butik ve samimi bir meyhane.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Farabi Sokağı No:32, Güvenevler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89677,
+      "lng": 32.85723
+    },
+    "priceLevel": 3,
+    "openingHours": "\"Rezervasyon ve talebe göre açılır.\"",
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "outdoor": true,
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kalender%20Zebra%20G%C3%BCvenevler%20Mahallesi%20Ankara",
+      "website": "https://kalenderzebra.com/"
+    }
+  },
+  {
+    "id": "kus-sutu-meze-evi-ayranci",
+    "city": "ankara",
+    "name": "Kuş Sütü Meze Evi",
+    "slug": "kus-sutu-meze-evi-ayranci",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-ev#kus-sutu-meze-evi-ayranci",
+        "url": "https://yemek.com/ankara-ev-yemegi-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/11203817928",
+        "url": "https://www.openstreetmap.org/node/11203817928",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11203817928",
+        "url": "https://www.openstreetmap.org/node/11203817928",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "gizli-cevher",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Meze",
+      "Ev Yemeği"
+    ],
+    "summary": "Güvenlik Caddesi’nde ev usulü mezeler ve günlük tencere yemekleri sunan sıcak bir köşe.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Güvenlik Caddesi No:53/B, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90457,
+      "lng": 32.85295
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ku%C5%9F%20S%C3%BCt%C3%BC%20Meze%20Evi%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "terradan-vegan-pub-mutfak-ayranci",
+    "city": "ankara",
+    "name": "Terradan Vegan Pub & Mutfak",
+    "slug": "terradan-vegan-pub-mutfak-ayranci",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#terradan-vegan-pub-mutfak-ayranci",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12630068514",
+        "url": "https://www.openstreetmap.org/node/12630068514",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12630068514",
+        "url": "https://www.openstreetmap.org/node/12630068514",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "gizli-cevher"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Pub",
+      "Vegan"
+    ],
+    "summary": "Tamamen bitkisel menülü pub; vegan atıştırmalık ve bira bir arada.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Paris Caddesi No:49B, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90135,
+      "lng": 32.85753
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Terradan%20Vegan%20Pub%20%26%20Mutfak%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "mezzaluna-gaziosmanpasa-ayranci",
+    "city": "ankara",
+    "name": "Mezzaluna Gaziosmanpaşa",
+    "slug": "mezzaluna-gaziosmanpasa-ayranci",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#mezzaluna-gaziosmanpasa-ayranci",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-makarna#mezzaluna-gaziosmanpasa-ayranci",
+        "url": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4226492914",
+        "url": "https://www.openstreetmap.org/node/4226492914",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4226492914",
+        "url": "https://www.openstreetmap.org/node/4226492914",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "misafir-icin",
+      "alkollu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Makarna"
+    ],
+    "summary": "Taze makarna ve deniz ürünlü tabaklarıyla klasik İtalyan restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Turan Emeksiz Caddesi No:1, Gaziosmanpaşa Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89747,
+      "lng": 32.86387
+    },
+    "priceLevel": 4,
+    "score": 78,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mezzaluna%20Gaziosmanpa%C5%9Fa%20Gaziosmanpa%C5%9Fa%20Mahallesi%20Ankara"
+    }
+  },
+  {
     "id": "bagel-i-manyak-ayranci",
     "city": "ankara",
     "name": "Bagel-i Manyak",
@@ -1222,7 +1343,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1247,7 +1368,7 @@
       "lng": 32.85746
     },
     "priceLevel": 1,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1286,7 +1407,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1312,7 +1433,7 @@
     },
     "priceLevel": 2,
     "openingHours": "Mo-Su 00:00-21:00",
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1351,7 +1472,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1375,7 +1496,7 @@
       "lng": 32.85599
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1412,7 +1533,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1437,7 +1558,7 @@
       "lng": 32.85813
     },
     "priceLevel": 1,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1476,7 +1597,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1498,7 +1619,7 @@
       "lng": 32.85854
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1535,7 +1656,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1560,7 +1681,7 @@
     },
     "priceLevel": 1,
     "openingHours": "Mo-Su 10:30-02:00",
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"

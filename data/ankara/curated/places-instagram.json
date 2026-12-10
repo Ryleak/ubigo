@@ -1307,7 +1307,20 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kafka%20Bar%20%26%20Bistro%20K%C4%B1z%C4%B1lay%20Ankara"
-    }
+    },
+    "offers": [
+      {
+        "kind": "kampanya",
+        "title": "Yılbaşı gecesi: Umut Kaya",
+        "price": 1250,
+        "unit": "kisi",
+        "days": "31 Aralık gecesi",
+        "validUntil": "2026-12-31",
+        "sourceName": "karekod.org",
+        "sourceUrl": "https://www.karekod.org/blog/yilbasi-mekan-fiyatlari/",
+        "priceDate": "2026-12-05"
+      }
+    ]
   },
   {
     "id": "mujgan-bestekar",
@@ -1326,12 +1339,12 @@
     "lastSeen": "2026-12-09T15:00:00Z",
     "updatedAt": "2026-12-09T15:00:00Z",
     "status": "active",
-    "tags": ["gece-acik", "grup-uygun", "alkollu"],
+    "tags": ["gece-acik", "grup-uygun", "alkollu", "canli-muzik", "dans"],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
-    "subcategories": ["Pub", "Karaoke"],
-    "summary": "Bestekar Caddesi’nde sabaha karşıya kadar açık, karaoke geceleri ve salaş pub havasıyla bilinen bar.",
+    "subcategories": ["Pub", "Gece Kulübü", "Canlı Müzik", "Karaoke"],
+    "summary": "Bestekar’da gündüz pub; akşam konser, karaoke ve DJ gecelerinin kulübü (Kulüp Müjgan).",
     "district": "Çankaya",
     "neighborhood": "tunus-bestekar",
     "neighborhoodLabel": "Tunus / Bestekar",

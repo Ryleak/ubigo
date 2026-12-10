@@ -1,559 +1,5 @@
 [
   {
-    "id": "sobali-kosk-tunali-kavaklidere",
-    "city": "ankara",
-    "name": "Sobalı Köşk",
-    "slug": "sobali-kosk-tunali-kavaklidere",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kahvalti#sobali-kosk-tunali-kavaklidere",
-        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tunali-k#sobali-kosk-tunali-kavaklidere",
-        "url": "https://yemek.com/tunali-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "yagmurlu-gun",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kahvaltı",
-      "Serpme Kahvaltı"
-    ],
-    "summary": "Kavaklıdere’de sobalı eski ev atmosferinde menemen ve pişili serpme kahvaltı.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "John F. Kennedy Caddesi No:31, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90672,
-      "lng": 32.86403
-    },
-    "priceLevel": 2,
-    "score": 96,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sobal%C4%B1%20K%C3%B6%C5%9Fk%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-    }
-  },
-  {
-    "id": "meshur-ozcelik-aspava-tunali-kavaklidere",
-    "city": "ankara",
-    "name": "Meşhur Özçelik Aspava",
-    "slug": "meshur-ozcelik-aspava-tunali-kavaklidere",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-lezzet#meshur-ozcelik-aspava-tunali-kavaklidere",
-        "url": "https://yemek.com/ankara-lezzetleri/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "mg-kebap#meshur-ozcelik-aspava-tunali-kavaklidere",
-        "url": "https://www.milligazete.com.tr/ankaradaki-en-iyi-10-kebapci",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "o-rest#meshur-ozcelik-aspava-tunali-kavaklidere",
-        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4620215909",
-        "url": "https://www.openstreetmap.org/node/4620215909",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4620215909",
-        "url": "https://www.openstreetmap.org/node/4620215909",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "ekonomik",
-      "gece-acik",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Aspava",
-      "Döner",
-      "Dürüm"
-    ],
-    "summary": "Küçükesat’ta soslu soğanlı dürüm ve bol ikramıyla aspava kültürünün en çok önerilen temsilcilerinden.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Belligün Caddesi No:10, Muhsin Ertuğrul Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90656,
-      "lng": 32.86927
-    },
-    "priceLevel": 1,
-    "score": 95,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20%C3%96z%C3%A7elik%20Aspava%20Muhsin%20Ertu%C4%9Frul%20Mahallesi%20Ankara",
-      "website": "https://ozcelikaspava.com/"
-    }
-  },
-  {
-    "id": "cafe-bien-bestekar",
-    "city": "ankara",
-    "name": "Cafe Bien",
-    "slug": "cafe-bien-bestekar",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4621621597",
-        "url": "https://www.openstreetmap.org/node/4621621597",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4621621597",
-        "url": "https://www.openstreetmap.org/node/4621621597",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "alkollu",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Kafe-Bar",
-      "Bistro"
-    ],
-    "summary": "Bestekar ile Bülten Sokak arasında yıllardır akşamları dolan, gündüz kafe gece bar havasındaki köklü mekân.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Bestekar Sok. No:80 (girişi Bülten Sok.), Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90705,
-      "lng": 32.85963
-    },
-    "priceLevel": 3,
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Bien%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-    }
-  },
-  {
-    "id": "cafe-botanica-barbaros",
-    "city": "ankara",
-    "name": "Cafe Botanica",
-    "slug": "cafe-botanica-barbaros",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/1706179745",
-        "url": "https://www.openstreetmap.org/node/1706179745",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/1706179745",
-        "url": "https://www.openstreetmap.org/node/1706179745",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "bahce-teras",
-      "date-uygun",
-      "romantik",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Bahçeli Kafe",
-      "Pizza & Burger"
-    ],
-    "summary": "Bitkilerle dolu bahçesi ve eskitme dekoruyla pizza, makarna ve cheesecake sunan bahçe kafe.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Billur Sok. No:5/1, Barbaros, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90464,
-      "lng": 32.86229
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 09:00-24:00",
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "outdoor": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Botanica%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-    }
-  },
-  {
-    "id": "kitir-tunali",
-    "city": "ankara",
-    "name": "Kıtır",
-    "slug": "kitir-tunali",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/1706279072",
-        "url": "https://www.openstreetmap.org/node/1706279072",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/1706279072",
-        "url": "https://www.openstreetmap.org/node/1706279072",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "alkollu",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Gastropub",
-      "Bira & Atıştırmalık"
-    ],
-    "summary": "Tunalı’da kızartma tabakları, geniş bira seçkisi ve rock müziğiyle kuşaklar boyu sevilen gastropub.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Tunalı Hilmi Cad., Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90263,
-      "lng": 32.86008
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 12:00-00:00",
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=K%C4%B1t%C4%B1r%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-    }
-  },
-  {
-    "id": "koala-cafe-bulten-sokak",
-    "city": "ankara",
-    "name": "Koala Café",
-    "slug": "koala-cafe-bulten-sokak",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/6315712786",
-        "url": "https://www.openstreetmap.org/node/6315712786",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/6315712786",
-        "url": "https://www.openstreetmap.org/node/6315712786",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "evcil-hayvan",
-      "bahce-teras",
-      "tek-basina",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahve",
-      "Bahçeli Kafe"
-    ],
-    "summary": "Ağaç altındaki dış masaları ve evcil hayvan dostu tavrıyla Bülten Sokak’ta küçük, sade bir kahveci.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Bülten Sok. No:21/C, Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90678,
-      "lng": 32.86187
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 10:00-23:00",
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "outdoor": true,
-      "pets": true,
-      "wifi": true,
-      "workFriendly": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Koala%20Caf%C3%A9%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-    }
-  },
-  {
-    "id": "la-gioia-tahran",
-    "city": "ankara",
-    "name": "La Gioia",
-    "slug": "la-gioia-tahran",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4739267240",
-        "url": "https://www.openstreetmap.org/node/4739267240",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4739267240",
-        "url": "https://www.openstreetmap.org/node/4739267240",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "romantik",
-      "misafir-icin",
-      "bahce-teras",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "İtalyan",
-      "Pizza",
-      "Makarna"
-    ],
-    "summary": "Risotto, pizza ve tiramisuyla öne çıkan, dış masaları olan İtalyan restoranı.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Tahran Cad. No:2, Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90061,
-      "lng": 32.86251
-    },
-    "priceLevel": 3,
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "outdoor": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=La%20Gioia%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-    }
-  },
-  {
-    "id": "padam-coffee-shop-kavaklidere",
-    "city": "ankara",
-    "name": "Padam Coffee Shop",
-    "slug": "padam-coffee-shop-kavaklidere",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/5492875922",
-        "url": "https://www.openstreetmap.org/node/5492875922",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/5492875922",
-        "url": "https://www.openstreetmap.org/node/5492875922",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "sessiz-calisma",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahve",
-      "Kitap & Kahve"
-    ],
-    "summary": "Atatürk Bulvarı üzerinde kitabevi komşusu, ev yapımı tatlılarıyla sakin bir kahve durağı.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Atatürk Blv. No:237/16, Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9027,
-      "lng": 32.85961
-    },
-    "priceLevel": 2,
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Padam%20Coffee%20Shop%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-    }
-  },
-  {
-    "id": "sardunya-bulten-sokak",
-    "city": "ankara",
-    "name": "Sardunya",
-    "slug": "sardunya-bulten-sokak",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/1706181788",
-        "url": "https://www.openstreetmap.org/node/1706181788",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/1706181788",
-        "url": "https://www.openstreetmap.org/node/1706181788",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "bahce-teras",
-      "date-uygun",
-      "tek-basina",
-      "gece-acik",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Bahçeli Kafe",
-      "Kafe-Restoran"
-    ],
-    "summary": "Bülten Sokak’ın ilk mekânlarından; küçük bahçesinde kahve ve ev usulü yemeklerle sakin bir mola.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Bülten Sok. No:21, Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90662,
-      "lng": 32.86213
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Sa 11:30-23:00; Su 00:00-22:00",
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "outdoor": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sardunya%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
-      "website": "https://www.cafesardunya.com/",
-      "menu": "https://www.cafesardunya.com/menu"
-    }
-  },
-  {
     "id": "kizilirmak-sinemasi",
     "city": "ankara",
     "name": "Kült Kavaklıdere Sineması",
@@ -574,7 +20,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -634,7 +80,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -693,7 +139,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -752,7 +198,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -807,7 +253,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -848,75 +294,6 @@
     }
   },
   {
-    "id": "corvus-pub-tunali-kavaklidere",
-    "city": "ankara",
-    "name": "Corvus Pub",
-    "slug": "corvus-pub-tunali-kavaklidere",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-bar#corvus-pub-tunali-kavaklidere",
-        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "onedio#corvus-pub-tunali-kavaklidere",
-        "url": "https://onedio.com/haber/ankara-gri-bir-memur-sehri-diye-hayiflananlara-ozel-17-mekan-onerisi-572286",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4617561925",
-        "url": "https://www.openstreetmap.org/node/4617561925",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4617561925",
-        "url": "https://www.openstreetmap.org/node/4617561925",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "grup-uygun",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Pub"
-    ],
-    "summary": "Bestekar’da üniversiteli kalabalığın uğrak yeri; birkaç bira ve tanıdık yüzler için.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Bestekar Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90674,
-      "lng": 32.86018
-    },
-    "priceLevel": 2,
-    "score": 91,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Corvus%20Pub%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
-    }
-  },
-  {
     "id": "cafe-des-cafes-tunali",
     "city": "ankara",
     "name": "Cafe des Cafes",
@@ -937,7 +314,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -993,7 +370,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1044,7 +421,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -1097,7 +474,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1152,7 +529,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -1205,7 +582,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1241,103 +618,6 @@
     }
   },
   {
-    "id": "lungo-espresso-bar-bulten",
-    "city": "ankara",
-    "name": "Lungo Espresso Bar",
-    "slug": "lungo-espresso-bar-bulten",
-    "sources": [
-      {
-        "source": "yemek.com",
-        "externalId": "bulten-sokak",
-        "url": "https://yemek.com/ankara-bulten-sokak-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Espresso Bar",
-      "Demleme Kahve"
-    ],
-    "summary": "Bülten Sokak’ta personelin önerisiyle demleme kahve seçilebilen küçük espresso barı; smoothie ve çay da var.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Bülten Sok. No:26, Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9067,
-      "lng": 32.8619
-    },
-    "priceLevel": 2,
-    "score": 89,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Lungo%20Espresso%20Bar%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-    }
-  },
-  {
-    "id": "sobali-kosk-kennedy",
-    "city": "ankara",
-    "name": "Sobalı Köşk",
-    "slug": "sobali-kosk-kennedy",
-    "sources": [
-      {
-        "source": "yemek.com",
-        "externalId": "ankara-kahvalti#sobali-kosk-kennedy",
-        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "yagmurlu-gun",
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahvaltı",
-      "Ev Usulü"
-    ],
-    "summary": "Eski bir evde, kışın yanan sobası başında acuka, pişi ve menemenle uzun kahvaltılar yapılan sıcak bir köşk.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "John F. Kennedy Cad. No:31/E, Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90928,
-      "lng": 32.86082
-    },
-    "priceLevel": 2,
-    "score": 89,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sobal%C4%B1%20K%C3%B6%C5%9Fk%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-    }
-  },
-  {
     "id": "rasa-brasserie-cumartesi-dans",
     "city": "ankara",
     "name": "The Rasa Brasserie & Cumartesi Dans",
@@ -1352,7 +632,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "dans",
@@ -1407,7 +687,7 @@
     ],
     "firstSeen": "2026-12-09T03:00:00Z",
     "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1462,7 +742,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1512,7 +792,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1548,6 +828,89 @@
     }
   },
   {
+    "id": "terasta-meyhane-tunali",
+    "city": "ankara",
+    "name": "Terasta Meyhane Tunalı",
+    "slug": "terasta-meyhane-tunali",
+    "sources": [
+      {
+        "source": "gece-rehberi",
+        "externalId": "terasta-meyhane-tunali",
+        "url": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
+        "fetchedAt": "2026-12-10T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T10:00:00Z",
+    "lastSeen": "2026-12-10T10:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "manzarali",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Teras",
+      "Canlı Müzik"
+    ],
+    "summary": "Tunalı’da şehir manzaralı meyhane; çarşamba, cuma ve cumartesi canlı müzik var.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Tunalı Hilmi Caddesi No:88 Kat:2, Ertuğ Pasajı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90545,
+      "lng": 32.86035
+    },
+    "priceLevel": 3,
+    "score": 88,
+    "badges": [
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Terasta%20Meyhane%20Tunal%C4%B1%20Tunal%C4%B1%20Hilmi%20Caddesi%20No%3A88%20Kat%3A2%2C%20Ertu%C4%9F%20Pasaj%C4%B1%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/terastatunali"
+    },
+    "offers": [
+      {
+        "kind": "fix-menu",
+        "title": "İçkili fix menü",
+        "price": 1800,
+        "unit": "kisi",
+        "drink": "dahil",
+        "sourceName": "PlumeMag",
+        "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
+        "priceDate": "2026-06-13",
+        "match": [
+          "@terastatunali",
+          "Alkollü Fix Menü:"
+        ]
+      },
+      {
+        "kind": "fix-menu",
+        "title": "İçkisiz fix menü",
+        "price": 1400,
+        "unit": "kisi",
+        "drink": "haric",
+        "sourceName": "PlumeMag",
+        "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
+        "priceDate": "2026-06-13",
+        "match": [
+          "@terastatunali",
+          "Alkolsüz Fix Menü:"
+        ]
+      }
+    ]
+  },
+  {
     "id": "sushico-cayyolu",
     "city": "ankara",
     "name": "Uzak Doğu Ramen & Bao Evi",
@@ -1562,7 +925,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1599,6 +962,833 @@
     }
   },
   {
+    "id": "sobali-kosk-tunali-kavaklidere",
+    "city": "ankara",
+    "name": "Sobalı Köşk",
+    "slug": "sobali-kosk-tunali-kavaklidere",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kahvalti#sobali-kosk-tunali-kavaklidere",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tunali-k#sobali-kosk-tunali-kavaklidere",
+        "url": "https://yemek.com/tunali-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "yagmurlu-gun",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Serpme Kahvaltı"
+    ],
+    "summary": "Kavaklıdere’de sobalı eski ev atmosferinde menemen ve pişili serpme kahvaltı.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "John F. Kennedy Caddesi No:31, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90672,
+      "lng": 32.86403
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sobal%C4%B1%20K%C3%B6%C5%9Fk%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "cafe-bien-bestekar",
+    "city": "ankara",
+    "name": "Cafe Bien",
+    "slug": "cafe-bien-bestekar",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4621621597",
+        "url": "https://www.openstreetmap.org/node/4621621597",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4621621597",
+        "url": "https://www.openstreetmap.org/node/4621621597",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "alkollu",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Kafe-Bar",
+      "Bistro"
+    ],
+    "summary": "Bestekar ile Bülten Sokak arasında yıllardır akşamları dolan, gündüz kafe gece bar havasındaki köklü mekân.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Bestekar Sok. No:80 (girişi Bülten Sok.), Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90705,
+      "lng": 32.85963
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Bien%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "cafe-botanica-barbaros",
+    "city": "ankara",
+    "name": "Cafe Botanica",
+    "slug": "cafe-botanica-barbaros",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/1706179745",
+        "url": "https://www.openstreetmap.org/node/1706179745",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/1706179745",
+        "url": "https://www.openstreetmap.org/node/1706179745",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras",
+      "date-uygun",
+      "romantik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Bahçeli Kafe",
+      "Pizza & Burger"
+    ],
+    "summary": "Bitkilerle dolu bahçesi ve eskitme dekoruyla pizza, makarna ve cheesecake sunan bahçe kafe.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Billur Sok. No:5/1, Barbaros, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90464,
+      "lng": 32.86229
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 09:00-24:00",
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Botanica%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "holly-stone-performance-hall",
+    "city": "ankara",
+    "name": "Holly Stone Performance Hall",
+    "slug": "holly-stone-performance-hall",
+    "sources": [
+      {
+        "source": "gece-rehberi",
+        "externalId": "holly-stone-performance-hall",
+        "url": "https://www.gecenerdeyiz.com/mekanlar/ankara/holly-stone-performance-hall-ankara-13y3bd",
+        "fetchedAt": "2026-12-10T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T10:00:00Z",
+    "lastSeen": "2026-12-10T10:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Konser Salonu",
+      "Canlı Müzik",
+      "Rock"
+    ],
+    "summary": "Rap, rock ve alternatif konserlerin sahnesi; 18 yaş sınırı var.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Büklüm Caddesi, Tunalı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9076,
+      "lng": 32.8626
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Holly%20Stone%20Performance%20Hall%20B%C3%BCkl%C3%BCm%20Caddesi%2C%20Tunal%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "kitir-tunali",
+    "city": "ankara",
+    "name": "Kıtır",
+    "slug": "kitir-tunali",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/1706279072",
+        "url": "https://www.openstreetmap.org/node/1706279072",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/1706279072",
+        "url": "https://www.openstreetmap.org/node/1706279072",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "alkollu",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Gastropub",
+      "Bira & Atıştırmalık"
+    ],
+    "summary": "Tunalı’da kızartma tabakları, geniş bira seçkisi ve rock müziğiyle kuşaklar boyu sevilen gastropub.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Tunalı Hilmi Cad., Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90263,
+      "lng": 32.86008
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 12:00-00:00",
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=K%C4%B1t%C4%B1r%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "koala-cafe-bulten-sokak",
+    "city": "ankara",
+    "name": "Koala Café",
+    "slug": "koala-cafe-bulten-sokak",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/6315712786",
+        "url": "https://www.openstreetmap.org/node/6315712786",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/6315712786",
+        "url": "https://www.openstreetmap.org/node/6315712786",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "evcil-hayvan",
+      "bahce-teras",
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Bahçeli Kafe"
+    ],
+    "summary": "Ağaç altındaki dış masaları ve evcil hayvan dostu tavrıyla Bülten Sokak’ta küçük, sade bir kahveci.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Bülten Sok. No:21/C, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90678,
+      "lng": 32.86187
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 10:00-23:00",
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "outdoor": true,
+      "pets": true,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Koala%20Caf%C3%A9%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "la-gioia-tahran",
+    "city": "ankara",
+    "name": "La Gioia",
+    "slug": "la-gioia-tahran",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4739267240",
+        "url": "https://www.openstreetmap.org/node/4739267240",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4739267240",
+        "url": "https://www.openstreetmap.org/node/4739267240",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "romantik",
+      "misafir-icin",
+      "bahce-teras",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Pizza",
+      "Makarna"
+    ],
+    "summary": "Risotto, pizza ve tiramisuyla öne çıkan, dış masaları olan İtalyan restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Tahran Cad. No:2, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90061,
+      "lng": 32.86251
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=La%20Gioia%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "meshur-ozcelik-aspava-tunali-kavaklidere",
+    "city": "ankara",
+    "name": "Meşhur Özçelik Aspava",
+    "slug": "meshur-ozcelik-aspava-tunali-kavaklidere",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-lezzet#meshur-ozcelik-aspava-tunali-kavaklidere",
+        "url": "https://yemek.com/ankara-lezzetleri/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "mg-kebap#meshur-ozcelik-aspava-tunali-kavaklidere",
+        "url": "https://www.milligazete.com.tr/ankaradaki-en-iyi-10-kebapci",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#meshur-ozcelik-aspava-tunali-kavaklidere",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4620215909",
+        "url": "https://www.openstreetmap.org/node/4620215909",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4620215909",
+        "url": "https://www.openstreetmap.org/node/4620215909",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "ekonomik",
+      "gece-acik",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Aspava",
+      "Döner",
+      "Dürüm"
+    ],
+    "summary": "Küçükesat’ta soslu soğanlı dürüm ve bol ikramıyla aspava kültürünün en çok önerilen temsilcilerinden.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Belligün Caddesi No:10, Muhsin Ertuğrul Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90656,
+      "lng": 32.86927
+    },
+    "priceLevel": 1,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20%C3%96z%C3%A7elik%20Aspava%20Muhsin%20Ertu%C4%9Frul%20Mahallesi%20Ankara",
+      "website": "https://ozcelikaspava.com/"
+    }
+  },
+  {
+    "id": "padam-coffee-shop-kavaklidere",
+    "city": "ankara",
+    "name": "Padam Coffee Shop",
+    "slug": "padam-coffee-shop-kavaklidere",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/5492875922",
+        "url": "https://www.openstreetmap.org/node/5492875922",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/5492875922",
+        "url": "https://www.openstreetmap.org/node/5492875922",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "sessiz-calisma",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Kitap & Kahve"
+    ],
+    "summary": "Atatürk Bulvarı üzerinde kitabevi komşusu, ev yapımı tatlılarıyla sakin bir kahve durağı.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Atatürk Blv. No:237/16, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9027,
+      "lng": 32.85961
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Padam%20Coffee%20Shop%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "sardunya-bulten-sokak",
+    "city": "ankara",
+    "name": "Sardunya",
+    "slug": "sardunya-bulten-sokak",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/1706181788",
+        "url": "https://www.openstreetmap.org/node/1706181788",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/1706181788",
+        "url": "https://www.openstreetmap.org/node/1706181788",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras",
+      "date-uygun",
+      "tek-basina",
+      "gece-acik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Bahçeli Kafe",
+      "Kafe-Restoran"
+    ],
+    "summary": "Bülten Sokak’ın ilk mekânlarından; küçük bahçesinde kahve ve ev usulü yemeklerle sakin bir mola.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Bülten Sok. No:21, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90662,
+      "lng": 32.86213
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Sa 11:30-23:00; Su 00:00-22:00",
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "outdoor": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sardunya%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
+      "website": "https://www.cafesardunya.com/",
+      "menu": "https://www.cafesardunya.com/menu"
+    }
+  },
+  {
+    "id": "lungo-espresso-bar-bulten",
+    "city": "ankara",
+    "name": "Lungo Espresso Bar",
+    "slug": "lungo-espresso-bar-bulten",
+    "sources": [
+      {
+        "source": "yemek.com",
+        "externalId": "bulten-sokak",
+        "url": "https://yemek.com/ankara-bulten-sokak-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Espresso Bar",
+      "Demleme Kahve"
+    ],
+    "summary": "Bülten Sokak’ta personelin önerisiyle demleme kahve seçilebilen küçük espresso barı; smoothie ve çay da var.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Bülten Sok. No:26, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9067,
+      "lng": 32.8619
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Lungo%20Espresso%20Bar%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "sobali-kosk-kennedy",
+    "city": "ankara",
+    "name": "Sobalı Köşk",
+    "slug": "sobali-kosk-kennedy",
+    "sources": [
+      {
+        "source": "yemek.com",
+        "externalId": "ankara-kahvalti#sobali-kosk-kennedy",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "yagmurlu-gun",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahvaltı",
+      "Ev Usulü"
+    ],
+    "summary": "Eski bir evde, kışın yanan sobası başında acuka, pişi ve menemenle uzun kahvaltılar yapılan sıcak bir köşk.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "John F. Kennedy Cad. No:31/E, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90928,
+      "lng": 32.86082
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sobal%C4%B1%20K%C3%B6%C5%9Fk%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    }
+  },
+  {
+    "id": "corvus-pub-tunali-kavaklidere",
+    "city": "ankara",
+    "name": "Corvus Pub",
+    "slug": "corvus-pub-tunali-kavaklidere",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-bar#corvus-pub-tunali-kavaklidere",
+        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "onedio#corvus-pub-tunali-kavaklidere",
+        "url": "https://onedio.com/haber/ankara-gri-bir-memur-sehri-diye-hayiflananlara-ozel-17-mekan-onerisi-572286",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4617561925",
+        "url": "https://www.openstreetmap.org/node/4617561925",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4617561925",
+        "url": "https://www.openstreetmap.org/node/4617561925",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Pub"
+    ],
+    "summary": "Bestekar’da üniversiteli kalabalığın uğrak yeri; birkaç bira ve tanıdık yüzler için.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Bestekar Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90674,
+      "lng": 32.86018
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Corvus%20Pub%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "ayvaz-ege-den-tunali-kavaklidere",
+    "city": "ankara",
+    "name": "Ayvaz Ege’den",
+    "slug": "ayvaz-ege-den-tunali-kavaklidere",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-meyhane#ayvaz-ege-den-tunali-kavaklidere",
+        "url": "https://yemek.com/ankara-meyhaneleri/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4626474032",
+        "url": "https://www.openstreetmap.org/node/4626474032",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Ege Mutfağı"
+    ],
+    "summary": "Tunalı’da Ege otlu mezeleri ve balıkla akşamı uzatan meyhane.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Tunus Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90415,
+      "lng": 32.85983
+    },
+    "priceLevel": 3,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayvaz%20Ege%E2%80%99den%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    }
+  },
+  {
     "id": "bolulu-hasan-usta-tunali-tunali-kavaklidere",
     "city": "ankara",
     "name": "Bolulu Hasan Usta Tunalı",
@@ -1625,7 +1815,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1650,7 +1840,7 @@
       "lng": 32.86095
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1690,7 +1880,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1715,7 +1905,7 @@
       "lng": 32.86839
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1754,7 +1944,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -1780,7 +1970,7 @@
       "lng": 32.86126
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1821,7 +2011,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1845,7 +2035,7 @@
       "lng": 32.85981
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1885,7 +2075,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1908,7 +2098,7 @@
       "lng": 32.8623
     },
     "priceLevel": 3,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1918,62 +2108,6 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Varuna%20Gezgin%20Barbaros%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "ayvaz-ege-den-tunali-kavaklidere",
-    "city": "ankara",
-    "name": "Ayvaz Ege’den",
-    "slug": "ayvaz-ege-den-tunali-kavaklidere",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-meyhane#ayvaz-ege-den-tunali-kavaklidere",
-        "url": "https://yemek.com/ankara-meyhaneleri/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4626474032",
-        "url": "https://www.openstreetmap.org/node/4626474032",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "date-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Meyhane",
-      "Ege Mutfağı"
-    ],
-    "summary": "Tunalı’da Ege otlu mezeleri ve balıkla akşamı uzatan meyhane.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Tunus Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90415,
-      "lng": 32.85983
-    },
-    "priceLevel": 3,
-    "score": 86,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayvaz%20Ege%E2%80%99den%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
     }
   }
 ]

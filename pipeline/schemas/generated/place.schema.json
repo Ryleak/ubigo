@@ -228,6 +228,60 @@
       },
       "required": ["googleMaps"],
       "additionalProperties": false
+    },
+    "offers": {
+      "maxItems": 6,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": ["fix-menu", "kampanya"]
+          },
+          "title": {},
+          "price": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 100000
+          },
+          "priceMax": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 100000
+          },
+          "unit": {
+            "type": "string",
+            "const": "kisi"
+          },
+          "drink": {
+            "type": "string",
+            "enum": ["dahil", "haric", "kendin-getir"]
+          },
+          "days": {},
+          "includes": {},
+          "sourceName": {},
+          "sourceUrl": {},
+          "priceDate": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          },
+          "validUntil": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+          },
+          "match": {
+            "minItems": 1,
+            "maxItems": 3,
+            "type": "array",
+            "items": {}
+          }
+        },
+        "required": ["kind", "title", "sourceName", "sourceUrl", "priceDate"],
+        "additionalProperties": false
+      }
     }
   },
   "required": [

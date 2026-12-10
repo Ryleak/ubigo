@@ -21,6 +21,7 @@
     "data:validate": "pnpm --filter @ubigo/pipeline validate-data",
     "schemas:generate": "pnpm --filter @ubigo/pipeline generate-schemas",
     "pipeline:places": "pnpm --filter @ubigo/pipeline run:places",
+    "pipeline:offers": "pnpm --filter @ubigo/pipeline run:offers",
     "pipeline:events": "pnpm --filter @ubigo/pipeline run:events",
     "pipeline:cinema": "pnpm --filter @ubigo/pipeline run:cinema",
     "pipeline:weather": "pnpm --filter @ubigo/pipeline run:weather",

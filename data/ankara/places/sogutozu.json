@@ -1,5 +1,124 @@
 [
   {
+    "id": "kupeli-meyhane-maidan",
+    "city": "ankara",
+    "name": "Küpeli Meyhane",
+    "slug": "kupeli-meyhane-maidan",
+    "sources": [
+      {
+        "source": "gece-rehberi",
+        "externalId": "kupeli-meyhane-maidan",
+        "url": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
+        "fetchedAt": "2026-12-10T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T10:00:00Z",
+    "lastSeen": "2026-12-10T10:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "grup-uygun",
+      "bahce-teras"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Teras"
+    ],
+    "summary": "Maidan’da terası olan, mezeleriyle anılan, sohbetlik meyhane.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "2118. Cadde, Maidan, Mustafa Kemal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90977,
+      "lng": 32.76463
+    },
+    "priceLevel": 3,
+    "score": 88,
+    "badges": [
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=K%C3%BCpeli%20Meyhane%202118.%20Cadde%2C%20Maidan%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/kupelimeyhane"
+    },
+    "offers": [
+      {
+        "kind": "fix-menu",
+        "title": "Fix menü",
+        "price": 1500,
+        "priceMax": 3000,
+        "unit": "kisi",
+        "includes": "Fiyat şubeye göre değişiyor",
+        "sourceName": "PlumeMag",
+        "sourceUrl": "https://www.plumemag.com/ankara-yeni-nesil-meyhaneler/",
+        "priceDate": "2026-06-13",
+        "match": [
+          "@kupelimeyhane",
+          "fix menü fiyatları"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "if-performance-hall-tepe-prime",
+    "city": "ankara",
+    "name": "IF Performance Hall Tepe Prime",
+    "slug": "if-performance-hall-tepe-prime",
+    "sources": [
+      {
+        "source": "gece-rehberi",
+        "externalId": "if-performance-hall-tepe-prime",
+        "url": "https://www.gecenerdeyiz.com/mekanlar/ankara/if-performance-hall-tepe-prime-dk0d9e",
+        "fetchedAt": "2026-12-10T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T10:00:00Z",
+    "lastSeen": "2026-12-10T10:00:00Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Konser Salonu",
+      "Canlı Müzik"
+    ],
+    "summary": "Eskişehir Yolu tarafında konser ve parti geceleri yapılan sahne.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "Tepe Prime, Mustafa Kemal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9086,
+      "lng": 32.7552
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=IF%20Performance%20Hall%20Tepe%20Prime%20Tepe%20Prime%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://www.ifperformance.com/"
+    }
+  },
+  {
     "id": "paribu-cineverse-cepa",
     "city": "ankara",
     "name": "Paribu Cineverse Cepa",
@@ -20,7 +139,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -78,7 +197,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T11:14:13.037Z",
     "status": "active",
     "tags": [
       "date-uygun",

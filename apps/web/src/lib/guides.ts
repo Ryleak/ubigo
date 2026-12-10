@@ -1,6 +1,7 @@
 import { ankaraEvents, ankaraNeighborhoods, ankaraPlaces, type PlaceItem } from './data';
 import { getIstanbulDateKey, getWeekendDateKeys, type EventItem, type EventType } from './events';
 import { liveEvents } from './live';
+import { lowestFixMenuPrice } from './offers';
 
 /** Arama motorundan gelen aramaya karşılık gelen rehber sayfası (`/ankara/rehber/[slug]/`). */
 export interface GuideDef {
@@ -16,6 +17,8 @@ export interface GuideDef {
   more: { path: string; label: string };
   places?: (p: PlaceItem) => boolean;
   events?: (e: EventItem, now: Date) => boolean;
+  /** Varsayılan sıra skordur. */
+  sort?: (a: PlaceItem, b: PlaceItem) => number;
 }
 
 /** Bundan az mekanı olan semt için sayfa açılmaz (boş sayfa arama sonucuna girmesin). */
@@ -153,6 +156,37 @@ const THEME_GUIDES: GuideDef[] = [
     places: (p) => p.category === 'gece-hayati',
   },
   {
+    slug: 'fix-menu-fiyatlari',
+    title: 'Ankara’da fix menü fiyatları',
+    seoTitle: 'Ankara Fix Menü Fiyatları: Meyhane ve Restoranlar',
+    lede: 'Kişi başı fiyatı bilinen fix menülü meyhane ve restoranlar, ucuzdan pahalıya.',
+    group: 'mekan',
+    popular: true,
+    more: { path: 'kesfet/?kategori=gece-hayati&etiket=fix-menu', label: 'Keşfet’te filtrele' },
+    places: (p) => lowestFixMenuPrice(p.offers) !== undefined,
+    sort: (a, b) => (lowestFixMenuPrice(a.offers) ?? 0) - (lowestFixMenuPrice(b.offers) ?? 0),
+  },
+  {
+    slug: 'dans-edilecek-yerler',
+    title: 'Ankara’da dans edilecek yerler',
+    seoTitle: 'Ankara Gece Kulüpleri ve Dans Edilecek Yerler',
+    lede: 'Gece kulüpleri, DJ geceleri, salsa ve bachata yapılan mekanlar.',
+    group: 'mekan',
+    popular: true,
+    more: { path: 'kesfet/?kategori=gece-hayati&etiket=dans', label: 'Keşfet’te filtrele' },
+    places: (p) => p.category === 'gece-hayati' && tagged('dans')(p),
+  },
+  {
+    slug: 'canli-muzik-mekanlari',
+    title: 'Ankara’da canlı müzik mekanları',
+    seoTitle: 'Ankara Canlı Müzik Mekanları: Fasıl, Rock, Caz',
+    lede: 'Fasıl, rock, caz ve akustik: canlı müzik dinlenecek meyhane, bar ve sahneler.',
+    group: 'mekan',
+    popular: true,
+    more: { path: 'kesfet/?kategori=gece-hayati&etiket=canli-muzik', label: 'Keşfet’te filtrele' },
+    places: (p) => p.category === 'gece-hayati' && tagged('canli-muzik')(p),
+  },
+  {
     slug: 'arkadasla-gidilecek-mekanlar',
     title: 'Ankara’da arkadaşlarla gidilecek yerler',
     seoTitle: 'Ankara’da Arkadaşlarla Gidilecek Yerler',
@@ -197,7 +231,7 @@ export const GUIDE_GROUP_LABELS: Record<GuideDef['group'], string> = {
 
 export function getGuidePlaces(guide: GuideDef): PlaceItem[] {
   if (!guide.places) return [];
-  return ankaraPlaces.filter(guide.places).sort((a, b) => b.score - a.score);
+  return ankaraPlaces.filter(guide.places).sort(guide.sort ?? ((a, b) => b.score - a.score));
 }
 
 /** Tarihe göre; günlere yayılan kayıtlar (sergi) sonda. */
