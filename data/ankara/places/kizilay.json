@@ -1,75 +1,5 @@
 [
   {
-    "id": "babel-pub-kizilay",
-    "city": "ankara",
-    "name": "Babel Pub",
-    "slug": "babel-pub-kizilay",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-bar#babel-pub-kizilay",
-        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-kizbar#babel-pub-kizilay",
-        "url": "https://eksisozluk.com/kizilaydaki-barlar--5127860",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4621807654",
-        "url": "https://www.openstreetmap.org/node/4621807654",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4621807654",
-        "url": "https://www.openstreetmap.org/node/4621807654",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "evcil-hayvan",
-      "gizli-cevher",
-      "ekonomik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Pub"
-    ],
-    "summary": "Konur Sokak’ta kedili ortamı ve renkli birasıyla anılan Kızılay pub’ı.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Konur Sokağı No:7, Meşrutiyet Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91898,
-      "lng": 32.85619
-    },
-    "priceLevel": 1,
-    "score": 97,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Babel%20Pub%20Me%C5%9Frutiyet%20Mahallesi%20Ankara"
-    }
-  },
-  {
     "id": "buyulu-fener-sinemasi-kizilay",
     "city": "ankara",
     "name": "Büyülü Fener Sineması (Kızılay)",
@@ -90,7 +20,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -128,627 +58,6 @@
     }
   },
   {
-    "id": "verte-coffee-house-kizilay",
-    "city": "ankara",
-    "name": "Verte Coffee House",
-    "slug": "verte-coffee-house-kizilay",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/14112675401",
-        "url": "https://www.openstreetmap.org/node/14112675401",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/14112675401",
-        "url": "https://www.openstreetmap.org/node/14112675401",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "sessiz-calisma",
-      "tek-basina",
-      "alkolsuz",
-      "bahce-teras",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahve",
-      "Cold Brew",
-      "Tatlı"
-    ],
-    "summary": "Kızılay’ın kalabalığından uzak sakin bir sokakta cold brew, latte ve sıcak çikolata durağı.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Sümer 2. Cad. No:24/A, Kızılay, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92245,
-      "lng": 32.85027
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 08:00-23:00",
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "outdoor": true,
-      "wifi": true,
-      "workFriendly": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Verte%20Coffee%20House%20K%C4%B1z%C4%B1lay%20Ankara",
-      "website": "https://www.vertecoffeehouse.com/",
-      "instagram": "https://www.instagram.com/vertecoffeehouse",
-      "menu": "https://www.vertecoffeehouse.com/menu"
-    }
-  },
-  {
-    "id": "always-rock-bar-kizilay",
-    "city": "ankara",
-    "name": "Always Rock Bar",
-    "slug": "always-rock-bar-kizilay",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-always",
-        "url": "https://eksisozluk.com/always-rock--1962264",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/12081392355",
-        "url": "https://www.openstreetmap.org/node/12081392355",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/12081392355",
-        "url": "https://www.openstreetmap.org/node/12081392355",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "ekonomik",
-      "gizli-cevher",
-      "grup-uygun",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Rock Bar"
-    ],
-    "summary": "Grup fotoğraflarıyla bezeli, sohbet edilebilecek kadar sakin ve hesaplı rock barı.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "İnkılap Sokağı No:5/11, Cumhuriyet Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92269,
-      "lng": 32.85607
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 11:30-01:30",
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Always%20Rock%20Bar%20Cumhuriyet%20Mahallesi%20Ankara",
-      "instagram": "https://www.instagram.com/alwaysrockbar"
-    }
-  },
-  {
-    "id": "backhouse-grunge-rock-bar-kizilay",
-    "city": "ankara",
-    "name": "Backhouse Grunge & Rock Bar",
-    "slug": "backhouse-grunge-rock-bar-kizilay",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "ct-night#backhouse-grunge-rock-bar-kizilay",
-        "url": "https://theculturetrip.com/europe/turkey/articles/after-dark-ankaras-best-nightlife-venues",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/11160806107",
-        "url": "https://www.openstreetmap.org/node/11160806107",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/11160806107",
-        "url": "https://www.openstreetmap.org/node/11160806107",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "gizli-cevher",
-      "ekonomik",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Rock Bar"
-    ],
-    "summary": "İnkılap Sokak’ta grunge ve rock çalan küçük bar.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "İnkılap Sokağı No:5, Cumhuriyet Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92275,
-      "lng": 32.85603
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 12:00-01:00",
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true,
-      "wifi": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Backhouse%20Grunge%20%26%20Rock%20Bar%20Cumhuriyet%20Mahallesi%20Ankara",
-      "instagram": "https://www.instagram.com/backhouserockbar"
-    }
-  },
-  {
-    "id": "dr-falafel-kizilay",
-    "city": "ankara",
-    "name": "Dr. Falafel",
-    "slug": "dr-falafel-kizilay",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-islak",
-        "url": "https://yemek.com/ankarada-en-iyi-islak-hamburger-nerede-yenir/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/11111467704",
-        "url": "https://www.openstreetmap.org/node/11111467704",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/11111467704",
-        "url": "https://www.openstreetmap.org/node/11111467704",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "tek-basina",
-      "gizli-cevher",
-      "alkolsuz",
-      "bahce-teras",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Vegan",
-      "Falafel",
-      "Islak Burger"
-    ],
-    "summary": "Kızılay’da falafel dürümü ve vegan ıslak burgeriyle ucuz ve doyurucu bir durak.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Selanik Caddesi No:66/B, Meşrutiyet Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91735,
-      "lng": 32.85757
-    },
-    "priceLevel": 1,
-    "openingHours": "Su-Th 12:00-22:00; Fr-Sa 12:00-23:30",
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "outdoor": true,
-      "alcohol": false,
-      "wifi": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Dr.%20Falafel%20Me%C5%9Frutiyet%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "hypatia-kutuphane-kafe-kizilay",
-    "city": "ankara",
-    "name": "Hypatia Kütüphane Kafe",
-    "slug": "hypatia-kutuphane-kafe-kizilay",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "nomax#hypatia-kutuphane-kafe-kizilay",
-        "url": "https://nomax.app/ankara/cafes/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/12282012601",
-        "url": "https://www.openstreetmap.org/node/12282012601",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/12282012601",
-        "url": "https://www.openstreetmap.org/node/12282012601",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "sessiz-calisma",
-      "tek-basina",
-      "gizli-cevher",
-      "alkolsuz",
-      "yagmurlu-gun",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kitap Kafe",
-      "Ders Çalışma"
-    ],
-    "summary": "Kızılay’da raflarla çevrili, ders çalışmaya ve kitap okumaya uygun kütüphane kafe.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Bayındır Sokağı, Kocatepe Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.918,
-      "lng": 32.85912
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-We 10:00-23:00; Th-Su 09:00-23:00",
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false,
-      "wifi": true,
-      "workFriendly": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hypatia%20K%C3%BCt%C3%BCphane%20Kafe%20Kocatepe%20Mahallesi%20Ankara",
-      "instagram": "https://www.instagram.com/hypatiakutuphanecafe"
-    }
-  },
-  {
-    "id": "kafka-bar-bistro-tunus-bestekar",
-    "city": "ankara",
-    "name": "Kafka Bar & Bistro",
-    "slug": "kafka-bar-bistro-tunus-bestekar",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "ct-night#kafka-bar-bistro-tunus-bestekar",
-        "url": "https://theculturetrip.com/europe/turkey/articles/after-dark-ankaras-best-nightlife-venues",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/6908297127",
-        "url": "https://www.openstreetmap.org/node/6908297127",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/6908297127",
-        "url": "https://www.openstreetmap.org/node/6908297127",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "grup-uygun",
-      "alkollu",
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Bar",
-      "Bistro"
-    ],
-    "summary": "Meşrutiyet’in ara sokağında öğrenci dostu fiyatları ve bira-meze kombinleriyle bilinen salaş bar-bistro.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Olgunlar Sok. No:9/A, Meşrutiyet, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91517,
-      "lng": 32.85736
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 10:00-01:00",
-    "score": 93,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kafka%20Bar%20%26%20Bistro%20K%C4%B1z%C4%B1lay%20Ankara"
-    }
-  },
-  {
-    "id": "kitapca-kizilay",
-    "city": "ankara",
-    "name": "Kitapça",
-    "slug": "kitapca-kizilay",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kizilay-k",
-        "url": "https://yemek.com/kizilay-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/9320777722",
-        "url": "https://www.openstreetmap.org/node/9320777722",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/9320777722",
-        "url": "https://www.openstreetmap.org/node/9320777722",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "sessiz-calisma",
-      "evcil-hayvan",
-      "gizli-cevher",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kitap Kafe",
-      "Kahvaltı"
-    ],
-    "summary": "Kızılay’da kedili bahçesi ve pratik kahvaltısıyla kitap kafe.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Bayındır Sokağı No:50/A, Kocatepe Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91899,
-      "lng": 32.8586
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 10:00-23:00",
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "pets": true,
-      "alcohol": false,
-      "wifi": true,
-      "workFriendly": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kitap%C3%A7a%20Kocatepe%20Mahallesi%20Ankara",
-      "instagram": "https://www.instagram.com/kitapcakafe"
-    }
-  },
-  {
-    "id": "net-piknik-kizilay",
-    "city": "ankara",
-    "name": "Net Piknik",
-    "slug": "net-piknik-kizilay",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-meyhane#net-piknik-kizilay",
-        "url": "https://yemek.com/ankara-meyhaneleri/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4119001400",
-        "url": "https://www.openstreetmap.org/node/4119001400",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4119001400",
-        "url": "https://www.openstreetmap.org/node/4119001400",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/14189785102",
-        "url": "https://www.openstreetmap.org/node/14189785102",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "grup-uygun",
-      "ekonomik",
-      "gece-acik",
-      "gizli-cevher"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Meyhane",
-      "Ocakbaşı"
-    ],
-    "summary": "Kızılay’ın göbeğinde ocakbaşı ile meyhane sofrasını birleştiren, uzun yıllardır ayakta kalmış salaş adres.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "İnkılap Sokağı, Cumhuriyet Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92228,
-      "lng": 32.85592
-    },
-    "priceLevel": 2,
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Net%20Piknik%20Cumhuriyet%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "oz-kafeterya-kayseri-manticisi-kizilay",
-    "city": "ankara",
-    "name": "Öz Kafeterya Kayseri Mantıcısı",
-    "slug": "oz-kafeterya-kayseri-manticisi-kizilay",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-manti#oz-kafeterya-kayseri-manticisi-kizilay",
-        "url": "https://yemek.com/ankaranin-en-iyi-manticilari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/14155694801",
-        "url": "https://www.openstreetmap.org/node/14155694801",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/14155694801",
-        "url": "https://www.openstreetmap.org/node/14155694801",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "gizli-cevher",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Mantı",
-      "Gözleme"
-    ],
-    "summary": "Sakarya Caddesi’nde Kayseri mantısı ve bazlamayla yıllardır ayakta kalan küçük mantıcı.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Sakarya Caddesi No:19, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9225,
-      "lng": 32.85708
-    },
-    "priceLevel": 1,
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96z%20Kafeterya%20Kayseri%20Mant%C4%B1c%C4%B1s%C4%B1%20K%C4%B1z%C4%B1lay%20Ankara"
-    }
-  },
-  {
     "id": "tavukcu-meyhane-kizilay",
     "city": "ankara",
     "name": "Tavukçu Lokantası & Meyhane",
@@ -763,7 +72,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -822,7 +131,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -859,169 +168,20 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Jolly%20Joker%20Ankara%20K%C4%B1z%C4%B1lay%20Ankara"
-    }
-  },
-  {
-    "id": "rumeli-iskembecisi-kizilay",
-    "city": "ankara",
-    "name": "Rumeli İşkembecisi",
-    "slug": "rumeli-iskembecisi-kizilay",
-    "sources": [
+    },
+    "offers": [
       {
-        "source": "forum-eksisozluk",
-        "externalId": "e-yemek#rumeli-iskembecisi-kizilay",
-        "url": "https://eksisozluk.com/ankaranin-en-iyi-yemek-mekanlari--2963033",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-corba#rumeli-iskembecisi-kizilay",
-        "url": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
+        "kind": "kampanya",
+        "title": "Yılbaşı gecesi: Redd",
+        "price": 2850,
+        "unit": "kisi",
+        "days": "31 Aralık gecesi",
+        "sourceName": "karekod.org",
+        "sourceUrl": "https://www.karekod.org/blog/yilbasi-mekan-fiyatlari/",
+        "priceDate": "2026-12-05",
+        "validUntil": "2026-12-31"
       }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "gece-acik",
-      "ekonomik",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "İşkembe",
-      "Çorba"
-    ],
-    "summary": "1945’ten beri işkembe ve paça çorbasıyla gece gündüz açık tarihi çorbacı.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Bayındır 1 Sokağı No:25, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92237,
-      "lng": 32.85685
-    },
-    "priceLevel": 1,
-    "score": 90,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rumeli%20%C4%B0%C5%9Fkembecisi%20K%C4%B1z%C4%B1lay%20Ankara"
-    }
-  },
-  {
-    "id": "neo-foods-kizilay",
-    "city": "ankara",
-    "name": "Neo Foods",
-    "slug": "neo-foods-kizilay",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tatli#neo-foods-kizilay",
-        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "tek-basina",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Tatlı",
-      "Pastel de Nata"
-    ],
-    "summary": "Kumrular’da nata ve stroopwafel gibi farklı tatlılarla küçük tatlı durağı.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Kumrular Caddesi No:6, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92043,
-      "lng": 32.84973
-    },
-    "priceLevel": 1,
-    "score": 89,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Neo%20Foods%20K%C4%B1z%C4%B1lay%20Ankara"
-    }
-  },
-  {
-    "id": "urfali-hayrag-in-yeri-kizilay",
-    "city": "ankara",
-    "name": "Urfalı Hayrağ’ın Yeri",
-    "slug": "urfali-hayrag-in-yeri-kizilay",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kebap#urfali-hayrag-in-yeri-kizilay",
-        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "ekonomik",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Urfa Kebabı",
-      "Ciğer"
-    ],
-    "summary": "Kızılay’ın ara sokağında acılı Urfa usulü kebaplarıyla bilinen küçük ocakbaşı.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Bayındır 1 Sokağı No:9, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92237,
-      "lng": 32.85685
-    },
-    "priceLevel": 2,
-    "score": 89,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Urfal%C4%B1%20Hayra%C4%9F%E2%80%99%C4%B1n%20Yeri%20K%C4%B1z%C4%B1lay%20Ankara"
-    }
+    ]
   },
   {
     "id": "vegan-dukkan-kizilay",
@@ -1038,7 +198,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1100,7 +260,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1153,7 +313,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1203,7 +363,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -1243,71 +403,6 @@
     }
   },
   {
-    "id": "antakya-efsanesi-kizilay",
-    "city": "ankara",
-    "name": "Antakya Efsanesi",
-    "slug": "antakya-efsanesi-kizilay",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tavuk#antakya-efsanesi-kizilay",
-        "url": "https://yemek.com/ankarada-tavuk-doner-nerede-yenir/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/9320777752",
-        "url": "https://www.openstreetmap.org/node/9320777752",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/9320777752",
-        "url": "https://www.openstreetmap.org/node/9320777752",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Hatay Mutfağı",
-      "Tavuk Döner",
-      "Künefe"
-    ],
-    "summary": "Kızılay’da Antakya usulü dürüm, humus ve künefeyle doyurucu durak.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Meşrutiyet Caddesi No:28B, Kocatepe Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91833,
-      "lng": 32.85869
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Fr 11:00-22:30; Sa,Su 12:00-22:30",
-    "score": 87,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Antakya%20Efsanesi%20Kocatepe%20Mahallesi%20Ankara"
-    }
-  },
-  {
     "id": "rumeli-iskembe-corba-kizilay",
     "city": "ankara",
     "name": "Gece İşkembe & Kelle Paça Salonu",
@@ -1322,7 +417,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -1362,6 +457,1100 @@
     }
   },
   {
+    "id": "sakarya-balik-ekmek-kizilay",
+    "city": "ankara",
+    "name": "Sakarya Caddesi Midye & Balık Ekmek",
+    "slug": "sakarya-balik-ekmek-kizilay",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "sakarya-balik-ekmek-kizilay",
+        "url": "https://www.google.com/maps/search/?api=1&query=Sakarya%20Caddesi%20Midye%20%26%20Bal%C4%B1k%20Ekmek%20K%C4%B1z%C4%B1lay%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Sokak Lezzeti",
+      "Balık"
+    ],
+    "summary": "Kızılay’ın ikonik sokak enerjisi: sıcak ızgara balık-ekmek, midye dolma ve şalgam.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Sakarya Cad. Kızılay, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9219,
+      "lng": 32.8568
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 11:00-01:00",
+    "score": 86,
+    "badges": [
+      "mahalle-favorisi",
+      "yeni"
+    ],
+    "features": {
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sakarya%20Caddesi%20Midye%20%26%20Bal%C4%B1k%20Ekmek%20K%C4%B1z%C4%B1lay%20Ankara"
+    }
+  },
+  {
+    "id": "babel-pub-kizilay",
+    "city": "ankara",
+    "name": "Babel Pub",
+    "slug": "babel-pub-kizilay",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-bar#babel-pub-kizilay",
+        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-kizbar#babel-pub-kizilay",
+        "url": "https://eksisozluk.com/kizilaydaki-barlar--5127860",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4621807654",
+        "url": "https://www.openstreetmap.org/node/4621807654",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4621807654",
+        "url": "https://www.openstreetmap.org/node/4621807654",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "evcil-hayvan",
+      "gizli-cevher",
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Pub"
+    ],
+    "summary": "Konur Sokak’ta kedili ortamı ve renkli birasıyla anılan Kızılay pub’ı.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Konur Sokağı No:7, Meşrutiyet Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91898,
+      "lng": 32.85619
+    },
+    "priceLevel": 1,
+    "score": 84,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Babel%20Pub%20Me%C5%9Frutiyet%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "nefes-bar-sakarya",
+    "city": "ankara",
+    "name": "Nefes Bar",
+    "slug": "nefes-bar-sakarya",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14226193504",
+        "url": "https://www.openstreetmap.org/node/14226193504",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "gece-rehberi",
+        "externalId": "nefes-bar-sakarya",
+        "url": "https://tripuck.com/blog/ankara-gece-hayati/",
+        "fetchedAt": "2026-12-10T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T10:00:00Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Bar",
+      "Canlı Müzik",
+      "Türkü"
+    ],
+    "summary": "Sakarya’da pop, rock ve akustik sahne; bazı akşamlar türkü ve halay gecesi.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Sakarya Caddesi No:25/A, Kızılay, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.922828,
+      "lng": 32.858141
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nefes%20Bar%20Sakarya%20Caddesi%20No%3A25%2FA%2C%20K%C4%B1z%C4%B1lay%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "nil-rock-bar-kizilay",
+    "city": "ankara",
+    "name": "Nil Rock Bar",
+    "slug": "nil-rock-bar-kizilay",
+    "sources": [
+      {
+        "source": "gece-rehberi",
+        "externalId": "nil-rock-bar-kizilay",
+        "url": "https://www.ankaraeniyi.com/en-iyi-ankara-mekanlari/",
+        "fetchedAt": "2026-12-10T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T10:00:00Z",
+    "lastSeen": "2026-12-10T10:00:00Z",
+    "updatedAt": "2026-12-10T10:00:00Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Rock Bar",
+      "Canlı Müzik"
+    ],
+    "summary": "Konur Sokak’ta sahne programı olan rock bar.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Konur Sokak No:31/10, Ertuğ İş Merkezi, Kızılay, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9168,
+      "lng": 32.8565
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 12:00-01:00",
+    "score": 82,
+    "badges": [
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nil%20Rock%20Bar%20Konur%20Sokak%20No%3A31%2F10%2C%20Ertu%C4%9F%20%C4%B0%C5%9F%20Merkezi%2C%20K%C4%B1z%C4%B1lay%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "verte-coffee-house-kizilay",
+    "city": "ankara",
+    "name": "Verte Coffee House",
+    "slug": "verte-coffee-house-kizilay",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/14112675401",
+        "url": "https://www.openstreetmap.org/node/14112675401",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14112675401",
+        "url": "https://www.openstreetmap.org/node/14112675401",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma",
+      "tek-basina",
+      "alkolsuz",
+      "bahce-teras",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Cold Brew",
+      "Tatlı"
+    ],
+    "summary": "Kızılay’ın kalabalığından uzak sakin bir sokakta cold brew, latte ve sıcak çikolata durağı.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Sümer 2. Cad. No:24/A, Kızılay, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92245,
+      "lng": 32.85027
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 08:00-23:00",
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "outdoor": true,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Verte%20Coffee%20House%20K%C4%B1z%C4%B1lay%20Ankara",
+      "website": "https://www.vertecoffeehouse.com/",
+      "instagram": "https://www.instagram.com/vertecoffeehouse",
+      "menu": "https://www.vertecoffeehouse.com/menu"
+    }
+  },
+  {
+    "id": "always-rock-bar-kizilay",
+    "city": "ankara",
+    "name": "Always Rock Bar",
+    "slug": "always-rock-bar-kizilay",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-always",
+        "url": "https://eksisozluk.com/always-rock--1962264",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12081392355",
+        "url": "https://www.openstreetmap.org/node/12081392355",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12081392355",
+        "url": "https://www.openstreetmap.org/node/12081392355",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "ekonomik",
+      "gizli-cevher",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Rock Bar"
+    ],
+    "summary": "Grup fotoğraflarıyla bezeli, sohbet edilebilecek kadar sakin ve hesaplı rock barı.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "İnkılap Sokağı No:5/11, Cumhuriyet Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92269,
+      "lng": 32.85607
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 11:30-01:30",
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Always%20Rock%20Bar%20Cumhuriyet%20Mahallesi%20Ankara",
+      "instagram": "https://www.instagram.com/alwaysrockbar"
+    }
+  },
+  {
+    "id": "backhouse-grunge-rock-bar-kizilay",
+    "city": "ankara",
+    "name": "Backhouse Grunge & Rock Bar",
+    "slug": "backhouse-grunge-rock-bar-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "ct-night#backhouse-grunge-rock-bar-kizilay",
+        "url": "https://theculturetrip.com/europe/turkey/articles/after-dark-ankaras-best-nightlife-venues",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/11160806107",
+        "url": "https://www.openstreetmap.org/node/11160806107",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11160806107",
+        "url": "https://www.openstreetmap.org/node/11160806107",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "gizli-cevher",
+      "ekonomik",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Rock Bar"
+    ],
+    "summary": "İnkılap Sokak’ta grunge ve rock çalan küçük bar.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "İnkılap Sokağı No:5, Cumhuriyet Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92275,
+      "lng": 32.85603
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 12:00-01:00",
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true,
+      "wifi": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Backhouse%20Grunge%20%26%20Rock%20Bar%20Cumhuriyet%20Mahallesi%20Ankara",
+      "instagram": "https://www.instagram.com/backhouserockbar"
+    }
+  },
+  {
+    "id": "dr-falafel-kizilay",
+    "city": "ankara",
+    "name": "Dr. Falafel",
+    "slug": "dr-falafel-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-islak",
+        "url": "https://yemek.com/ankarada-en-iyi-islak-hamburger-nerede-yenir/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/11111467704",
+        "url": "https://www.openstreetmap.org/node/11111467704",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11111467704",
+        "url": "https://www.openstreetmap.org/node/11111467704",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "tek-basina",
+      "gizli-cevher",
+      "alkolsuz",
+      "bahce-teras",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Vegan",
+      "Falafel",
+      "Islak Burger"
+    ],
+    "summary": "Kızılay’da falafel dürümü ve vegan ıslak burgeriyle ucuz ve doyurucu bir durak.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Selanik Caddesi No:66/B, Meşrutiyet Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91735,
+      "lng": 32.85757
+    },
+    "priceLevel": 1,
+    "openingHours": "Su-Th 12:00-22:00; Fr-Sa 12:00-23:30",
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "outdoor": true,
+      "alcohol": false,
+      "wifi": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Dr.%20Falafel%20Me%C5%9Frutiyet%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "hypatia-kutuphane-kafe-kizilay",
+    "city": "ankara",
+    "name": "Hypatia Kütüphane Kafe",
+    "slug": "hypatia-kutuphane-kafe-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "nomax#hypatia-kutuphane-kafe-kizilay",
+        "url": "https://nomax.app/ankara/cafes/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12282012601",
+        "url": "https://www.openstreetmap.org/node/12282012601",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12282012601",
+        "url": "https://www.openstreetmap.org/node/12282012601",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma",
+      "tek-basina",
+      "gizli-cevher",
+      "alkolsuz",
+      "yagmurlu-gun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kitap Kafe",
+      "Ders Çalışma"
+    ],
+    "summary": "Kızılay’da raflarla çevrili, ders çalışmaya ve kitap okumaya uygun kütüphane kafe.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Bayındır Sokağı, Kocatepe Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.918,
+      "lng": 32.85912
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-We 10:00-23:00; Th-Su 09:00-23:00",
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hypatia%20K%C3%BCt%C3%BCphane%20Kafe%20Kocatepe%20Mahallesi%20Ankara",
+      "instagram": "https://www.instagram.com/hypatiakutuphanecafe"
+    }
+  },
+  {
+    "id": "kafka-bar-bistro-tunus-bestekar",
+    "city": "ankara",
+    "name": "Kafka Bar & Bistro",
+    "slug": "kafka-bar-bistro-tunus-bestekar",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "ct-night#kafka-bar-bistro-tunus-bestekar",
+        "url": "https://theculturetrip.com/europe/turkey/articles/after-dark-ankaras-best-nightlife-venues",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/6908297127",
+        "url": "https://www.openstreetmap.org/node/6908297127",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/6908297127",
+        "url": "https://www.openstreetmap.org/node/6908297127",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "grup-uygun",
+      "alkollu",
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Bar",
+      "Bistro"
+    ],
+    "summary": "Meşrutiyet’in ara sokağında öğrenci dostu fiyatları ve bira-meze kombinleriyle bilinen salaş bar-bistro.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Olgunlar Sok. No:9/A, Meşrutiyet, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91517,
+      "lng": 32.85736
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 10:00-01:00",
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kafka%20Bar%20%26%20Bistro%20K%C4%B1z%C4%B1lay%20Ankara"
+    },
+    "offers": [
+      {
+        "kind": "kampanya",
+        "title": "Yılbaşı gecesi: Umut Kaya",
+        "price": 1250,
+        "unit": "kisi",
+        "days": "31 Aralık gecesi",
+        "sourceName": "karekod.org",
+        "sourceUrl": "https://www.karekod.org/blog/yilbasi-mekan-fiyatlari/",
+        "priceDate": "2026-12-05",
+        "validUntil": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "kitapca-kizilay",
+    "city": "ankara",
+    "name": "Kitapça",
+    "slug": "kitapca-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kizilay-k",
+        "url": "https://yemek.com/kizilay-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/9320777722",
+        "url": "https://www.openstreetmap.org/node/9320777722",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/9320777722",
+        "url": "https://www.openstreetmap.org/node/9320777722",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma",
+      "evcil-hayvan",
+      "gizli-cevher",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kitap Kafe",
+      "Kahvaltı"
+    ],
+    "summary": "Kızılay’da kedili bahçesi ve pratik kahvaltısıyla kitap kafe.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Bayındır Sokağı No:50/A, Kocatepe Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91899,
+      "lng": 32.8586
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 10:00-23:00",
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "pets": true,
+      "alcohol": false,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kitap%C3%A7a%20Kocatepe%20Mahallesi%20Ankara",
+      "instagram": "https://www.instagram.com/kitapcakafe"
+    }
+  },
+  {
+    "id": "neo-foods-kizilay",
+    "city": "ankara",
+    "name": "Neo Foods",
+    "slug": "neo-foods-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tatli#neo-foods-kizilay",
+        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Tatlı",
+      "Pastel de Nata"
+    ],
+    "summary": "Kumrular’da nata ve stroopwafel gibi farklı tatlılarla küçük tatlı durağı.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Kumrular Caddesi No:6, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92043,
+      "lng": 32.84973
+    },
+    "priceLevel": 1,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Neo%20Foods%20K%C4%B1z%C4%B1lay%20Ankara"
+    }
+  },
+  {
+    "id": "net-piknik-kizilay",
+    "city": "ankara",
+    "name": "Net Piknik",
+    "slug": "net-piknik-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-meyhane#net-piknik-kizilay",
+        "url": "https://yemek.com/ankara-meyhaneleri/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4119001400",
+        "url": "https://www.openstreetmap.org/node/4119001400",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4119001400",
+        "url": "https://www.openstreetmap.org/node/4119001400",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14189785102",
+        "url": "https://www.openstreetmap.org/node/14189785102",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "grup-uygun",
+      "ekonomik",
+      "gece-acik",
+      "gizli-cevher"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Ocakbaşı"
+    ],
+    "summary": "Kızılay’ın göbeğinde ocakbaşı ile meyhane sofrasını birleştiren, uzun yıllardır ayakta kalmış salaş adres.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "İnkılap Sokağı, Cumhuriyet Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92228,
+      "lng": 32.85592
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Net%20Piknik%20Cumhuriyet%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "oz-kafeterya-kayseri-manticisi-kizilay",
+    "city": "ankara",
+    "name": "Öz Kafeterya Kayseri Mantıcısı",
+    "slug": "oz-kafeterya-kayseri-manticisi-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-manti#oz-kafeterya-kayseri-manticisi-kizilay",
+        "url": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/14155694801",
+        "url": "https://www.openstreetmap.org/node/14155694801",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14155694801",
+        "url": "https://www.openstreetmap.org/node/14155694801",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "gizli-cevher",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Mantı",
+      "Gözleme"
+    ],
+    "summary": "Sakarya Caddesi’nde Kayseri mantısı ve bazlamayla yıllardır ayakta kalan küçük mantıcı.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Sakarya Caddesi No:19, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9225,
+      "lng": 32.85708
+    },
+    "priceLevel": 1,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96z%20Kafeterya%20Kayseri%20Mant%C4%B1c%C4%B1s%C4%B1%20K%C4%B1z%C4%B1lay%20Ankara"
+    }
+  },
+  {
+    "id": "urfali-hayrag-in-yeri-kizilay",
+    "city": "ankara",
+    "name": "Urfalı Hayrağ’ın Yeri",
+    "slug": "urfali-hayrag-in-yeri-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kebap#urfali-hayrag-in-yeri-kizilay",
+        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "ekonomik",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Urfa Kebabı",
+      "Ciğer"
+    ],
+    "summary": "Kızılay’ın ara sokağında acılı Urfa usulü kebaplarıyla bilinen küçük ocakbaşı.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Bayındır 1 Sokağı No:9, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92237,
+      "lng": 32.85685
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Urfal%C4%B1%20Hayra%C4%9F%E2%80%99%C4%B1n%20Yeri%20K%C4%B1z%C4%B1lay%20Ankara"
+    }
+  },
+  {
+    "id": "rumeli-iskembecisi-kizilay",
+    "city": "ankara",
+    "name": "Rumeli İşkembecisi",
+    "slug": "rumeli-iskembecisi-kizilay",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-yemek#rumeli-iskembecisi-kizilay",
+        "url": "https://eksisozluk.com/ankaranin-en-iyi-yemek-mekanlari--2963033",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-corba#rumeli-iskembecisi-kizilay",
+        "url": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "ekonomik",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İşkembe",
+      "Çorba"
+    ],
+    "summary": "1945’ten beri işkembe ve paça çorbasıyla gece gündüz açık tarihi çorbacı.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Bayındır 1 Sokağı No:25, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92237,
+      "lng": 32.85685
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rumeli%20%C4%B0%C5%9Fkembecisi%20K%C4%B1z%C4%B1lay%20Ankara"
+    }
+  },
+  {
+    "id": "antakya-efsanesi-kizilay",
+    "city": "ankara",
+    "name": "Antakya Efsanesi",
+    "slug": "antakya-efsanesi-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tavuk#antakya-efsanesi-kizilay",
+        "url": "https://yemek.com/ankarada-tavuk-doner-nerede-yenir/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/9320777752",
+        "url": "https://www.openstreetmap.org/node/9320777752",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/9320777752",
+        "url": "https://www.openstreetmap.org/node/9320777752",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Hatay Mutfağı",
+      "Tavuk Döner",
+      "Künefe"
+    ],
+    "summary": "Kızılay’da Antakya usulü dürüm, humus ve künefeyle doyurucu durak.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Meşrutiyet Caddesi No:28B, Kocatepe Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91833,
+      "lng": 32.85869
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Fr 11:00-22:30; Sa,Su 12:00-22:30",
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Antakya%20Efsanesi%20Kocatepe%20Mahallesi%20Ankara"
+    }
+  },
+  {
     "id": "goksu-lokantasi-kizilay",
     "city": "ankara",
     "name": "Göksu Lokantası",
@@ -1388,7 +1577,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1413,7 +1602,7 @@
       "lng": 32.85708
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1456,7 +1645,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1482,7 +1671,7 @@
       "lng": 32.85655
     },
     "priceLevel": 1,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1493,6 +1682,55 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hosta%20Cumhuriyet%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "mantihor-kizilay",
+    "city": "ankara",
+    "name": "Mantıhor",
+    "slug": "mantihor-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-manti#mantihor-kizilay",
+        "url": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Mantı"
+    ],
+    "summary": "Kızılay’da Kayseri mantısının yanında farklı yörelerin mantılarını sunan mantıcı.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "İzmir 2 Caddesi No:49, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9208,
+      "lng": 32.8511
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mant%C4%B1hor%20K%C4%B1z%C4%B1lay%20Ankara"
     }
   },
   {
@@ -1522,11 +1760,12 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "alkollu",
-      "grup-uygun"
+      "grup-uygun",
+      "canli-muzik"
     ],
     "verified": true,
     "kind": "place",
@@ -1546,7 +1785,7 @@
       "lng": 32.85744
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1556,6 +1795,63 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Muddy%20Waters%20Pub%20Kocatepe%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "muslum-waffle-kizilay",
+    "city": "ankara",
+    "name": "Müslüm Waffle",
+    "slug": "muslum-waffle-kizilay",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tatli#muslum-waffle-kizilay",
+        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "way/225919862",
+        "url": "https://www.openstreetmap.org/way/225919862",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "alkolsuz",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Waffle",
+      "Tatlı"
+    ],
+    "summary": "Kızılay Selanik Caddesi’nde waffle ve fondüsüyle öğrenci tatlıcısı.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Selanik Caddesi No:62, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91759,
+      "lng": 32.85737
+    },
+    "priceLevel": 1,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=M%C3%BCsl%C3%BCm%20Waffle%20K%C4%B1z%C4%B1lay%20Ankara"
     }
   },
   {
@@ -1585,7 +1881,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "dans",
@@ -1610,7 +1906,7 @@
       "lng": 32.85761
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1650,7 +1946,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -1675,7 +1971,7 @@
       "lng": 32.85585
     },
     "priceLevel": 1,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1721,7 +2017,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1745,7 +2041,7 @@
       "lng": 32.85608
     },
     "priceLevel": 1,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"
@@ -1756,164 +2052,6 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Teras%20Bar%20Cumhuriyet%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "muslum-waffle-kizilay",
-    "city": "ankara",
-    "name": "Müslüm Waffle",
-    "slug": "muslum-waffle-kizilay",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tatli#muslum-waffle-kizilay",
-        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "way/225919862",
-        "url": "https://www.openstreetmap.org/way/225919862",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "alkolsuz",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Waffle",
-      "Tatlı"
-    ],
-    "summary": "Kızılay Selanik Caddesi’nde waffle ve fondüsüyle öğrenci tatlıcısı.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Selanik Caddesi No:62, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91759,
-      "lng": 32.85737
-    },
-    "priceLevel": 1,
-    "score": 86,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=M%C3%BCsl%C3%BCm%20Waffle%20K%C4%B1z%C4%B1lay%20Ankara"
-    }
-  },
-  {
-    "id": "sakarya-balik-ekmek-kizilay",
-    "city": "ankara",
-    "name": "Sakarya Caddesi Midye & Balık Ekmek",
-    "slug": "sakarya-balik-ekmek-kizilay",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "sakarya-balik-ekmek-kizilay",
-        "url": "https://www.google.com/maps/search/?api=1&query=Sakarya%20Caddesi%20Midye%20%26%20Bal%C4%B1k%20Ekmek%20K%C4%B1z%C4%B1lay%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "grup-uygun",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Sokak Lezzeti",
-      "Balık"
-    ],
-    "summary": "Kızılay’ın ikonik sokak enerjisi: sıcak ızgara balık-ekmek, midye dolma ve şalgam.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Sakarya Cad. Kızılay, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9219,
-      "lng": 32.8568
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 11:00-01:00",
-    "score": 86,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "features": {
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sakarya%20Caddesi%20Midye%20%26%20Bal%C4%B1k%20Ekmek%20K%C4%B1z%C4%B1lay%20Ankara"
-    }
-  },
-  {
-    "id": "mantihor-kizilay",
-    "city": "ankara",
-    "name": "Mantıhor",
-    "slug": "mantihor-kizilay",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-manti#mantihor-kizilay",
-        "url": "https://yemek.com/ankaranin-en-iyi-manticilari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Mantı"
-    ],
-    "summary": "Kızılay’da Kayseri mantısının yanında farklı yörelerin mantılarını sunan mantıcı.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "İzmir 2 Caddesi No:49, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9208,
-      "lng": 32.8511
-    },
-    "priceLevel": 2,
-    "score": 83,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mant%C4%B1hor%20K%C4%B1z%C4%B1lay%20Ankara"
     }
   }
 ]

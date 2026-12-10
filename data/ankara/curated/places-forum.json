@@ -4548,7 +4548,20 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kafka%20Bar%20%26%20Bistro%20Me%C5%9Frutiyet%20Mahallesi%20Ankara"
-    }
+    },
+    "offers": [
+      {
+        "kind": "kampanya",
+        "title": "Yılbaşı gecesi: Umut Kaya",
+        "price": 1250,
+        "unit": "kisi",
+        "days": "31 Aralık gecesi",
+        "validUntil": "2026-12-31",
+        "sourceName": "karekod.org",
+        "sourceUrl": "https://www.karekod.org/blog/yilbasi-mekan-fiyatlari/",
+        "priceDate": "2026-12-05"
+      }
+    ]
   },
   {
     "id": "muddy-waters-pub-kizilay",
@@ -4573,7 +4586,7 @@
     "lastSeen": "2026-12-09T09:00:00Z",
     "updatedAt": "2026-12-09T09:00:00Z",
     "status": "active",
-    "tags": ["alkollu", "grup-uygun"],
+    "tags": ["alkollu", "grup-uygun", "canli-muzik"],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",

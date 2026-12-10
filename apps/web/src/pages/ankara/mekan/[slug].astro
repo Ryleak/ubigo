@@ -22,6 +22,7 @@ import { formatEventDateParts, formatPriceRange } from '../../../lib/events';
 import { liveEvents, sessionCutoffMs } from '../../../lib/live';
 import { buildDirectionsLinks, formatDistance, haversineKm } from '../../../lib/geo';
 import { formatOpeningHoursTurkish } from '../../../lib/opening-hours';
+import { DRINK_LABELS, activeOffers, formatOfferDate, formatOfferPrice } from '../../../lib/offers';
 import { LANGUAGE_LABELS } from '../../../lib/movies';
 import { buildReportFormUrl, getSuggestFormUrl, isSafeHttpsUrl } from '../../../lib/site';
 import { buildBreadcrumbJsonLd, buildCanonicalUrl, buildPlaceJsonLd } from '../../../lib/seo';
@@ -75,6 +76,8 @@ const nearbyPlaces = ankaraPlaces
   }))
   .sort((a, b) => a.distKm - b.distKm)
   .slice(0, 3);
+
+const offers = activeOffers(place.offers, new Date()).filter((o) => isSafeHttps(o.sourceUrl));
 
 const venueEvents = liveEvents(getEventsForVenue(place.id), new Date());
 const venueEventRows: VenueEventRow[] = venueEvents.map((ev) => {
@@ -315,6 +318,44 @@ const headlineBadges = place.badges
         </div>
       )}
     </section>
+
+    {offers.length > 0 && (
+      <section aria-labelledby="menu-baslik" class="border-t border-[var(--color-border)] pt-6">
+        <h2 id="menu-baslik" class="text-[1.375rem] leading-tight font-semibold tracking-tight">
+          Fix menü ve kampanyalar
+        </h2>
+        <ul class="mt-4 max-w-2xl divide-y divide-[var(--color-border)]">
+          {offers.map((o) => {
+            const details = [o.days, o.drink && DRINK_LABELS[o.drink], o.includes].filter(Boolean);
+            return (
+              <li class="space-y-1 py-3 first:pt-0">
+                <p class="flex flex-wrap items-baseline justify-between gap-x-4">
+                  <span class="font-medium">{o.title}</span>
+                  <span class="font-semibold">{formatOfferPrice(o)}</span>
+                </p>
+                {details.length > 0 && (
+                  <p class="text-sm text-[var(--color-muted)]">{details.join(' · ')}</p>
+                )}
+                <p class="text-sm text-[var(--color-muted)]">
+                  {formatOfferDate(o.priceDate)} tarihli bilgi,{' '}
+                  <a
+                    href={o.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-[var(--color-accent-ink)] underline underline-offset-4"
+                  >
+                    {o.sourceName} ↗
+                  </a>
+                </p>
+              </li>
+            );
+          })}
+        </ul>
+        <p class="mt-3 text-sm text-[var(--color-muted)]">
+          Fiyat değişmiş olabilir; gitmeden önce mekana sor.
+        </p>
+      </section>
+    )}
 
     {venueEventRows.length > 0 && (
       <VenueEvents client:load builtAt={new Date().toISOString()} rows={venueEventRows} />

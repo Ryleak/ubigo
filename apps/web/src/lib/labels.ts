@@ -64,6 +64,7 @@ export const MOOD_LABELS: Record<string, string> = {
   'gizli-cevher': 'Gizli cevher',
   dans: 'Dans',
   'canli-muzik': 'Canlı müzik',
+  'fix-menu': 'Fix menü',
   alkolsuz: 'Alkolsüz',
   alkollu: 'Alkollü',
   otopark: 'Otopark',

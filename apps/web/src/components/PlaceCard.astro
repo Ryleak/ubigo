@@ -7,6 +7,7 @@ import {
   isPlaceNew,
   type PlaceItem,
 } from '../lib/data';
+import { formatFixMenuFrom, lowestFixMenuPrice } from '../lib/offers';
 
 export interface Props {
   place: PlaceItem;
@@ -19,9 +20,10 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const categoryLabel = CATEGORY_LABELS[place.category] ?? place.category;
 const detailUrl = `${base}/${city}/mekan/${place.slug}/`;
 const isNew = place.badges.includes('yeni') || isPlaceNew(place.firstSeen);
-const metaLine = distanceLabel
-  ? `${distanceLabel}, ${formatPriceLevel(place.priceLevel)}`
-  : formatPriceLevel(place.priceLevel);
+const fixMenuFrom = lowestFixMenuPrice(place.offers);
+const priceLabel =
+  fixMenuFrom === undefined ? formatPriceLevel(place.priceLevel) : formatFixMenuFrom(fixMenuFrom);
+const metaLine = distanceLabel ? `${distanceLabel}, ${priceLabel}` : priceLabel;
 const otherBadges = place.badges.filter((b) => b !== 'yeni').slice(0, isNew ? 1 : 2);
 ---
 

@@ -1,67 +1,5 @@
 [
   {
-    "id": "tarihi-merkez-lokantasi-demetevler",
-    "city": "ankara",
-    "name": "Tarihi Merkez Lokantası",
-    "slug": "tarihi-merkez-lokantasi-demetevler",
-    "sources": [
-      {
-        "source": "haber-listesi",
-        "externalId": "ya-eski#tarihi-merkez-lokantasi-demetevler",
-        "url": "https://www.yeniankara.com.tr/ankara/ankaranin-en-eski-lokantalari-7-tarihi-lezzet-duragi-ve-kurulus-yillari-191264",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-doner#tarihi-merkez-lokantasi-demetevler",
-        "url": "https://eksisozluk.com/ankarada-guzel-doner-yenebilecek-yerler--5414539",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/10892776972",
-        "url": "https://www.openstreetmap.org/node/10892776972",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Esnaf Lokantası",
-      "Döner"
-    ],
-    "summary": "Demetevler’de 1970’lerden kalma köklü lokanta; döneri forumlarda da anılıyor.",
-    "district": "Yenimahalle",
-    "neighborhood": "demetevler",
-    "neighborhoodLabel": "Demetevler",
-    "address": "Demetevler, Yenimahalle/Ankara",
-    "geo": {
-      "lat": 39.96744,
-      "lng": 32.7914
-    },
-    "priceLevel": 2,
-    "score": 91,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Merkez%20Lokantas%C4%B1%20Demetevler%20Ankara"
-    }
-  },
-  {
     "id": "acity-cinevizyon",
     "city": "ankara",
     "name": "A City Cinevizyon",
@@ -76,7 +14,7 @@
     ],
     "firstSeen": "2026-12-09T03:00:00Z",
     "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -135,7 +73,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -170,6 +108,68 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.962375,32.769967",
       "website": "https://www.paribucineverse.com/"
+    }
+  },
+  {
+    "id": "tarihi-merkez-lokantasi-demetevler",
+    "city": "ankara",
+    "name": "Tarihi Merkez Lokantası",
+    "slug": "tarihi-merkez-lokantasi-demetevler",
+    "sources": [
+      {
+        "source": "haber-listesi",
+        "externalId": "ya-eski#tarihi-merkez-lokantasi-demetevler",
+        "url": "https://www.yeniankara.com.tr/ankara/ankaranin-en-eski-lokantalari-7-tarihi-lezzet-duragi-ve-kurulus-yillari-191264",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-doner#tarihi-merkez-lokantasi-demetevler",
+        "url": "https://eksisozluk.com/ankarada-guzel-doner-yenebilecek-yerler--5414539",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/10892776972",
+        "url": "https://www.openstreetmap.org/node/10892776972",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Esnaf Lokantası",
+      "Döner"
+    ],
+    "summary": "Demetevler’de 1970’lerden kalma köklü lokanta; döneri forumlarda da anılıyor.",
+    "district": "Yenimahalle",
+    "neighborhood": "demetevler",
+    "neighborhoodLabel": "Demetevler",
+    "address": "Demetevler, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.96744,
+      "lng": 32.7914
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Merkez%20Lokantas%C4%B1%20Demetevler%20Ankara"
     }
   }
 ]

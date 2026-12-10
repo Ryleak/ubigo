@@ -1,5 +1,63 @@
 [
   {
+    "id": "okuz-cukurambar",
+    "city": "ankara",
+    "name": "Öküz",
+    "slug": "okuz-cukurambar",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14006845901",
+        "url": "https://www.openstreetmap.org/node/14006845901",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "gece-rehberi",
+        "externalId": "okuz-cukurambar",
+        "url": "https://tripuck.com/blog/ankara-gece-hayati/",
+        "fetchedAt": "2026-12-10T10:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T10:00:00Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "dans",
+      "gece-acik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Gece Kulübü",
+      "Club"
+    ],
+    "summary": "Çukurambar’da 23.00’ten sabaha kadar açık gece kulübü; girişte ücret olabilir.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "Besa Kule İş Merkezi, Çukurambar, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.909464,
+      "lng": 32.804038
+    },
+    "priceLevel": 4,
+    "score": 82,
+    "badges": [
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96k%C3%BCz%20Besa%20Kule%20%C4%B0%C5%9F%20Merkezi%2C%20%C3%87ukurambar%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
     "id": "ozikizler-kunefe-cukurambar",
     "city": "ankara",
     "name": "Özikizler Künefe",
@@ -14,7 +72,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-10T10:47:11.689Z",
     "status": "active",
     "tags": [
       "alkolsuz"
@@ -36,7 +94,7 @@
       "lng": 32.80719
     },
     "priceLevel": 2,
-    "score": 83,
+    "score": 74,
     "badges": [
       "topluluk-onerisi",
       "yeni"

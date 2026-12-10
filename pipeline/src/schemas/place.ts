@@ -30,6 +30,28 @@ export const PlaceLinksSchema = z.object({
   menu: SafeHttpsUrlSchema().optional(),
 });
 
+/** Fix menü ya da süreli kampanya. Kaynağı ve fiyatın yayımlandığı tarih zorunludur. */
+export const PlaceOfferSchema = z
+  .object({
+    kind: z.enum(['fix-menu', 'kampanya']),
+    title: SafeTextSchema(80),
+    price: z.number().int().positive().max(100_000).optional(),
+    priceMax: z.number().int().positive().max(100_000).optional(),
+    unit: z.literal('kisi').optional(),
+    drink: z.enum(['dahil', 'haric', 'kendin-getir']).optional(),
+    days: SafeTextSchema(60).optional(),
+    includes: SafeTextSchema(200).optional(),
+    sourceName: SafeTextSchema(60),
+    sourceUrl: SafeHttpsUrlSchema(),
+    /** Kaynaktaki fiyatın tarihi; sitede gösterilir. */
+    priceDate: z.iso.date(),
+    /** Son geçerlilik günü; geçince sitede görünmez. */
+    validUntil: z.iso.date().optional(),
+  })
+  .refine((o) => o.kind !== 'fix-menu' || o.price !== undefined, 'Fix menüde fiyat zorunlu')
+  .refine((o) => o.priceMax === undefined || (o.price ?? Infinity) < o.priceMax, 'Geçersiz aralık');
+export type PlaceOffer = z.infer<typeof PlaceOfferSchema>;
+
 export const PlaceSchema = BaseEntitySchema.extend({
   kind: PlaceKindSchema,
   category: CategoryIdSchema,
@@ -47,6 +69,7 @@ export const PlaceSchema = BaseEntitySchema.extend({
   badges: z.array(BadgeSchema).max(5).default([]),
   features: PlaceFeaturesSchema.default({}),
   links: PlaceLinksSchema,
+  offers: z.array(PlaceOfferSchema).max(6).optional(),
 });
 
 export type Place = z.infer<typeof PlaceSchema>;
