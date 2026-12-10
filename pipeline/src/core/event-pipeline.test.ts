@@ -11,6 +11,7 @@ import {
   splitWithdrawnEvents,
 } from '../core/event-archive.js';
 import { dedupeEvents } from '../core/event-dedupe.js';
+import { stripTrailingDate } from '../collectors/events/parser.js';
 import { EventSchema, isNewEntity, isNewlyAnnounced, type UbigoEvent } from '../schemas/index.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -347,6 +348,26 @@ describe('çok tarihli etkinliğin tek tek seansları', () => {
     expect(merged.map((e) => [e.id, e.eventType, e.sessions.length])).toEqual([
       ['hepyek-a', 'tiyatro', 1],
     ]);
+  });
+
+  it('aynı kaynağın başka şubesini ve benzer adlı gecesini birleştirmez, addaki tarihi atar', () => {
+    const run = '2026-12-10T08:00:00Z';
+    const ifEvent = (id: string, name: string, venue: string) =>
+      makeEvent(id, {
+        name,
+        venue: { name: venue, district: 'Çankaya' },
+        sources: [{ source: 'ifperformance', externalId: id, url: url('1'), fetchedAt: run }],
+      });
+    const list = [
+      ifEvent('gece-a', "90'lar Türkçe Pop Partisi", 'IF Performance Tepe Prime'),
+      ifEvent('gece-b', "90'lar Türkçe Pop Partisi", 'IF Performance Hall Tunus'),
+      ifEvent('gece-c', "80'ler Türkçe Pop Partisi", 'IF Performance Tepe Prime'),
+    ];
+    expect(dedupeEvents([], list, run).events).toHaveLength(3);
+    expect(stripTrailingDate("90'lar Türkçe Pop Partisi 12 Aralık Cumartesi")).toBe(
+      "90'lar Türkçe Pop Partisi",
+    );
+    expect(stripTrailingDate('11 Aralık Konseri')).toBe('11 Aralık Konseri');
   });
 
   it('geçmiş tarihin biletini düşürür, yeni tarihler eski seanslar yüzünden kaybolmaz', () => {
