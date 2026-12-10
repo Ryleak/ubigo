@@ -16,14 +16,14 @@ export const NeighborhoodListSchema = z.array(NeighborhoodSchema);
 export const HourlyWeatherSchema = z.object({
   time: IsoDateTimeSchema,
   tempC: z.number().min(-40).max(55),
-  precipitationProb: z.number().min(0).max(100),
+  precipitationProb: z.number().min(0).max(100).optional(),
   weatherCode: z.number().int().min(0).max(99),
 });
 
 export const WeatherForecastSchema = z.object({
   city: CitySlugSchema,
   fetchedAt: IsoDateTimeSchema,
-  source: z.literal('open-meteo'),
+  source: z.enum(['met-norway', 'open-meteo']),
   hourly: z.array(HourlyWeatherSchema).max(200),
 });
 export type WeatherForecast = z.infer<typeof WeatherForecastSchema>;

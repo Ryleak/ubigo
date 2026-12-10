@@ -1,20 +1,20 @@
 export interface HourlyWeatherPoint {
   time: string;
   tempC: number;
-  precipitationProb: number;
+  precipitationProb?: number;
   weatherCode: number;
 }
 
 export interface WeatherForecastData {
   city: string;
   fetchedAt: string;
-  source: 'open-meteo';
+  source: 'met-norway' | 'open-meteo';
   hourly: HourlyWeatherPoint[];
 }
 
 export interface EventWeatherBadge {
   tempC: number;
-  precipitationProb: number;
+  precipitationProb?: number;
   weatherCode: number;
   icon: string;
   label: string;
@@ -35,7 +35,7 @@ function describeWmoCode(code: number): { icon: string; label: string; isPrecip:
 }
 
 /**
- * Matches an event's start timestamp against the pre-fetched Open-Meteo `weather.json`
+ * Matches an event's start timestamp against the pre-fetched `weather.json`
  * (zero 3rd-party client calls) within +/- 90 minutes.
  */
 export function getWeatherForEventHour(
@@ -63,14 +63,16 @@ export function getWeatherForEventHour(
 
   const roundedTemp = Math.round(best.tempC);
   const desc = describeWmoCode(best.weatherCode);
-  const isRainWarning = desc.isPrecip || best.precipitationProb >= 50;
+  const isRainWarning = desc.isPrecip || (best.precipitationProb ?? 0) >= 50;
+  const prob =
+    best.precipitationProb === undefined ? undefined : Math.round(best.precipitationProb);
   const shortText = isRainWarning
-    ? `${desc.icon} ${roundedTemp}° · %${Math.round(best.precipitationProb)} yağış`
+    ? `${desc.icon} ${roundedTemp}° · ${prob === undefined ? desc.label : `%${prob} yağış`}`
     : `${desc.icon} ${roundedTemp}°`;
 
   return {
     tempC: roundedTemp,
-    precipitationProb: Math.round(best.precipitationProb),
+    ...(prob === undefined ? {} : { precipitationProb: prob }),
     weatherCode: best.weatherCode,
     icon: desc.icon,
     label: desc.label,

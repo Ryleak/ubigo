@@ -82,6 +82,8 @@ export function createEventCollector(
       const fetchedAt = ctx.now.toISOString();
       const warnings: string[] = [];
 
+      const multiPage = Boolean(config.followLinks ?? config.morePages);
+
       let html: string | null = options.fixtureHtml ?? null;
       let etag: string | undefined;
       let lastModified: string | undefined;
@@ -93,8 +95,9 @@ export function createEventCollector(
             headers: {
               Accept: 'text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8',
             },
-            ...(ctx.etag ? { etag: ctx.etag } : {}),
-            ...(ctx.lastModified ? { lastModified: ctx.lastModified } : {}),
+            // İndeks değişmese de izlenen sayfaların seansları değişebilir.
+            ...(ctx.etag && !multiPage ? { etag: ctx.etag } : {}),
+            ...(ctx.lastModified && !multiPage ? { lastModified: ctx.lastModified } : {}),
             allowedHosts: config.allowedHosts,
           });
 
@@ -173,6 +176,32 @@ export function createEventCollector(
       const fixtureOnly = options.fixtureHtml !== undefined && !options.fixtureLinkDocs;
       if (!config.followLinks || config.followLinks.parseIndex || enrich || fixtureOnly) {
         docs.push(html);
+      }
+      if (config.morePages) {
+        for (const url of config.morePages.urls(ctx.now)) {
+          let doc: string | null;
+          if (options.fixtureHtml !== undefined) {
+            doc = options.fixtureLinkDocs?.[url] ?? null;
+          } else {
+            try {
+              const res = await ctx.http.requestText(url, {
+                method: 'GET',
+                headers: { Accept: 'text/html,application/json;q=0.9,*/*;q=0.8' },
+                allowedHosts: config.allowedHosts,
+              });
+              doc = res.data;
+            } catch (err: unknown) {
+              // Alınamayan sayfadaki kayıtlar silinmez (4 günlük pay); sonraki çalışmada denenir.
+              warnings.push(
+                `[${config.name}] Sayfa alınamadı: ${url} (${err instanceof Error ? err.message : String(err)})`,
+              );
+              continue;
+            }
+          }
+          if (!doc) continue;
+          if (config.morePages.stopWhen?.test(doc)) break;
+          docs.push(doc);
+        }
       }
       if (config.followLinks) {
         const links = extractFollowLinks(html, config);

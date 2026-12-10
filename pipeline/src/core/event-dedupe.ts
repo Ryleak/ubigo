@@ -40,7 +40,10 @@ function mergeSources(existing: readonly SourceRef[], incoming: readonly SourceR
       map.set(key, s);
     }
   }
-  return [...map.values()].slice(0, 20);
+  const all = [...map.values()];
+  if (all.length <= 20) return all;
+  // Aylarca süren etkinlikte eski tarihlerin kaynak kayıtları yenileri dışarıda bırakmasın.
+  return all.sort((a, b) => Date.parse(b.fetchedAt) - Date.parse(a.fetchedAt)).slice(0, 20);
 }
 
 function mergeSessions(
@@ -48,23 +51,57 @@ function mergeSessions(
   incoming: UbigoEvent['sessions'],
 ): UbigoEvent['sessions'] {
   const byKey = new Map<string, UbigoEvent['sessions'][number]>();
-  for (const s of [...existing, ...incoming]) {
-    const key = `${s.startsAt.slice(0, 16)}::${normalizeTurkish(s.hall ?? '')}`;
+  const all = [...existing, ...incoming];
+  // Salonu yazılmamış seans, aynı dakikadaki salonlu seansın kendisidir.
+  const hallAt = new Map<string, string>();
+  for (const s of all) if (s.hall) hallAt.set(s.startsAt.slice(0, 16), s.hall);
+  for (const s of all) {
+    const minute = s.startsAt.slice(0, 16);
+    const key = `${minute}::${normalizeTurkish(s.hall ?? hallAt.get(minute) ?? '')}`;
     const prev = byKey.get(key);
     if (!prev) {
       byKey.set(key, s);
     } else {
+      const urls = [...new Set([...(prev.ticketUrls ?? []), ...(s.ticketUrls ?? [])])].slice(0, 8);
+      const seen =
+        prev.lastSeen && s.lastSeen
+          ? latestIso(prev.lastSeen, s.lastSeen)
+          : (prev.lastSeen ?? s.lastSeen);
       byKey.set(key, {
         startsAt: prev.startsAt,
         ...(prev.endsAt || s.endsAt ? { endsAt: prev.endsAt ?? s.endsAt } : {}),
         ...(prev.hall || s.hall ? { hall: prev.hall ?? s.hall } : {}),
         soldOut: prev.soldOut && s.soldOut,
+        ...(urls.length > 0 ? { ticketUrls: urls } : {}),
+        ...(seen ? { lastSeen: seen } : {}),
       });
     }
   }
+  // Sınırı geçmiş seanslar doldurmasın: en geç tarihli 60 seans kalır.
   return [...byKey.values()]
     .sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt))
-    .slice(0, 60);
+    .slice(-60);
+}
+
+/** Eski kayıtlarda seansın görülme zamanı yok; etkinliğinkiyle başlatılır. */
+function stampSessions(ev: UbigoEvent): UbigoEvent['sessions'] {
+  return ev.sessions.map((s) => (s.lastSeen ? s : { ...s, lastSeen: ev.lastSeen }));
+}
+
+/** Yalnız geçmiş tarihlere ait biletler düşer; hiçbir seansa bağlı olmayan bilet kalır. */
+function dropPastTickets(
+  tickets: UbigoEvent['tickets'],
+  sessions: UbigoEvent['sessions'],
+  nowMs: number,
+): UbigoEvent['tickets'] {
+  const past = new Set<string>();
+  const upcoming = new Set<string>();
+  for (const s of sessions) {
+    const target = Date.parse(s.endsAt ?? s.startsAt) < nowMs ? past : upcoming;
+    for (const url of s.ticketUrls ?? []) target.add(url);
+  }
+  const kept = tickets.filter((t) => upcoming.has(t.url) || !past.has(t.url));
+  return kept.length > 0 ? kept : tickets;
 }
 
 function mergeTickets(
@@ -96,7 +133,7 @@ function mergeTickets(
       });
     }
   }
-  return [...byKey.values()].slice(0, 8);
+  return [...byKey.values()];
 }
 
 function earliestIso(a: string | undefined, b: string | undefined): string | undefined {
@@ -155,9 +192,13 @@ function mergeEventPair(existing: UbigoEvent, incoming: UbigoEvent, nowIso: stri
   const timedOnly = Boolean(existing.allDay) !== Boolean(incoming.allDay);
   const allDay = Boolean(existing.allDay) && Boolean(incoming.allDay);
   const sessions = timedOnly
-    ? (existing.allDay ? incoming : existing).sessions
-    : mergeSessions(existing.sessions, incoming.sessions);
-  const tickets = mergeTickets(existing.tickets, incoming.tickets);
+    ? stampSessions(existing.allDay ? incoming : existing)
+    : mergeSessions(stampSessions(existing), stampSessions(incoming));
+  const tickets = dropPastTickets(
+    mergeTickets(existing.tickets, incoming.tickets),
+    sessions,
+    Date.parse(nowIso),
+  ).slice(0, 24);
   const sources = mergeSources(existing.sources, incoming.sources);
 
   const nowMs = Date.parse(nowIso);
@@ -240,6 +281,29 @@ function mergeEventPair(existing: UbigoEvent, incoming: UbigoEvent, nowIso: stri
         ? 'cancelled'
         : existing.status,
   });
+}
+
+/**
+ * Aynı ad, aynı mekân ve aynı dakika tek etkinliktir; iki kaynak türünü farklı yazsa da
+ * (ör. Devlet Tiyatroları "tiyatro", CSO Ada "klasik müzik") ilk kayıtta birleşir.
+ */
+function mergeTwins(events: readonly UbigoEvent[], nowIso: string): UbigoEvent[] {
+  const out: UbigoEvent[] = [];
+  for (const ev of events) {
+    const name = normalizeTurkish(ev.name);
+    const starts = new Set(ev.sessions.map((s) => Date.parse(s.startsAt)));
+    const i = out.findIndex(
+      (o) =>
+        normalizeTurkish(o.name) === name &&
+        Boolean(o.allDay) === Boolean(ev.allDay) &&
+        sameVenue(o.venue, ev.venue) &&
+        o.sessions.some((s) => starts.has(Date.parse(s.startsAt))),
+    );
+    const twin = out[i];
+    if (twin) out[i] = mergeEventPair(twin, ev, nowIso);
+    else out.push(ev);
+  }
+  return out;
 }
 
 function makeStableEventId(ev: UbigoEvent): string {
@@ -338,7 +402,7 @@ export function dedupeEvents(
   }
 
   return {
-    events: working,
+    events: mergeTwins(working, nowIso),
     conflicts,
     matchedIncomingKeys,
     mergedCount,

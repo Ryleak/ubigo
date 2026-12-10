@@ -2,6 +2,10 @@ import { expect, test, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync } from 'node:fs';
 
+const firstEventSlug = (
+  JSON.parse(readFileSync('data/ankara/events/current.json', 'utf8')) as { slug: string }[]
+)[0]?.slug;
+
 const firstMovieSlug = (
   JSON.parse(readFileSync('data/ankara/movies/current.json', 'utf8')) as Array<{ slug: string }>
 )[0]?.slug;
@@ -140,7 +144,7 @@ test('PWA manifest, Service Worker offline fallback, sitemap, RSS/Atom, JSON-LD,
   const seoChecks = [
     { url: '/ankara/', expectedType: 'WebSite' },
     { url: '/ankara/mekan/ayranci-tas-firin-pide-lahmacun/', expectedType: 'Restaurant' },
-    { url: '/ankara/etkinlik/kurk-mantolu-madonna-sinasi-sahnesi-7b91bb/', expectedType: 'Event' },
+    { url: `/ankara/etkinlik/${firstEventSlug}/`, expectedType: 'Event' },
     { url: '/ankara/rota/anitkabir-cumhuriyet-rotasi/', expectedType: 'TouristTrip' },
     { url: `/ankara/sinema/${firstMovieSlug}/`, expectedType: 'Movie' },
   ];

@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { ExplorePlace } from '../lib/data';
+import Pagination from './Pagination';
+import { usePagination } from '../lib/use-pagination';
 import { CATEGORY_LABELS, formatPriceLevel } from '../lib/labels';
 import {
   parseFavoritesJson,
@@ -45,6 +47,8 @@ export default function FavoritesApp({
     () => slugs.map((s) => placeBySlug.get(s)).filter((p): p is ExplorePlace => p !== undefined),
     [slugs, placeBySlug],
   );
+
+  const { page, pages, visible, topRef, goToPage } = usePagination(savedPlaces, '', hydrated);
 
   function handleRemove(slug: string) {
     const next = writeFavorites(
@@ -206,58 +210,62 @@ export default function FavoritesApp({
           </a>
         </div>
       ) : (
-        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {savedPlaces.map((place) => {
-            const openStatus = isPlaceOpenNow(place.openingHours, now);
-            const detailUrl = `${base}/${city}/mekan/${place.slug}/`;
-            const dist = formatDistance(haversineKm(cityCenter, place.geo));
+        <div ref={topRef} class="scroll-mt-24 space-y-8">
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {visible.map((place) => {
+              const openStatus = isPlaceOpenNow(place.openingHours, now);
+              const detailUrl = `${base}/${city}/mekan/${place.slug}/`;
+              const dist = formatDistance(haversineKm(cityCenter, place.geo));
 
-            return (
-              <article
-                key={place.slug}
-                class="relative flex h-full flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 transition-colors hover:border-[var(--color-ink)]"
-              >
-                <div class="flex items-start justify-between gap-3">
-                  <div class="min-w-0">
-                    <p class="truncate text-sm text-[var(--color-muted)]">
-                      {CATEGORY_LABELS[place.category] ?? place.category}, {place.neighborhoodLabel}
-                    </p>
-                    <h3 class="mt-0.5 line-clamp-2 text-lg leading-snug font-semibold text-[var(--color-ink)]">
-                      <a href={detailUrl} class="after:absolute after:inset-0 after:rounded-2xl">
-                        {place.name}
-                      </a>
-                    </h3>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => handleRemove(place.slug)}
-                    aria-label={`Çıkar: ${place.name}`}
-                    class="relative z-10 -mt-1 -mr-1 inline-flex h-10 shrink-0 items-center rounded-lg px-2.5 text-sm font-medium text-[var(--color-muted)] hover:bg-[var(--color-surface-alt)] hover:text-[var(--color-ink)]"
-                  >
-                    Çıkar
-                  </button>
-                </div>
-                <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-[var(--color-muted)]">
-                  {place.summary}
-                </p>
-                <div class="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 pt-4 text-sm text-[var(--color-muted)]">
-                  <span class="font-medium text-[var(--color-ink)]">{dist}</span>
-                  <span>{formatPriceLevel(place.priceLevel)}</span>
-                  {openStatus.status !== 'unknown' && (
-                    <span
-                      class={
-                        openStatus.status === 'open'
-                          ? 'font-medium text-[var(--color-free-ink)]'
-                          : ''
-                      }
+              return (
+                <article
+                  key={place.slug}
+                  class="relative flex h-full flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 transition-colors hover:border-[var(--color-ink)]"
+                >
+                  <div class="flex items-start justify-between gap-3">
+                    <div class="min-w-0">
+                      <p class="truncate text-sm text-[var(--color-muted)]">
+                        {CATEGORY_LABELS[place.category] ?? place.category},{' '}
+                        {place.neighborhoodLabel}
+                      </p>
+                      <h3 class="mt-0.5 line-clamp-2 text-lg leading-snug font-semibold text-[var(--color-ink)]">
+                        <a href={detailUrl} class="after:absolute after:inset-0 after:rounded-2xl">
+                          {place.name}
+                        </a>
+                      </h3>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => handleRemove(place.slug)}
+                      aria-label={`Çıkar: ${place.name}`}
+                      class="relative z-10 -mt-1 -mr-1 inline-flex h-10 shrink-0 items-center rounded-lg px-2.5 text-sm font-medium text-[var(--color-muted)] hover:bg-[var(--color-surface-alt)] hover:text-[var(--color-ink)]"
                     >
-                      {openStatus.label}
-                    </span>
-                  )}
-                </div>
-              </article>
-            );
-          })}
+                      Çıkar
+                    </button>
+                  </div>
+                  <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-[var(--color-muted)]">
+                    {place.summary}
+                  </p>
+                  <div class="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 pt-4 text-sm text-[var(--color-muted)]">
+                    <span class="font-medium text-[var(--color-ink)]">{dist}</span>
+                    <span>{formatPriceLevel(place.priceLevel)}</span>
+                    {openStatus.status !== 'unknown' && (
+                      <span
+                        class={
+                          openStatus.status === 'open'
+                            ? 'font-medium text-[var(--color-free-ink)]'
+                            : ''
+                        }
+                      >
+                        {openStatus.label}
+                      </span>
+                    )}
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+          <Pagination page={page} pages={pages} onChange={goToPage} label="Favori sayfaları" />
         </div>
       )}
     </div>

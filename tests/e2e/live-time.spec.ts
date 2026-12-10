@@ -30,6 +30,8 @@ test('saati gelen etkinlik sayfa açıkken listeden düşer', async ({ page }) =
   const { start } = target;
   await page.clock.install({ time: start - 90_000 });
   await page.goto('/ankara/etkinlik/');
+  // O gün kart çoksa hedef ikinci sayfaya düşebilir
+  await page.locator('#etkinlik-ara').fill(target.name);
   const card = page.getByRole('heading', { name: target.name, exact: true });
   await expect(card).toHaveCount(1);
   await page.clock.runFor(150_000);
@@ -38,10 +40,13 @@ test('saati gelen etkinlik sayfa açıkken listeden düşer', async ({ page }) =
   // Ana sayfa: düşen etkinliğin yerine sıradaki gelir, liste boş kalmaz
   await page.clock.setSystemTime(start - 90_000);
   await page.goto('/ankara/');
-  const row = page.locator('[data-event]:visible', { hasText: target.name });
-  await expect(row).toHaveCount(1);
+  // Aynı saatte çok etkinlik olabilir: ad yerine ilk sıradakine bakılır
+  const rows = page.locator('[data-event]:visible');
+  const count = await rows.count();
+  const first = await rows.first().innerText();
   await page.clock.runFor(150_000);
-  await expect(row).toHaveCount(0);
+  await expect(rows.first()).not.toHaveText(first, { useInnerText: true });
+  await expect(rows).toHaveCount(count);
 });
 
 test('yeni sürüm yayınlanınca sayfa bir kez kendini yeniler', async ({ page }) => {

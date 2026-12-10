@@ -408,6 +408,42 @@ describe('tek mekânlı / çok şubeli kaynaklar', () => {
     expect(tepe?.venue.placeId).toBeUndefined();
   });
 
+  it('csoada sonraki ayları, ifperformance sonraki sayfaları da okur; boş sayfada durur', async () => {
+    const now = new Date('2026-12-08T09:30:00+03:00');
+    const run = async (name: string, page: string, docFor: (i: number) => string) => {
+      const cfg = getEventSourceConfig(name);
+      const urls = cfg?.morePages?.urls(now) ?? [];
+      if (!cfg) throw new Error(`missing ${name} config`);
+      expect(urls[0]).toBe(page);
+      const res = await createEventCollector(cfg, {
+        fixtureHtml: loadFixture(name),
+        fixtureLinkDocs: Object.fromEntries(urls.map((u, i) => [u, docFor(i)])),
+        knownPlaces,
+      }).collect({ city: 'ankara', now, http: new PoliteHttpClient(), neighborhoods });
+      return res.items;
+    };
+
+    const cso = await run(
+      'csoada',
+      'https://csoadaankara.gov.tr/tr/Home/ReloadEvents?year=2027&month=1',
+      (i) =>
+        i === 0
+          ? `<div data-date="2 OCAK 2027" data-events='[{"title":"Ocak Konseri","url":"http://csoadaankara.gov.tr/tr/event/detail/1/2/ocak","time":"20:00"}]'></div>`
+          : '',
+    );
+    expect(cso.find((e) => e.name === 'Ocak Konseri')?.startsAt).toBe('2027-01-02T20:00:00+03:00');
+
+    const page = (id: number) =>
+      `{"payload":{"events":[{"event_id":${id},"calendar_id":${id},"title":"Sayfa ${id}","slug":"s","full_date":"2027-01-0${id} 21:00:00","event_location":"Tunus / Ankara"}]}}`;
+    const ifp = await run(
+      'ifperformance',
+      'https://api.ifperformance.com/api/v1/event/calendars?page=2',
+      (i) => (i === 1 ? '{"payload":{"events":[]}}' : page(i + 1)),
+    );
+    expect(ifp.map((e) => e.name)).toContain('Sayfa 1');
+    expect(ifp.map((e) => e.name)).not.toContain('Sayfa 3');
+  });
+
   it('erimtan merges same-day sessions, strips XSS, keeps exhibitions as all-day ranges', async () => {
     const res = await collectNamed('erimtan');
     expect(res.items).toHaveLength(2);

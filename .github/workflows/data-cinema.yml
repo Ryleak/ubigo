@@ -16,14 +16,15 @@ permissions:
   contents: read
 
 concurrency:
-  group: data-${{ github.workflow }}
+  # Tüm veri akışları ana dala yazar: aynı anda yalnız biri çalışır
+  group: data-main
   cancel-in-progress: false
 
 jobs:
   collect:
     name: Collect Cinema (TMDB, Başka Sinema, Büyülü Fener, Kült, Paribu Cineverse)
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     permissions:
       contents: read
     steps:
@@ -102,16 +103,15 @@ jobs:
       - name: Validate JSON against Zod schemas
         run: pnpm data:validate
 
-      - name: Run unit & contract tests
-        run: pnpm test
-
+      # Birim testler burada çalışmaz: kod ci.yml'de sınanır; veri değişirken kod değişmez ve
+      # tarihe ya da hıza bağlı bir test siteyi güncellenemez bırakmamalı.
       - name: Verify Astro static build
         run: pnpm build
 
   commit:
     name: Commit Updated Cinema Data
     needs: [collect, validate]
-    if: success() && inputs.dry_run != true
+    if: success() && inputs.dry_run != true && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -153,6 +153,8 @@ jobs:
           git add data/ pipeline/review/
           git commit -m "[data] Ankara sinema vizyon ve seans güncellemesi"
           gh auth setup-git
+          # Akış çalışırken ana dala başka commit gelmişse üstüne taşı
+          git pull --rebase --autostash origin main
           git push origin HEAD:main
 
   report-failure:
@@ -193,9 +195,40 @@ jobs:
             BODY="Sinema pipeline doğrulama aşamasında durduruldu."
           fi
           FULL_BODY="$(printf '%s\n\nÇalıştırma kaydı: %s\n' "$BODY" "$RUN_URL")"
-          gh issue create \
-            --title "[Anomali] Sinema veri güncellemesi durduruldu" \
-            --body "$FULL_BODY" || true
+          TITLE="[Anomali] Sinema veri güncellemesi durduruldu"
+          # Aynı uyarı zaten açıksa metnini yenile: yeni kayıt ya da her gün yorum açılmaz
+          OPEN="$(gh issue list --state open --limit 100 --json number,title --jq "map(select(.title == \"$TITLE\")) | .[0].number // empty")"
+          if [ -n "$OPEN" ]; then
+            gh issue edit "$OPEN" --body "$FULL_BODY" || true
+          else
+            gh issue create --title "$TITLE" --body "$FULL_BODY" || true
+          fi
+
+  resolve-alert:
+    name: Close Alert Once Recovered
+    needs: validate
+    if: success() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Close open alert
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          TITLE="[Anomali] Sinema veri güncellemesi durduruldu"
+          gh issue list --state open --limit 100 --json number,title \
+            --jq "map(select(.title == \"$TITLE\")) | .[].number" |
+            while read -r NUMBER; do
+              gh issue close "$NUMBER" --comment "Sonraki çalışma sorunsuz geçti." || true
+            done
 
   deploy:
     name: Deploy Updated Site to Pages

@@ -5,7 +5,11 @@ import { describe, expect, it } from 'vitest';
 import { NeighborhoodListSchema, WeatherForecastSchema } from '../schemas/index.js';
 import { PoliteHttpClient } from '../core/http.js';
 import { createFoursquareCollector, type FoursquareSearchResponse } from './foursquare.js';
-import { createOpenMeteoCollector, type OpenMeteoRawResponse } from './open-meteo.js';
+import {
+  createMetNorwayCollector,
+  metSymbolToWmo,
+  type MetNorwayRawResponse,
+} from './met-norway.js';
 import { createOsmOverpassCollector, type OverpassResponse } from './osm-overpass.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -50,12 +54,12 @@ describe('Collector Contract Tests (offline fixtures, zero network calls)', () =
     expect(closed?.status).toBe('closed');
   });
 
-  it('Open-Meteo collector normalizes 7-day Ankara hourly forecast into WeatherForecastSchema', async () => {
+  it('MET Norway collector normalizes the Ankara forecast to hourly points into WeatherForecastSchema', async () => {
     const fixture = JSON.parse(
-      readFileSync(path.join(repoRoot, 'pipeline', 'fixtures', 'open-meteo-ankara.json'), 'utf8'),
-    ) as OpenMeteoRawResponse;
+      readFileSync(path.join(repoRoot, 'pipeline', 'fixtures', 'met-norway-ankara.json'), 'utf8'),
+    ) as MetNorwayRawResponse;
 
-    const collector = createOpenMeteoCollector({ fixtureData: fixture });
+    const collector = createMetNorwayCollector({ fixtureData: fixture });
     const res = await collector.collect({
       city: 'ankara',
       now: new Date('2026-12-08T10:00:00Z'),
@@ -68,6 +72,13 @@ describe('Collector Contract Tests (offline fixtures, zero network calls)', () =
     const parsed = WeatherForecastSchema.parse(res.items[0]);
     expect(parsed.hourly).toHaveLength(8);
     expect(parsed.hourly[0]?.time).toBe('2026-12-08T09:00:00+03:00');
+    // 6 saatlik dilim saat saat tamamlanır; yağış olasılığı uydurulmaz.
+    expect(parsed.hourly.slice(2).map((h) => h.tempC)).toEqual([0, 1, 2, 3, 4, 5]);
+    expect(parsed.hourly.map((h) => h.weatherCode)).toEqual([2, 45, 71, 71, 71, 71, 71, 71]);
+    expect(parsed.hourly.every((h) => h.precipitationProb === undefined)).toBe(true);
+    expect(metSymbolToWmo('heavyrainshowersandthunder_night')).toBe(95);
+    expect(metSymbolToWmo('rain')).toBe(63);
+    expect(metSymbolToWmo('clearsky_day')).toBe(0);
   });
 
   it('Foursquare collector skips cleanly without opt-in/key and parses fixture cleanly when enabled', async () => {

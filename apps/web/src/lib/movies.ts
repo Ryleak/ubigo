@@ -1,5 +1,14 @@
 import ankaraHallsRaw from '../../../../data/ankara/movies/halls.json';
-import { getIstanbulDateKey, getIstanbulTimeLabel } from './events';
+import {
+  buildDayStrip,
+  calendarDayCount,
+  getIstanbulDateKey,
+  getIstanbulHour,
+  getIstanbulTimeLabel,
+  timeWindowDateKeys,
+  type DayStripItem,
+  type TimeWindowFilter,
+} from './events';
 import { normalizeTurkish, tokenizeQuery } from './search';
 
 export type CinemaFormat = '2D' | '3D' | 'IMAX' | '4DX' | 'Gold';
@@ -192,6 +201,63 @@ export function getCinemaHallInfo(
   halls: readonly CinemaHallInfo[] = ANKARA_CINEMA_HALLS,
 ): CinemaHallInfo | undefined {
   return halls.find((h) => h.cinemaId === cinemaId);
+}
+
+/**
+ * Filmin seanslarını seçili tarih, salon, format ve dile indirger; kart yalnız uyan seansı yazar.
+ * Bunlardan biri seçiliyken uyan seansı kalmayan film listeden düşer.
+ */
+export function narrowShowtimes(
+  movies: readonly MovieItem[],
+  filters: Pick<MovieFilterState, 'cinemaId' | 'format' | 'language'> & {
+    timeWindow: TimeWindowFilter;
+  },
+  now = new Date(),
+): MovieItem[] {
+  const { timeWindow, cinemaId, format, language } = filters;
+  if (timeWindow === 'all' && cinemaId === 'tumu' && format === 'tumu' && language === 'tumu') {
+    return [...movies];
+  }
+  const days = timeWindowDateKeys(timeWindow, now);
+  const out: MovieItem[] = [];
+  for (const m of movies) {
+    const showtimes = m.showtimes.filter(
+      (s) =>
+        (timeWindow === 'all' || days.has(getIstanbulDateKey(s.startsAt))) &&
+        (timeWindow !== 'tonight' || getIstanbulHour(s.startsAt) >= 18) &&
+        (cinemaId === 'tumu' || s.cinemaId === cinemaId) &&
+        (format === 'tumu' || s.format === format) &&
+        (language === 'tumu' || s.language === language),
+    );
+    if (showtimes.length > 0) out.push({ ...m, showtimes });
+  }
+  return out;
+}
+
+/** Takvim şeridi: her günde seansı olan kayıt (film ya da tek seans) sayısı. */
+export function buildShowtimeDays(
+  items: ReadonlyArray<ReadonlyArray<{ startsAt: string }>>,
+  now: Date,
+): DayStripItem[] {
+  const entries = items.map((sessions) => ({ allDay: false, startsAt: '', sessions }));
+  return buildDayStrip(entries, now, calendarDayCount(entries, now));
+}
+
+/** Seansları salona göre, saat sırasıyla toplar. */
+export function groupShowtimesByHall(
+  showtimes: readonly MovieShowtime[],
+): Array<{ cinemaId: string; cinemaName: string; times: string[] }> {
+  const halls = new Map<string, { cinemaId: string; cinemaName: string; times: string[] }>();
+  for (const s of [...showtimes].sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt))) {
+    let hall = halls.get(s.cinemaId);
+    if (!hall) {
+      hall = { cinemaId: s.cinemaId, cinemaName: s.cinemaName, times: [] };
+      halls.set(s.cinemaId, hall);
+    }
+    const time = getIstanbulTimeLabel(s.startsAt);
+    if (!hall.times.includes(time)) hall.times.push(time);
+  }
+  return [...halls.values()];
 }
 
 /** Filters and sorts Ankara movies across sections, genres, halls, formats, languages & Turkish search. */

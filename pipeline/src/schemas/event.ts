@@ -32,6 +32,10 @@ export const EventSessionSchema = z.object({
   endsAt: IsoDateTimeSchema.optional(),
   hall: SafeTextSchema(80).optional(),
   soldOut: z.boolean().default(false),
+  /** Yalnız bu tarihin bilet sayfaları; çok tarihli etkinlikte her gün kendi biletini gösterir. */
+  ticketUrls: z.array(SafeHttpsUrlSchema()).max(8).optional(),
+  /** Seansın bir kaynakta en son görüldüğü an; kaynaktan kalkan tarih buna göre düşer. */
+  lastSeen: IsoDateTimeSchema.optional(),
 });
 
 export const EventSchema = BaseEntitySchema.extend({
@@ -56,7 +60,7 @@ export const EventSchema = BaseEntitySchema.extend({
   priceMax: z.number().nonnegative().optional(),
   currency: z.literal('TRY').default('TRY'),
   lowStock: z.boolean().optional(),
-  tickets: z.array(TicketLinkSchema).min(1).max(8),
+  tickets: z.array(TicketLinkSchema).min(1).max(24),
 });
 
 export type UbigoEvent = z.infer<typeof EventSchema>;

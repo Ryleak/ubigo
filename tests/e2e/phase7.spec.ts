@@ -121,6 +121,20 @@ test('Cinema directory (/ankara/sinema/), filters, TMDB attribution, movie detai
   await assertWcagBothThemes(page);
   await guards.assertClean();
 
+  // Takvimden gün seçilince film o günün saatleriyle listelenir
+  await page.locator('#film-ara').fill('');
+  const calendar = page.getByRole('group', { name: 'Seans takvimi' });
+  const day = calendar.locator('button[data-day]:enabled').first();
+  await day.click();
+  await expect(day).toHaveAttribute('aria-pressed', 'true');
+  await expect(page).toHaveURL(/[?&]zaman=day/);
+  await expect(page.locator('main article').first()).toContainText(/\d{2}:\d{2}/);
+  await assertWcagBothThemes(page);
+  await guards.assertClean();
+  await day.click();
+  await expect(page).not.toHaveURL(/[?&]zaman=/);
+  await page.locator('#film-ara').fill(target.name.toLocaleLowerCase('tr'));
+
   // 2. Film detay sayfası
   await page.getByRole('link', { name: target.name }).first().click();
   await page.waitForURL(new RegExp(`/ankara/sinema/${target.slug}`));
@@ -129,7 +143,7 @@ test('Cinema directory (/ankara/sinema/), filters, TMDB attribution, movie detai
   // Gün seçici: her gün seçilince o günün seansları salona göre gelir
   const dayPicker = page.getByRole('group', { name: 'Seans günü seç' });
   await expect(dayPicker).toBeVisible();
-  const dayButtons = dayPicker.getByRole('button');
+  const dayButtons = dayPicker.locator('button[data-day]:enabled');
   await expect(dayButtons.first()).toHaveAttribute('aria-pressed', 'true');
   if ((await dayButtons.count()) > 1) {
     await dayButtons.nth(1).click();

@@ -45,11 +45,24 @@ const suggestEventUrl = getSuggestFormUrl();
       base={base}
     />
 
-    <footer class="rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 text-xs text-[var(--color-muted)]">
+    <footer class="mt-8 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 text-xs text-[var(--color-muted)]">
       <p>
         Veri kaynakları: Resmi kamu kültür portalları (Devlet Tiyatroları, DOB, CSO Ada, ABB Kültür,
         Çankaya Kültür, CerModern, Institut français), dans toplulukları ve izinli bilet
-        platformları. Hava durumu: Open-Meteo (CC-BY 4.0). Son güncelleme:{' '}
+        platformları. Hava durumu:{' '}
+        <a class="underline" href="https://api.met.no/" target="_blank" rel="noopener noreferrer">
+          MET Norway
+        </a>{' '}
+        (
+        <a
+          class="underline"
+          href="https://creativecommons.org/licenses/by/4.0/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          CC BY 4.0
+        </a>
+        ; saatlik değerlere uyarlanmıştır). Son güncelleme:{' '}
         <time datetime={ankaraMeta.updatedAt}>{ankaraMeta.updatedAt.slice(0, 10)}</time>.
       </p>
     </footer>

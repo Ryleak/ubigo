@@ -2,7 +2,9 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { RouteItem } from '../lib/data';
 import { matchesQuery } from '../lib/search';
 import { FilterChip, FilterRail, FilterSelect, ResultBar } from './FilterControls';
+import Pagination from './Pagination';
 import SearchField from './SearchField';
+import { usePagination } from '../lib/use-pagination';
 import { TRAVEL_MODE_LABELS, formatDuration } from '../lib/labels';
 import {
   ROUTE_THEME_LABELS,
@@ -48,18 +50,6 @@ export default function RoutesFilterApp({ routes, base, city = 'ankara' }: Route
     setHydrated(true);
   }, []);
 
-  useEffect(() => {
-    if (!hydrated) return;
-    const params = new URLSearchParams();
-    if (theme !== 'tumu') params.set('tema', theme);
-    if (mode !== 'tumu') params.set('mod', mode);
-    if (guestOnly) params.set('misafir', '1');
-    if (query.trim()) params.set('q', query.trim());
-    const qs = params.toString();
-    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
-    window.history.replaceState(null, '', nextUrl);
-  }, [theme, mode, guestOnly, query, hydrated]);
-
   const filtered = useMemo(() => {
     return routes.filter((r) => {
       if (theme !== 'tumu' && r.theme !== theme) return false;
@@ -79,6 +69,25 @@ export default function RoutesFilterApp({ routes, base, city = 'ankara' }: Route
       return true;
     });
   }, [routes, theme, mode, guestOnly, query]);
+
+  const { page, rawPage, pages, visible, topRef, goToPage } = usePagination(
+    filtered,
+    JSON.stringify([theme, mode, guestOnly, query]),
+    hydrated,
+  );
+
+  useEffect(() => {
+    if (!hydrated) return;
+    const params = new URLSearchParams();
+    if (theme !== 'tumu') params.set('tema', theme);
+    if (mode !== 'tumu') params.set('mod', mode);
+    if (guestOnly) params.set('misafir', '1');
+    if (query.trim()) params.set('q', query.trim());
+    if (rawPage > 1) params.set('s', String(rawPage));
+    const qs = params.toString();
+    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    window.history.replaceState(null, '', nextUrl);
+  }, [theme, mode, guestOnly, query, rawPage, hydrated]);
 
   function resetFilters() {
     setTheme('tumu');
@@ -158,67 +167,70 @@ export default function RoutesFilterApp({ routes, base, city = 'ankara' }: Route
           </button>
         </div>
       ) : (
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
-          {filtered.map((route) => {
-            const detailUrl = `${base}/${city}/rota/${route.slug}/`;
-            const legs = buildRouteMapsLegs(route.stops, route.mode);
-            const previewStops = route.stops.slice(0, 4);
-            const hiddenCount = route.stops.length - previewStops.length;
+        <div ref={topRef} class="scroll-mt-24 space-y-8">
+          <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+            {visible.map((route) => {
+              const detailUrl = `${base}/${city}/rota/${route.slug}/`;
+              const legs = buildRouteMapsLegs(route.stops, route.mode);
+              const previewStops = route.stops.slice(0, 4);
+              const hiddenCount = route.stops.length - previewStops.length;
 
-            return (
-              <article
-                key={route.slug}
-                class="flex h-full flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4"
-              >
-                <p class="text-sm text-[var(--color-muted)]">
-                  {route.stops.length} durak, {formatDuration(route.durationMin)},{' '}
-                  {TRAVEL_MODE_LABELS[route.mode].toLocaleLowerCase('tr-TR')}
-                </p>
-                <h2 class="mt-0.5 text-lg leading-snug font-semibold text-[var(--color-ink)]">
-                  <a href={detailUrl} class="block py-0.5 hover:underline">
-                    {route.name}
-                  </a>
-                </h2>
-                <p class="mt-1 line-clamp-2 text-sm leading-relaxed text-[var(--color-muted)]">
-                  {route.subtitle}
-                </p>
-
-                <ol class="mt-3 space-y-1.5 text-sm">
-                  {previewStops.map((stop) => (
-                    <li key={stop.order} class="flex items-center gap-2.5">
-                      <span class="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-surface-alt)] text-xs font-medium text-[var(--color-muted)]">
-                        {stop.order}
-                      </span>
-                      <span class="truncate text-[var(--color-ink)]">{stop.name}</span>
-                    </li>
-                  ))}
-                  {hiddenCount > 0 && (
-                    <li class="pl-7 text-[var(--color-muted)]">+{hiddenCount} durak daha</li>
-                  )}
-                </ol>
-
-                <div class="mt-auto flex flex-wrap items-center gap-2 pt-4">
-                  {legs.map((leg) => (
-                    <a
-                      key={leg.partNumber}
-                      href={leg.googleMapsUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="inline-flex h-10 items-center rounded-xl bg-[var(--color-accent)] px-3.5 text-sm font-medium text-[var(--color-on-accent)] hover:bg-[var(--color-accent-hover)]"
-                    >
-                      {legs.length === 1 ? 'Haritada aç ↗' : `Bölüm ${leg.partNumber} ↗`}
+              return (
+                <article
+                  key={route.slug}
+                  class="flex h-full flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4"
+                >
+                  <p class="text-sm text-[var(--color-muted)]">
+                    {route.stops.length} durak, {formatDuration(route.durationMin)},{' '}
+                    {TRAVEL_MODE_LABELS[route.mode].toLocaleLowerCase('tr-TR')}
+                  </p>
+                  <h2 class="mt-0.5 text-lg leading-snug font-semibold text-[var(--color-ink)]">
+                    <a href={detailUrl} class="block py-0.5 hover:underline">
+                      {route.name}
                     </a>
-                  ))}
-                  <a
-                    href={detailUrl}
-                    class="inline-flex h-10 items-center px-2 text-sm font-medium text-[var(--color-accent-ink)] hover:underline"
-                  >
-                    Detay ve QR
-                  </a>
-                </div>
-              </article>
-            );
-          })}
+                  </h2>
+                  <p class="mt-1 line-clamp-2 text-sm leading-relaxed text-[var(--color-muted)]">
+                    {route.subtitle}
+                  </p>
+
+                  <ol class="mt-3 space-y-1.5 text-sm">
+                    {previewStops.map((stop) => (
+                      <li key={stop.order} class="flex items-center gap-2.5">
+                        <span class="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[var(--color-surface-alt)] text-xs font-medium text-[var(--color-muted)]">
+                          {stop.order}
+                        </span>
+                        <span class="truncate text-[var(--color-ink)]">{stop.name}</span>
+                      </li>
+                    ))}
+                    {hiddenCount > 0 && (
+                      <li class="pl-7 text-[var(--color-muted)]">+{hiddenCount} durak daha</li>
+                    )}
+                  </ol>
+
+                  <div class="mt-auto flex flex-wrap items-center gap-2 pt-4">
+                    {legs.map((leg) => (
+                      <a
+                        key={leg.partNumber}
+                        href={leg.googleMapsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex h-10 items-center rounded-xl bg-[var(--color-accent)] px-3.5 text-sm font-medium text-[var(--color-on-accent)] hover:bg-[var(--color-accent-hover)]"
+                      >
+                        {legs.length === 1 ? 'Haritada aç ↗' : `Bölüm ${leg.partNumber} ↗`}
+                      </a>
+                    ))}
+                    <a
+                      href={detailUrl}
+                      class="inline-flex h-10 items-center px-2 text-sm font-medium text-[var(--color-accent-ink)] hover:underline"
+                    >
+                      Detay ve QR
+                    </a>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+          <Pagination page={page} pages={pages} onChange={goToPage} label="Rota sayfaları" />
         </div>
       )}
     </div>

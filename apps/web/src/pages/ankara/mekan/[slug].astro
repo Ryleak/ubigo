@@ -1,4 +1,5 @@
 ---
+import VenueEvents, { type VenueEventRow } from '../../../components/VenueEvents';
 import ShowtimeDayPicker, { type DayPickerShowtime } from '../../../components/ShowtimeDayPicker';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Badge from '../../../components/Badge.astro';
@@ -18,7 +19,7 @@ import {
   type PlaceItem,
 } from '../../../lib/data';
 import { formatEventDateParts, formatPriceRange } from '../../../lib/events';
-import { liveEvents } from '../../../lib/live';
+import { liveEvents, sessionCutoffMs } from '../../../lib/live';
 import { buildDirectionsLinks, formatDistance, haversineKm } from '../../../lib/geo';
 import { formatOpeningHoursTurkish } from '../../../lib/opening-hours';
 import { LANGUAGE_LABELS } from '../../../lib/movies';
@@ -76,6 +77,23 @@ const nearbyPlaces = ankaraPlaces
   .slice(0, 3);
 
 const venueEvents = liveEvents(getEventsForVenue(place.id), new Date());
+const venueEventRows: VenueEventRow[] = venueEvents.map((ev) => {
+  const d = formatEventDateParts(ev.startsAt, ev.allDay);
+  const last = ev.sessions[ev.sessions.length - 1];
+  const ticketUrl = ev.tickets[0]?.url;
+  return {
+    id: ev.id,
+    name: ev.name,
+    href: `${base}/ankara/etkinlik/${ev.slug}/`,
+    day: String(d.day),
+    month: d.month,
+    meta: `${d.weekday} ${d.time || 'Gün boyu'}, ${formatPriceRange(ev)}`,
+    ...(ev.allDay
+      ? {}
+      : { cutoffMs: sessionCutoffMs(last?.startsAt ?? ev.startsAt, last?.endsAt) }),
+    ...(ticketUrl && isSafeHttpsUrl(ticketUrl) ? { ticketUrl } : {}),
+  };
+});
 const venueMovies = getMoviesForCinemaVenue(place.id);
 // Gün seçici için: seçilen günün seansları filme göre gruplanır.
 const venueDayPickerShowtimes: DayPickerShowtime[] = venueMovies.map(({ movie, showtime }) => ({
@@ -291,63 +309,8 @@ const headlineBadges = place.badges
       )}
     </section>
 
-    {venueEvents.length > 0 && (
-      <section
-        data-seans-bolum
-        aria-labelledby="etkinlik-programi-baslik"
-        class="border-t border-[var(--color-border)] pt-6"
-      >
-        <h2
-          id="etkinlik-programi-baslik"
-          class="text-[1.375rem] leading-tight font-semibold tracking-tight"
-        >
-          Yaklaşan Etkinlik Programı
-        </h2>
-        <ol class="mt-4 divide-y divide-[var(--color-border)]">
-          {venueEvents.map((ev) => {
-            const d = formatEventDateParts(ev.startsAt, ev.allDay);
-            const last = ev.sessions[ev.sessions.length - 1];
-            const firstTicket = ev.tickets[0];
-            const safeTicketUrl =
-              firstTicket && isSafeHttpsUrl(firstTicket.url) ? firstTicket.url : undefined;
-            return (
-              <li
-                data-seans={ev.allDay ? undefined : (last?.startsAt ?? ev.startsAt)}
-                data-bitis={last?.endsAt}
-                class="flex items-center gap-3 py-3"
-              >
-                <div class="flex w-12 shrink-0 flex-col items-center rounded-xl bg-[var(--color-accent-soft)] py-1.5 text-[var(--color-accent-ink)]">
-                  <span class="text-xl leading-none font-bold">{d.day}</span>
-                  <span class="text-xs font-medium">{d.month}</span>
-                </div>
-                <div class="min-w-0 flex-1">
-                  <h3 class="font-semibold">
-                    <a
-                      href={`${base}/ankara/etkinlik/${ev.slug}/`}
-                      class="block truncate py-0.5 hover:underline"
-                    >
-                      {ev.name}
-                    </a>
-                  </h3>
-                  <p class="text-sm text-[var(--color-muted)]">
-                    {d.weekday} {d.time || 'Gün boyu'}, {formatPriceRange(ev)}
-                  </p>
-                </div>
-                {safeTicketUrl && (
-                  <a
-                    href={safeTicketUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-flex h-10 shrink-0 items-center rounded-xl border border-[var(--color-border)] px-3 text-sm font-medium hover:border-[var(--color-ink)]"
-                  >
-                    Bilet ↗
-                  </a>
-                )}
-              </li>
-            );
-          })}
-        </ol>
-      </section>
+    {venueEventRows.length > 0 && (
+      <VenueEvents client:load builtAt={new Date().toISOString()} rows={venueEventRows} />
     )}
 
     {venueMovies.length > 0 && (

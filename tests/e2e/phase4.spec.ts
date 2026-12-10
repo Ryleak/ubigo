@@ -10,6 +10,12 @@ const ankaraDaytrips = JSON.parse(
   readFileSync(new URL('../../data/ankara/curated/daytrips.json', import.meta.url), 'utf8'),
 ) as Record<string, unknown>[];
 
+const routes = JSON.parse(readFileSync('data/ankara/routes/ankara-routes.json', 'utf8')) as {
+  theme: string;
+}[];
+const routeCount = routes.length;
+const museumRouteCount = routes.filter((r) => r.theme === 'muze').length;
+
 function attachPageGuards(page: Page) {
   const consoleErrors: string[] = [];
   const pageErrors: string[] = [];
@@ -87,7 +93,7 @@ test('Routes directory, multi-stop Maps links, 12-stop split, QR SVG, share & pr
   // 1. Navigate to /ankara/rotalar/
   await page.goto('/ankara/rotalar/', { waitUntil: 'networkidle' });
   await expect(page.getByRole('heading', { level: 1, name: 'Hazır rotalar' })).toBeVisible();
-  await expect(page.getByRole('status')).toContainText('20 rota');
+  await expect(page.getByRole('status')).toContainText(`${routeCount} rota`);
 
   // Verify every route card has valid Google Maps directions link(s)
   const mapsLinks = page.locator('a[href^="https://www.google.com/maps/dir/?"]');
@@ -105,9 +111,9 @@ test('Routes directory, multi-stop Maps links, 12-stop split, QR SVG, share & pr
 
   // Test filtering on /ankara/rotalar/
   await page.getByRole('button', { name: /Müze \(/i }).click();
-  await expect(page.getByRole('status')).toContainText('4 rota');
+  await expect(page.getByRole('status')).toContainText(`${museumRouteCount} rota`);
   await page.getByRole('button', { name: 'Temizle' }).click();
-  await expect(page.getByRole('status')).toContainText('20 rota');
+  await expect(page.getByRole('status')).toContainText(`${routeCount} rota`);
 
   await assertWcagBothThemes(page);
   await guards.assertClean();

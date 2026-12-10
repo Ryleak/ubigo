@@ -16,7 +16,8 @@ async function main(): Promise<void> {
   const city = (getArgValue(args, '--city=') ?? 'ankara') as CitySlug;
   const fixturesDirArg = getArgValue(args, '--fixtures-dir=');
   const nowArg = getArgValue(args, '--now=');
-  const dryRun = args.includes('--dry-run');
+  // Fixture ile çalışma yayın verisine asla yazmaz.
+  const dryRun = args.includes('--dry-run') || args.some((a) => a.startsWith('--fixtures-dir='));
   const curatedOnly = args.includes('--curated-only');
 
   const outcome = await runEventsPipeline({

@@ -324,7 +324,7 @@ function loadCityBundle(config: CityConfig): CityBundle {
   const weather = findCityModule(weatherModules, slug) ?? {
     city: slug,
     fetchedAt: '2026-12-08T00:00:00.000Z',
-    source: 'open-meteo',
+    source: 'met-norway',
     hourly: [],
   };
   const meta = findCityModule(metaModules, slug) ?? {
@@ -352,7 +352,10 @@ function loadCityBundle(config: CityConfig): CityBundle {
     const match = /(\d{4}-\d{2})\.json$/.exec(norm);
     const monthKey = match?.[1];
     if (!monthKey) continue;
-    const list = Array.isArray(mod.default) ? mod.default : [];
+    // `stale`: kaynağından kaldırılmış (iptal) kayıt; arşiv sayfasında gösterilmez
+    const list = (Array.isArray(mod.default) ? mod.default : []).filter(
+      (e) => e.status !== 'stale',
+    );
     archivedEvents.push({
       monthKey,
       events: [...list].sort((a, b) => Date.parse(b.startsAt) - Date.parse(a.startsAt)),

@@ -1431,5 +1431,900 @@
         "costNote": "Tesise göre"
       }
     ]
+  },
+  {
+    "id": "hamamonu-muzeleri-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Hamamönü Küçük Müzeler Yürüyüşü",
+    "slug": "hamamonu-muzeleri-rotasi",
+    "subtitle": "Birbirine birkaç dakika uzaktaki dört küçük müze ve Ulucanlar Cezaevi Müzesi.",
+    "theme": "muze",
+    "durationMin": 240,
+    "mode": "walking",
+    "bestTime": "Salı–Pazar 10:00 – 17:00 (Pazartesi kapalı)",
+    "guestFriendly": true,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["misafir-icin", "tek-basina"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-hamamonu-muzeleri-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Gökyay Vakfı Satranç Müzesi",
+        "geo": {
+          "lat": 39.934696,
+          "lng": 32.863308
+        },
+        "stayMin": 40,
+        "tip": "Dünyanın dört yanından satranç takımlarıyla başlayın; Pazartesi kapalı."
+      },
+      {
+        "order": 2,
+        "name": "Somut Olmayan Kültürel Miras Müzesi",
+        "geo": {
+          "lat": 39.933987,
+          "lng": 32.864073
+        },
+        "stayMin": 40,
+        "tip": "Gelenek, oyun ve el sanatları üzerine küçük bir müze; birkaç dakikalık yürüyüş."
+      },
+      {
+        "order": 3,
+        "name": "Mehmet Akif Ersoy Evi ve Müzesi",
+        "geo": {
+          "lat": 39.93264,
+          "lng": 32.864869
+        },
+        "stayMin": 30,
+        "tip": "İstiklal Marşı’nın yazıldığı Taceddin Dergâhı; Pazartesi kapalı."
+      },
+      {
+        "order": 4,
+        "name": "Radyo Ve İletişim Müzesi",
+        "geo": {
+          "lat": 39.933903,
+          "lng": 32.866784
+        },
+        "stayMin": 30,
+        "tip": "Eski radyolar ve iletişim araçları; gitmeden açık olduğunu teyit edin."
+      },
+      {
+        "order": 5,
+        "name": "Ulucanlar Cezaevi Müzesi",
+        "placeId": "ulucanlar-cezaevi-muzesi",
+        "geo": {
+          "lat": 39.9351,
+          "lng": 32.8742
+        },
+        "stayMin": 75,
+        "tip": "Yürüyüşü koğuşlarla bitirin; Pazartesi kapalı, kapanış 17:00."
+      }
+    ]
+  },
+  {
+    "id": "ulus-para-pul-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Ulus’ta Para, Pul ve Cumhuriyet",
+    "slug": "ulus-para-pul-rotasi",
+    "subtitle": "Ulus Meydanı çevresinde Zafer Anıtı, ilk Meclis, banka ve pul müzeleri.",
+    "theme": "cumhuriyet",
+    "durationMin": 180,
+    "mode": "walking",
+    "bestTime": "Salı – Cuma 10:00 – 16:00",
+    "guestFriendly": true,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["misafir-icin", "aile-dostu", "tek-basina"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-ulus-para-pul-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Ankara Zafer Anıtı",
+        "geo": {
+          "lat": 39.941766,
+          "lng": 32.854778
+        },
+        "stayMin": 15,
+        "tip": "Ulus Meydanı’ndaki anıttan başlayın.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Kurtuluş Savaşı Müzesi (I. TBMM)",
+        "geo": {
+          "lat": 39.9419,
+          "lng": 32.8539
+        },
+        "stayMin": 40,
+        "tip": "Meydanın hemen karşısında, ilk Meclis binası.",
+        "costNote": "MüzeKart geçerli"
+      },
+      {
+        "order": 3,
+        "name": "Ziraat Bankası Müzesi",
+        "geo": {
+          "lat": 39.939235,
+          "lng": 32.853792
+        },
+        "stayMin": 40,
+        "tip": "Tarihi genel müdürlük binasındaki banka müzesi; Pazartesi kapalı."
+      },
+      {
+        "order": 4,
+        "name": "PTT Pul Müzesi",
+        "geo": {
+          "lat": 39.938124,
+          "lng": 32.854709
+        },
+        "stayMin": 50,
+        "tip": "Pul koleksiyonu ve posta tarihi; Pazartesi kapalı."
+      }
+    ]
+  },
+  {
+    "id": "bilim-teknoloji-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Doğa Tarihi ve Teknoloji Günü",
+    "slug": "bilim-teknoloji-rotasi",
+    "subtitle": "MTA Tabiat Tarihi Müzesi, Enerji Parkı ve ODTÜ Bilim ve Teknoloji Müzesi.",
+    "theme": "muze",
+    "durationMin": 210,
+    "mode": "driving",
+    "bestTime": "Hafta içi öğleden önce",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["aile-dostu"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-bilim-teknoloji-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "MTA Tabiat Tarihi Müzesi",
+        "geo": {
+          "lat": 39.902307,
+          "lng": 32.798421
+        },
+        "stayMin": 90,
+        "tip": "Dinozor iskeleti ve mineral salonları; çocuklarla en uzun durak."
+      },
+      {
+        "order": 2,
+        "name": "Enerji Parkı",
+        "geo": {
+          "lat": 39.902637,
+          "lng": 32.79954
+        },
+        "stayMin": 40,
+        "tip": "MTA ile aynı yerleşkede, yürüyerek geçilir."
+      },
+      {
+        "order": 3,
+        "name": "ODTÜ Bilim ve Teknoloji Müzesi",
+        "geo": {
+          "lat": 39.901375,
+          "lng": 32.771533
+        },
+        "stayMin": 60,
+        "tip": "ODTÜ yerleşkesinde; ziyaretçi girişi ve saatleri için önceden arayın."
+      }
+    ]
+  },
+  {
+    "id": "cocukla-altinpark-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Çocukla Altınpark ve Bilim Merkezi",
+    "slug": "cocukla-altinpark-rotasi",
+    "subtitle": "Telekomünikasyon Müzesi, Altınpark’ta gezinti ve Feza Gürsey Bilim Merkezi.",
+    "theme": "muze",
+    "durationMin": 210,
+    "mode": "driving",
+    "bestTime": "Her gün 10:00 – 17:00",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["aile-dostu"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-cocukla-altinpark-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Türk Telekom Telekominikasyon Müzesi",
+        "geo": {
+          "lat": 39.956093,
+          "lng": 32.866674
+        },
+        "stayMin": 45,
+        "tip": "Eski santraller ve telefonlar; kapanış 17:30."
+      },
+      {
+        "order": 2,
+        "name": "Altınpark",
+        "geo": {
+          "lat": 39.966417,
+          "lng": 32.879118
+        },
+        "stayMin": 60,
+        "tip": "Göl çevresinde yürüyüş ve oyun alanı molası.",
+        "costNote": "Park ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Feza Gürsey Bilim Merkezi",
+        "geo": {
+          "lat": 39.968375,
+          "lng": 32.879879
+        },
+        "stayMin": 75,
+        "tip": "Altınpark içinde, dokunarak öğrenilen deney düzenekleri; kapanış 18:00."
+      }
+    ]
+  },
+  {
+    "id": "aoc-cumhuriyet-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Atatürk Orman Çiftliği Rotası",
+    "slug": "aoc-cumhuriyet-rotasi",
+    "subtitle": "Zafer Parkı, oyuncak müzesi, AOÇ müzesi ve gecenin sonunda kokoreç.",
+    "theme": "cumhuriyet",
+    "durationMin": 240,
+    "mode": "driving",
+    "bestTime": "Hafta içi 13:00 – 20:00",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["aile-dostu"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-aoc-cumhuriyet-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "30 Ağustos Zafer Parkı",
+        "geo": {
+          "lat": 39.920148,
+          "lng": 32.807338
+        },
+        "stayMin": 40,
+        "tip": "Parkta kısa bir yürüyüşle başlayın.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Ankara Üniversitesi Oyuncak Müzesi",
+        "geo": {
+          "lat": 39.938616,
+          "lng": 32.828016
+        },
+        "stayMin": 40,
+        "tip": "Küçük ama sevimli; Salı–Cuma 09:00–17:00 açık."
+      },
+      {
+        "order": 3,
+        "name": "Atatürk Orman Çiftliği Müze Ve Sergi Salonu",
+        "geo": {
+          "lat": 39.944806,
+          "lng": 32.794221
+        },
+        "stayMin": 60,
+        "tip": "Çiftliğin kuruluş öyküsü; hafta içi 17:00’ye kadar."
+      },
+      {
+        "order": 4,
+        "name": "AOÇ Kömürde Kokoreç",
+        "placeId": "kokorecci-haci-aoc",
+        "geo": {
+          "lat": 39.9368,
+          "lng": 32.8015
+        },
+        "stayMin": 45,
+        "tip": "Rotayı kömürde kokoreç ve ayranla kapatın.",
+        "costNote": "₺–₺₺"
+      }
+    ]
+  },
+  {
+    "id": "bati-parklari-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Göksu ve Harikalar Diyarı",
+    "slug": "bati-parklari-rotasi",
+    "subtitle": "Batı Ankara’nın iki büyük parkında göl kıyısı ve masal kahramanları.",
+    "theme": "doga",
+    "durationMin": 180,
+    "mode": "driving",
+    "bestTime": "Öğleden sonra, gün batımına doğru",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["aile-dostu"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-bati-parklari-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Harikalar Diyarı",
+        "geo": {
+          "lat": 39.980275,
+          "lng": 32.591698
+        },
+        "stayMin": 80,
+        "tip": "Masal kahramanları heykelleri ve geniş çimenlikler.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Göksu Parkı",
+        "geo": {
+          "lat": 39.992833,
+          "lng": 32.649755
+        },
+        "stayMin": 75,
+        "tip": "Göl çevresini yürüyün, gün batımını kıyıda izleyin.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "kuzey-ankara-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Altınköy ve Kuzey Yıldızı",
+    "slug": "kuzey-ankara-rotasi",
+    "subtitle": "Açık hava köy müzesi ve Kuzey Ankara’nın büyük parkı.",
+    "theme": "doga",
+    "durationMin": 210,
+    "mode": "driving",
+    "bestTime": "Salı–Pazar 10:00 – 18:00",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["aile-dostu"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-kuzey-ankara-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Altınköy Açık Hava Müzesi",
+        "geo": {
+          "lat": 39.977355,
+          "lng": 32.956151
+        },
+        "stayMin": 110,
+        "tip": "Köy evleri, değirmen ve tarlalar; Pazartesi kapalı."
+      },
+      {
+        "order": 2,
+        "name": "Kuzey Yıldızı Parkı",
+        "geo": {
+          "lat": 40.002207,
+          "lng": 32.894166
+        },
+        "stayMin": 60,
+        "tip": "Göletli parkta yürüyüş ve gün batımı.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "bahcelievler-7-cadde-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Bahçelievler 7. Cadde Akşamı",
+    "slug": "bahcelievler-7-cadde-rotasi",
+    "subtitle": "Kahve, burger, bağımsız film ve bahçede bir içecek: hepsi yürüme mesafesinde.",
+    "theme": "aksam",
+    "durationMin": 300,
+    "mode": "walking",
+    "bestTime": "16:00 – 23:30",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["grup-uygun", "romantik"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-bahcelievler-7-cadde-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Bahçeli 3. Dalga Kahve & Tatlı",
+        "placeId": "rubber-duck-coffee-bahcelievler",
+        "geo": {
+          "lat": 39.9204,
+          "lng": 32.8252
+        },
+        "stayMin": 50,
+        "tip": "San Sebastian cheesecake ve kahveyle başlayın.",
+        "costNote": "₺₺"
+      },
+      {
+        "order": 2,
+        "name": "HMBRGR Bahçelievler",
+        "placeId": "hmbrgr-bahcelievler",
+        "geo": {
+          "lat": 39.9198,
+          "lng": 32.8229
+        },
+        "stayMin": 55,
+        "tip": "El yapımı burger molası; kapanış 23:30.",
+        "costNote": "₺₺"
+      },
+      {
+        "order": 3,
+        "name": "Büyülü Fener Bahçelievler Sineması",
+        "placeId": "buyulu-fener-bahcelievler",
+        "geo": {
+          "lat": 39.919482,
+          "lng": 32.825037
+        },
+        "stayMin": 130,
+        "tip": "Programı sinema sayfasından kontrol edip bir film seçin."
+      },
+      {
+        "order": 4,
+        "name": "Bahçeli Craft Pub & Bahçe",
+        "placeId": "black-pub-bahcelievler",
+        "geo": {
+          "lat": 39.9192,
+          "lng": 32.8256
+        },
+        "stayMin": 60,
+        "tip": "Geceyi bahçede kapatın; 01:30’a kadar açık.",
+        "costNote": "₺₺"
+      }
+    ]
+  },
+  {
+    "id": "kizilay-kitap-kahve-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Kızılay Kitap ve Kahve Turu",
+    "slug": "kizilay-kitap-kahve-rotasi",
+    "subtitle": "İki kitap kafe, bir park molası ve Konur çevresinde sakin bir öğleden sonra.",
+    "theme": "lezzet",
+    "durationMin": 180,
+    "mode": "walking",
+    "bestTime": "11:00 – 18:00",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["sessiz-calisma", "tek-basina"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-kizilay-kitap-kahve-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Kitapça",
+        "placeId": "kitapca-kizilay",
+        "geo": {
+          "lat": 39.91899,
+          "lng": 32.8586
+        },
+        "stayMin": 60,
+        "tip": "Kedili bahçede geç kahvaltı.",
+        "costNote": "₺–₺₺"
+      },
+      {
+        "order": 2,
+        "name": "Konur Kitap & Kahve Evi",
+        "placeId": "kafe-bi-kitap-kizilay",
+        "geo": {
+          "lat": 39.9187,
+          "lng": 32.8558
+        },
+        "stayMin": 60,
+        "tip": "Prizli uzun masalarda kitap ya da bilgisayar molası.",
+        "costNote": "₺₺"
+      },
+      {
+        "order": 3,
+        "name": "Güvenpark",
+        "geo": {
+          "lat": 39.919458,
+          "lng": 32.852849
+        },
+        "stayMin": 20,
+        "tip": "Güvenlik Anıtı’nı görüp metroya bağlanın.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "ayranci-tunali-pazar-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Ayrancı Pazar Günü: Antika ve Parklar",
+    "slug": "ayranci-tunali-pazar-rotasi",
+    "subtitle": "Antika pazarından Seğmenler’e, oradan Kuğulu’ya rahat bir Pazar yürüyüşü.",
+    "theme": "doga",
+    "durationMin": 210,
+    "mode": "walking",
+    "bestTime": "Ayın ilk Pazar günü 11:00 – 17:00",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["romantik", "grup-uygun", "tek-basina"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-ayranci-tunali-pazar-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Ayrancı Antika Pazarı (Her Ayın İlk Pazarı)",
+        "placeId": "ayranci-antika-pazari",
+        "geo": {
+          "lat": 39.9008,
+          "lng": 32.8518
+        },
+        "stayMin": 75,
+        "tip": "Yalnız her ayın ilk Pazar günü kuruluyor.",
+        "costNote": "Giriş ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Seğmenler Parkı",
+        "placeId": "segmenler-parki",
+        "geo": {
+          "lat": 39.8968,
+          "lng": 32.8594
+        },
+        "stayMin": 50,
+        "tip": "Kahvenizi alıp çimlerde mola verin.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Kuğulu Park",
+        "placeId": "kugulu-park",
+        "geo": {
+          "lat": 39.9016,
+          "lng": 32.8602
+        },
+        "stayMin": 30,
+        "tip": "Yürüyüşü kuğuların yanında bitirin.",
+        "costNote": "Ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "cin-ali-botanik-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Cin Ali’den Botanik’e",
+    "slug": "cin-ali-botanik-rotasi",
+    "subtitle": "Cin Ali Müzesi, Kuğulu, Seğmenler ve Botanik Parkı’nı bağlayan çocuklu yürüyüş.",
+    "theme": "doga",
+    "durationMin": 240,
+    "mode": "walking",
+    "bestTime": "Hafta sonu 10:00 – 16:00",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["aile-dostu"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-cin-ali-botanik-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Cin Ali Müzesi",
+        "geo": {
+          "lat": 39.90568,
+          "lng": 32.862644
+        },
+        "stayMin": 50,
+        "tip": "Ziyaret günü ve saatini gitmeden teyit edin."
+      },
+      {
+        "order": 2,
+        "name": "Kuğulu Park",
+        "placeId": "kugulu-park",
+        "geo": {
+          "lat": 39.9016,
+          "lng": 32.8602
+        },
+        "stayMin": 30,
+        "tip": "Kuğular ve ördeklerle kısa mola.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Seğmenler Parkı",
+        "placeId": "segmenler-parki",
+        "geo": {
+          "lat": 39.8968,
+          "lng": 32.8594
+        },
+        "stayMin": 45,
+        "tip": "Çimlerde koşup oynamak için geniş alan.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 4,
+        "name": "Botanik Parkı & Atakule Terası",
+        "placeId": "botanik-parki-atakule",
+        "geo": {
+          "lat": 39.8879,
+          "lng": 32.8568
+        },
+        "stayMin": 60,
+        "tip": "Botanik Parkı’nda yürüyüş, Atakule’den manzara.",
+        "costNote": "Park ücretsiz"
+      }
+    ]
+  },
+  {
+    "id": "cubuk-karagol-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Çubuk ve Karagöl Günü",
+    "slug": "cubuk-karagol-rotasi",
+    "subtitle": "Çubuk Kent Müzesi’nin ardından ormanla çevrili krater gölü.",
+    "theme": "gunubirlik",
+    "durationMin": 390,
+    "mode": "driving",
+    "bestTime": "İlkbahar – sonbahar, 09:00 – 17:00",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["aile-dostu"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-cubuk-karagol-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Çubuk Kent Müzesi",
+        "geo": {
+          "lat": 40.238732,
+          "lng": 33.031113
+        },
+        "stayMin": 45,
+        "tip": "İlçe merkezinde kısa durak; hafta sonu saatini teyit edin."
+      },
+      {
+        "order": 2,
+        "name": "Karagöl Tabiat Parkı",
+        "geo": {
+          "lat": 40.4105,
+          "lng": 32.908344
+        },
+        "stayMin": 150,
+        "tip": "Göl çevresinde yürüyüş ve piknik; kışın yol durumuna bakın."
+      }
+    ]
+  },
+  {
+    "id": "ayas-sorgun-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Ayaş ve Sorgun Göleti",
+    "slug": "ayas-sorgun-rotasi",
+    "subtitle": "Ayaş’ın tarihi camileri ve Güdül’de çamlar arasındaki gölet.",
+    "theme": "gunubirlik",
+    "durationMin": 480,
+    "mode": "driving",
+    "bestTime": "Mayıs – Ekim, 09:00 – 18:00",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["aile-dostu"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-ayas-sorgun-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Ayaş Ulu Cami",
+        "geo": {
+          "lat": 40.015337,
+          "lng": 32.332611
+        },
+        "stayMin": 30,
+        "tip": "Ayaş’ın eski sokaklarında kısa yürüyüşle birleştirin.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Ayaş Killik Camii",
+        "geo": {
+          "lat": 40.022991,
+          "lng": 32.330914
+        },
+        "stayMin": 25,
+        "tip": "Ulu Cami’den kısa bir sürüş.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Sorgun Göleti Tabiat Parkı",
+        "geo": {
+          "lat": 40.334237,
+          "lng": 32.215744
+        },
+        "stayMin": 150,
+        "tip": "Gölet çevresinde yürüyüş ve piknik."
+      }
+    ]
+  },
+  {
+    "id": "tuz-golu-gun-batimi-rotasi",
+    "city": "ankara",
+    "kind": "route",
+    "name": "Mogan’dan Tuz Gölü’ne Gün Batımı",
+    "slug": "tuz-golu-gun-batimi-rotasi",
+    "subtitle": "Gölbaşı’nda kısa mola, Şereflikoçhisar ve beyaz ufukta gün batımı.",
+    "theme": "gunubirlik",
+    "durationMin": 480,
+    "mode": "driving",
+    "bestTime": "Temmuz – Ekim, öğleden sonra çıkış",
+    "guestFriendly": false,
+    "verified": true,
+    "status": "active",
+    "firstSeen": "2026-12-09T21:00:00Z",
+    "lastSeen": "2026-12-09T21:00:00Z",
+    "updatedAt": "2026-12-09T21:00:00Z",
+    "tags": ["manzarali", "romantik"],
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "route-tuz-golu-gun-batimi-rotasi",
+        "url": "https://www.openstreetmap.org/",
+        "fetchedAt": "2026-12-09T21:00:00Z"
+      }
+    ],
+    "stops": [
+      {
+        "order": 1,
+        "name": "Mogan Parkı",
+        "geo": {
+          "lat": 39.774618,
+          "lng": 32.782495
+        },
+        "stayMin": 40,
+        "tip": "Yola çıkmadan göl kıyısında çay molası.",
+        "costNote": "Park ücretsiz"
+      },
+      {
+        "order": 2,
+        "name": "Sultan Alaeddin Camii",
+        "geo": {
+          "lat": 38.938147,
+          "lng": 33.546958
+        },
+        "stayMin": 25,
+        "tip": "Şereflikoçhisar’da tarihi cami durağı.",
+        "costNote": "Ücretsiz"
+      },
+      {
+        "order": 3,
+        "name": "Tuz Gölü",
+        "geo": {
+          "lat": 39.074147,
+          "lng": 33.411687
+        },
+        "stayMin": 90,
+        "tip": "Gün batımından bir saat önce orada olun; yedek ayakkabı ve su alın.",
+        "costNote": "Ücretsiz"
+      }
+    ]
   }
 ]

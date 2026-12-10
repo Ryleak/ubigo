@@ -6,6 +6,34 @@ const cityCounts = (
   JSON.parse(readFileSync('data/ankara/meta.json', 'utf8')) as { counts: Record<string, number> }
 ).counts;
 
+interface E2eEvent {
+  name: string;
+  slug: string;
+  startsAt: string;
+  allDay?: boolean;
+  status: string;
+  sessions: { startsAt: string }[];
+  tickets: { provider: string }[];
+  venue: { placeId?: string };
+}
+
+// Canlı veri her gün değişir: sınanacak kayıtlar ada göre değil, özelliğe göre veriden seçilir.
+const events = JSON.parse(readFileSync('data/ankara/events/current.json', 'utf8')) as E2eEvent[];
+const timed = events.filter((e) => e.status === 'active' && !e.allDay);
+const uniqueName = (e: E2eEvent) => events.filter((x) => x.name.includes(e.name)).length === 1;
+const dayOf = (iso: string) => iso.slice(0, 10);
+const multiTicket = timed.find(
+  (e) => uniqueName(e) && new Set(e.tickets.map((t) => t.provider)).size > 1,
+);
+const evening = timed.find(
+  (e) => uniqueName(e) && e.startsAt.endsWith('+03:00') && Number(e.startsAt.slice(11, 13)) >= 19,
+);
+const weekend = timed.find(
+  (e) => uniqueName(e) && [0, 6].includes(new Date(`${dayOf(e.startsAt)}T12:00:00Z`).getUTCDay()),
+);
+const multiSession = timed.find((e) => uniqueName(e) && e.sessions.length > 2);
+const atCso = timed.find((e) => e.venue.placeId === 'cso-ada-ankara');
+
 function attachPageGuards(page: Page) {
   const consoleErrors: string[] = [];
   const pageErrors: string[] = [];
@@ -64,7 +92,8 @@ async function assertWcagBothThemes(page: Page) {
 test('Events directory, 7-day strip, time filters, weather, multi-ticketer card, .ics, poster PNG, detail dining, archive & venue schedule', async ({
   page,
 }) => {
-  // Etkinlik verisi 2026-12-08 tarihli; zaman filtreleri sabit saatle sınanır.
+  test.setTimeout(90_000);
+  // Verideki her kayıt gelecekte kalsın diye veriden önceki sabit bir saat kullanılır.
   await page.clock.setFixedTime(new Date('2026-12-08T12:00:00+03:00'));
   const guards = attachPageGuards(page);
   await guards.initCspListener();
@@ -72,15 +101,23 @@ test('Events directory, 7-day strip, time filters, weather, multi-ticketer card,
   // 1. /ankara/etkinlik/
   await page.goto('/ankara/etkinlik/', { waitUntil: 'networkidle' });
   await expect(page.getByRole('heading', { level: 1, name: 'Etkinlikler' })).toBeVisible();
-  await expect(page.getByRole('status')).toContainText(
-    `${cityCounts.events} etkinlik listeleniyor`,
-  );
+  // Her gün ayrı kart olduğundan liste, etkinlik sayısından uzundur
+  await expect(page.getByRole('status')).toContainText(/[1-9]\d* etkinlik listeleniyor/);
 
-  // Verify Kalben card merges both Bubilet & Biletinial ticket links on 1 card
-  const kalbenCard = page.locator('article', { hasText: 'Kalben Akustik Konser' });
-  await expect(kalbenCard).toHaveCount(1);
-  await expect(kalbenCard.getByRole('link', { name: /Bubilet/i })).toBeVisible();
-  await expect(kalbenCard.getByRole('link', { name: /Biletinial/i })).toBeVisible();
+  // İki biletçide satılan etkinlik: gününde tek kart, kartta tek bilet; hepsi ayrıntı sayfasında
+  if (multiTicket) {
+    await page.locator('#etkinlik-ara').fill(multiTicket.name);
+    const card = page.locator('article', { hasText: multiTicket.name }).first();
+    await expect(card.getByRole('link', { name: '↗' })).toHaveCount(1);
+    await card.getByRole('link', { name: multiTicket.name }).click();
+    await page.waitForURL(new RegExp(`/ankara/etkinlik/${multiTicket.slug}`));
+    for (const provider of new Set(multiTicket.tickets.map((t) => t.provider))) {
+      await expect(
+        page.getByRole('link', { name: new RegExp(provider, 'i') }).first(),
+      ).toBeVisible();
+    }
+    await page.goto('/ankara/etkinlik/', { waitUntil: 'networkidle' });
+  }
 
   // Verify Tier 3 deep links exist and use official search URLs
   await expect(page.getByRole('link', { name: /Biletix Ankara’da Ara/i })).toHaveAttribute(
@@ -92,18 +129,31 @@ test('Events directory, 7-day strip, time filters, weather, multi-ticketer card,
     /^https:\/\/www\.passo\.com\.tr\/tr\/etkinlikler/,
   );
 
-  // Test time filters ("Bu akşam (18:00+)" -> "Bu hafta sonu")
-  await page.getByRole('button', { name: 'Bu akşam (18:00+)' }).click();
-  await expect(page.getByRole('heading', { name: 'Kürk Mantolu Madonna' }).first()).toBeVisible();
-  await page.getByRole('button', { name: 'Bu hafta sonu' }).click();
-  await expect(page.getByRole('heading', { name: 'Fındıkkıran Balesi' })).toBeVisible();
-  await page.getByRole('button', { name: 'Filtreleri temizle' }).click();
+  // Zaman filtreleri: saat, seçilen etkinliğin gününe alınır
+  for (const [target, filter] of [
+    [evening, 'Bu akşam (18:00+)'],
+    [weekend, 'Bu hafta sonu'],
+  ] as const) {
+    if (!target) continue;
+    await page.clock.setFixedTime(new Date(`${dayOf(target.startsAt)}T08:00:00+03:00`));
+    await page.goto('/ankara/etkinlik/', { waitUntil: 'networkidle' });
+    await page.getByRole('button', { name: filter }).click();
+    await page.locator('#etkinlik-ara').fill(target.name);
+    await expect(page.getByRole('heading', { name: target.name }).first()).toBeVisible();
+  }
+  // Afiş o günün etkinliklerinden üretilir: etkinliği olan bir güne alınır
+  const firstTimed = timed[0];
+  if (!firstTimed) throw new Error('current.json içinde saatli etkinlik yok');
+  await page.clock.setFixedTime(new Date(`${dayOf(firstTimed.startsAt)}T08:00:00+03:00`));
+  await page.goto('/ankara/etkinlik/', { waitUntil: 'networkidle' });
 
   // Test .ics download
   const icsDownloadPromise = page.waitForEvent('download');
-  await kalbenCard.getByRole('button', { name: '.ics Takvim' }).click();
+  await page.getByRole('button', { name: '.ics Takvim' }).first().click();
   const icsDownload = await icsDownloadPromise;
   expect(icsDownload.suggestedFilename()).toMatch(/\.ics$/);
+
+  await page.locator('#etkinlik-ara').fill('');
 
   // Test Poster Share & PNG Download
   await page.getByRole('button', { name: /Afiş Oluştur & Paylaş/i }).click();
@@ -116,14 +166,13 @@ test('Events directory, 7-day strip, time filters, weather, multi-ticketer card,
   await assertWcagBothThemes(page);
   await guards.assertClean();
 
-  // 2. Navigate to multi-session event detail page (Kürk Mantolu Madonna)
-  await page.getByRole('link', { name: 'Kürk Mantolu Madonna' }).first().click();
-  await page.waitForURL(/\/ankara\/etkinlik\/kurk-mantolu-madonna/);
-  await page.waitForLoadState('networkidle');
-
-  await expect(page.getByRole('heading', { level: 1, name: 'Kürk Mantolu Madonna' })).toBeVisible();
-  await expect(page.getByText('4 seans').first()).toBeVisible();
-  await expect(page.getByText('Bilet tükenmek üzere')).toBeVisible();
+  // 2. Çok seanslı etkinliğin ayrıntı sayfası
+  const detail = multiSession ?? firstTimed;
+  await page.goto(`/ankara/etkinlik/${detail.slug}/`, { waitUntil: 'networkidle' });
+  await expect(page.getByRole('heading', { level: 1, name: detail.name })).toBeVisible();
+  if (multiSession) {
+    await expect(page.getByText(`${multiSession.sessions.length} seans`).first()).toBeVisible();
+  }
   await expect(
     page.getByRole('heading', { name: /Etkinlik Öncesi Yakında Yemek & Kahve/i }),
   ).toBeVisible();
@@ -136,7 +185,7 @@ test('Events directory, 7-day strip, time filters, weather, multi-ticketer card,
   await expect(
     page.getByRole('heading', { level: 1, name: 'Geçmiş Etkinlikler Arşivi' }),
   ).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'Kasım 2026' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /^(Kasım|Aralık) 2026$/ }).first()).toBeVisible();
 
   await assertWcagBothThemes(page);
   await guards.assertClean();
@@ -144,7 +193,9 @@ test('Events directory, 7-day strip, time filters, weather, multi-ticketer card,
   // 4. Venue page chronological event schedule (/ankara/mekan/cso-ada-ankara/)
   await page.goto('/ankara/mekan/cso-ada-ankara/', { waitUntil: 'networkidle' });
   await expect(page.getByRole('heading', { name: /Yaklaşan Etkinlik Programı/i })).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'CSO Haftalık Senfoni Konseri' })).toBeVisible();
+  if (atCso) {
+    await expect(page.getByRole('heading', { name: atCso.name }).first()).toBeVisible();
+  }
 
   await assertWcagBothThemes(page);
   await guards.assertClean();

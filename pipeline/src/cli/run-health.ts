@@ -25,7 +25,7 @@ const rootDir = path.resolve(__dirname, '..', '..', '..');
 
 const SOURCE_EXPECTED_PERIOD_HOURS: Record<string, number> = {
   'osm-overpass': 168, // weekly
-  'open-meteo': 12, // up to 6-12h
+  'met-norway': 14, // etkinlik akışıyla günde iki kez
   foursquare: 168,
   tmdb: TMDB_EXPECTED_PERIOD_HOURS,
   ...Object.fromEntries(EVENT_SOURCE_CONFIGS.map((c) => [c.name, c.expectedPeriodHours])),
@@ -57,6 +57,8 @@ async function main(): Promise<void> {
   await mkdir(reviewDir, { recursive: true });
 
   const issues: string[] = [];
+  // Dış mekân siteleri bizim elimizde değil: raporda görünür, kontrolü başarısız saymaz.
+  const notes: string[] = [];
 
   // 1. Schema validation
   const neighborhoods = NeighborhoodListSchema.parse(
@@ -105,7 +107,8 @@ async function main(): Promise<void> {
   if (await exists(placesDir)) {
     const entries = await readdir(placesDir);
     for (const file of entries) {
-      if (!file.endsWith('.json')) continue;
+      // all.json yalnız derlemede okunur, tarayıcıya gitmez
+      if (!file.endsWith('.json') || file === 'all.json') continue;
       const fullPath = path.join(placesDir, file);
       const st = await stat(fullPath);
       if (!st.isFile()) continue;
@@ -166,12 +169,12 @@ async function main(): Promise<void> {
       try {
         const res = await http.requestText(url, { method: 'HEAD' });
         if (res.status >= 400 && res.status !== 403 && res.status !== 405 && res.status !== 429) {
-          issues.push(`Kırık dış bağlantı (${res.status}): ${url}`);
+          notes.push(`Kırık dış bağlantı (${res.status}): ${url}`);
         }
       } catch (err: unknown) {
         const msg = err instanceof Error ? err.message : String(err);
         if (!msg.includes('ROBOTS_DISALLOWED')) {
-          issues.push(`Bağlantı erişim hatası: ${url} — ${msg}`);
+          notes.push(`Bağlantı erişim hatası: ${url} — ${msg}`);
         }
       }
     }
@@ -187,6 +190,11 @@ async function main(): Promise<void> {
   if (issues.length > 0) {
     reportLines.push('### Sorunlar');
     for (const i of issues) reportLines.push(`- ${i}`);
+  }
+
+  if (notes.length > 0) {
+    reportLines.push('### Bilgi');
+    for (const n of notes) reportLines.push(`- ${n}`);
   }
 
   const report = `${reportLines.join('\n')}\n`;

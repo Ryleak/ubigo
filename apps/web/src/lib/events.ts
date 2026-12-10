@@ -30,6 +30,8 @@ export interface EventSession {
   endsAt?: string;
   hall?: string;
   soldOut?: boolean;
+  /** Yalnız bu tarihin bilet sayfaları. */
+  ticketUrls?: string[];
 }
 
 export interface EventItem {
@@ -104,6 +106,21 @@ const TR_MONTHS_SHORT = [
   'Ara',
 ] as const;
 
+const TR_MONTHS_LONG = [
+  'Ocak',
+  'Şubat',
+  'Mart',
+  'Nisan',
+  'Mayıs',
+  'Haziran',
+  'Temmuz',
+  'Ağustos',
+  'Eylül',
+  'Ekim',
+  'Kasım',
+  'Aralık',
+] as const;
+
 const ISTANBUL_OFFSET_MS = 3 * 60 * 60 * 1000;
 
 function toIstanbulShiftedDate(input: Date | string): Date | null {
@@ -157,35 +174,93 @@ export interface DayStripItem {
   count: number;
 }
 
-/** Builds a 7-day horizontal date strip with per-day session counts in Istanbul time. */
-export function buildSevenDayStrip(events: readonly EventItem[], now = new Date()): DayStripItem[] {
-  const todayKey = getIstanbulDateKey(now);
-  const days: DayStripItem[] = [];
+/** Takvimin bir kayıttan okuduğu alanlar; sinema seansları da bu biçimle sayılır. */
+export type CalendarEntry = Pick<EventItem, 'allDay' | 'startsAt' | 'endsAt'> & {
+  sessions: ReadonlyArray<{ startsAt: string }>;
+};
 
-  for (let i = 0; i < 7; i += 1) {
+/** Takvimde en fazla bu kadar gün gösterilir (hatalı bir tarih şeridi şişirmesin). */
+const MAX_CALENDAR_DAYS = 365;
+
+/**
+ * Takvimin gün sayısı: bugünden son seansın gününe kadar, en az 7. Gün boyu kayıtta başlangıç
+ * sayılır; aylarca açık tek bir sergi takvimi uzatmasın.
+ */
+export function calendarDayCount(events: readonly CalendarEntry[], now = new Date()): number {
+  const todayKey = getIstanbulDateKey(now);
+  let last = todayKey;
+  for (const ev of events) {
+    for (const s of ev.sessions) {
+      const key = getIstanbulDateKey(s.startsAt);
+      if (key > last) last = key;
+    }
+  }
+  const diff = (Date.parse(last) - Date.parse(todayKey)) / (24 * 60 * 60 * 1000);
+  return Math.min(Math.max(Math.round(diff) + 1, 7), MAX_CALENDAR_DAYS);
+}
+
+/** Bugünden başlayarak gün gün etkinlik sayısı (İstanbul saatiyle). */
+export function buildDayStrip(
+  events: readonly CalendarEntry[],
+  now: Date,
+  dayCount: number,
+): DayStripItem[] {
+  const todayKey = getIstanbulDateKey(now);
+  const sessionCounts = new Map<string, number>();
+  for (const ev of events) {
+    if (ev.allDay) continue;
+    for (const key of new Set(ev.sessions.map((s) => getIstanbulDateKey(s.startsAt)))) {
+      sessionCounts.set(key, (sessionCounts.get(key) ?? 0) + 1);
+    }
+  }
+  const allDayEvents = events.filter((ev) => ev.allDay);
+
+  return Array.from({ length: dayCount }, (_, i) => {
     const dateKey = addIstanbulDays(todayKey, i);
     const weekdayIdx = getIstanbulWeekday(dateKey);
-    const monthIdx = Number(dateKey.slice(5, 7)) - 1;
-    const dayNum = String(Number(dateKey.slice(8, 10)));
-
-    let count = 0;
-    for (const ev of events) {
-      if (ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === dateKey)) {
-        count += 1;
-      }
-    }
-
-    days.push({
+    const allDay = allDayEvents.filter(
+      (ev) =>
+        allDayCovers(ev, dateKey) ||
+        ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === dateKey),
+    ).length;
+    return {
       dateKey,
       weekdayShort: TR_WEEKDAYS_SHORT[weekdayIdx] ?? '',
-      dayNum,
-      monthShort: TR_MONTHS_SHORT[monthIdx] ?? '',
+      dayNum: String(Number(dateKey.slice(8, 10))),
+      monthShort: TR_MONTHS_SHORT[Number(dateKey.slice(5, 7)) - 1] ?? '',
       isToday: i === 0,
       isWeekend: weekdayIdx === 0 || weekdayIdx === 6,
-      count,
-    });
+      count: (sessionCounts.get(dateKey) ?? 0) + allDay,
+    };
+  });
+}
+
+export interface CalendarMonth {
+  /** `YYYY-MM` */
+  key: string;
+  /** "Ocak" */
+  name: string;
+  /** "Oca" */
+  short: string;
+  /** "Ocak 2027" */
+  label: string;
+  days: DayStripItem[];
+}
+
+export function groupDaysByMonth(days: readonly DayStripItem[]): CalendarMonth[] {
+  const months: CalendarMonth[] = [];
+  for (const day of days) {
+    const key = day.dateKey.slice(0, 7);
+    let month = months.at(-1);
+    if (month?.key !== key) {
+      const name = TR_MONTHS_LONG[Number(key.slice(5)) - 1] ?? '';
+      const label = `${name} ${key.slice(0, 4)}`;
+      month = { key, name, short: day.monthShort, label, days: [] };
+      months.push(month);
+    }
+    month.days.push(day);
   }
-  return days;
+  return months;
 }
 
 export function getWeekendDateKeys(now = new Date()): Set<string> {
@@ -283,8 +358,15 @@ export function formatEventDateRangeTr(startIso: string, endIso?: string): strin
   return !b || a === b ? `${label(a)} · gün boyu` : `${label(a)} – ${label(b)}`;
 }
 
+/** Gün boyu kayıt kartında aralık yerine "Son gün 20 Ara" / "Gün boyu". */
+export function formatEventUntilTr(endIso?: string): string {
+  if (!endIso) return 'Gün boyu';
+  const k = getIstanbulDateKey(endIso);
+  return `Son gün ${Number(k.slice(8, 10))} ${TR_MONTHS_SHORT[Number(k.slice(5, 7)) - 1] ?? ''}`;
+}
+
 /** Gün boyu kaydın (sergi vb.) verilen gün anahtarını kapsayıp kapsamadığı. */
-function allDayCovers(ev: EventItem, dayKey: string): boolean {
+function allDayCovers(ev: CalendarEntry, dayKey: string): boolean {
   if (!ev.allDay) return false;
   const a = getIstanbulDateKey(ev.startsAt);
   const b = ev.endsAt ? getIstanbulDateKey(ev.endsAt) : a;
@@ -323,40 +405,106 @@ export function formatEventCountdownTr(startsAtIso: string, now = new Date()): s
   return `${hours} saat kaldı`;
 }
 
-function eventMatchesTimeWindow(ev: EventItem, timeWindow: TimeWindowFilter, now: Date): boolean {
-  if (timeWindow === 'all') return true;
-  const todayKey = getIstanbulDateKey(now);
-  const tomorrowKey = addIstanbulDays(todayKey, 1);
+/**
+ * Etkinliği günlerine ayırır: her oynandığı gün ayrı bir kayıttır; tarihi, saati ve bileti o günündür.
+ * Yalnız zaman penceresine düşen günler döner. Gün boyu kayıt (sergi) günlere bölünmez.
+ */
+export function eventDays(ev: EventItem, timeWindow: TimeWindowFilter, now: Date): EventItem[] {
+  const all = timeWindow === 'all';
+  const days = timeWindowDateKeys(timeWindow, now);
+  const tonight = timeWindow === 'tonight';
 
-  if (timeWindow === 'today') {
-    if (allDayCovers(ev, todayKey)) return true;
-    return ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === todayKey);
+  if (ev.allDay) {
+    const inWindow =
+      all ||
+      (!tonight &&
+        [...days].some(
+          (k) =>
+            allDayCovers(ev, k) || ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === k),
+        ));
+    return inWindow ? [ev] : [];
   }
-  if (timeWindow === 'tonight') {
-    return ev.sessions.some(
-      (s) => getIstanbulDateKey(s.startsAt) === todayKey && getIstanbulHour(s.startsAt) >= 18,
-    );
+
+  const byDay = new Map<string, EventSession[]>();
+  for (const s of ev.sessions) {
+    const key = getIstanbulDateKey(s.startsAt);
+    if (!all && !days.has(key)) continue;
+    if (tonight && getIstanbulHour(s.startsAt) < 18) continue;
+    byDay.set(key, [...(byDay.get(key) ?? []), s]);
   }
-  if (timeWindow === 'tomorrow') {
-    if (allDayCovers(ev, tomorrowKey)) return true;
-    return ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === tomorrowKey);
-  }
-  if (timeWindow === 'weekend') {
-    const wknd = getWeekendDateKeys(now);
-    if ([...wknd].some((k) => allDayCovers(ev, k))) return true;
-    return ev.sessions.some((s) => wknd.has(getIstanbulDateKey(s.startsAt)));
-  }
-  if (timeWindow.startsWith('day:')) {
-    const targetDay = timeWindow.slice(4);
-    if (allDayCovers(ev, targetDay)) return true;
-    return ev.sessions.some((s) => getIstanbulDateKey(s.startsAt) === targetDay);
-  }
-  return true;
+
+  const claimed = new Set(ev.sessions.flatMap((s) => s.ticketUrls ?? []));
+  return [...byDay.values()].map((list) => {
+    const sessions = [...list].sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt));
+    const first = sessions[0] as EventSession;
+    // Başka günün bileti bu günün kartına düşmesin; güne bağlanmamış bilet her gün görünür.
+    const own = new Set(sessions.flatMap((s) => s.ticketUrls ?? []));
+    const tickets = ev.tickets.filter((t) => own.has(t.url) || !claimed.has(t.url));
+    const shown: EventItem = {
+      ...ev,
+      startsAt: first.startsAt,
+      sessions,
+      tickets: tickets.length > 0 ? tickets : ev.tickets,
+    };
+    if (first.endsAt) shown.endsAt = first.endsAt;
+    else delete shown.endsAt;
+    return shown;
+  });
 }
 
+/** Günün seans saatleri: "15:00 ve 20:00". */
+export function formatSessionTimesTr(sessions: readonly EventSession[]): string {
+  const times = [...new Set(sessions.map((s) => getIstanbulTimeLabel(s.startsAt)))];
+  const last = times.pop() ?? '';
+  return times.length > 0 ? `${times.join(', ')} ve ${last}` : last;
+}
+
+/** Seçili zaman penceresinin takvimde işaretlenecek günleri. */
+export function timeWindowDateKeys(timeWindow: TimeWindowFilter, now = new Date()): Set<string> {
+  const todayKey = getIstanbulDateKey(now);
+  if (timeWindow === 'today' || timeWindow === 'tonight') return new Set([todayKey]);
+  if (timeWindow === 'tomorrow') return new Set([addIstanbulDays(todayKey, 1)]);
+  if (timeWindow === 'weekend') return getWeekendDateKeys(now);
+  if (timeWindow.startsWith('day:')) return new Set([timeWindow.slice(4)]);
+  return new Set();
+}
+
+/** Etkinliğin bir günü. `event`in tarihi, seansları ve biletleri o güne aittir. */
 export interface EventWithDistance {
   event: EventItem;
   distanceKm?: number;
+  /** Gün boyu aralıklı kayıtlar için kartta gösterilecek gün (YYYY-MM-DD, İstanbul). */
+  displayDayKey?: string;
+}
+
+/**
+ * Gün boyu aralıklı kayıt (sergi vb.) her güne ayrı düşer: bakılan pencerenin ilk kapsanan günü,
+ * "tüm tarihler"de bugün (henüz başlamadıysa başlangıç günü).
+ */
+function allDayDisplayKey(
+  ev: EventItem,
+  timeWindow: TimeWindowFilter,
+  now: Date,
+): string | undefined {
+  if (!ev.allDay) return undefined;
+  const todayKey = getIstanbulDateKey(now);
+  const tomorrowKey = addIstanbulDays(todayKey, 1);
+  let candidates: string[];
+  if (timeWindow === 'today') candidates = [todayKey];
+  else if (timeWindow === 'tomorrow') candidates = [tomorrowKey];
+  else if (timeWindow === 'weekend') candidates = [...getWeekendDateKeys(now)].sort();
+  else if (timeWindow.startsWith('day:')) candidates = [timeWindow.slice(4)];
+  else candidates = [];
+  const hit = candidates.find((k) => allDayCovers(ev, k));
+  if (hit) return hit;
+  const start = getIstanbulDateKey(ev.startsAt);
+  return start > todayKey ? start : todayKey;
+}
+
+function sortMs(r: EventWithDistance): number {
+  return r.displayDayKey
+    ? Date.parse(`${r.displayDayKey}T00:00:00+03:00`)
+    : Date.parse(r.event.startsAt);
 }
 
 export function filterAndSortEvents(
@@ -368,8 +516,7 @@ export function filterAndSortEvents(
   const tokens = tokenizeQuery(filters.query);
 
   const matched: EventWithDistance[] = [];
-  for (const ev of events) {
-    if (!eventMatchesTimeWindow(ev, filters.timeWindow, now)) continue;
+  for (const ev of events.flatMap((item) => eventDays(item, filters.timeWindow, now))) {
     if (filters.eventType !== 'tumu' && ev.eventType !== filters.eventType) continue;
     if (filters.freeOnly && !ev.isFree) continue;
     if (filters.newlyAnnouncedOnly && !isEventNewlyAnnounced(ev, now)) continue;
@@ -383,9 +530,11 @@ export function filterAndSortEvents(
     }
 
     const distanceKm = userGeo && ev.venue.geo ? haversineKm(userGeo, ev.venue.geo) : undefined;
+    const displayDayKey = allDayDisplayKey(ev, filters.timeWindow, now);
     matched.push({
       event: ev,
       ...(distanceKm !== undefined ? { distanceKm } : {}),
+      ...(displayDayKey ? { displayDayKey } : {}),
     });
   }
 
@@ -399,7 +548,7 @@ export function filterAndSortEvents(
       const pb = b.event.isFree ? 0 : (b.event.priceMin ?? 99999);
       if (pa !== pb) return pa - pb;
     }
-    return Date.parse(a.event.startsAt) - Date.parse(b.event.startsAt);
+    return sortMs(a) - sortMs(b);
   });
 
   return matched;

@@ -2,10 +2,9 @@ import { useMemo, useState } from 'preact/hooks';
 import {
   EVENT_TYPE_LABELS,
   buildWhatsAppPosterText,
+  eventDays,
   formatEventDateTimeTr,
   formatPriceRange,
-  getIstanbulDateKey,
-  getWeekendDateKeys,
   type EventItem,
 } from '../lib/events';
 import { shareOrCopyUrl } from '../lib/share';
@@ -32,16 +31,9 @@ export default function EventPosterShare({
 
   const { title, selectedEvents } = useMemo(() => {
     const now = new Date();
-    const todayKey = getIstanbulDateKey(now);
-    const weekendKeys = getWeekendDateKeys(now);
-
     const list = events
-      .filter((ev) =>
-        ev.sessions.some((s) => {
-          const dk = getIstanbulDateKey(s.startsAt);
-          return mode === 'today' ? dk === todayKey : weekendKeys.has(dk);
-        }),
-      )
+      .flatMap((ev) => (ev.allDay ? [] : eventDays(ev, mode, now)))
+      .sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt))
       .slice(0, 6);
 
     return {
@@ -229,7 +221,7 @@ export default function EventPosterShare({
                   const wx = getWeatherForEventHour(weather, ev.startsAt);
                   return (
                     <li
-                      key={ev.id}
+                      key={`${ev.id}-${ev.startsAt}`}
                       class="flex flex-col justify-between gap-1 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface-alt)] px-3.5 py-2.5 sm:flex-row sm:items-center"
                     >
                       <div class="space-y-0.5">

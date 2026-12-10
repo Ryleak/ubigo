@@ -2,6 +2,18 @@ import ankaraFestivalsRaw from '../../../../data/ankara/movies/festivals.json';
 
 export type CinemaFestivalStatus = 'devam-ediyor' | 'yaklasan' | 'sona-erdi' | 'duyurulmadi';
 
+export interface FestivalScreening {
+  startsAt: string;
+  title: string;
+  runtimeMin?: number;
+}
+
+export interface FestivalProgramDay {
+  dateKey: string;
+  label: string;
+  screenings: (FestivalScreening & { time: string })[];
+}
+
 export interface CinemaFestivalItem {
   id: string;
   city: string;
@@ -15,6 +27,7 @@ export interface CinemaFestivalItem {
   cinemaIds: string[];
   summary: string;
   isFree?: boolean;
+  program?: FestivalScreening[];
   website: string;
   programUrl?: string;
   status: CinemaFestivalStatus;
@@ -96,6 +109,54 @@ export function getSortedFestivals(
           ? (b.endDate ?? '').localeCompare(a.endDate ?? '')
           : (a.startDate ?? '9999').localeCompare(b.startDate ?? '9999')),
     );
+}
+
+function dayDiff(fromKey: string, toKey: string): number {
+  return Math.round(
+    (Date.parse(`${toKey}T00:00:00Z`) - Date.parse(`${fromKey}T00:00:00Z`)) / 86_400_000,
+  );
+}
+
+/** Kartta görünen süre bilgisi: "Son 5 gün", "Yarın başlıyor", "146 gün kaldı". */
+export function formatFestivalCountdown(
+  festival: Pick<CinemaFestivalItem, 'startDate' | 'endDate'>,
+  todayKey: string,
+): string | undefined {
+  const { startDate, endDate } = festival;
+  if (!startDate || !endDate) return undefined;
+  const status = computeFestivalStatus(festival, todayKey);
+  if (status === 'devam-ediyor') {
+    const left = dayDiff(todayKey, endDate) + 1;
+    return left === 1 ? 'Bugün son gün' : `Son ${left} gün`;
+  }
+  if (status === 'yaklasan') {
+    const left = dayDiff(todayKey, startDate);
+    return left === 1 ? 'Yarın başlıyor' : `${left} gün kaldı`;
+  }
+  return undefined;
+}
+
+/** Programı güne göre gruplar; geçmiş günler düşer. Saatler İstanbul saatidir (+03:00). */
+export function groupFestivalProgram(
+  festival: Pick<CinemaFestivalItem, 'program'>,
+  todayKey: string,
+): FestivalProgramDay[] {
+  const days = new Map<string, FestivalProgramDay>();
+  const sorted = [...(festival.program ?? [])].sort((a, b) => a.startsAt.localeCompare(b.startsAt));
+  for (const s of sorted) {
+    const dateKey = s.startsAt.slice(0, 10);
+    if (dateKey < todayKey) continue;
+    let day = days.get(dateKey);
+    if (!day) {
+      const weekday = new Intl.DateTimeFormat('tr-TR', { weekday: 'long', timeZone: 'UTC' }).format(
+        new Date(`${dateKey}T12:00:00Z`),
+      );
+      day = { dateKey, label: `${formatDay(dateKey, false)} ${weekday}`, screenings: [] };
+      days.set(dateKey, day);
+    }
+    day.screenings.push({ ...s, time: s.startsAt.slice(11, 16) });
+  }
+  return [...days.values()];
 }
 
 export const ankaraFestivals = ankaraFestivalsRaw as CinemaFestivalItem[];

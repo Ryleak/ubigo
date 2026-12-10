@@ -50,7 +50,7 @@ Niyet ve ruh haline göre ana kategoriler:
 ### 1.3 Etkinlikler
 - **Türler:** Tiyatro, Opera & Bale, Klasik müzik (CSO Ada Ankara), Konser, Stand-up, Festival, Sergi, Atölye/Workshop, Dans gecesi/Dans dersi (tek seferlik), Çocuk, Spor müsabakası, Söyleşi.
 - **Zaman filtreleri:** 7 günlük yatay tarih şeridi (her günün altında etkinlik sayısı, örn. `Cmt 42`), Bugün · Bu akşam (18:00+) · Yarın · Bu hafta sonu · Tarih aralığı.
-- **Akıllı mikro-özellikler:** Etkinlik saatine özel hava durumu (`☁️ 4°` / yağmur uyarısı — cron ile Open-Meteo'dan `data/ankara/weather.json`'a çekilir, istemcide 3. parti çağrı yok); "Bugünün / Hafta Sonunun Afişi" (tarayıcıda tek tıkla WhatsApp/Story paylaşım görseli); Mekan sayfasında (`/ankara/mekan/[slug]`) mekanın kronolojik etkinlik programı.
+- **Akıllı mikro-özellikler:** Etkinlik saatine özel hava durumu (`☁️ 4°` / yağmur uyarısı — cron ile MET Norway'den `data/ankara/weather.json`'a çekilir, istemcide 3. parti çağrı yok); "Bugünün / Hafta Sonunun Afişi" (tarayıcıda tek tıkla WhatsApp/Story paylaşım görseli); Mekan sayfasında (`/ankara/mekan/[slug]`) mekanın kronolojik etkinlik programı.
 - Fiyat aralığı, mekan, semt, "bilet tükenmek üzere" (kaynak verirse), ücretsiz.
 - Kart: tarih/saat + hava durumu, mekan, fiyat, **aynı etkinlik tek kartta birleşik çoklu bilet linkleri** (Bubilet/Biletinial/Biletix/Passo/resmi site — login engeli yok), **Takvime ekle (.ics + Google Takvim)**, paylaş, "Etkinlik öncesi yakında yemek" önerisi.
 - **Arşiv:** Geçmiş etkinlikler ayrı sayfa (ay ay).
@@ -247,7 +247,7 @@ Aynı mekan farklı kaynaklardan gelir → **ad benzerliği (Türkçe normalize 
 
 | Workflow | Cron (UTC) | TR saati | İş |
 |---|---|---|---|
-| `data-events.yml` | `17 5,15 * * *` | 08:17, 18:17 | Tiyatro/opera/konser/bilet kaynakları + Open-Meteo 7 günlük saatlik hava durumu (`weather.json`) |
+| `data-events.yml` | `17 5,15 * * *` | 08:17, 18:17 | Tiyatro/opera/konser/bilet kaynakları + MET Norway saatlik hava durumu (`weather.json`) |
 | `data-cinema.yml` | `23 3 * * *` + `41 9 * * 4,5` | 06:23 her gün, Per/Cuma 12:41 | TMDB + seanslar |
 | `data-places.yml` | `7 1 * * 1` | Pzt 04:07 | OSM (+Foursquare) mekanlar |
 | `data-archive.yml` | `11 21 * * *` | 00:11 | Biten etkinlikleri arşivle, `stale` işaretle |
@@ -403,7 +403,7 @@ flowchart LR
 
 ## 11. Rakip & İlham İncelemeleri (Faz 0)
 - **`yapilacaklar.com/ankara`:**
-  - *Alınacaklar:* 7 günlük şeritte gün başına etkinlik sayısı; etkinlik saatine göre hava durumu (`weather.json` via Open-Meteo cron); `.ics` + Google Takvim; paylaşılabilir "Bugünün afişi"; mekan bazlı program sayfası; çoklu bilet satıcısını tek kartta toplama.
+  - *Alınacaklar:* 7 günlük şeritte gün başına etkinlik sayısı; etkinlik saatine göre hava durumu (`weather.json` via MET Norway cron); `.ics` + Google Takvim; paylaşılabilir "Bugünün afişi"; mekan bazlı program sayfası; çoklu bilet satıcısını tek kartta toplama.
   - *Aşılacaklar:* Agresif AdSense → **sıfır reklam**; bilet butonunda login engeli → **sıfır üyelik duvarı**; yemek/kahve/gece/aktivite/semt/rota/plan yok → **tam şehir rehberi**; saklı filtre & kopya kayıtlar → **üstte temiz filtre + sıkı dedupe**.
 - **`u-concert.com`:**
   - *Alınacaklar:* Kartta doğrudan fiyat aralığı (`250 – 850 ₺` / `Ücretsiz`); detay üst bandında afişin CSS bulanıklaştırılmış (blurred) koyu arka planı; çoklu tarihli oyun/konserleri tek kartta gruplama ("4 seans") + detayda seans tablosu; yaklaşan etkinlikte hafif geri sayım ("3 saat kaldı").

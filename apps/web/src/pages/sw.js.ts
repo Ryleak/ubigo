@@ -142,15 +142,31 @@ self.addEventListener('activate', (event) => {
   );
 });
 
-async function handleNavigation(request) {
-  const cache = await caches.open(CACHE_NAME);
+// Önbelleğe yazma (kota dolu, depolama kapalı) başarısız olsa da ağdan gelen yanıt gösterilir
+async function saveToCache(request, response) {
   try {
-    const networkRes = await fetch(request);
-    if (networkRes && networkRes.ok && networkRes.type === 'basic') {
-      await cache.put(request, networkRes.clone());
-    }
-    return networkRes;
+    if (!response || !response.ok || response.type !== 'basic') return;
+    const copy = response.clone();
+    const cache = await caches.open(CACHE_NAME);
+    await cache.put(request, copy);
   } catch {
+    // Önbellek isteğe bağlıdır
+  }
+}
+
+async function handleNavigation(request) {
+  let networkRes;
+  try {
+    networkRes = await fetch(request);
+  } catch {
+    networkRes = undefined;
+  }
+  if (networkRes) {
+    await saveToCache(request, networkRes);
+    return networkRes;
+  }
+  try {
+    const cache = await caches.open(CACHE_NAME);
     const exactMatch = await cache.match(request);
     if (exactMatch) return exactMatch;
     const pathMatch = await cache.match(request, { ignoreSearch: true });
@@ -158,22 +174,27 @@ async function handleNavigation(request) {
     const offlineUrl = resolveOfflineFallbackUrl(request.url);
     const offlineFallback = await cache.match(offlineUrl);
     if (offlineFallback) return offlineFallback;
-    return new Response('Çevrimdışı', {
-      status: 503,
-      headers: { 'Content-Type': 'text/plain; charset=utf-8' },
-    });
+  } catch {
+    // Önbellek de okunamadı
   }
+  return new Response('Çevrimdışı', {
+    status: 503,
+    headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+  });
 }
 
 async function handleStaleWhileRevalidate(event) {
-  const cache = await caches.open(CACHE_NAME);
-  const cached = await cache.match(event.request);
+  let cached;
+  try {
+    const cache = await caches.open(CACHE_NAME);
+    cached = await cache.match(event.request);
+  } catch {
+    cached = undefined;
+  }
 
   const revalidate = fetch(event.request)
     .then(async (networkRes) => {
-      if (networkRes && networkRes.ok && networkRes.type === 'basic') {
-        await cache.put(event.request, networkRes.clone());
-      }
+      await saveToCache(event.request, networkRes);
       return networkRes;
     })
     .catch(() => undefined);

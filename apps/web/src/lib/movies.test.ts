@@ -4,6 +4,8 @@ import {
   formatMovieReleaseDateTr,
   formatRuntimeTr,
   isSafeTmdbPosterUrl,
+  groupShowtimesByHall,
+  narrowShowtimes,
   type MovieItem,
 } from './movies';
 
@@ -162,5 +164,38 @@ describe('movies helper & filtering', () => {
     expect(formatMovieReleaseDateTr('2026-12-04')).toBe('4 Ara 2026');
     expect(formatRuntimeTr(148)).toBe('2 sa 28 dk');
     expect(formatRuntimeTr(55)).toBe('55 dk');
+  });
+});
+
+describe('seçili tarihe göre seanslar', () => {
+  const now = new Date('2026-12-08T10:00:00+03:00');
+  const all = { cinemaId: 'tumu', format: 'tumu', language: 'tumu' } as const;
+  const hall = { cinemaId: 'a', cinemaName: 'A', format: '2D', language: 'Orijinal' } as const;
+  const movie: MovieItem = {
+    ...(sampleMovies[0] as MovieItem),
+    showtimes: [
+      { ...hall, startsAt: '2026-12-08T21:00:00+03:00' },
+      { ...hall, startsAt: '2026-12-08T14:00:00+03:00' },
+      { ...hall, startsAt: '2026-12-09T12:00:00+03:00' },
+    ],
+  };
+  const times = (movies: MovieItem[]) =>
+    movies.flatMap((m) => groupShowtimesByHall(m.showtimes).flatMap((h) => h.times));
+
+  it('yalnız o günün seanslarını bırakır', () => {
+    expect(times(narrowShowtimes([movie], { ...all, timeWindow: 'today' }, now))).toEqual([
+      '14:00',
+      '21:00',
+    ]);
+    expect(times(narrowShowtimes([movie], { ...all, timeWindow: 'tonight' }, now))).toEqual([
+      '21:00',
+    ]);
+    expect(times(narrowShowtimes([movie], { ...all, timeWindow: 'day:2026-12-09' }, now))).toEqual([
+      '12:00',
+    ]);
+  });
+
+  it('o gün seansı olmayan filmi düşürür', () => {
+    expect(narrowShowtimes([movie], { ...all, timeWindow: 'day:2026-12-20' }, now)).toEqual([]);
   });
 });

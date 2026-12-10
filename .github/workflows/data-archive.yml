@@ -9,7 +9,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: data-${{ github.workflow }}
+  # Tüm veri akışları ana dala yazar: aynı anda yalnız biri çalışır
+  group: data-main
   cancel-in-progress: false
 
 jobs:
@@ -93,6 +94,7 @@ jobs:
   commit:
     name: Commit Archive Changes
     needs: [archive, validate]
+    if: success() && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -135,6 +137,8 @@ jobs:
           git add data/
           git commit -m "[data] Günlük arşiv ve rozet yaşam döngüsü güncellemesi"
           gh auth setup-git
+          # Akış çalışırken ana dala başka commit gelmişse üstüne taşı
+          git pull --rebase --autostash origin main
           git push origin HEAD:main
 
   deploy:

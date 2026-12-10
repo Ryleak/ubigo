@@ -1,10 +1,13 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
-import { getIstanbulDateKey } from '../lib/events';
+import { getIstanbulDateKey, timeWindowDateKeys, type TimeWindowFilter } from '../lib/events';
 import { liveShowtimes, useNow } from '../lib/live';
 import {
   ANKARA_CINEMA_HALLS,
   FORMAT_OPTIONS,
   LANGUAGE_LABELS,
+  buildShowtimeDays,
+  groupShowtimesByHall,
+  narrowShowtimes,
   filterAndSortMovies,
   formatMovieReleaseDateTr,
   formatRuntimeTr,
@@ -14,14 +17,67 @@ import {
   type MovieSectionTab,
   type MovieSortOption,
 } from '../lib/movies';
+import { usePagination } from '../lib/use-pagination';
+import CinemaHalls from './CinemaHalls';
+import EventCalendar from './EventCalendar';
 import { FilterChip, FilterPanel, FilterRail, FilterSelect, ResultBar } from './FilterControls';
 import MoviePoster from './MoviePoster';
+import Pagination from './Pagination';
 import SearchField from './SearchField';
 
 export interface MoviesAppProps {
   movies: readonly MovieItem[];
   base: string;
   builtAt: string;
+}
+
+/** Kartta en çok bu kadar salon ve salon başına saat yazılır; kalanı filmin sayfasında. */
+const HALLS_ON_CARD = 2;
+const TIMES_PER_HALL = 4;
+
+/** Seçili tarihteki seanslar, salon salon. */
+function DayShowtimes({
+  showtimes,
+  showDate,
+}: {
+  showtimes: MovieItem['showtimes'];
+  /** Hafta sonu gibi çok günlü seçimde saatler tarihiyle ayrılır. */
+  showDate: boolean;
+}) {
+  const days = [...new Set(showtimes.map((s) => getIstanbulDateKey(s.startsAt)))].sort();
+  const rows = days.flatMap((day) =>
+    groupShowtimesByHall(showtimes.filter((s) => getIstanbulDateKey(s.startsAt) === day)).map(
+      (hall) => ({ ...hall, day }),
+    ),
+  );
+  const hidden = rows.length - HALLS_ON_CARD;
+
+  return (
+    <ul class="mt-auto space-y-1.5 pt-3 text-sm">
+      {rows.slice(0, HALLS_ON_CARD).map((row) => (
+        <li key={`${row.day}-${row.cinemaId}`}>
+          <span class="block truncate text-[var(--color-muted)]">
+            {showDate ? `${formatMovieReleaseDateTr(row.day)}, ` : ''}
+            {row.cinemaName}
+          </span>
+          <span class="font-medium text-[var(--color-ink)]">
+            {row.times.slice(0, TIMES_PER_HALL).join(' · ')}
+          </span>
+          {row.times.length > TIMES_PER_HALL && (
+            <span class="text-[var(--color-muted)]">
+              {' '}
+              +{row.times.length - TIMES_PER_HALL} saat
+            </span>
+          )}
+        </li>
+      ))}
+      {hidden > 0 && (
+        <li class="text-[var(--color-muted)]">
+          +{hidden} {showDate ? 'gün/salon' : 'salon'} daha
+        </li>
+      )}
+    </ul>
+  );
 }
 
 export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAppProps) {
@@ -36,6 +92,7 @@ export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAp
   const [format, setFormat] = useState('tumu');
   const [language, setLanguage] = useState('tumu');
   const [query, setQuery] = useState('');
+  const [timeWindow, setTimeWindow] = useState<TimeWindowFilter>('all');
   const [sort, setSort] = useState<MovieSortOption>('featured');
   const [hydrated, setHydrated] = useState(false);
 
@@ -60,24 +117,20 @@ export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAp
     if (fmt && FORMAT_OPTIONS.includes(fmt as (typeof FORMAT_OPTIONS)[number])) setFormat(fmt);
     const dil = params.get('dil');
     if (dil && dil in LANGUAGE_LABELS) setLanguage(dil);
+    const zaman = params.get('zaman');
+    if (
+      zaman === 'today' ||
+      zaman === 'tonight' ||
+      zaman === 'tomorrow' ||
+      zaman === 'weekend' ||
+      /^day:\d{4}-\d{2}-\d{2}$/.test(zaman ?? '')
+    ) {
+      setTimeWindow(zaman as TimeWindowFilter);
+    }
     const q = params.get('q');
     if (q) setQuery(q.slice(0, 80));
     setHydrated(true);
   }, []);
-
-  useEffect(() => {
-    if (!hydrated) return;
-    const params = new URLSearchParams();
-    if (section !== 'all') params.set('bolum', section);
-    if (genre !== 'tumu') params.set('tur', genre);
-    if (cinemaId !== 'tumu') params.set('salon', cinemaId);
-    if (format !== 'tumu') params.set('format', format);
-    if (language !== 'tumu') params.set('dil', language);
-    if (query.trim()) params.set('q', query.trim().slice(0, 80));
-    const qs = params.toString();
-    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
-    window.history.replaceState(null, '', nextUrl);
-  }, [section, genre, cinemaId, format, language, query, hydrated]);
 
   const counts = useMemo(() => {
     let vizyonda = 0;
@@ -119,10 +172,24 @@ export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAp
     return map;
   }, [movies]);
 
+  // Takvimdeki sayılar tarih dışındaki filtrelere uyar; hangi günde film olduğu böyle görünür.
+  const calendarDays = useMemo(() => {
+    const matching = filterAndSortMovies(
+      narrowShowtimes(movies, { timeWindow: 'all', cinemaId, format, language }, now),
+      { section, genre, cinemaId, format, language, query, sort: 'title' },
+      now,
+    );
+    return buildShowtimeDays(
+      matching.map((m) => m.showtimes),
+      now,
+    );
+  }, [movies, section, genre, cinemaId, format, language, query, now]);
+  const selectedDays = useMemo(() => timeWindowDateKeys(timeWindow, now), [timeWindow, now]);
+
   const results = useMemo(
     () =>
       filterAndSortMovies(
-        movies,
+        narrowShowtimes(movies, { timeWindow, cinemaId, format, language }, now),
         {
           section,
           genre,
@@ -134,8 +201,30 @@ export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAp
         },
         now,
       ),
-    [movies, section, genre, cinemaId, format, language, query, sort, now],
+    [movies, timeWindow, section, genre, cinemaId, format, language, query, sort, now],
   );
+
+  const { page, rawPage, pages, visible, topRef, goToPage } = usePagination(
+    results,
+    JSON.stringify([timeWindow, section, genre, cinemaId, format, language, query, sort]),
+    hydrated,
+  );
+
+  useEffect(() => {
+    if (!hydrated) return;
+    const params = new URLSearchParams();
+    if (section !== 'all') params.set('bolum', section);
+    if (genre !== 'tumu') params.set('tur', genre);
+    if (cinemaId !== 'tumu') params.set('salon', cinemaId);
+    if (format !== 'tumu') params.set('format', format);
+    if (language !== 'tumu') params.set('dil', language);
+    if (query.trim()) params.set('q', query.trim().slice(0, 80));
+    if (timeWindow !== 'all') params.set('zaman', timeWindow);
+    if (rawPage > 1) params.set('s', String(rawPage));
+    const qs = params.toString();
+    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    window.history.replaceState(null, '', nextUrl);
+  }, [timeWindow, section, genre, cinemaId, format, language, query, rawPage, hydrated]);
 
   function resetAll() {
     setSection('all');
@@ -144,10 +233,12 @@ export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAp
     setFormat('tumu');
     setLanguage('tumu');
     setQuery('');
+    setTimeWindow('all');
     setSort('featured');
   }
 
   const hasFilters =
+    timeWindow !== 'all' ||
     section !== 'all' ||
     genre !== 'tumu' ||
     cinemaId !== 'tumu' ||
@@ -263,6 +354,39 @@ export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAp
             ]}
           />
         </FilterPanel>
+        <FilterRail label="Hızlı tarih seçimi">
+          {(
+            [
+              { id: 'all', label: 'Tüm tarihler', aria: 'Tüm tarihler' },
+              { id: 'today', label: 'Bugün', aria: 'Bugün' },
+              { id: 'tonight', label: 'Bu akşam', aria: 'Bu akşam (18:00+)' },
+              { id: 'tomorrow', label: 'Yarın', aria: 'Yarın' },
+              { id: 'weekend', label: 'Hafta sonu', aria: 'Bu hafta sonu' },
+            ] as const
+          ).map((pill) => (
+            <FilterChip
+              key={pill.id}
+              active={timeWindow === pill.id}
+              ariaLabel={pill.aria}
+              onClick={() =>
+                setTimeWindow(timeWindow === pill.id && pill.id !== 'all' ? 'all' : pill.id)
+              }
+            >
+              {pill.label}
+            </FilterChip>
+          ))}
+        </FilterRail>
+
+        <EventCalendar
+          days={calendarDays}
+          selected={selectedDays}
+          label="Seans takvimi"
+          noun="film"
+          onSelect={(key) =>
+            setTimeWindow(selectedDays.size === 1 && selectedDays.has(key) ? 'all' : `day:${key}`)
+          }
+        />
+
         <ResultBar
           count={results.length}
           noun="film listeleniyor"
@@ -278,7 +402,8 @@ export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAp
             Seçtiğin filtrelerle eşleşen film bulunamadı.
           </p>
           <p class="text-sm text-[var(--color-muted)]">
-            Salon, format veya tür filtrelerini temizleyerek tüm vizyon filmlerini görebilirsin.
+            Tarih, salon, format veya tür filtrelerini temizleyerek tüm vizyon filmlerini
+            görebilirsin.
           </p>
           <button
             type="button"
@@ -289,153 +414,102 @@ export default function MoviesApp({ movies: allMovies, base, builtAt }: MoviesAp
           </button>
         </div>
       ) : (
-        <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {results.map((movie) => {
-            const detailUrl = `${base}/ankara/sinema/${movie.slug}/`;
-            const upcoming = isMovieUpcoming(movie, todayKey);
-            const runtimeLabel = formatRuntimeTr(movie.runtimeMin);
-            const firstShowtime = movie.showtimes[0];
+        <div ref={topRef} class="scroll-mt-24 space-y-8">
+          <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {visible.map((movie) => {
+              const detailUrl = `${base}/ankara/sinema/${movie.slug}/`;
+              const upcoming = isMovieUpcoming(movie, todayKey);
+              const runtimeLabel = formatRuntimeTr(movie.runtimeMin);
+              const firstShowtime = movie.showtimes[0];
 
-            return (
-              <article
-                key={movie.id}
-                class="relative flex h-full gap-4 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-3 transition-colors hover:border-[var(--color-ink)] sm:p-4"
-              >
-                <div class="w-[84px] shrink-0 sm:w-24">
-                  <MoviePoster
-                    title={movie.name}
-                    originalTitle={movie.originalTitle}
-                    posterUrl={movie.posterUrl}
-                    genres={movie.genres}
-                    releaseYear={movie.releaseDateTR.slice(0, 4)}
-                    isIndependent={movie.isIndependent}
-                  />
-                </div>
-
-                <div class="flex min-w-0 flex-1 flex-col">
-                  <p class="truncate text-sm text-[var(--color-muted)]">
-                    {[movie.genres.slice(0, 2).join(', '), runtimeLabel].filter(Boolean).join(', ')}
-                  </p>
-                  <h2 class="mt-0.5 line-clamp-2 text-lg leading-snug font-semibold text-[var(--color-ink)]">
-                    <a href={detailUrl} class="after:absolute after:inset-0 after:rounded-2xl">
-                      {movie.name}
-                    </a>
-                  </h2>
-                  <div class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm">
-                    {movie.tmdbRating !== undefined && (
-                      <span class="font-medium text-[var(--color-ink)]">
-                        {movie.tmdbRating.toFixed(1)}/10
-                      </span>
-                    )}
-                    {movie.isNewThisWeek ? (
-                      <span class="rounded-md bg-[var(--color-new-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-new-ink)]">
-                        Bu hafta vizyonda
-                      </span>
-                    ) : upcoming ? (
-                      <span class="rounded-md bg-[var(--color-accent-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-accent-ink)]">
-                        Yakında, {formatMovieReleaseDateTr(movie.releaseDateTR)}
-                      </span>
-                    ) : null}
-                    {movie.isIndependent && (
-                      <span class="rounded-md bg-[var(--color-gem-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-gem-ink)]">
-                        Bağımsız
-                      </span>
-                    )}
+              return (
+                <article
+                  key={movie.id}
+                  class="relative flex h-full gap-4 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-3 transition-colors hover:border-[var(--color-ink)] sm:p-4"
+                >
+                  <div class="w-[84px] shrink-0 sm:w-24">
+                    <MoviePoster
+                      title={movie.name}
+                      originalTitle={movie.originalTitle}
+                      posterUrl={movie.posterUrl}
+                      genres={movie.genres}
+                      releaseYear={movie.releaseDateTR.slice(0, 4)}
+                      isIndependent={movie.isIndependent}
+                    />
                   </div>
 
-                  <p class="mt-auto pt-3 text-sm text-[var(--color-muted)]">
-                    {firstShowtime ? (
-                      <>
-                        <span class="text-[var(--color-ink)]">
-                          {formatShowtimeShortTr(firstShowtime.startsAt)}
+                  <div class="flex min-w-0 flex-1 flex-col">
+                    <p class="truncate text-sm text-[var(--color-muted)]">
+                      {[movie.genres.slice(0, 2).join(', '), runtimeLabel]
+                        .filter(Boolean)
+                        .join(', ')}
+                    </p>
+                    <h2 class="mt-0.5 line-clamp-2 text-lg leading-snug font-semibold text-[var(--color-ink)]">
+                      <a href={detailUrl} class="after:absolute after:inset-0 after:rounded-2xl">
+                        {movie.name}
+                      </a>
+                    </h2>
+                    <div class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm">
+                      {movie.tmdbRating !== undefined && (
+                        <span class="font-medium text-[var(--color-ink)]">
+                          {movie.tmdbRating.toFixed(1)}/10
                         </span>
-                        {`, ${firstShowtime.cinemaName}`}
-                        {movie.showtimes.length > 1
-                          ? ` (+${movie.showtimes.length - 1} seans)`
-                          : ''}
-                      </>
-                    ) : upcoming ? (
-                      'Seanslar vizyon haftasında eklenir'
+                      )}
+                      {movie.isNewThisWeek ? (
+                        <span class="rounded-md bg-[var(--color-new-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-new-ink)]">
+                          Bu hafta vizyonda
+                        </span>
+                      ) : upcoming ? (
+                        <span class="rounded-md bg-[var(--color-accent-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-accent-ink)]">
+                          Yakında, {formatMovieReleaseDateTr(movie.releaseDateTR)}
+                        </span>
+                      ) : null}
+                      {movie.isIndependent && (
+                        <span class="rounded-md bg-[var(--color-gem-soft)] px-2 py-0.5 text-xs font-medium text-[var(--color-gem-ink)]">
+                          Bağımsız
+                        </span>
+                      )}
+                    </div>
+
+                    {timeWindow !== 'all' ? (
+                      <DayShowtimes showtimes={movie.showtimes} showDate={selectedDays.size > 1} />
                     ) : (
-                      'Şu an listede seansı yok'
+                      <p class="mt-auto pt-3 text-sm text-[var(--color-muted)]">
+                        {firstShowtime ? (
+                          <>
+                            <span class="text-[var(--color-ink)]">
+                              {formatShowtimeShortTr(firstShowtime.startsAt)}
+                            </span>
+                            {`, ${firstShowtime.cinemaName}`}
+                            {movie.showtimes.length > 1
+                              ? ` (+${movie.showtimes.length - 1} seans)`
+                              : ''}
+                          </>
+                        ) : upcoming ? (
+                          'Seanslar vizyon haftasında eklenir'
+                        ) : (
+                          'Şu an listede seansı yok'
+                        )}
+                      </p>
                     )}
-                  </p>
-                </div>
-              </article>
-            );
-          })}
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+          <Pagination page={page} pages={pages} onChange={goToPage} label="Film sayfaları" />
         </div>
       )}
 
-      {/* Ankara Cinema Halls Directory */}
-      <section aria-labelledby="salonlar-baslik" class="space-y-4 pt-4">
-        <div class="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 id="salonlar-baslik" class="text-xl font-semibold tracking-tight sm:text-2xl">
-            Ankara Sinema Salonları
-          </h2>
-          <span class="text-xs text-[var(--color-muted)]">
-            {ANKARA_CINEMA_HALLS.length} salon ve kültür mekânı; seansı otomatik gelmeyenlerde resmi
-            program bağlantısı
-          </span>
-        </div>
-
-        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {ANKARA_CINEMA_HALLS.map((hall) => {
-            const count = hallCounts.get(hall.cinemaId) ?? 0;
-            return (
-              <article class="flex flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4">
-                <p class="text-sm text-[var(--color-muted)]">
-                  {hall.neighborhoodLabel}
-                  {hall.isIndependent ? ', bağımsız' : ''}
-                </p>
-                <h3 class="mt-0.5 text-lg leading-snug font-semibold text-[var(--color-ink)]">
-                  {hall.name}
-                </h3>
-                <p class="text-sm text-[var(--color-muted)]">
-                  {count > 0
-                    ? `${count} film seansta`
-                    : hall.dataStatus === 'baglanti'
-                      ? 'Seanslar salonun sayfasında'
-                      : 'Program bekleniyor'}
-                </p>
-                <div class="mt-auto flex flex-wrap items-center gap-2 pt-3">
-                  {count > 0 && (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setSection('all');
-                        setCinemaId(hall.cinemaId);
-                        window.scrollTo({ top: 0, behavior: 'smooth' });
-                      }}
-                      class="inline-flex h-10 items-center rounded-xl border border-[var(--color-border)] px-3.5 text-sm font-medium text-[var(--color-ink)] hover:border-[var(--color-ink)]"
-                    >
-                      Filmleri göster
-                    </button>
-                  )}
-                  {hall.programUrl && (
-                    <a
-                      href={hall.programUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="inline-flex h-10 items-center px-2 text-sm font-medium text-[var(--color-accent-ink)] hover:underline"
-                    >
-                      Program ↗
-                    </a>
-                  )}
-                  {hall.placeId && (
-                    <a
-                      href={`${base}/ankara/mekan/${hall.placeId}/`}
-                      class="inline-flex h-10 items-center px-2 text-sm font-medium text-[var(--color-accent-ink)] hover:underline"
-                    >
-                      Salon sayfası
-                    </a>
-                  )}
-                </div>
-              </article>
-            );
-          })}
-        </div>
-      </section>
+      <CinemaHalls
+        base={base}
+        hallCounts={hallCounts}
+        onShowMovies={(id) => {
+          setSection('all');
+          setCinemaId(id);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+      />
     </div>
   );
 }

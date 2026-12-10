@@ -1,10 +1,10 @@
-import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
+import { useEffect, useMemo, useState } from 'preact/hooks';
 import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
 import { FilterChip, FilterRail, ResultBar } from './FilterControls';
 import Pagination from './Pagination';
 import SearchField from './SearchField';
 import type { ExplorePlace, NeighborhoodItem } from '../lib/data';
-import { clampPage, totalPages } from '../lib/pagination';
+import { usePagination } from '../lib/use-pagination';
 import {
   loadCatalogShard,
   placeDetailHref,
@@ -37,8 +37,6 @@ export interface PlaceGridFilterAppProps {
   catalogCategories?: readonly string[];
   neighborhoods?: readonly NeighborhoodItem[];
 }
-
-const PAGE_SIZE = 24;
 
 const BADGE_VARIANT_CLASS: Record<string, string> = {
   accent: 'bg-[var(--color-accent-soft)] text-[var(--color-accent-ink)]',
@@ -94,8 +92,6 @@ export default function PlaceGridFilterApp({
 }: PlaceGridFilterAppProps) {
   const [catalogPlaces, setCatalogPlaces] = useState<ExplorePlace[]>([]);
   const [catalogStatus, setCatalogStatus] = useState<'idle' | 'loading' | 'error'>('idle');
-  const [page, setPage] = useState(1);
-  const topRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     if (!catalogManifest || !catalogCategories || catalogCategories.length === 0) return;
@@ -167,21 +163,6 @@ export default function PlaceGridFilterApp({
     setHydrated(true);
   }, [filterBy, validOptionKeys, neighborhoods]);
 
-  useEffect(() => {
-    if (!hydrated) return;
-    const params = new URLSearchParams();
-    const paramName = filterBy === 'category' ? 'kategori' : 'tur';
-    if (selected !== 'tumu') params.set(paramName, selected);
-    if (freeOnly) params.set('ucretsiz', '1');
-    if (guestOnly) params.set('misafir', '1');
-    if (rainyOnly) params.set('yagmurlu', '1');
-    if (query.trim()) params.set('q', query.trim());
-    if (neighborhood !== 'tumu') params.set('semt', neighborhood);
-    const qs = params.toString();
-    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
-    window.history.replaceState(null, '', nextUrl);
-  }, [selected, freeOnly, guestOnly, rainyOnly, query, neighborhood, filterBy, hydrated]);
-
   const filtered = useMemo(() => {
     const tokens = tokenizeQuery(query);
     const searchScore = new Map<ExplorePlace, number>();
@@ -210,6 +191,28 @@ export default function PlaceGridFilterApp({
       .sort((a, b) => (searchScore.get(b) ?? 0) - (searchScore.get(a) ?? 0) || b.score - a.score);
   }, [places, selected, freeOnly, guestOnly, rainyOnly, query, neighborhood, filterBy, options]);
 
+  const { page, rawPage, pages, visible, topRef, goToPage } = usePagination(
+    filtered,
+    JSON.stringify([selected, freeOnly, guestOnly, rainyOnly, query, neighborhood]),
+    hydrated,
+  );
+
+  useEffect(() => {
+    if (!hydrated) return;
+    const params = new URLSearchParams();
+    const paramName = filterBy === 'category' ? 'kategori' : 'tur';
+    if (selected !== 'tumu') params.set(paramName, selected);
+    if (freeOnly) params.set('ucretsiz', '1');
+    if (guestOnly) params.set('misafir', '1');
+    if (rainyOnly) params.set('yagmurlu', '1');
+    if (query.trim()) params.set('q', query.trim());
+    if (neighborhood !== 'tumu') params.set('semt', neighborhood);
+    if (rawPage > 1) params.set('s', String(rawPage));
+    const qs = params.toString();
+    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    window.history.replaceState(null, '', nextUrl);
+  }, [selected, freeOnly, guestOnly, rainyOnly, query, neighborhood, filterBy, rawPage, hydrated]);
+
   function resetFilters() {
     setSelected('tumu');
     setFreeOnly(false);
@@ -226,19 +229,6 @@ export default function PlaceGridFilterApp({
     rainyOnly ||
     query.trim().length > 0 ||
     neighborhood !== 'tumu';
-
-  useEffect(() => {
-    setPage(1);
-  }, [selected, freeOnly, guestOnly, rainyOnly, query, neighborhood]);
-
-  const pages = totalPages(filtered.length, PAGE_SIZE);
-  const currentPage = clampPage(page, pages);
-  const visible = filtered.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
-
-  function goToPage(next: number) {
-    setPage(clampPage(next, pages));
-    topRef.current?.scrollIntoView({ block: 'start' });
-  }
 
   return (
     <div class="space-y-6">
@@ -372,7 +362,7 @@ export default function PlaceGridFilterApp({
               );
             })}
           </div>
-          <Pagination page={currentPage} pages={pages} onChange={goToPage} />
+          <Pagination page={page} pages={pages} onChange={goToPage} />
         </div>
       )}
     </div>
