@@ -1,13 +1,13 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-11T00:51:53.796Z",
+  "updatedAt": "2026-12-11T15:58:50.523Z",
   "counts": {
     "places": 4784,
     "activities": 265,
     "totalVenues": 5049,
     "hiddenGems": 86,
-    "events": 303,
+    "events": 304,
     "movies": 82,
     "routes": 34,
     "daytrips": 91,
@@ -24,15 +24,14 @@
     {
       "name": "devtiyatro",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
-      "itemCount": 105
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
+      "itemCount": 104
     },
     {
       "name": "operabale",
-      "status": "error",
-      "lastFetchedAt": "2026-12-09T21:35:10.485Z",
-      "itemCount": 8,
-      "error": "HTTP 500 yanıtı alındı: https://apimain.operabale.gov.tr/v1/web/temsil/mudurluk/listele/1"
+      "status": "ok",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
+      "itemCount": 8
     },
     {
       "name": "csoada",
@@ -44,27 +43,27 @@
     {
       "name": "abb-kultur",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 1
     },
     {
       "name": "cankaya-kultur",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 0
     },
     {
       "name": "cermodern",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 14
     },
     {
       "name": "ifturquie",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 7,
-      "lastModified": "Wed, 09 Dec 2026 09:02:49 GMT"
+      "lastModified": "Fri, 11 Dec 2026 11:13:33 GMT"
     },
     {
       "name": "dansara",
@@ -75,22 +74,22 @@
     },
     {
       "name": "mambo-dance",
-      "status": "error",
-      "lastFetchedAt": "2026-12-10T01:09:03.275Z",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 1,
-      "error": "HTTP 403 yanıtı alındı: https://mambo.dance/ankara/"
+      "etag": "W/\"05b5520d350a6e2ee7c4960328fa4632-ssl\""
     },
     {
       "name": "bachatahub",
       "status": "not-modified",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 0,
       "etag": "\"12dhphmv09n1kix\""
     },
     {
       "name": "u-concert",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 5
     },
     {
@@ -103,7 +102,7 @@
     {
       "name": "biletmio",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 0
     },
     {
@@ -171,15 +170,15 @@
     {
       "name": "cermodern-sergi",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 1
     },
     {
       "name": "jollyjoker",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 31,
-      "etag": "\"3ld80mzequ3411\""
+      "etag": "\"s0z3fhordx342u\""
     },
     {
       "name": "ifperformance",
@@ -191,25 +190,25 @@
     {
       "name": "erimtan",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
-      "itemCount": 8
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
+      "itemCount": 9
     },
     {
       "name": "erimtan-sergi",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 1
     },
     {
       "name": "bugece",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 9
     },
     {
       "name": "bilkent-ticket",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:45:24.398Z",
+      "lastFetchedAt": "2026-12-11T15:52:08.151Z",
       "itemCount": 13
     },
     {
@@ -228,7 +227,7 @@
     {
       "name": "met-norway",
       "status": "ok",
-      "lastFetchedAt": "2026-12-11T00:51:53.796Z",
+      "lastFetchedAt": "2026-12-11T15:58:50.523Z",
       "itemCount": 200
     }
   ]
