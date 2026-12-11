@@ -1,5 +1,528 @@
 [
   {
+    "id": "gecmise-donus-90-s-00-s-if-performance-hall-tunus-9dd3d8",
+    "city": "ankara",
+    "name": "Geçmişe Dönüş 90’S & 00’S",
+    "slug": "gecmise-donus-90-s-00-s-if-performance-hall-tunus-9dd3d8",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-3682",
+        "url": "https://www.ifperformance.com/etkinlik/18/gecmise-donus-90-s-00-s/3682",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-11T00:45:24.398Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-10T23:59:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/18/gecmise-donus-90-s-00-s/3682"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/18/gecmise-donus-90-s-00-s/3682",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "murda-tour-soldout-performance-hall-ankara-764929",
+    "city": "ankara",
+    "name": "Murda Tour",
+    "slug": "murda-tour-soldout-performance-hall-ankara-764929",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-25517",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/murda-tour",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T00:44:01.828Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-11T00:45:24.398Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-10T19:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T19:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "SoldOut Performance Hall Ankara",
+      "placeId": "soldout-performance-hall-ankara",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9066,
+        "lng": 32.8591
+      }
+    },
+    "isFree": false,
+    "priceMin": 2000,
+    "priceMax": 2000,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/murda-tour",
+        "priceMin": 2000,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "latino-teras-partisi-salsa-bachata-rabarba-2fc9c4",
+    "city": "ankara",
+    "name": "Latino Teras Partisi (Salsa & Bachata)",
+    "slug": "latino-teras-partisi-salsa-bachata-rabarba-2fc9c4",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-389bb4ee",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:39:40.417Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-11T00:45:24.398Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Tüm dans severlere açıktır. · DJ: Emre Keskin",
+    "startsAt": "2026-12-10T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://dansara.app/dans-gecesi/ankara"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "RABARBA",
+      "placeId": "rabarba-f3b455",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.907615,
+        "lng": 32.858375
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "touche-if-performance-tepe-prime-01f243",
+    "city": "ankara",
+    "name": "Touche",
+    "slug": "touche-if-performance-tepe-prime-01f243",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4051",
+        "url": "https://www.ifperformance.com/etkinlik/885/touche/4051",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-11T00:45:24.398Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-10T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/885/touche/4051"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Tepe Prime",
+      "placeId": "if-performance-hall-tepe-prime",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9086,
+        "lng": 32.7552
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/885/touche/4051",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "joker-if-performance-hall-tunus-8403e5",
+    "city": "ankara",
+    "name": "Joker",
+    "slug": "joker-if-performance-hall-tunus-8403e5",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4233",
+        "url": "https://www.ifperformance.com/etkinlik/717/joker/4233",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-11T00:45:24.398Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-10T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/717/joker/4233"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/717/joker/4233",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "dosya-kelebek-ataturk-sanat-merkezi-97a48e",
+    "city": "ankara",
+    "name": "DOSYA: KELEBEK",
+    "slug": "dosya-kelebek-ataturk-sanat-merkezi-97a48e",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-706e3990",
+        "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-f252d59b",
+        "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
+        "fetchedAt": "2026-12-10T06:24:23.681Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T06:24:23.681Z",
+    "updatedAt": "2026-12-11T00:45:24.398Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Dosya: Kelebek, Alzheimer’ı dramatize etmek yerine, onun yarattığı gündelik kırılmaları, aile içi çatlakları, mesleki kimliğin sarsılışını ve sevmenin yeni biçimlerini incelikle ele alır. Seyirciye şu soruyu sorar: Hatırlamak kimliğimizse, unuttuğumuzda biz ki",
+    "startsAt": "2026-12-10T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T20:39:40.417Z"
+      },
+      {
+        "startsAt": "2026-12-10T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2"
+        ],
+        "lastSeen": "2026-12-10T06:24:23.681Z"
+      }
+    ],
+    "venue": {
+      "name": "Atatürk Sanat Merkezi",
+      "placeId": "ataturk-sanat-merkezi-7c9d51",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.908664,
+        "lng": 32.766953
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/dosya-kelebek-2",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "gun-eksilmesin-penceremden-cso-ada-ankara-mavi-salon-cc807f",
+    "city": "ankara",
+    "name": "GÜN EKSİLMESİN PENCEREMDEN",
+    "slug": "gun-eksilmesin-penceremden-cso-ada-ankara-mavi-salon-cc807f",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-8ccab9da",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+        "fetchedAt": "2026-12-10T06:24:23.681Z"
+      },
+      {
+        "source": "csoada",
+        "externalId": "csoada-16051-2026-12-10",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16036/16051/gun-eksilmesin-penceremden-diyarbakir-dt",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T06:24:23.681Z",
+    "updatedAt": "2026-12-11T00:45:24.398Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Cahit Sıtkı Tarancı’nın doğumundan, Viyana’da öldüğü güne kadar kendi yazdığı anılardan ve şiirlerden oluşan yaşam serüveni; aşkları, arkadaşları, sevdikleri, yakınları, gittiği okullar, ülkeler şehirler, hayal kırıklıkları, sevinçleri, üzüntüleri, kısacası on",
+    "startsAt": "2026-12-10T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+          "https://csoadaankara.gov.tr/tr/event/detail/16036/16051/gun-eksilmesin-penceremden-diyarbakir-dt"
+        ],
+        "lastSeen": "2026-12-10T06:24:23.681Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO ADA ANKARA MAVİ SALON",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gun-eksilmesin-penceremden",
+        "soldOut": false
+      },
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16036/16051/gun-eksilmesin-penceremden-diyarbakir-dt",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "gonul-cografyamizdan-cso-ada-ankara-954c15",
+    "city": "ankara",
+    "name": "Gönül Coğrafyamızdan",
+    "slug": "gonul-cografyamizdan-cso-ada-ankara-954c15",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16094-2026-12-10",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16079/16094/gonul-cografyamizdan",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-11T00:45:24.398Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-10T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16079/16094/gonul-cografyamizdan"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16079/16094/gonul-cografyamizdan",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "asik-mahzuni-serif-turkuleri-konseri-kultur-ve-sanat-merkezi-9d143c",
+    "city": "ankara",
+    "name": "Aşık Mahzuni Şerif Türküleri Konseri",
+    "slug": "asik-mahzuni-serif-turkuleri-konseri-kultur-ve-sanat-merkezi-9d143c",
+    "sources": [
+      {
+        "source": "abb-kultur",
+        "externalId": "abb-asik-mahzuni-serif-turkuleri-konseri",
+        "url": "https://kultursanat.ankara.bel.tr/event/asik-mahzuni-serif-turkuleri-konseri",
+        "fetchedAt": "2026-12-10T06:24:23.681Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T06:24:23.681Z",
+    "updatedAt": "2026-12-11T00:45:24.398Z",
+    "status": "past",
+    "tags": [
+      "ekonomik",
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-10T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-10T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://kultursanat.ankara.bel.tr/event/asik-mahzuni-serif-turkuleri-konseri"
+        ],
+        "lastSeen": "2026-12-10T06:24:23.681Z"
+      }
+    ],
+    "venue": {
+      "name": "Kültür ve Sanat Merkezi",
+      "district": "Ankara"
+    },
+    "isFree": true,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "ABB Kültür Sanat",
+        "url": "https://kultursanat.ankara.bel.tr/event/asik-mahzuni-serif-turkuleri-konseri",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "surup-if-performance-hall-tunus-933305",
     "city": "ankara",
     "name": "Şurup",
@@ -16,7 +539,11 @@
     "lastSeen": "2026-12-09T20:39:40.417Z",
     "updatedAt": "2026-12-09T21:35:10.485Z",
     "status": "past",
-    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
     "verified": false,
     "kind": "event",
     "eventType": "konser",
@@ -64,7 +591,10 @@
     "lastSeen": "2026-12-09T13:41:22.541Z",
     "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "past",
-    "tags": ["canli-muzik", "date-uygun"],
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
     "verified": false,
     "kind": "event",
     "eventType": "konser",
@@ -114,7 +644,11 @@
     "lastSeen": "2026-12-09T13:41:22.541Z",
     "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "past",
-    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
     "verified": false,
     "kind": "event",
     "eventType": "konser",
@@ -156,7 +690,11 @@
     "lastSeen": "2026-12-09T13:41:22.541Z",
     "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "past",
-    "tags": ["canli-muzik", "date-uygun", "gece-acik"],
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
     "verified": false,
     "kind": "event",
     "eventType": "konser",
@@ -204,7 +742,11 @@
     "lastSeen": "2026-12-09T21:35:10.485Z",
     "updatedAt": "2026-12-10T00:44:01.828Z",
     "status": "past",
-    "tags": ["dans", "date-uygun", "gece-acik"],
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
     "verified": false,
     "kind": "event",
     "eventType": "dans-gecesi",
@@ -216,7 +758,9 @@
         "startsAt": "2026-12-09T20:30:00+03:00",
         "endsAt": "2026-12-10T01:00:00+03:00",
         "soldOut": false,
-        "ticketUrls": ["https://dansara.app/gece/eterno-dance-night-pixel-teras"],
+        "ticketUrls": [
+          "https://dansara.app/gece/eterno-dance-night-pixel-teras"
+        ],
         "lastSeen": "2026-12-09T21:35:10.485Z"
       }
     ],
@@ -261,7 +805,11 @@
     "lastSeen": "2026-12-09T12:23:38.610Z",
     "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "past",
-    "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
     "verified": false,
     "kind": "event",
     "eventType": "tiyatro",
@@ -310,7 +858,11 @@
     "lastSeen": "2026-12-09T12:23:38.610Z",
     "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "past",
-    "tags": ["date-uygun", "grup-uygun", "yagmurlu-gun"],
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
     "verified": false,
     "kind": "event",
     "eventType": "tiyatro",
@@ -358,7 +910,11 @@
     "lastSeen": "2026-12-09T13:41:22.541Z",
     "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "past",
-    "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
     "verified": false,
     "kind": "event",
     "eventType": "klasik-muzik",
@@ -406,7 +962,11 @@
     "lastSeen": "2026-12-09T13:41:22.541Z",
     "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "past",
-    "tags": ["canli-muzik", "date-uygun", "misafir-icin"],
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
     "verified": false,
     "kind": "event",
     "eventType": "klasik-muzik",
