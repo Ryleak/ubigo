@@ -1,5 +1,698 @@
 [
   {
+    "id": "popstop-if-performance-hall-tunus-af6e1a",
+    "city": "ankara",
+    "name": "PopStop",
+    "slug": "popstop-if-performance-hall-tunus-af6e1a",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4303",
+        "url": "https://www.ifperformance.com/etkinlik/1592/pop-stop/4303",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-11T23:59:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1592/pop-stop/4303"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1592/pop-stop/4303",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "pixel-modular-ensemble-2026-12-11",
+    "city": "ankara",
+    "name": "Pixel Presents: İstanbul Modular Ensemble",
+    "slug": "pixel-modular-ensemble-2026-12-11",
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "pixel-presents-istanbul-modular-ensemble-12-11-26--8bafb468",
+        "url": "https://bugece.co/tr/event/pixel-presents-istanbul-modular-ensemble-12-11-26--8bafb468",
+        "fetchedAt": "2026-12-11T15:52:08.151Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-11T15:52:08.151Z",
+    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "status": "past",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "alkollu",
+      "grup-uygun",
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "konser",
+    "summary": "Modüler synth canlı performansı ve house/ambient DJ setlerinin aynı gecede buluştuğu elektronik müzik gecesi.",
+    "startsAt": "2026-12-11T23:00:00+03:00",
+    "endsAt": "2026-12-12T02:00:00.000Z",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T23:00:00+03:00",
+        "endsAt": "2026-12-12T05:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T20:39:40.417Z"
+      },
+      {
+        "startsAt": "2026-12-11T20:00:00.000Z",
+        "endsAt": "2026-12-12T02:00:00.000Z",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://bugece.co/tr/event/pixel-presents-istanbul-modular-ensemble-12-11-26--8bafb468"
+        ],
+        "lastSeen": "2026-12-11T15:52:08.151Z"
+      }
+    ],
+    "venue": {
+      "name": "Pixel Ankara",
+      "placeId": "pixel-ankara-teras-club",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9061,
+        "lng": 32.857
+      }
+    },
+    "isFree": false,
+    "priceMin": 300,
+    "priceMax": 450,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/pixel-presents-istanbul-modular-ensemble-12-11-26--8bafb468",
+        "priceMin": 300,
+        "priceMax": 450,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "serdar-ortac-jolly-joker-ankara-eb66ac",
+    "city": "ankara",
+    "name": "Serdar Ortaç",
+    "slug": "serdar-ortac-jolly-joker-ankara-eb66ac",
+    "sources": [
+      {
+        "source": "jollyjoker",
+        "externalId": "jollyjoker-GM19G-2026-12-11",
+        "url": "https://ankara.jollyjoker.com.tr/etkinlik/GM19G/serdar-ortac/2026-12-11",
+        "fetchedAt": "2026-12-11T15:52:08.151Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-11T15:52:08.151Z",
+    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-11T22:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T22:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://ankara.jollyjoker.com.tr/etkinlik/GM19G/serdar-ortac/2026-12-11"
+        ],
+        "lastSeen": "2026-12-11T15:52:08.151Z"
+      }
+    ],
+    "venue": {
+      "name": "Jolly Joker Ankara",
+      "placeId": "jolly-joker-ankara",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.9146,
+        "lng": 32.8562
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Jolly Joker",
+        "url": "https://ankara.jollyjoker.com.tr/etkinlik/GM19G/serdar-ortac/2026-12-11",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "salsa-ankara-teras-dans-gecesi-salsa-ankara-dans-cafe-terrace-755df0",
+    "city": "ankara",
+    "name": "Salsa Ankara Teras Dans Gecesi",
+    "slug": "salsa-ankara-teras-dans-gecesi-salsa-ankara-dans-cafe-terrace-755df0",
+    "sources": [
+      {
+        "source": "mambo-dance",
+        "externalId": "https://mambo.dance/ankara/#ev2",
+        "url": "https://mambo.dance/ankara/",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T12:23:38.610Z",
+    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Salsa Ankara Dans Cafe terrace · Bahçelievler · terrace salsa social 21:00–00:00 with a view of Anıtkabir (indoors in bad weather) · free for the school's students · Salsa Ankara Dans Akademi",
+    "startsAt": "2026-12-11T21:00:00+03:00",
+    "endsAt": "2026-12-12T00:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T21:00:00+03:00",
+        "endsAt": "2026-12-12T00:00:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Salsa Ankara Dans Cafe terrace",
+      "placeId": "salsa-ankara-cuma-dans-gecesi",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9182,
+        "lng": 32.8248
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "MAMBO Dance",
+        "url": "https://mambo.dance/ankara/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "great-ankara-dance-night-tunus-cd-20-09d180",
+    "city": "ankara",
+    "name": "Great Ankara Dance Night",
+    "slug": "great-ankara-dance-night-tunus-cd-20-09d180",
+    "sources": [
+      {
+        "source": "mambo-dance",
+        "externalId": "https://mambo.dance/ankara/#ev3",
+        "url": "https://mambo.dance/ankara/",
+        "fetchedAt": "2026-12-11T15:52:08.151Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-11T15:52:08.151Z",
+    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Tunus Cd 20 · Kavaklıdere · Friday Latin dance night with salsa from 21:00, themed editions some weeks · 400 TL · Great Ankara Dance Night",
+    "startsAt": "2026-12-11T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://mambo.dance/ankara/"
+        ],
+        "lastSeen": "2026-12-11T15:52:08.151Z"
+      }
+    ],
+    "venue": {
+      "name": "Tunus Cd 20",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "MAMBO Dance",
+        "url": "https://mambo.dance/ankara/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "la-milonga-shine-shine-dans-studyosu-397eeb",
+    "city": "ankara",
+    "name": "La Milonga Shine",
+    "slug": "la-milonga-shine-shine-dans-studyosu-397eeb",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-c33d2d9d",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:39:40.417Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Her Cuma Shine Dans Stüdyosu'nda milonga; DJ haftadan haftaya değişir.",
+    "startsAt": "2026-12-11T21:00:00+03:00",
+    "endsAt": "2026-12-12T01:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T21:00:00+03:00",
+        "endsAt": "2026-12-12T01:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://dansara.app/dans-gecesi/ankara"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "Shine Dans Stüdyosu",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9079987,
+        "lng": 32.8582857
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "aisu-holly-stone-performance-hall-ankara-68ffe6",
+    "city": "ankara",
+    "name": "aisu",
+    "slug": "aisu-holly-stone-performance-hall-ankara-68ffe6",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-21450",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/aisu-",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-11T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "Holly Stone Performance Hall Ankara",
+      "placeId": "holly-stone-performance-hall",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9076,
+        "lng": 32.8626
+      }
+    },
+    "isFree": false,
+    "priceMin": 750,
+    "priceMax": 750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/aisu-",
+        "priceMin": 750,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kan-kardesler-ataturk-sanat-merkezi-962b00",
+    "city": "ankara",
+    "name": "KAN KARDEŞLER",
+    "slug": "kan-kardesler-ataturk-sanat-merkezi-962b00",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-c2c5c5d7",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-2bf92263",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
+        "fetchedAt": "2026-12-10T06:24:23.681Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-badea109",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
+        "fetchedAt": "2026-12-11T15:52:08.151Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-11T15:52:08.151Z",
+    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "İngiltere’de en uzun süre aralıksız sahnelenen müzikallerden biri olan Kan Kardeşler , Liverpool’un yoksul mahallelerinde doğan ikiz kardeşler Mickey ve Edward’ın dokunaklı hikayesini anlatıyor. Birbirlerinden ayrılan ve iki farklı dünyada büyüyen bu kardeşler",
+    "startsAt": "2026-12-11T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T20:39:40.417Z"
+      },
+      {
+        "startsAt": "2026-12-10T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/kan-kardesler"
+        ],
+        "lastSeen": "2026-12-10T06:24:23.681Z"
+      },
+      {
+        "startsAt": "2026-12-11T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/kan-kardesler"
+        ],
+        "lastSeen": "2026-12-11T15:52:08.151Z"
+      }
+    ],
+    "venue": {
+      "name": "Atatürk Sanat Merkezi",
+      "placeId": "ataturk-sanat-merkezi-7c9d51",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.908664,
+        "lng": 32.766953
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kan-kardesler",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "liszt-lied-konseri-cso-ada-ankara-mavi-salon-98971b",
+    "city": "ankara",
+    "name": "LİSZT & LIED KONSERİ",
+    "slug": "liszt-lied-konseri-cso-ada-ankara-mavi-salon-98971b",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-liszt-lied-konseri-3420-2026-12-11",
+        "url": "https://biletinial.com/opera-bale/11-aralik-konseri-ankara-dob",
+        "fetchedAt": "2026-12-11T15:52:08.151Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-11T15:52:08.151Z",
+    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-11T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-11T15:52:08.151Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO ADA ANKARA MAVİ SALON",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/11-aralik-konseri-ankara-dob",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "altin-saatler-jw-marriott-ankara-5c636c",
+    "city": "ankara",
+    "name": "Altın Saatler",
+    "slug": "altin-saatler-jw-marriott-ankara-5c636c",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-13396",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/altin-saatler",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-11T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "JW Marriott Ankara",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 1500,
+    "priceMax": 1500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/altin-saatler",
+        "priceMin": 1500,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sefa-doganay-tek-mi-sandiniz-meb-sura-salonu-85797e",
+    "city": "ankara",
+    "name": "Sefa Doğanay - Tek Mi Sandınız?",
+    "slug": "sefa-doganay-tek-mi-sandiniz-meb-sura-salonu-85797e",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-4987",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/sefa-doganay-show",
+        "fetchedAt": "2026-12-09T18:06:03.065Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T18:06:03.065Z",
+    "lastSeen": "2026-12-09T18:06:03.065Z",
+    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-11T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T17:00:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "MEB Şura Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9311,
+        "lng": 32.8258
+      }
+    },
+    "isFree": false,
+    "priceMin": 850,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/sefa-doganay-show",
+        "priceMin": 850,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "christmas-party-if-performance-hall-tunus-bf0cde",
+    "city": "ankara",
+    "name": "Christmas Party",
+    "slug": "christmas-party-if-performance-hall-tunus-bf0cde",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4229",
+        "url": "https://www.ifperformance.com/etkinlik/324/christmas-party-ankara-tepe/4229",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-11T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/324/christmas-party-ankara-tepe/4229"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/324/christmas-party-ankara-tepe/4229",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "gecmise-donus-90-s-00-s-if-performance-hall-tunus-9dd3d8",
     "city": "ankara",
     "name": "Geçmişe Dönüş 90’S & 00’S",
