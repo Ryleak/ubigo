@@ -1,5 +1,818 @@
 [
   {
+    "id": "fresh-if-performance-hall-tunus-6658db",
+    "city": "ankara",
+    "name": "Fresh!",
+    "slug": "fresh-if-performance-hall-tunus-6658db",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4304",
+        "url": "https://www.ifperformance.com/etkinlik/12/fresh/4304",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-12T23:59:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/12/fresh/4304"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/12/fresh/4304",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "latin-party-dj-ata-turkay-cso-kovan-1b1fb7",
+    "city": "ankara",
+    "name": "Latin Party - DJ Ata Türkay",
+    "slug": "latin-party-dj-ata-turkay-cso-kovan-1b1fb7",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-cb626437",
+        "url": "https://dansara.app/gece/latin-party-dj-ata-turkay-cso-kovan-2026-12-12",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:39:40.417Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Giriş 21.30. · DJ: Ata Türkay",
+    "startsAt": "2026-12-12T21:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T21:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://dansara.app/gece/latin-party-dj-ata-turkay-cso-kovan-2026-12-12"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Kovan",
+      "district": "Çankaya",
+      "neighborhood": "sihhiye",
+      "geo": {
+        "lat": 39.9331435,
+        "lng": 32.8506676
+      }
+    },
+    "isFree": false,
+    "priceMin": 400,
+    "priceMax": 400,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/gece/latin-party-dj-ata-turkay-cso-kovan-2026-12-12",
+        "priceMin": 400,
+        "priceMax": 400,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "pinhani-jolly-joker-ankara-2ee2f1",
+    "city": "ankara",
+    "name": "Pinhani",
+    "slug": "pinhani-jolly-joker-ankara-2ee2f1",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-3236",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/pinhani",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "source": "jollyjoker",
+        "externalId": "jollyjoker-SR42X-2026-12-12",
+        "url": "https://ankara.jollyjoker.com.tr/etkinlik/SR42X/pinhani/2026-12-12",
+        "fetchedAt": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-12T08:28:34.422Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-12T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2026-12-12T22:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://ankara.jollyjoker.com.tr/etkinlik/SR42X/pinhani/2026-12-12"
+        ],
+        "lastSeen": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "venue": {
+      "name": "Jolly Joker Ankara",
+      "placeId": "jolly-joker-ankara",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.9146,
+        "lng": 32.8562
+      }
+    },
+    "isFree": false,
+    "priceMin": 1140,
+    "priceMax": 1140,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/pinhani",
+        "priceMin": 1140,
+        "soldOut": false
+      },
+      {
+        "provider": "Jolly Joker",
+        "url": "https://ankara.jollyjoker.com.tr/etkinlik/SR42X/pinhani/2026-12-12",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "pi-latin-night-pi-latin-dans-8ff6aa",
+    "city": "ankara",
+    "name": "Pi Latin Night",
+    "slug": "pi-latin-night-pi-latin-dans-8ff6aa",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-d031c1a9",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:39:40.417Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Her cumartesi gerçekleşen Salsa, Bachata ve Kizomba gecesi.",
+    "startsAt": "2026-12-12T21:00:00+03:00",
+    "endsAt": "2026-12-13T01:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T21:00:00+03:00",
+        "endsAt": "2026-12-13T01:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://dansara.app/dans-gecesi/ankara"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "Pi Latin Dans",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.907578,
+        "lng": 32.85837
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "rasa-dans-gecesi-the-rasa-brasserie-23d41d",
+    "city": "ankara",
+    "name": "Rasa Dans Gecesi",
+    "slug": "rasa-dans-gecesi-the-rasa-brasserie-23d41d",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-69d4d743",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:39:40.417Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Her Cumartesi salsa, bachata ve kizomba gecesi; müzikler karışık çalınır. Kapı 20:30, DJ 21:00'de başlar. Festival öncesi haftalarda warm-up konseptiyle yapılır.",
+    "startsAt": "2026-12-12T20:30:00+03:00",
+    "endsAt": "2026-12-13T01:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T20:30:00+03:00",
+        "endsAt": "2026-12-13T01:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://dansara.app/dans-gecesi/ankara"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "The Rasa Brasserie",
+      "placeId": "rasa-brasserie-cumartesi-dans",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9166221,
+        "lng": 32.857672
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kontrabas-oda-tiyatrosu-04a4ac",
+    "city": "ankara",
+    "name": "KONTRABAS",
+    "slug": "kontrabas-oda-tiyatrosu-04a4ac",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-c63820e5",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-bc2445dd",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
+        "fetchedAt": "2026-12-10T06:24:23.681Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-17f72c68",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
+        "fetchedAt": "2026-12-11T00:45:24.398Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-14f9ac45",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
+        "fetchedAt": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-12T08:28:34.422Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Koku romanının yazarı Patrick Süskind’in pek çok dilde oynanan oyunu Kontrabas... Bir müzisyen üzerinden toplumun, bireyin, müziğin, cinselliğin, hiyerarşinin ve pek çok şeyin dedikodusunu yapıyor.",
+    "startsAt": "2026-12-12T18:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T18:30:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T20:39:40.417Z"
+      },
+      {
+        "startsAt": "2026-12-10T18:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/kontrabas"
+        ],
+        "lastSeen": "2026-12-10T06:24:23.681Z"
+      },
+      {
+        "startsAt": "2026-12-11T18:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/kontrabas"
+        ],
+        "lastSeen": "2026-12-11T00:45:24.398Z"
+      },
+      {
+        "startsAt": "2026-12-12T18:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/kontrabas"
+        ],
+        "lastSeen": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "venue": {
+      "name": "ODA TİYATROSU",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "gosteri-cocuklara-ve-yetiskinlere-yonelik-french-cancan-ataturk-sanat-merkezi-d11ecf",
+    "city": "ankara",
+    "name": "GÖSTERİ | Çocuklara ve yetişkinlere yönelik: FRENCH CANCAN",
+    "slug": "gosteri-cocuklara-ve-yetiskinlere-yonelik-french-cancan-ataturk-sanat-merkezi-d11ecf",
+    "sources": [
+      {
+        "source": "ifturquie",
+        "externalId": "ifturquie-gosteri-cocuklara-ve-yetiskinlere-yonelik-french-cancan",
+        "url": "https://www.ifturquie.org/etkinlik/gosteri-cocuklara-ve-yetiskinlere-yonelik-french-cancan/",
+        "fetchedAt": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:31:02.540Z",
+    "lastSeen": "2026-12-12T08:28:34.422Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
+    "status": "past",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "cocuk",
+    "startsAt": "2026-12-12T18:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T18:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifturquie.org/etkinlik/gosteri-cocuklara-ve-yetiskinlere-yonelik-french-cancan/"
+        ],
+        "lastSeen": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "venue": {
+      "name": "Atatürk Sanat Merkezi",
+      "placeId": "ataturk-sanat-merkezi-7c9d51",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.908664,
+        "lng": 32.766953
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Institut français",
+        "url": "https://www.ifturquie.org/etkinlik/gosteri-cocuklara-ve-yetiskinlere-yonelik-french-cancan/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "edmond-cuneyt-gokcer-sahnesi-90361c",
+    "city": "ankara",
+    "name": "EDMOND",
+    "slug": "edmond-cuneyt-gokcer-sahnesi-90361c",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-5b4025ea",
+        "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-76acce82",
+        "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
+        "fetchedAt": "2026-12-10T06:24:23.681Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-30dd540f",
+        "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
+        "fetchedAt": "2026-12-11T15:52:08.151Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-5f939816",
+        "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
+        "fetchedAt": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-12T08:28:34.422Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "\"Bir burjuva salonu. Bir karı-koca, bir de ikisinden birinin sevgilisi.\" (Kağıdı buruşturur.) Aferin Edmond, böyle giderse eleştirmenleri kendine anca güldürürsün. “Bir kümes. Sabah. Chantecler isimli bir horoz güneşin doğuşunu kutlamaya hazırlanıyordur...” (D",
+    "startsAt": "2026-12-12T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T20:39:40.417Z"
+      },
+      {
+        "startsAt": "2026-12-10T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/edmond"
+        ],
+        "lastSeen": "2026-12-10T06:24:23.681Z"
+      },
+      {
+        "startsAt": "2026-12-11T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/edmond"
+        ],
+        "lastSeen": "2026-12-11T15:52:08.151Z"
+      },
+      {
+        "startsAt": "2026-12-12T15:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/edmond"
+        ],
+        "lastSeen": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "venue": {
+      "name": "CÜNEYT GÖKÇER SAHNESİ",
+      "district": "Çankaya",
+      "neighborhood": "cayyolu-umitkoy",
+      "geo": {
+        "lat": 39.8891,
+        "lng": 32.6914
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "tavsan-tavsanoglu-lapin-lapin-kucuk-tiyatro-6fc688",
+    "city": "ankara",
+    "name": "TAVŞAN TAVŞANOĞLU (LAPIN LAPIN)",
+    "slug": "tavsan-tavsanoglu-lapin-lapin-kucuk-tiyatro-6fc688",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-dfdc3a58",
+        "url": "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-6849d866",
+        "url": "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin",
+        "fetchedAt": "2026-12-10T06:24:23.681Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-ad01633d",
+        "url": "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin",
+        "fetchedAt": "2026-12-11T15:52:08.151Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-1f39560e",
+        "url": "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin",
+        "fetchedAt": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-12T08:28:34.422Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Hayatın yoksulluk, güvencesizlik ve baskıyla kuşatıldığı; ekranların ise “her şey yolunda” masalını anlattığı bir dünya… Bu dünyanın ortasında, toplumsal krizlerin ve geçim derdinin çevrelediği küçük bir apartman dairesinde Tavşanoğlu Ailesi yaşam mücadelesi v",
+    "startsAt": "2026-12-12T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T20:39:40.417Z"
+      },
+      {
+        "startsAt": "2026-12-10T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin"
+        ],
+        "lastSeen": "2026-12-10T06:24:23.681Z"
+      },
+      {
+        "startsAt": "2026-12-11T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin"
+        ],
+        "lastSeen": "2026-12-11T15:52:08.151Z"
+      },
+      {
+        "startsAt": "2026-12-12T15:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin"
+        ],
+        "lastSeen": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "venue": {
+      "name": "KÜÇÜK TİYATRO",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9399,
+        "lng": 32.8548
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "frankenstein-32-kisim-tekmili-birden-pursaklar-dt-sahnesi-85dd4f",
+    "city": "ankara",
+    "name": "FRANKENSTEIN (32 KISIM TEKMİLİ BİRDEN)",
+    "slug": "frankenstein-32-kisim-tekmili-birden-pursaklar-dt-sahnesi-85dd4f",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-6f69ae27",
+        "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
+        "fetchedAt": "2026-12-11T15:52:08.151Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-40e633b4",
+        "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
+        "fetchedAt": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-12T08:28:34.422Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "İki kişilik bir Frankenstein oyunu. Dekor, ışık, müzik tüm konsept mükemmel. Defalarca oynanmış. Ne ters gidebilir ki? Oyuncular oynadıkları rollerin gerçek hayatlarıyla paralelliklerini ne zaman keşfederler dersiniz? Tiyatro temsilleri sadece sahnede gördükle",
+    "startsAt": "2026-12-12T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-11T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden"
+        ],
+        "lastSeen": "2026-12-11T15:52:08.151Z"
+      },
+      {
+        "startsAt": "2026-12-12T15:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden"
+        ],
+        "lastSeen": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "venue": {
+      "name": "PURSAKLAR DT SAHNESİ",
+      "district": "Pursaklar",
+      "neighborhood": "pursaklar",
+      "geo": {
+        "lat": 40.038,
+        "lng": 32.9
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/frankenstein-32-kisim-tekmili-birden",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "antik-roma-nin-kucuk-imparatorlari-erimtan-arkeoloji-ve-sanat-muzesi-9e05a5",
+    "city": "ankara",
+    "name": "Antik Roma’nın Küçük İmparatorları",
+    "slug": "antik-roma-nin-kucuk-imparatorlari-erimtan-arkeoloji-ve-sanat-muzesi-9e05a5",
+    "sources": [
+      {
+        "source": "erimtan",
+        "externalId": "erimtan-antik-romanin-kucuk-imparatorlari-2026-12-12",
+        "url": "https://erimtanmuseum.org/tr/antik-romanin-kucuk-imparatorlari",
+        "fetchedAt": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-12T08:28:34.422Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-12T13:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T13:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://erimtanmuseum.org/tr/antik-romanin-kucuk-imparatorlari"
+        ],
+        "lastSeen": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "venue": {
+      "name": "Erimtan Arkeoloji ve Sanat Müzesi",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Erimtan Müzesi",
+        "url": "https://erimtanmuseum.org/tr/antik-romanin-kucuk-imparatorlari",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yeni-yila-bir-kolaj-sanat-tarihinde-kis-ruhu-erimtan-arkeoloji-ve-sanat-muzesi-b8323c",
+    "city": "ankara",
+    "name": "Yeni Yıla Bir Kolaj: Sanat Tarihinde Kış Ruhu",
+    "slug": "yeni-yila-bir-kolaj-sanat-tarihinde-kis-ruhu-erimtan-arkeoloji-ve-sanat-muzesi-b8323c",
+    "sources": [
+      {
+        "source": "erimtan",
+        "externalId": "erimtan-yeni-yila-bir-kolaj-sanat-tarihinde-kis-ruhu-2026-12-12",
+        "url": "https://erimtanmuseum.org/tr/yeni-yila-bir-kolaj-sanat-tarihinde-kis-ruhu",
+        "fetchedAt": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-12T08:28:34.422Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-12T13:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T13:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://erimtanmuseum.org/tr/yeni-yila-bir-kolaj-sanat-tarihinde-kis-ruhu"
+        ],
+        "lastSeen": "2026-12-12T08:28:34.422Z"
+      }
+    ],
+    "venue": {
+      "name": "Erimtan Arkeoloji ve Sanat Müzesi",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Erimtan Müzesi",
+        "url": "https://erimtanmuseum.org/tr/yeni-yila-bir-kolaj-sanat-tarihinde-kis-ruhu",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "popstop-if-performance-hall-tunus-af6e1a",
     "city": "ankara",
     "name": "PopStop",
@@ -65,42 +878,30 @@
         "source": "bugece",
         "externalId": "pixel-presents-istanbul-modular-ensemble-12-11-26--8bafb468",
         "url": "https://bugece.co/tr/event/pixel-presents-istanbul-modular-ensemble-12-11-26--8bafb468",
-        "fetchedAt": "2026-12-11T15:52:08.151Z"
+        "fetchedAt": "2026-12-09T09:00:00Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-11T15:52:08.151Z",
-    "updatedAt": "2026-12-12T08:28:34.422Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-13T00:35:21.407Z",
     "status": "past",
     "tags": [
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
     "eventType": "konser",
     "summary": "Modüler synth canlı performansı ve house/ambient DJ setlerinin aynı gecede buluştuğu elektronik müzik gecesi.",
     "startsAt": "2026-12-11T23:00:00+03:00",
-    "endsAt": "2026-12-12T02:00:00.000Z",
+    "endsAt": "2026-12-12T05:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-11T23:00:00+03:00",
         "endsAt": "2026-12-12T05:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T20:39:40.417Z"
-      },
-      {
-        "startsAt": "2026-12-11T20:00:00.000Z",
-        "endsAt": "2026-12-12T02:00:00.000Z",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://bugece.co/tr/event/pixel-presents-istanbul-modular-ensemble-12-11-26--8bafb468"
-        ],
-        "lastSeen": "2026-12-11T15:52:08.151Z"
+        "soldOut": false
       }
     ],
     "venue": {
