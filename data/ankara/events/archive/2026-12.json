@@ -146,6 +146,401 @@
     ]
   },
   {
+    "id": "rewsan-congresium-ankara-a0e173",
+    "city": "ankara",
+    "name": "Rewşan",
+    "slug": "rewsan-congresium-ankara-a0e173",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-10700",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/rewsan",
+        "fetchedAt": "2026-12-09T13:41:22.541Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T13:41:22.541Z",
+    "updatedAt": "2026-12-14T23:30:04.455Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-14T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-14T18:00:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 1000,
+    "priceMax": 1000,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/rewsan",
+        "priceMin": 1000,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "hekimoglu-opera-sahnesi-6b1796",
+    "city": "ankara",
+    "name": "HEKİMOĞLU",
+    "slug": "hekimoglu-opera-sahnesi-6b1796",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-hekimoglu-3377-2026-12-12",
+        "url": "https://biletinial.com/opera-bale/hekimoglu-ankara-dob",
+        "fetchedAt": "2026-12-12T08:28:34.422Z"
+      },
+      {
+        "source": "operabale",
+        "externalId": "dob-hekimoglu-3377-2026-12-14",
+        "url": "https://biletinial.com/opera-bale/hekimoglu-ankara-dob",
+        "fetchedAt": "2026-12-14T05:20:59.585Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-14T05:20:59.585Z",
+    "updatedAt": "2026-12-14T23:30:04.455Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "startsAt": "2026-12-14T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-12T08:28:34.422Z"
+      },
+      {
+        "startsAt": "2026-12-14T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-14T05:20:59.585Z"
+      }
+    ],
+    "venue": {
+      "name": "OPERA SAHNESİ",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9369,
+        "lng": 32.8535
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/hekimoglu-ankara-dob",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ispanya-ve-latin-amerika-klasikleri-cermodern-0dae4a",
+    "city": "ankara",
+    "name": "İSPANYA VE LATİN AMERİKA KLASİKLERİ",
+    "slug": "ispanya-ve-latin-amerika-klasikleri-cermodern-0dae4a",
+    "sources": [
+      {
+        "source": "cermodern",
+        "externalId": "cermodern-ispanya-ve-latin-amerika-klasikleri",
+        "url": "https://www.cermodern.org/ispanya-ve-latin-amerika-klasikleri",
+        "fetchedAt": "2026-12-14T05:20:59.585Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-14T05:20:59.585Z",
+    "updatedAt": "2026-12-14T23:30:04.455Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-14T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-14T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.cermodern.org/ispanya-ve-latin-amerika-klasikleri"
+        ],
+        "lastSeen": "2026-12-14T05:20:59.585Z"
+      }
+    ],
+    "venue": {
+      "name": "CerModern",
+      "placeId": "cermodern-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9329,
+        "lng": 32.8492
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CerModern",
+        "url": "https://www.cermodern.org/ispanya-ve-latin-amerika-klasikleri",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sihirli-flut-sefika-kutluer-ricardo-moyano-anadolu-endulus-latin-kulturlerinin-b-277326",
+    "city": "ankara",
+    "name": "Sihirli Flüt Şefika Kutluer & Ricardo Moyano \"Anadolu – Endülüs – Latin Kültürlerinin Buluşması\"",
+    "slug": "sihirli-flut-sefika-kutluer-ricardo-moyano-anadolu-endulus-latin-kulturlerinin-b-277326",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-15975-2026-12-14",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/15960/15975/sihirli-flut-sefika-kutluer-ricardo-moyano-anadolu-endulus-latin-kulturlerinin-bulusmasi",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-14T23:30:04.455Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-14T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-14T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/15960/15975/sihirli-flut-sefika-kutluer-ricardo-moyano-anadolu-endulus-latin-kulturlerinin-bulusmasi"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/15960/15975/sihirli-flut-sefika-kutluer-ricardo-moyano-anadolu-endulus-latin-kulturlerinin-bulusmasi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kalandar-cso-ada-ankara-59135c",
+    "city": "ankara",
+    "name": "Kalandar",
+    "slug": "kalandar-cso-ada-ankara-59135c",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16115-2026-12-14",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16100/16115/kalandar",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-14T23:30:04.455Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-14T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-14T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16100/16115/kalandar"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16100/16115/kalandar",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sakarya-meydan-muharebesi-nin-105-inci-yili-kahraman-190-inci-alay-anisina-cso-a-91d187",
+    "city": "ankara",
+    "name": "Sakarya Meydan Muharebesi’nin 105’inci Yılı: Kahraman 190’ıncı Alay Anısına",
+    "slug": "sakarya-meydan-muharebesi-nin-105-inci-yili-kahraman-190-inci-alay-anisina-cso-a-91d187",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16132-2026-12-14",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16117/16132/sakarya-meydan-muharebesi-nin-105-inci-yili-kahraman-190-inci-alay-anisina",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-14T23:30:04.455Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-14T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-14T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16117/16132/sakarya-meydan-muharebesi-nin-105-inci-yili-kahraman-190-inci-alay-anisina"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16117/16132/sakarya-meydan-muharebesi-nin-105-inci-yili-kahraman-190-inci-alay-anisina",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "winter-party-if-performance-hall-tunus-074fcd",
+    "city": "ankara",
+    "name": "Winter Party",
+    "slug": "winter-party-if-performance-hall-tunus-074fcd",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4259",
+        "url": "https://www.ifperformance.com/etkinlik/1614/winter-party/4259",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-14T23:30:04.455Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-14T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-14T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1614/winter-party/4259"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1614/winter-party/4259",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "sevcan-orhan-jolly-joker-ankara-53e0c0",
     "city": "ankara",
     "name": "Sevcan Orhan",
@@ -549,7 +944,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-14T05:20:59.585Z",
+    "updatedAt": "2026-12-14T23:30:04.455Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -609,7 +1004,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-14T05:20:59.585Z",
+    "updatedAt": "2026-12-14T23:30:04.455Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -1482,7 +1877,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-14T05:20:59.585Z",
+    "updatedAt": "2026-12-14T23:30:04.455Z",
     "status": "past",
     "tags": [
       "gece-acik",
