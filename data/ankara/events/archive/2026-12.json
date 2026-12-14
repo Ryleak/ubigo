@@ -146,6 +146,287 @@
     ]
   },
   {
+    "id": "sevcan-orhan-jolly-joker-ankara-53e0c0",
+    "city": "ankara",
+    "name": "Sevcan Orhan",
+    "slug": "sevcan-orhan-jolly-joker-ankara-53e0c0",
+    "sources": [
+      {
+        "source": "jollyjoker",
+        "externalId": "jollyjoker-RI94M-2026-12-13",
+        "url": "https://ankara.jollyjoker.com.tr/etkinlik/RI94M/sevcan-orhan/2026-12-13",
+        "fetchedAt": "2026-12-13T13:54:39.436Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-13T13:54:39.436Z",
+    "updatedAt": "2026-12-14T05:20:59.585Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-13T22:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T22:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://ankara.jollyjoker.com.tr/etkinlik/RI94M/sevcan-orhan/2026-12-13"
+        ],
+        "lastSeen": "2026-12-13T13:54:39.436Z"
+      }
+    ],
+    "venue": {
+      "name": "Jolly Joker Ankara",
+      "placeId": "jolly-joker-ankara",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.9146,
+        "lng": 32.8562
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Jolly Joker",
+        "url": "https://ankara.jollyjoker.com.tr/etkinlik/RI94M/sevcan-orhan/2026-12-13",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "murloc-studio-acilis-partisi-if-performance-hall-tunus-f586d1",
+    "city": "ankara",
+    "name": "Murloc Studio Açılış Partisi",
+    "slug": "murloc-studio-acilis-partisi-if-performance-hall-tunus-f586d1",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4254",
+        "url": "https://www.ifperformance.com/etkinlik/1610/murloc-studio-acilis-partisi/4254",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-14T05:20:59.585Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-13T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1610/murloc-studio-acilis-partisi/4254"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1610/murloc-studio-acilis-partisi/4254",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "red-tie-melankoli-if-performance-tepe-prime-e17a3f",
+    "city": "ankara",
+    "name": "Red Tie & Melankoli",
+    "slug": "red-tie-melankoli-if-performance-tepe-prime-e17a3f",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4286",
+        "url": "https://www.ifperformance.com/etkinlik/1624/red-tie-melankoli/4286",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-14T05:20:59.585Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-13T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1624/red-tie-melankoli/4286"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Tepe Prime",
+      "placeId": "if-performance-hall-tepe-prime",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9086,
+        "lng": 32.7552
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1624/red-tie-melankoli/4286",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-ve-ates-kadehi-in-concert-congresium-ankara-e8237b",
+    "city": "ankara",
+    "name": "Harry Potter ve Ateş Kadehi™ In Concert",
+    "slug": "harry-potter-ve-ates-kadehi-in-concert-congresium-ankara-e8237b",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-22486",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/harry-potter-ve-ates-kadehi-in-concert",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-14T05:20:59.585Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-13T16:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T11:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2026-12-13T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 2795,
+    "priceMax": 2795,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/harry-potter-ve-ates-kadehi-in-concert",
+        "priceMin": 2795,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "candle-of-love-meb-sura-salonu-02e5c1",
+    "city": "ankara",
+    "name": "Candle of Love",
+    "slug": "candle-of-love-meb-sura-salonu-02e5c1",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-24948",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/candle-of-love",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-14T05:20:59.585Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-13T16:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "MEB Şura Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9311,
+        "lng": 32.8258
+      }
+    },
+    "isFree": false,
+    "priceMin": 889,
+    "priceMax": 889,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/candle-of-love",
+        "priceMin": 889,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "baris-ormani-opera-sahnesi-18de5d",
     "city": "ankara",
     "name": "BARIŞ ORMANI",
@@ -263,42 +544,30 @@
         "source": "bugece",
         "externalId": "no-more-silence-presents-luciid-ankara-12-12-26--41e9b532",
         "url": "https://bugece.co/tr/event/no-more-silence-presents-luciid-ankara-12-12-26--41e9b532",
-        "fetchedAt": "2026-12-13T00:35:21.407Z"
+        "fetchedAt": "2026-12-09T09:00:00Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-13T00:35:21.407Z",
-    "updatedAt": "2026-12-13T13:54:39.436Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-14T05:20:59.585Z",
     "status": "past",
     "tags": [
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
     "eventType": "konser",
     "summary": "Hard techno ve schranz odaklı, konuk DJ ve yerel destek isimleriyle sabaha kadar süren kulüp gecesi.",
     "startsAt": "2026-12-12T23:00:00+03:00",
-    "endsAt": "2026-12-13T02:00:00.000Z",
+    "endsAt": "2026-12-13T05:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-12T23:00:00+03:00",
         "endsAt": "2026-12-13T05:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T20:39:40.417Z"
-      },
-      {
-        "startsAt": "2026-12-12T20:00:00.000Z",
-        "endsAt": "2026-12-13T02:00:00.000Z",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://bugece.co/tr/event/no-more-silence-presents-luciid-ankara-12-12-26--41e9b532"
-        ],
-        "lastSeen": "2026-12-13T00:35:21.407Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -312,14 +581,14 @@
       }
     },
     "isFree": false,
-    "priceMin": 500,
+    "priceMin": 969,
     "priceMax": 1200,
     "currency": "TRY",
     "tickets": [
       {
         "provider": "BUGECE",
         "url": "https://bugece.co/tr/event/no-more-silence-presents-luciid-ankara-12-12-26--41e9b532",
-        "priceMin": 500,
+        "priceMin": 969,
         "priceMax": 1200,
         "soldOut": false
       }
@@ -335,42 +604,30 @@
         "source": "bugece",
         "externalId": "312-invites-art-143-showcase-12-12-26--96295218",
         "url": "https://bugece.co/tr/event/312-invites-art-143-showcase-12-12-26--96295218",
-        "fetchedAt": "2026-12-13T00:35:21.407Z"
+        "fetchedAt": "2026-12-09T09:00:00Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-13T00:35:21.407Z",
-    "updatedAt": "2026-12-13T13:54:39.436Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-14T05:20:59.585Z",
     "status": "past",
     "tags": [
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
     "eventType": "konser",
     "summary": "Ankara merkezli bir parti serisinin konuk DJ ağırladığı, sert techno ağırlıklı vitrin gecesi.",
     "startsAt": "2026-12-12T23:00:00+03:00",
-    "endsAt": "2026-12-13T02:00:00.000Z",
+    "endsAt": "2026-12-13T05:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-12T23:00:00+03:00",
         "endsAt": "2026-12-13T05:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T20:39:40.417Z"
-      },
-      {
-        "startsAt": "2026-12-12T20:00:00.000Z",
-        "endsAt": "2026-12-13T02:00:00.000Z",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://bugece.co/tr/event/312-invites-art-143-showcase-12-12-26--96295218"
-        ],
-        "lastSeen": "2026-12-13T00:35:21.407Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -384,14 +641,14 @@
       }
     },
     "isFree": false,
-    "priceMin": 400,
+    "priceMin": 800,
     "priceMax": 1200,
     "currency": "TRY",
     "tickets": [
       {
         "provider": "BUGECE",
         "url": "https://bugece.co/tr/event/312-invites-art-143-showcase-12-12-26--96295218",
-        "priceMin": 400,
+        "priceMin": 800,
         "priceMax": 1200,
         "soldOut": false
       }
@@ -1225,7 +1482,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-13T13:54:39.436Z",
+    "updatedAt": "2026-12-14T05:20:59.585Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -2829,6 +3086,120 @@
       {
         "provider": "CSO Ada Ankara",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16034/16049/frankenstein-32-kisim-tekmili-birden-istanbul-dt",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ankara-kitap-fuari-onur-konugu-ulke-fransa-congresium-26228a",
+    "city": "ankara",
+    "name": "ANKARA KİTAP FUARI | Onur Konuğu Ülke Fransa",
+    "slug": "ankara-kitap-fuari-onur-konugu-ulke-fransa-congresium-26228a",
+    "sources": [
+      {
+        "source": "ifturquie",
+        "externalId": "ifturquie-ankara-kitap-fuari-onur-konugu-ulke-fransa",
+        "url": "https://www.ifturquie.org/etkinlik/ankara-kitap-fuari-onur-konugu-ulke-fransa/",
+        "fetchedAt": "2026-12-13T13:54:39.436Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:31:02.540Z",
+    "lastSeen": "2026-12-13T13:54:39.436Z",
+    "updatedAt": "2026-12-14T05:20:59.585Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "sergi",
+    "startsAt": "2026-12-04T00:00:00+03:00",
+    "endsAt": "2026-12-13T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-12-04T00:00:00+03:00",
+        "endsAt": "2026-12-13T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifturquie.org/etkinlik/ankara-kitap-fuari-onur-konugu-ulke-fransa/"
+        ],
+        "lastSeen": "2026-12-13T13:54:39.436Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Institut français",
+        "url": "https://www.ifturquie.org/etkinlik/ankara-kitap-fuari-onur-konugu-ulke-fransa/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sergi-bir-bakistan-digerine-fotografin-icadinin-200-yili-dogan-tasdelen-csm-6955b3",
+    "city": "ankara",
+    "name": "SERGİ | Bir Bakıştan Diğerine – Fotoğrafın icadının 200. yılı",
+    "slug": "sergi-bir-bakistan-digerine-fotografin-icadinin-200-yili-dogan-tasdelen-csm-6955b3",
+    "sources": [
+      {
+        "source": "ifturquie",
+        "externalId": "ifturquie-sergi-bir-bakistan-digerine-fotografin-icadinin-200-yili",
+        "url": "https://www.ifturquie.org/etkinlik/sergi-bir-bakistan-digerine-fotografin-icadinin-200-yili/",
+        "fetchedAt": "2026-12-13T13:54:39.436Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:31:02.540Z",
+    "lastSeen": "2026-12-13T13:54:39.436Z",
+    "updatedAt": "2026-12-14T05:20:59.585Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "sergi",
+    "startsAt": "2026-11-06T00:00:00+03:00",
+    "endsAt": "2026-12-13T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-11-06T00:00:00+03:00",
+        "endsAt": "2026-12-13T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifturquie.org/etkinlik/sergi-bir-bakistan-digerine-fotografin-icadinin-200-yili/"
+        ],
+        "lastSeen": "2026-12-13T13:54:39.436Z"
+      }
+    ],
+    "venue": {
+      "name": "Doğan Taşdelen ÇSM",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9041,
+        "lng": 32.8617
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Institut français",
+        "url": "https://www.ifturquie.org/etkinlik/sergi-bir-bakistan-digerine-fotografin-icadinin-200-yili/",
         "soldOut": false
       }
     ]
