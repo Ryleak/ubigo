@@ -78,6 +78,59 @@
     ]
   },
   {
+    "id": "latin-candela-social-night-alamut-cocktail-bar-162a52",
+    "city": "ankara",
+    "name": "Latin Candela Social Night",
+    "slug": "latin-candela-social-night-alamut-cocktail-bar-162a52",
+    "sources": [
+      {
+        "source": "mambo-dance",
+        "externalId": "https://mambo.dance/ankara/#ev1",
+        "url": "https://mambo.dance/ankara/",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T12:23:38.610Z",
+    "updatedAt": "2026-12-15T17:04:19.146Z",
+    "status": "stale",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Alamut Cocktail Bar · Tunus Cd · Kavaklıdere · weekly salsa social, doors 20:30, dancing from 21:00, beginners welcome · 400 TL incl. one drink · reservations 0541 466 46 10",
+    "startsAt": "2026-12-15T20:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T20:30:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Alamut Cocktail Bar",
+      "placeId": "alamut-cocktail-bar-latin-sali",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9104,
+        "lng": 32.8587
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "MAMBO Dance",
+        "url": "https://mambo.dance/ankara/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "borderline-oda-tiyatrosu-sahnesi-b08c0c",
     "city": "ankara",
     "name": "BORDERLİNE",
@@ -141,6 +194,212 @@
       {
         "provider": "Devlet Tiyatroları",
         "url": "https://devtiyatro.gov.tr/oyunlar/borderline",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "bir-omurluk-sarkilar-sevdanin-izinde-hatiralarin-pesinde-cso-ada-ankara-3b03c5",
+    "city": "ankara",
+    "name": "BİR ÖMÜRLÜK ŞARKILAR “Sevdanın İzinde, Hatıraların Peşinde”",
+    "slug": "bir-omurluk-sarkilar-sevdanin-izinde-hatiralarin-pesinde-cso-ada-ankara-3b03c5",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16081-2026-12-15",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16066/16081/bir-omurluk-sarkilar-sevdanin-izinde-hatiralarin-pesinde",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-15T17:04:19.146Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-15T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16066/16081/bir-omurluk-sarkilar-sevdanin-izinde-hatiralarin-pesinde"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16066/16081/bir-omurluk-sarkilar-sevdanin-izinde-hatiralarin-pesinde",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sefika-kutluer-kocatepe-kultur-merkezi-nde-sanatseverlerle-bulusuyor-kocatepe-ku-5a4cb1",
+    "city": "ankara",
+    "name": "ŞEFİKA KUTLUER, KOCATEPE KÜLTÜR MERKEZİ'NDE SANATSEVERLERLE BULUŞUYOR",
+    "slug": "sefika-kutluer-kocatepe-kultur-merkezi-nde-sanatseverlerle-bulusuyor-kocatepe-ku-5a4cb1",
+    "sources": [
+      {
+        "source": "abb-kultur",
+        "externalId": "abb-sefika-kutluer-kocatepe-kultur-merkezinde-sanatseverlerle-bulusuyor",
+        "url": "https://kultursanat.ankara.bel.tr/event/sefika-kutluer-kocatepe-kultur-merkezinde-sanatseverlerle-bulusuyor",
+        "fetchedAt": "2026-12-14T23:30:04.455Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-14T23:30:04.455Z",
+    "updatedAt": "2026-12-15T17:04:19.146Z",
+    "status": "past",
+    "tags": [
+      "ekonomik",
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-15T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://kultursanat.ankara.bel.tr/event/sefika-kutluer-kocatepe-kultur-merkezinde-sanatseverlerle-bulusuyor"
+        ],
+        "lastSeen": "2026-12-14T23:30:04.455Z"
+      }
+    ],
+    "venue": {
+      "name": "Kocatepe Kültür Merkezi",
+      "district": "Çankaya",
+      "neighborhood": "kizilay"
+    },
+    "isFree": true,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "ABB Kültür Sanat",
+        "url": "https://kultursanat.ankara.bel.tr/event/sefika-kutluer-kocatepe-kultur-merkezinde-sanatseverlerle-bulusuyor",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kerem-gorsev-engin-recepogullari-erimtan-arkeoloji-ve-sanat-muzesi-1d2f25",
+    "city": "ankara",
+    "name": "Kerem Görsev & Engin Recepoğulları",
+    "slug": "kerem-gorsev-engin-recepogullari-erimtan-arkeoloji-ve-sanat-muzesi-1d2f25",
+    "sources": [
+      {
+        "source": "erimtan",
+        "externalId": "erimtan-kerem-gorsev-engin-recepogullari-2026-12-15",
+        "url": "https://erimtanmuseum.org/tr/kerem-gorsev-engin-recepogullari",
+        "fetchedAt": "2026-12-14T23:30:04.455Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-14T23:30:04.455Z",
+    "updatedAt": "2026-12-15T17:04:19.146Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-15T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://erimtanmuseum.org/tr/kerem-gorsev-engin-recepogullari"
+        ],
+        "lastSeen": "2026-12-14T23:30:04.455Z"
+      }
+    ],
+    "venue": {
+      "name": "Erimtan Arkeoloji ve Sanat Müzesi",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Erimtan Müzesi",
+        "url": "https://erimtanmuseum.org/tr/kerem-gorsev-engin-recepogullari",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cocuklar-icin-muzik-ve-opera-cumhuriyet-muzesi-828c76",
+    "city": "ankara",
+    "name": "ÇOCUKLAR İÇİN MÜZİK VE OPERA",
+    "slug": "cocuklar-icin-muzik-ve-opera-cumhuriyet-muzesi-828c76",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-cocuklar-icin-muzik-ve-opera-2865-2026-12-15",
+        "url": "https://biletinial.com/opera-bale/cocuklar-icin-muzik-ve-opera",
+        "fetchedAt": "2026-12-14T23:30:04.455Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-14T23:30:04.455Z",
+    "updatedAt": "2026-12-15T17:04:19.146Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin",
+      "aile-dostu"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "startsAt": "2026-12-15T13:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T13:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-14T23:30:04.455Z"
+      }
+    ],
+    "venue": {
+      "name": "CUMHURİYET MÜZESİ",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/cocuklar-icin-muzik-ve-opera",
         "soldOut": false
       }
     ]
@@ -944,7 +1203,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-14T23:30:04.455Z",
+    "updatedAt": "2026-12-15T17:04:19.146Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -1004,7 +1263,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-14T23:30:04.455Z",
+    "updatedAt": "2026-12-15T17:04:19.146Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -1877,7 +2136,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-14T23:30:04.455Z",
+    "updatedAt": "2026-12-15T17:04:19.146Z",
     "status": "past",
     "tags": [
       "gece-acik",
