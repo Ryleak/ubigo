@@ -1,14 +1,14 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-15T17:10:52.118Z",
+  "updatedAt": "2026-12-15T17:14:03.339Z",
   "counts": {
     "places": 4784,
     "activities": 265,
     "totalVenues": 5049,
     "hiddenGems": 86,
     "events": 272,
-    "movies": 78,
+    "movies": 77,
     "routes": 34,
     "daytrips": 91,
     "sights": 1825,
@@ -114,27 +114,28 @@
     {
       "name": "baskasinema",
       "status": "ok",
-      "lastFetchedAt": "2026-12-14T05:30:05.053Z",
+      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
       "itemCount": 3
     },
     {
       "name": "buyulu-fener",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-14T05:30:05.053Z",
-      "itemCount": 14
+      "itemCount": 14,
+      "error": "Ağ hatası: fetch failed"
     },
     {
       "name": "kult-kizilirmak",
       "status": "ok",
-      "lastFetchedAt": "2026-12-14T05:30:05.053Z",
-      "itemCount": 25
+      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
+      "itemCount": 24
     },
     {
       "name": "paribu-cineverse",
       "status": "ok",
-      "lastFetchedAt": "2026-12-14T05:30:05.053Z",
-      "itemCount": 26,
-      "lastModified": "Mon, 14 Dec 2026 05:26:34 GMT"
+      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
+      "itemCount": 25,
+      "lastModified": "Tue, 15 Dec 2026 17:08:33 GMT"
     },
     {
       "name": "cinemapink",
@@ -152,19 +153,19 @@
     {
       "name": "paribu-salonlar",
       "status": "ok",
-      "lastFetchedAt": "2026-12-14T05:30:05.053Z",
-      "itemCount": 18
+      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
+      "itemCount": 20
     },
     {
       "name": "worldcinezone",
       "status": "ok",
-      "lastFetchedAt": "2026-12-14T05:30:05.053Z",
+      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
       "itemCount": 8
     },
     {
       "name": "cinefora",
       "status": "ok",
-      "lastFetchedAt": "2026-12-14T05:30:05.053Z",
+      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
       "itemCount": 6
     },
     {
@@ -221,7 +222,7 @@
     {
       "name": "biletinial-salonlar",
       "status": "ok",
-      "lastFetchedAt": "2026-12-14T05:30:05.053Z",
+      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
       "itemCount": 12
     },
     {
