@@ -50,6 +50,7 @@ export const MoodTagSchema = z.enum([
 export type MoodTag = z.infer<typeof MoodTagSchema>;
 
 export const BadgeSchema = z.enum([
+  'michelin',
   'editor-secimi',
   'mahalle-favorisi',
   'gizli-cevher',

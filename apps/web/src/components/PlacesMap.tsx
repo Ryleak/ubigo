@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import {
+  AttributionControl,
   LngLatBounds,
   Map as MapLibreMap,
   Marker,
@@ -32,7 +33,28 @@ export interface PlacesMapProps {
   favorites: readonly string[];
   onToggleFavorite: (slug: string) => void;
   base: string;
+  /** Verilirse harita seçim ekranı gibi çalışır: boş yere dokununca nokta seçilir. */
+  picker?: MapPicker;
 }
+
+export interface MapBounds {
+  west: number;
+  south: number;
+  east: number;
+  north: number;
+}
+
+export interface MapPicker {
+  onPickPoint: (geo: Geo) => void;
+  /** Haritada görünen alan değiştikçe çağrılır. */
+  onViewChange: (bounds: MapBounds) => void;
+  /** Görünüm yalnız bu değer değişince yeniden ortalanır; gezinirken harita yerinden oynamaz. */
+  fitKey: string;
+}
+
+/** Seçim ekranı tüm ili değil, referansa en yakın bu kadar yeri kadraja alır. */
+const PICKER_FIT_NEAR = 15;
+const PICKER_FIT_CITY = 80;
 
 const STYLE_BASE = 'https://tiles.openfreemap.org/styles';
 const RING_ID = 'mesafe-halkasi';
@@ -105,8 +127,11 @@ export default function PlacesMap({
   favorites,
   onToggleFavorite,
   base,
+  picker,
 }: PlacesMapProps) {
-  const [selectedSlug, setSelectedSlug] = useState<string | null>(results[0]?.place.slug ?? null);
+  const [selectedSlug, setSelectedSlug] = useState<string | null>(
+    picker ? null : (results[0]?.place.slug ?? null),
+  );
   const [failed, setFailed] = useState(false);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
@@ -114,11 +139,15 @@ export default function PlacesMap({
   const ringRef = useRef(ringData(refLocation.geo, maxDistanceKm));
 
   const selectedSlugRef = useRef<string | null>(null);
+  const pickerRef = useRef(picker);
+  pickerRef.current = picker;
+  const lastFitKey = useRef<string | null>(null);
 
   const selectedResult = useMemo(() => {
     if (results.length === 0) return null;
-    return results.find((r) => r.place.slug === selectedSlug) ?? results[0] ?? null;
-  }, [results, selectedSlug]);
+    const found = results.find((r) => r.place.slug === selectedSlug);
+    return found ?? (picker ? null : (results[0] ?? null));
+  }, [results, selectedSlug, picker === undefined]);
 
   // Harita bir kez kurulur; tema değişince yalnız stil değiştirilir.
   useEffect(() => {
@@ -131,7 +160,9 @@ export default function PlacesMap({
         style: styleUrl(),
         center: [refLocation.geo.lng, refLocation.geo.lat],
         zoom: 12,
-        cooperativeGestures: true,
+        cooperativeGestures: !picker,
+        // Seçim ekranında alt kenarda seçili yerin kartı açılır; kaynak yazısı üste alınır.
+        ...(picker ? { attributionControl: false as const } : {}),
         dragRotate: false,
         pitchWithRotate: false,
         locale: {
@@ -151,7 +182,27 @@ export default function PlacesMap({
     mapRef.current = map;
     map.touchZoomRotate.disableRotation();
     map.addControl(new NavigationControl({ showCompass: false }), 'top-right');
-    map.addControl(new ScaleControl({ unit: 'metric' }), 'bottom-left');
+    if (picker) map.addControl(new AttributionControl({ compact: true }), 'top-left');
+    else map.addControl(new ScaleControl({ unit: 'metric' }), 'bottom-left');
+
+    if (picker) {
+      map.on('click', (e) => {
+        // İşaretçiye basınca olay haritaya da ulaşır; o zaman nokta seçilmez.
+        const target = e.originalEvent.target as Element | null;
+        if (target?.closest('[data-map-pin], [data-map-cluster]')) return;
+        setSelectedSlug(null);
+        pickerRef.current?.onPickPoint({ lat: e.lngLat.lat, lng: e.lngLat.lng });
+      });
+      map.on('moveend', () => {
+        const b = map.getBounds();
+        pickerRef.current?.onViewChange({
+          west: b.getWest(),
+          south: b.getSouth(),
+          east: b.getEast(),
+          north: b.getNorth(),
+        });
+      });
+    }
 
     map.on('style.load', () => {
       map.addSource(RING_ID, { type: 'geojson', data: ringRef.current });
@@ -243,10 +294,16 @@ export default function PlacesMap({
       });
     }
 
-    for (const { place } of results) bounds.extend([place.geo.lng, place.geo.lat]);
+    const hasRef = refLocation.isGps || refLocation.isNeighborhood;
+    const framed = picker
+      ? [...results]
+          .sort((a, b) => a.distanceKm - b.distanceKm)
+          .slice(0, hasRef ? PICKER_FIT_NEAR : PICKER_FIT_CITY)
+      : results;
+    for (const { place } of framed) bounds.extend([place.geo.lng, place.geo.lat]);
 
     let refMarker: Marker | null = null;
-    if (refLocation.isGps || refLocation.isNeighborhood) {
+    if (hasRef) {
       const el = document.createElement('div');
       el.setAttribute('role', 'img');
       el.setAttribute('aria-label', `Referans: ${refLocation.label}`);
@@ -257,7 +314,9 @@ export default function PlacesMap({
       bounds.extend(point);
     }
 
-    if (!bounds.isEmpty()) {
+    const shouldFit = !picker || lastFitKey.current !== picker.fitKey;
+    if (shouldFit && !bounds.isEmpty()) {
+      lastFitKey.current = picker?.fitKey ?? null;
       map.fitBounds(bounds, { padding: 48, maxZoom: 15, animate: false });
     }
 
@@ -269,7 +328,7 @@ export default function PlacesMap({
       markers.forEach((m) => m.remove());
       refMarker?.remove();
     };
-  }, [results, refLocation.geo.lat, refLocation.geo.lng, refLocation.isGps]);
+  }, [results, refLocation.geo.lat, refLocation.geo.lng, refLocation.isGps, picker?.fitKey]);
 
   useEffect(() => {
     selectedSlugRef.current = selectedResult?.place.slug ?? null;
@@ -298,7 +357,8 @@ export default function PlacesMap({
       <div class="overflow-hidden rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface-alt)]">
         <div class="flex flex-wrap items-center gap-3 border-b border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-2.5 text-xs text-[var(--color-muted)]">
           <span class="font-semibold text-[var(--color-ink)]">{results.length} nokta haritada</span>
-          {LEGEND.map((l) => (
+          {picker && <span>Bir yere dokun, en yakındakiler sıralansın.</span>}
+          {(picker ? [] : LEGEND).map((l) => (
             <span key={l.label} class="inline-flex items-center gap-1.5">
               <span class={`inline-block h-2.5 w-2.5 rounded-full ${l.dot}`} aria-hidden="true" />
               {l.label}
@@ -311,10 +371,62 @@ export default function PlacesMap({
             Bu tarayıcıda harita açılamıyor. Liste görünümünü kullanabilirsiniz.
           </p>
         )}
-        <div ref={containerRef} class={failed ? 'hidden' : 'h-[420px] w-full sm:h-[520px]'} />
+        <div class="relative">
+          <div
+            ref={containerRef}
+            class={
+              failed
+                ? 'hidden'
+                : `${picker ? 'h-[55vh] min-h-80' : 'h-[420px]'} w-full sm:h-[520px]`
+            }
+          />
+          {picker && selectedResult && selectedDirections && (
+            <article
+              aria-live="polite"
+              class="absolute inset-x-2 bottom-2 z-10 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 sm:right-auto sm:w-96"
+            >
+              <div class="flex items-start justify-between gap-2">
+                <div class="min-w-0">
+                  <p class="truncate text-sm text-[var(--color-muted)]">
+                    {selectedResult.place.subcategories[0]} ·{' '}
+                    {selectedResult.place.neighborhoodLabel} ·{' '}
+                    {formatDistance(selectedResult.distanceKm)}
+                  </p>
+                  <h3 class="line-clamp-2 text-lg leading-snug font-semibold text-[var(--color-ink)]">
+                    {selectedResult.place.name}
+                  </h3>
+                </div>
+                <button
+                  type="button"
+                  aria-label="Seçili yeri kapat"
+                  onClick={() => setSelectedSlug(null)}
+                  class="-mt-2 -mr-2 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-xl text-[var(--color-muted)] hover:bg-[var(--color-surface-alt)]"
+                >
+                  ×
+                </button>
+              </div>
+              <div class="mt-3 flex gap-2">
+                <a
+                  href={placeDetailHref(base, 'ankara', selectedResult.place)}
+                  class="inline-flex h-10 items-center rounded-xl bg-[var(--color-ink)] px-4 text-sm font-medium text-[var(--color-canvas)]"
+                >
+                  Mekan Detayı
+                </a>
+                <a
+                  href={selectedDirections.google}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex h-10 items-center rounded-xl border border-[var(--color-border)] px-4 text-sm font-medium text-[var(--color-ink)] hover:border-[var(--color-ink)]"
+                >
+                  Yol Tarifi ↗
+                </a>
+              </div>
+            </article>
+          )}
+        </div>
       </div>
 
-      {selectedResult && selectedDirections && (
+      {!picker && selectedResult && selectedDirections && (
         <article
           aria-live="polite"
           class="rounded-2xl border border-[var(--color-accent)] bg-[var(--color-surface)] p-5 shadow-sm"

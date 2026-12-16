@@ -143,7 +143,7 @@ test('PWA manifest, Service Worker offline fallback, sitemap, RSS/Atom, JSON-LD,
   // 3. Validate JSON-LD, canonical & build-time OG PNGs across entity types
   const seoChecks = [
     { url: '/ankara/', expectedType: 'WebSite' },
-    { url: '/ankara/mekan/ayranci-tas-firin-pide-lahmacun/', expectedType: 'Restaurant' },
+    { url: '/ankara/mekan/studyo-pizza-ayranci/', expectedType: 'Restaurant' },
     { url: `/ankara/etkinlik/${firstEventSlug}/`, expectedType: 'Event' },
     { url: '/ankara/rota/anitkabir-cumhuriyet-rotasi/', expectedType: 'TouristTrip' },
     { url: `/ankara/sinema/${firstMovieSlug}/`, expectedType: 'Movie' },
@@ -227,8 +227,8 @@ test('Low-end device (4x CPU throttling) interactivity & budget check on Explore
     await page.goto('/ankara/kesfet/', { waitUntil: 'networkidle' });
     await page.waitForFunction(() => document.querySelectorAll('astro-island[ssr]').length === 0);
     const searchStart = Date.now();
-    await page.locator('#mekan-ara').fill('pide');
-    await expect(page.getByText('Ayrancı Taş Fırın Pide & Lahmacun')).toBeVisible();
+    await page.locator('#mekan-ara').fill('studyo pizza');
+    await expect(page.getByText('Stüdyo Pizza')).toBeVisible();
     expect(Date.now() - searchStart).toBeLessThan(1500);
     await guards.assertClean();
 

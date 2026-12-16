@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -48,13 +48,65 @@
     "score": 95,
     "badges": [
       "editor-secimi",
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.917738,32.858465",
       "website": "https://www.buyulufener.com.tr/"
+    }
+  },
+  {
+    "id": "masabasi-kebapcisi-balgat",
+    "city": "ankara",
+    "name": "Masabaşı Kebapçısı",
+    "slug": "masabasi-kebapcisi-balgat",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "masabasi-kebapcisi-balgat",
+        "url": "https://www.google.com/maps/search/?api=1&query=Masaba%C5%9F%C4%B1%20Kebap%C3%A7%C4%B1s%C4%B1%20Balgat%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "aile-dostu",
+      "misafir-icin",
+      "otopark"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Ocakbaşı",
+      "Lahmacun"
+    ],
+    "summary": "Geniş salonlu kebapçı; kalabalık gruplara uygun.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Kocatepe, Mithatpaşa Cad. No:62, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91918,
+      "lng": 32.85928
+    },
+    "priceLevel": 3,
+    "score": 91,
+    "badges": [
+      "editor-secimi"
+    ],
+    "features": {
+      "parking": true,
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Masaba%C5%9F%C4%B1%20Kebap%C3%A7%C4%B1s%C4%B1%20Kocatepe%2C%20Mithatpa%C5%9Fa%20Cad.%20No%3A62%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -72,8 +124,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "grup-uygun",
       "misafir-icin",
@@ -98,11 +150,7 @@
     "priceLevel": 3,
     "openingHours": "Mo-Sa 12:00-00:00",
     "score": 91,
-    "badges": [
-      "editor-secimi",
-      "gizli-cevher",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "alcohol": true
     },
@@ -131,7 +179,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -159,8 +207,7 @@
     "openingHours": "We-Su 20:00-03:00",
     "score": 90,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {
       "alcohol": true,
@@ -184,62 +231,6 @@
     ]
   },
   {
-    "id": "vegan-dukkan-kizilay",
-    "city": "ankara",
-    "name": "Veganka Mutfak",
-    "slug": "vegan-dukkan-kizilay",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "vegan-dukkan-kizilay",
-        "url": "https://www.google.com/maps/search/?api=1&query=Veganka%20Mutfak%20K%C4%B1z%C4%B1lay%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "tek-basina",
-      "alkolsuz",
-      "evcil-hayvan"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Vegan",
-      "Vejetaryen",
-      "Ev Yemeği"
-    ],
-    "summary": "Tamamen bitkisel ev yemekleri, vegan lahmacun, iskender ve tatlılar.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Konur 2 Sok. Kızılay, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9182,
-      "lng": 32.8565
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:30-21:30",
-    "score": 89,
-    "badges": [
-      "gizli-cevher",
-      "editor-secimi",
-      "yeni"
-    ],
-    "features": {
-      "pets": true,
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Veganka%20Mutfak%20K%C4%B1z%C4%B1lay%20Ankara"
-    }
-  },
-  {
     "id": "cici-piknik-kizilay",
     "city": "ankara",
     "name": "Cici Piknik",
@@ -260,7 +251,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -290,8 +281,7 @@
     "score": 88,
     "badges": [
       "mahalle-favorisi",
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "features": {},
     "links": {
@@ -313,7 +303,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -340,8 +330,7 @@
     "openingHours": "Mo-Su 12:00-23:30",
     "score": 88,
     "badges": [
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "features": {},
     "links": {
@@ -363,8 +352,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "sessiz-calisma",
       "tek-basina",
@@ -390,10 +379,7 @@
     "priceLevel": 1,
     "openingHours": "Mo-Su 09:00-22:30",
     "score": 88,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "wifi": true,
       "workFriendly": true
@@ -417,8 +403,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "gece-acik",
       "ekonomik",
@@ -444,10 +430,7 @@
     "priceLevel": 1,
     "openingHours": "Mo-Su 00:00-24:00",
     "score": 87,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "alcohol": false,
       "lateNight": true
@@ -471,8 +454,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "ekonomik",
       "grup-uygun",
@@ -497,10 +480,7 @@
     "priceLevel": 1,
     "openingHours": "Mo-Su 11:00-01:00",
     "score": 86,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "lateNight": true
     },
@@ -541,7 +521,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -599,7 +579,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -651,7 +631,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -710,7 +690,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -782,7 +762,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -850,7 +830,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -918,7 +898,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -989,7 +969,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -1060,7 +1040,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1141,7 +1121,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -1200,7 +1180,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -1270,7 +1250,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1337,7 +1317,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1390,7 +1370,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -1448,7 +1428,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -1512,7 +1492,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1577,7 +1557,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1645,7 +1625,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1699,7 +1679,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1760,7 +1740,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1818,7 +1798,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1881,7 +1861,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "dans",
@@ -1946,7 +1926,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -2017,7 +1997,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",

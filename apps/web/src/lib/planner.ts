@@ -907,7 +907,8 @@ export function findEventCandidates(
       for (const t of profile.boostTags) {
         if (ev.tags.includes(t)) score += 18;
       }
-      if (prefs.companion === 'gece-dans' && ev.eventType === 'dans-gecesi') score += 45;
+      if (prefs.companion === 'gece-dans' && ['dans-gecesi', 'parti'].includes(ev.eventType))
+        score += 45;
       if (
         prefs.companion === 'romantik' &&
         ['tiyatro', 'opera-bale', 'klasik-muzik'].includes(ev.eventType)
@@ -916,14 +917,14 @@ export function findEventCandidates(
       }
       if (
         prefs.companion === 'arkadas' &&
-        ['stand-up', 'konser', 'dans-gecesi'].includes(ev.eventType)
+        ['stand-up', 'konser', 'parti', 'dans-gecesi'].includes(ev.eventType)
       ) {
         score += 22;
       }
       if (prefs.companion === 'aile') {
         if (ev.eventType === 'cocuk' || ev.eventType === 'sergi' || ev.eventType === 'klasik-muzik')
           score += 24;
-        if (ev.eventType === 'stand-up' || ev.eventType === 'dans-gecesi') score -= 45;
+        if (['stand-up', 'parti', 'dans-gecesi'].includes(ev.eventType)) score -= 45;
       }
       if (prefs.companion === 'ekonomik' && ev.isFree) score += 25;
 

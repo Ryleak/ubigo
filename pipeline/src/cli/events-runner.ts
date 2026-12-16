@@ -11,6 +11,7 @@ import {
   partitionEventsForArchive,
   splitWithdrawnEvents,
 } from '../core/event-archive.js';
+import { EventTypeOverridesSchema, NO_OVERRIDES, reclassifyEvent } from '../core/event-classify.js';
 import { dedupeEvents } from '../core/event-dedupe.js';
 import { PoliteHttpClient } from '../core/http.js';
 import type { CityMeta, CitySourceMeta } from '../core/shard.js';
@@ -99,6 +100,11 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
     ? EventListSchema.parse(await readJson<unknown>(curatedEventsPath))
     : [];
 
+  const overridesPath = path.join(eventsDir, 'type-overrides.json');
+  const typeOverrides = (await fileExists(overridesPath))
+    ? EventTypeOverridesSchema.parse(await readJson<unknown>(overridesPath))
+    : NO_OVERRIDES;
+
   const currentEventsPath = path.join(eventsDir, 'current.json');
   const previousEvents = (await fileExists(currentEventsPath))
     ? EventListSchema.parse(await readJson<unknown>(currentEventsPath))
@@ -109,8 +115,14 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
   const prevSourceByName = new Map(prevMeta.sources.map((s) => [s.name, s]));
 
   // Start from active previous events + curated anchor events
-  const activePrev = previousEvents.filter((e) => e.status === 'active');
-  const baseMerged = dedupeEvents(activePrev, curatedEvents, nowIso);
+  const activePrev = previousEvents
+    .filter((e) => e.status === 'active')
+    .map((e) => reclassifyEvent(e, typeOverrides));
+  const baseMerged = dedupeEvents(
+    activePrev,
+    curatedEvents.map((e) => reclassifyEvent(e, typeOverrides)),
+    nowIso,
+  );
   let workingEvents = baseMerged.events;
   const allConflicts = [...baseMerged.conflicts];
   let mergedCount = baseMerged.mergedCount;
@@ -177,7 +189,11 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
             ),
           ),
         );
-        const merged = dedupeEvents(workingEvents, res.items, nowIso);
+        const merged = dedupeEvents(
+          workingEvents,
+          res.items.map((e) => reclassifyEvent(e, typeOverrides)),
+          nowIso,
+        );
         workingEvents = merged.events;
         allConflicts.push(...merged.conflicts);
         mergedCount += merged.mergedCount;

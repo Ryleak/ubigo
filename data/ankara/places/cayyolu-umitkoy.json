@@ -1,5 +1,60 @@
 [
   {
+    "id": "beykoz-umitkoy",
+    "city": "ankara",
+    "name": "Beykoz Ümitköy",
+    "slug": "beykoz-umitkoy",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "beykoz-umitkoy",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/beykoz-umitkoy",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/1097804247",
+        "url": "https://www.openstreetmap.org/way/1097804247",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Türk Mutfağı",
+      "Çorba"
+    ],
+    "summary": "Günün her saati açık lokanta. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "Ümitköy, 1927. Cadde No:3, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.892093,
+      "lng": 32.70267
+    },
+    "priceLevel": 2,
+    "openingHours": "24/7",
+    "score": 93,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Beykoz%20%C3%9Cmitk%C3%B6y%20%C3%9Cmitk%C3%B6y%2C%201927.%20Cadde%20No%3A3%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
     "id": "ankara-bouldering-tirmanis-salonu",
     "city": "ankara",
     "name": "Boulder Ankara Tırmanış Duvarı",
@@ -14,7 +69,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -43,8 +98,7 @@
     "score": 91,
     "badges": [
       "gizli-cevher",
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {},
     "links": {
@@ -66,8 +120,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "sessiz-calisma",
       "bahce-teras",
@@ -94,10 +148,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 08:30-23:30",
     "score": 89,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "outdoor": true,
       "parking": true,
@@ -107,57 +158,6 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87ayyolu%20Bah%C3%A7eli%20Roastery%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
-    }
-  },
-  {
-    "id": "unique-burger-cayyolu",
-    "city": "ankara",
-    "name": "Unique Burger Çayyolu",
-    "slug": "unique-burger-cayyolu",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "unique-burger-cayyolu",
-        "url": "https://www.google.com/maps/search/?api=1&query=Unique%20Burger%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "date-uygun",
-      "otopark"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Burger"
-    ],
-    "summary": "Sulu smash burgerleri ve ev yapımı soslarıyla Çayyolu’nun en sevilen burgercisi.",
-    "district": "Çankaya",
-    "neighborhood": "cayyolu-umitkoy",
-    "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "Alacaatlı / Park Caddesi, Çayyolu, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8911,
-      "lng": 32.6995
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 12:00-23:00",
-    "score": 89,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "features": {
-      "parking": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Unique%20Burger%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "grup-uygun",
       "canli-muzik",
@@ -202,10 +202,7 @@
     "priceLevel": 3,
     "openingHours": "Mo-Su 15:00-02:00",
     "score": 88,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "parking": true,
       "alcohol": true,
@@ -218,7 +215,7 @@
   {
     "id": "liva-pastanesi-cayyolu",
     "city": "ankara",
-    "name": "Liva Pastanesi Çayyolu",
+    "name": "Liva Pastanesi Ümitköy",
     "slug": "liva-pastanesi-cayyolu",
     "sources": [
       {
@@ -226,11 +223,17 @@
         "externalId": "liva-pastanesi-cayyolu",
         "url": "https://www.google.com/maps/search/?api=1&query=Liva%20Pastanesi%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/2387214815",
+        "url": "https://www.openstreetmap.org/node/2387214815",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -249,24 +252,22 @@
     "district": "Çankaya",
     "neighborhood": "cayyolu-umitkoy",
     "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "Ümitköy / Çayyolu, Çankaya/Ankara",
+    "address": "Çayyolu / Ümitköy, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8955,
-      "lng": 32.7031
+      "lat": 39.893248,
+      "lng": 32.702308
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 07:30-23:30",
     "score": 86,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "features": {
       "parking": true,
       "kids": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Liva%20Pastanesi%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Liva%20Pastanesi%20%C3%9Cmitk%C3%B6y%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -284,7 +285,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -312,8 +313,7 @@
     "openingHours": "Mo-Su 12:00-23:00",
     "score": 86,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "features": {},
     "links": {
@@ -335,7 +335,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -399,7 +399,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -451,7 +451,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -507,7 +507,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -566,7 +566,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -636,7 +636,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -690,7 +690,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -754,7 +754,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -818,7 +818,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -882,7 +882,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -942,7 +942,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -992,7 +992,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -1041,7 +1041,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "tek-basina",

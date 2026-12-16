@@ -1,5 +1,268 @@
 [
   {
+    "id": "nakia-restaurant-atakule",
+    "city": "ankara",
+    "name": "Nakia Restaurant",
+    "slug": "nakia-restaurant-atakule",
+    "sources": [
+      {
+        "source": "nakia.com.tr",
+        "externalId": "nakia-atakule",
+        "url": "https://nakia.com.tr/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "way/72079962#nakia-restaurant-atakule",
+        "url": "https://www.openstreetmap.org/way/72079962",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "nakia",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/nakia",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "active",
+    "tags": [
+      "manzarali",
+      "romantik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Manzaralı Restoran",
+      "Türk Mutfağı",
+      "Suşi"
+    ],
+    "summary": "Atakule’nin tepesinde dönen platformda şehir manzarası eşliğinde Türk mutfağı ve suşi sunan özel gün restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule, Çankaya Cad. No:1, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88618,
+      "lng": 32.8561
+    },
+    "priceLevel": 4,
+    "score": 94,
+    "badges": [
+      "michelin",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nakia%20Restaurant%20Atakule%2C%20%C3%87ankaya%20Cad.%20No%3A1%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://nakia.com.tr/"
+    }
+  },
+  {
+    "id": "tavaci-recep-usta-park-vadi",
+    "city": "ankara",
+    "name": "Tavacı Recep Usta Park Vadi",
+    "slug": "tavaci-recep-usta-park-vadi",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "tavac%C4%B1-recep-usta-park-vadi",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/tavac%C4%B1-recep-usta-park-vadi",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/1087745638",
+        "url": "https://www.openstreetmap.org/way/1087745638",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": [
+      "misafir-icin",
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Türk Mutfağı",
+      "Kebap"
+    ],
+    "summary": "Dikmen Vadisi’nde tava ve kebap. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Güzeltepe, 747. Sokak No:2, Park Vadi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.884707,
+      "lng": 32.845896
+    },
+    "priceLevel": 3,
+    "score": 93,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tavac%C4%B1%20Recep%20Usta%20Park%20Vadi%20G%C3%BCzeltepe%2C%20747.%20Sokak%20No%3A2%2C%20Park%20Vadi%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://www.recepustaparkvadi.com/"
+    }
+  },
+  {
+    "id": "luigis-ristorante-atakule",
+    "city": "ankara",
+    "name": "Luigi’s Ristorante Bar",
+    "slug": "luigis-ristorante-atakule",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "luigis",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Makarna"
+    ],
+    "summary": "Safranlı risotto ve ossobuco yapan İtalyan restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule No:54, Çankaya Cad., Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88622,
+      "lng": 32.85603
+    },
+    "priceLevel": 3,
+    "score": 89,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Luigi%E2%80%99s%20Ristorante%20Bar%20Atakule%20No%3A54%2C%20%C3%87ankaya%20Cad.%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "chinabloom-atakule",
+    "city": "ankara",
+    "name": "Chinabloom Atakule",
+    "slug": "chinabloom-atakule",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "chinabloom",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Uzak Doğu",
+      "Çin Mutfağı"
+    ],
+    "summary": "Pekin ördekli salata ve Moğol usulü tavuk gibi Asya yemekleri.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule Gastronom Katı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88626,
+      "lng": 32.85617
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Chinabloom%20Atakule%20Atakule%20Gastronom%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "pizzeria-alla-torre-atakule",
+    "city": "ankara",
+    "name": "Pizzeria Alla Torre",
+    "slug": "pizzeria-alla-torre-atakule",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "alla-torre",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "İtalyan"
+    ],
+    "summary": "Atakule’de İtalyan usulü pizza ve tiramisu.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule Botanik Katı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88608,
+      "lng": 32.85606
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizzeria%20Alla%20Torre%20Atakule%20Botanik%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
     "id": "dikmen-vadisi-tava-ocakbasi",
     "city": "ankara",
     "name": "Dikmen Taş Fırın & Pide",
@@ -14,8 +277,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "aile-dostu",
       "ekonomik",
@@ -41,10 +304,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 11:00-22:30",
     "score": 85,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Dikmen%20Ta%C5%9F%20F%C4%B1r%C4%B1n%20%26%20Pide%20Dikmen%20Ankara"
@@ -65,8 +325,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "manzarali",
       "ekonomik",
@@ -91,10 +351,7 @@
     "priceLevel": 1,
     "openingHours": "Mo-Su 09:00-23:30",
     "score": 85,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "outdoor": true
     },
@@ -135,7 +392,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -194,7 +451,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -252,7 +509,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -313,7 +570,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -370,7 +627,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -430,7 +687,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -494,7 +751,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -542,7 +799,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "tek-basina",

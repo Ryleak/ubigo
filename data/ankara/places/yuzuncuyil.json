@@ -1,5 +1,50 @@
 [
   {
+    "id": "pizza-sapore-cigdem",
+    "city": "ankara",
+    "name": "Pizza Sapore",
+    "slug": "pizza-sapore-cigdem",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "pizza-sapore",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza"
+    ],
+    "summary": "Çiğdem’de butik pizzacı.",
+    "district": "Çankaya",
+    "neighborhood": "yuzuncuyil",
+    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
+    "address": "Çiğdem, 1551. Cadde No:3/15, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88278,
+      "lng": 32.79946
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizza%20Sapore%20%C3%87i%C4%9Fdem%2C%201551.%20Cadde%20No%3A3%2F15%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
     "id": "baklavaci-hacibaba-yuzuncuyil",
     "city": "ankara",
     "name": "Baklavacı Hacıbaba",
@@ -32,7 +77,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "misafir-icin",

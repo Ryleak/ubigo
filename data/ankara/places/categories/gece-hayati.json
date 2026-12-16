@@ -1,5 +1,69 @@
 [
   {
+    "id": "afitap-meyhane-tunus-tunus-bestekar",
+    "city": "ankara",
+    "name": "Afitap Meyhane Tunus",
+    "slug": "afitap-meyhane-tunus-tunus-bestekar",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-mey",
+        "url": "https://eksisozluk.com/ankaranin-en-iyi-meyhaneleri--5321467",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "o-mey",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "afitap-meyhane-tunus",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/afitap-meyhane-tunus",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "date-uygun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Meze"
+    ],
+    "summary": "Tunus Caddesi’nde yaratıcı mezeleriyle, rezervasyonsuz yer bulmanın zor olduğu çok konuşulan meyhane.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus Caddesi No:63/B, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9076,
+      "lng": 32.85897
+    },
+    "priceLevel": 3,
+    "score": 96,
+    "badges": [
+      "michelin",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Afitap%20Meyhane%20Tunus%20Tunus%20Caddesi%20No%3A63%2FB%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
     "id": "if-performance-hall-tunus",
     "city": "ankara",
     "name": "IF Performance Hall",
@@ -20,7 +84,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -49,8 +113,7 @@
     "openingHours": "Mo-Su 20:00-04:00",
     "score": 94,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {
       "alcohol": true,
@@ -75,7 +138,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -105,8 +168,7 @@
     "score": 94,
     "badges": [
       "editor-secimi",
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "features": {
       "alcohol": true
@@ -136,7 +198,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "dans",
@@ -165,8 +227,7 @@
     "openingHours": "We-Su 22:00-05:00",
     "score": 93,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {
       "alcohol": true,
@@ -192,7 +253,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "dans",
@@ -224,8 +285,7 @@
     "editorNote": "Çarşamba 20:30 Eterno Latin Dance Night (partner zorunlu değil).",
     "score": 92,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {
       "outdoor": true,
@@ -239,7 +299,7 @@
   {
     "id": "6-45-kk-ankara",
     "city": "ankara",
-    "name": "6:45 Kaybedenler Kulübü",
+    "name": "6:45 Tunus",
     "slug": "6-45-kk-ankara",
     "sources": [
       {
@@ -247,11 +307,17 @@
         "externalId": "6-45-kk-ankara",
         "url": "https://www.google.com/maps/search/?api=1&query=6%3A45%20Kaybedenler%20Kul%C3%BCb%C3%BC%20Tunus%20%2F%20Bestekar%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13474620650",
+        "url": "https://www.openstreetmap.org/node/13474620650",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -269,26 +335,24 @@
     ],
     "summary": "Tunus’ta canlı gruplar, DJ performansları ve sabaha yakın süren Ankara gece enerjisi.",
     "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Tunus Cad. Kavaklıdere, Çankaya/Ankara",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Tunalı / Kavaklıdere, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9096,
-      "lng": 32.8591
+      "lat": 39.905915,
+      "lng": 32.858383
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 19:00-04:00",
     "score": 91,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {
       "alcohol": true,
       "lateNight": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=6%3A45%20Kaybedenler%20Kul%C3%BCb%C3%BC%20Tunus%20%2F%20Bestekar%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=6%3A45%20Tunus%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -306,7 +370,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "dans",
@@ -337,8 +401,7 @@
     "score": 91,
     "badges": [
       "editor-secimi",
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "features": {
       "alcohol": true,
@@ -363,8 +426,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "date-uygun",
       "romantik",
@@ -390,10 +453,7 @@
     "priceLevel": 3,
     "openingHours": "Mo-Su 17:00-02:00",
     "score": 91,
-    "badges": [
-      "editor-secimi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "alcohol": true,
       "lateNight": true
@@ -417,8 +477,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "grup-uygun",
       "misafir-icin",
@@ -443,11 +503,7 @@
     "priceLevel": 3,
     "openingHours": "Mo-Sa 12:00-00:00",
     "score": 91,
-    "badges": [
-      "editor-secimi",
-      "gizli-cevher",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "alcohol": true
     },
@@ -476,7 +532,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -504,8 +560,7 @@
     "openingHours": "We-Su 20:00-03:00",
     "score": 90,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {
       "alcohol": true,
@@ -543,8 +598,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "romantik",
       "date-uygun",
@@ -570,10 +625,7 @@
     "priceLevel": 3,
     "openingHours": "Tu-Su 17:00-00:30",
     "score": 90,
-    "badges": [
-      "gizli-cevher",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "alcohol": true
     },
@@ -584,7 +636,7 @@
   {
     "id": "last-penny-pub-tunali",
     "city": "ankara",
-    "name": "Last Penny Pub",
+    "name": "Last Penny Büklüm",
     "slug": "last-penny-pub-tunali",
     "sources": [
       {
@@ -592,11 +644,17 @@
         "externalId": "last-penny-pub-tunali",
         "url": "https://www.google.com/maps/search/?api=1&query=Last%20Penny%20Pub%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/7212639285",
+        "url": "https://www.openstreetmap.org/node/7212639285",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -613,19 +671,17 @@
     ],
     "summary": "Geniş fıçı ve craft bira seçkisi, rahat ahşap atmosfer ve arkadaş grubu buluşma klasiği.",
     "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Büklüm Sok. Kavaklıdere, Çankaya/Ankara",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus / Bestekar, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9065,
-      "lng": 32.8618
+      "lat": 39.909491,
+      "lng": 32.859846
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 14:00-02:00",
     "score": 90,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "features": {
       "outdoor": true,
@@ -633,7 +689,7 @@
       "lateNight": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Last%20Penny%20Pub%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Last%20Penny%20B%C3%BCkl%C3%BCm%20Tunus%20%2F%20Bestekar%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -651,7 +707,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "dans",
@@ -681,8 +737,7 @@
     "editorNote": "Partner gerekmiyor; workshop sırasında eş değiştirerek herkes dans edebiliyor.",
     "score": 90,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {},
     "links": {
@@ -704,8 +759,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "date-uygun",
       "grup-uygun",
@@ -731,11 +786,7 @@
     "priceLevel": 3,
     "openingHours": "Tu-Su 16:00-00:30",
     "score": 89,
-    "badges": [
-      "gizli-cevher",
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "outdoor": true,
       "alcohol": true
@@ -759,7 +810,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "dans",
@@ -788,8 +839,7 @@
     "openingHours": "Mo-Su 12:00-02:00",
     "score": 89,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "features": {
       "alcohol": true,
@@ -814,8 +864,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "grup-uygun",
       "canli-muzik",
@@ -841,10 +891,7 @@
     "priceLevel": 3,
     "openingHours": "Mo-Su 15:00-02:00",
     "score": 88,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "parking": true,
       "alcohol": true,
@@ -869,7 +916,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -953,7 +1000,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1024,7 +1071,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1092,7 +1139,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1161,7 +1208,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1266,7 +1313,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1362,7 +1409,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1430,7 +1477,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1513,8 +1560,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "grup-uygun",
       "bahce-teras",
@@ -1539,10 +1586,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 13:00-01:30",
     "score": 87,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "outdoor": true,
       "alcohol": true
@@ -1584,7 +1628,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1654,7 +1698,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1709,7 +1753,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1759,7 +1803,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1809,7 +1853,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1863,7 +1907,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1933,7 +1977,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1985,7 +2029,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2037,7 +2081,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2088,7 +2132,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2145,7 +2189,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -2198,7 +2242,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -2245,7 +2289,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2297,7 +2341,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2355,7 +2399,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2407,7 +2451,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2466,7 +2510,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2518,7 +2562,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2576,7 +2620,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -2628,7 +2672,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2678,7 +2722,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2744,7 +2788,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2812,7 +2856,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2875,7 +2919,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2943,7 +2987,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -3024,7 +3068,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -3087,7 +3131,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -3144,7 +3188,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -3220,7 +3264,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -3287,7 +3331,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -3353,7 +3397,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -3418,7 +3462,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -3455,63 +3499,6 @@
     }
   },
   {
-    "id": "afitap-meyhane-tunus-tunus-bestekar",
-    "city": "ankara",
-    "name": "Afitap Meyhane Tunus",
-    "slug": "afitap-meyhane-tunus-tunus-bestekar",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-mey",
-        "url": "https://eksisozluk.com/ankaranin-en-iyi-meyhaneleri--5321467",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "o-mey",
-        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "date-uygun",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Meyhane",
-      "Meze"
-    ],
-    "summary": "Tunus Caddesi’nde yaratıcı mezeleriyle, rezervasyonsuz yer bulmanın zor olduğu çok konuşulan meyhane.",
-    "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Tunus Caddesi No:63, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90789,
-      "lng": 32.85802
-    },
-    "priceLevel": 3,
-    "score": 78,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Afitap%20Meyhane%20Tunus%20Tunus%20%2F%20Bestekar%20Ankara"
-    }
-  },
-  {
     "id": "corvus-pub-tunali-kavaklidere",
     "city": "ankara",
     "name": "Corvus Pub",
@@ -3544,7 +3531,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -3607,7 +3594,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -3672,7 +3659,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -3729,7 +3716,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -3791,7 +3778,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -3854,7 +3841,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -3919,7 +3906,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -3984,7 +3971,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -4036,7 +4023,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -4102,7 +4089,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -4166,7 +4153,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "dans",
@@ -4231,7 +4218,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -4292,7 +4279,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -4363,7 +4350,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -4427,7 +4414,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",

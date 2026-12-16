@@ -1,165 +1,62 @@
 [
   {
-    "id": "duveroglu-kebap-balgat",
+    "id": "meshur-aspava-esat",
     "city": "ankara",
-    "name": "Düveroğlu Kebap",
-    "slug": "duveroglu-kebap-balgat",
+    "name": "Yıldız Aspava",
+    "slug": "meshur-aspava-esat",
     "sources": [
       {
         "source": "ubigo-curated",
-        "externalId": "duveroglu-kebap-balgat",
-        "url": "https://www.google.com/maps/search/?api=1&query=D%C3%BCvero%C4%9Flu%20Kebap%20Balgat%20Ankara",
+        "externalId": "meshur-aspava-esat",
+        "url": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20Y%C4%B1ld%C4%B1z%20Aspava%20Tunus%20%2F%20Bestekar%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12705748601",
+        "url": "https://www.openstreetmap.org/node/12705748601",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
-      "aile-dostu",
+      "gece-acik",
       "misafir-icin",
-      "alkolsuz",
-      "otopark"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Lahmacun",
-      "Kebap",
-      "Pide"
-    ],
-    "summary": "Ankara’nın efsane Antep lahmacunu, fıstıklı kebabı ve taş fırın pideleri.",
-    "district": "Çankaya",
-    "neighborhood": "balgat",
-    "neighborhoodLabel": "Balgat",
-    "address": "Ehlibeyt Mah. Ceyhun Atuf Kansu Cad. Balgat, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9041,
-      "lng": 32.8184
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-22:30",
-    "score": 94,
-    "badges": [
-      "editor-secimi",
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "features": {
-      "parking": true,
-      "kids": true,
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%C3%BCvero%C4%9Flu%20Kebap%20Balgat%20Ankara"
-    }
-  },
-  {
-    "id": "pecenek-doner-balgat",
-    "city": "ankara",
-    "name": "Peçenek Döner",
-    "slug": "pecenek-doner-balgat",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "pecenek-doner-balgat",
-        "url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%A7enek%20D%C3%B6ner%20Balgat%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
-    "tags": [
-      "misafir-icin",
-      "aile-dostu",
       "alkolsuz"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
+      "Aspava",
       "Döner",
-      "Ankara Klasiği"
+      "Gece Açık"
     ],
-    "summary": "Odun ateşinde ince yaprak Ankara döneri; öğlen yoğunluğundan önce gitmek şart.",
+    "summary": "Soslu soğanlı dürüm ve masaya gelen ikramlarıyla klasik aspava.",
     "district": "Çankaya",
     "neighborhood": "balgat",
     "neighborhoodLabel": "Balgat",
-    "address": "Nasuh Akar Mah. Balgat, Çankaya/Ankara",
+    "address": "Ceyhun Atuf Kansu Caddesi, Balgat, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9082,
-      "lng": 32.8191
+      "lat": 39.895948,
+      "lng": 32.817543
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-21:00",
-    "score": 93,
+    "score": 90,
     "badges": [
       "editor-secimi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pe%C3%A7enek%20D%C3%B6ner%20Balgat%20Ankara"
-    }
-  },
-  {
-    "id": "masabasi-kebapcisi-balgat",
-    "city": "ankara",
-    "name": "Masabaşı Kebapçısı",
-    "slug": "masabasi-kebapcisi-balgat",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "masabasi-kebapcisi-balgat",
-        "url": "https://www.google.com/maps/search/?api=1&query=Masaba%C5%9F%C4%B1%20Kebap%C3%A7%C4%B1s%C4%B1%20Balgat%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "aile-dostu",
-      "misafir-icin",
-      "otopark"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kebap",
-      "Ocakbaşı",
-      "Lahmacun"
-    ],
-    "summary": "Balgat klasiği: zırh kıyması Adana, çıtır lahmacun ve zengin meze ikramları.",
-    "district": "Çankaya",
-    "neighborhood": "balgat",
-    "neighborhoodLabel": "Balgat",
-    "address": "Ziyabey Cad. Balgat, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9062,
-      "lng": 32.8152
-    },
-    "priceLevel": 3,
-    "openingHours": "Mo-Su 11:30-23:00",
-    "score": 91,
-    "badges": [
-      "editor-secimi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "features": {
-      "parking": true,
-      "kids": true
+      "alcohol": false,
+      "lateNight": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Masaba%C5%9F%C4%B1%20Kebap%C3%A7%C4%B1s%C4%B1%20Balgat%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Y%C4%B1ld%C4%B1z%20Aspava%20Ceyhun%20Atuf%20Kansu%20Caddesi%2C%20Balgat%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -177,7 +74,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -204,8 +101,7 @@
     "openingHours": "Mo-Su 12:00-23:00",
     "score": 89,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {
       "parking": true
@@ -247,7 +143,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -325,7 +221,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -379,7 +275,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkolsuz"
@@ -428,7 +324,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -490,7 +386,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -553,7 +449,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -613,7 +509,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -664,7 +560,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -725,7 +621,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "aile-dostu",

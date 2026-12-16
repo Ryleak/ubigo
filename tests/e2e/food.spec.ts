@@ -1,0 +1,112 @@
+import { expect, test } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+
+const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'];
+
+async function assertAccessible(page: import('@playwright/test').Page) {
+  await page.waitForTimeout(250);
+  const { violations } = await new AxeBuilder({ page }).withTags(TAGS).analyze();
+  // Harita işaretçilerinin yeri coğrafyaya bağlıdır (WCAG 2.5.8 istisnası).
+  expect(
+    violations.filter(
+      (v) => v.id !== 'target-size' || v.nodes.some((n) => !n.html.includes('data-map-')),
+    ),
+  ).toEqual([]);
+}
+
+test.beforeEach(async ({ page }) => {
+  await page.route('https://tiles.openfreemap.org/**', (route) =>
+    route.fulfill({
+      json: { version: 8, sources: {}, layers: [] },
+      headers: { 'access-control-allow-origin': '*' },
+    }),
+  );
+  await page.addInitScript(() => {
+    const list: string[] = [];
+    (window as unknown as { __csp: string[] }).__csp = list;
+    window.addEventListener('securitypolicyviolation', (e) => list.push(e.violatedDirective));
+  });
+});
+
+test('yemek sayfası: tür, konum ve haritadan seçim', async ({ page, context }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+
+  await page.goto('/ankara/', { waitUntil: 'networkidle' });
+  await page
+    .getByRole('navigation', { name: 'Arama kısayolları' })
+    .getByRole('link', { name: 'Yemek' })
+    .click();
+  await expect(page).toHaveURL(/\/ankara\/yemek\/$/);
+  await page.waitForLoadState('networkidle');
+  const count = page.getByRole('status').locator('strong');
+  const total = Number(await count.textContent());
+  expect(total).toBeGreaterThan(50);
+
+  // Yemek türleri birlikte seçilir ve adreste kalır
+  const kebap = page.getByRole('button', { name: /^Kebap/ });
+  await kebap.click();
+  await expect.poll(async () => Number(await count.textContent())).toBeLessThan(total);
+  const onlyKebap = Number(await count.textContent());
+  await page.getByRole('button', { name: /^Burger/ }).click();
+  await expect.poll(async () => Number(await count.textContent())).toBeGreaterThan(onlyKebap);
+  await expect(page).toHaveURL(/mutfak=kebap%2Cburger/);
+  await page.reload({ waitUntil: 'networkidle' });
+  await expect(kebap).toHaveAttribute('aria-pressed', 'true');
+  await page.getByRole('button', { name: 'Filtreleri temizle' }).click();
+  await assertAccessible(page);
+
+  // Yakınımdakiler: en yakından uzağa, konum adrese yazılmaz
+  await context.grantPermissions(['geolocation']);
+  await context.setGeolocation({ latitude: 39.9208, longitude: 32.8541 });
+  await page.getByRole('button', { name: 'Yakınımdakiler' }).click();
+  await expect(page.getByRole('status')).toContainText('en yakından uzağa');
+  expect(page.url()).not.toContain('39.9');
+
+  // Haritadan seçme
+  await page.getByRole('button', { name: 'Harita', exact: true }).click();
+  const map = page.getByRole('region', { name: 'Etkileşimli Ankara mekan haritası' });
+  await expect(map.locator('[data-map-pin]').first()).toBeVisible();
+  await expect(page.getByRole('status')).toContainText('haritada görünen alanda');
+  await map.locator('[data-map-pin]').first().dispatchEvent('click');
+  await expect(map.getByRole('link', { name: 'Mekan Detayı' })).toBeVisible();
+  await assertAccessible(page);
+  await map.getByRole('button', { name: 'Seçili yeri kapat' }).click();
+
+  const box = await map.locator('canvas').boundingBox();
+  if (!box) throw new Error('harita görünmüyor');
+  await page.mouse.click(box.x + 12, box.y + box.height / 2);
+  await expect(page.getByRole('status')).toContainText('Haritadaki nokta');
+
+  await page.getByRole('button', { name: /tema/i }).click();
+  await assertAccessible(page);
+
+  expect(errors).toEqual([]);
+  expect(await page.evaluate(() => (window as unknown as { __csp: string[] }).__csp)).toEqual([]);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth)).toBe(
+    false,
+  );
+});
+
+test('tüm yerler geniş kataloğu getirir, semt süzülür', async ({ page }) => {
+  await page.goto('/ankara/yemek/?semt=kizilay', { waitUntil: 'networkidle' });
+  const count = page.getByRole('status').locator('strong');
+  const picks = Number(await count.textContent());
+  await page.getByRole('button', { name: 'Tüm yerler' }).click();
+  await expect.poll(async () => Number(await count.textContent())).toBeGreaterThan(picks);
+  await expect(page).toHaveURL(/semt=kizilay.*hepsi=1/);
+});
+
+test('etkinlikte birden çok tür birlikte seçilir', async ({ page }) => {
+  await page.goto('/ankara/etkinlik/', { waitUntil: 'networkidle' });
+  const rail = page.getByRole('group', { name: 'Etkinlik türü' });
+  const chips = rail.getByRole('button');
+  const count = page.getByRole('status').locator('strong');
+  await chips.nth(1).click();
+  const one = Number(await count.textContent());
+  await chips.nth(2).click();
+  await expect.poll(async () => Number(await count.textContent())).toBeGreaterThan(one);
+  await expect(page).toHaveURL(/tur=[a-z-]+%2C[a-z-]+/);
+  await rail.getByRole('button', { name: 'Tüm türler' }).click();
+  await expect(page).not.toHaveURL(/tur=/);
+});

@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -48,8 +48,7 @@
     "openingHours": "Mo-Su 08:30-17:30",
     "score": 98,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {},
     "links": {
@@ -77,7 +76,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -107,12 +106,89 @@
     "openingHours": "Mo-Su 10:00-22:30",
     "score": 97,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=CSO%20Ada%20Ankara%20Ulus%20Ankara"
+    }
+  },
+  {
+    "id": "bogazici-lokantasi-ulus",
+    "city": "ankara",
+    "name": "Boğaziçi Lokantası",
+    "slug": "bogazici-lokantasi-ulus",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-lok#bogazici-lokantasi-ulus",
+        "url": "https://eksisozluk.com/ankaranin-lokantalari--1505715",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-lezzet#bogazici-lokantasi-ulus",
+        "url": "https://yemek.com/ankara-lezzetleri/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#bogazici-lokantasi-ulus",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12057076369",
+        "url": "https://www.openstreetmap.org/node/12057076369",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "bogazici-lokantas%C4%B1",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/bogazici-lokantas%C4%B1",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "misafir-icin",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Esnaf Lokantası",
+      "Ankara Tava"
+    ],
+    "summary": "Ulus’un köklü lokantası; Ankara tava, kuzu haşlama ve tencere yemekleri için forumların ilk andığı adreslerden.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Denizciler Caddesi No:1/A, Hacı Bayram Mahallesi, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93783,
+      "lng": 32.85912
+    },
+    "priceLevel": 2,
+    "score": 96,
+    "badges": [
+      "michelin",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bo%C4%9Fazi%C3%A7i%20Lokantas%C4%B1%20Denizciler%20Caddesi%20No%3A1%2FA%2C%20Hac%C4%B1%20Bayram%20Mahallesi%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
+      "website": "https://bogazicilokantasi.com.tr/"
     }
   },
   {
@@ -136,7 +212,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -165,8 +241,7 @@
     "openingHours": "Tu-Su 10:00-18:00",
     "score": 95,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {},
     "links": {
@@ -195,7 +270,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -225,8 +300,7 @@
     "score": 95,
     "badges": [
       "editor-secimi",
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "features": {},
     "links": {
@@ -255,7 +329,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -285,8 +359,7 @@
     "score": 94,
     "badges": [
       "editor-secimi",
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "features": {},
     "links": {
@@ -308,7 +381,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -335,8 +408,7 @@
     "openingHours": "Tu-Su 09:30-17:00",
     "score": 94,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {
       "kids": true
@@ -360,7 +432,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -388,12 +460,65 @@
     "score": 93,
     "badges": [
       "gizli-cevher",
-      "ucretsiz",
-      "yeni"
+      "ucretsiz"
     ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Arslanhane%20(Ahi%20%C5%9Eerafettin)%20Camii%20Ulus%20Ankara"
+    }
+  },
+  {
+    "id": "pecenek-doner-balgat",
+    "city": "ankara",
+    "name": "Peçenek Döner",
+    "slug": "pecenek-doner-balgat",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "pecenek-doner-balgat",
+        "url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%A7enek%20D%C3%B6ner%20Balgat%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/1267247153",
+        "url": "https://www.openstreetmap.org/way/1267247153",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "active",
+    "tags": [
+      "misafir-icin",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner",
+      "Ankara Klasiği"
+    ],
+    "summary": "Ankara’nın bilinen yaprak döner adreslerinden.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Ulus, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.949774,
+      "lng": 32.844782
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": [
+      "editor-secimi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pe%C3%A7enek%20D%C3%B6ner%20Ulus%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
     }
   },
   {
@@ -411,8 +536,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "romantik",
       "date-uygun",
@@ -440,10 +565,7 @@
     "priceLevel": 4,
     "openingHours": "Mo-Su 12:00-23:30",
     "score": 92,
-    "badges": [
-      "editor-secimi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "alcohol": true
     },
@@ -472,7 +594,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -500,65 +622,11 @@
     "score": 91,
     "badges": [
       "gizli-cevher",
-      "ucretsiz",
-      "yeni"
+      "ucretsiz"
     ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Augustus%20Tap%C4%B1na%C4%9F%C4%B1%20%26%20Roma%20Hamam%C4%B1%20Ulus%20Ankara"
-    }
-  },
-  {
-    "id": "mutlu-lokantasi-ulus",
-    "city": "ankara",
-    "name": "Mutlu Lokantası",
-    "slug": "mutlu-lokantasi-ulus",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "mutlu-lokantasi-ulus",
-        "url": "https://www.google.com/maps/search/?api=1&query=Mutlu%20Lokantas%C4%B1%20Ulus%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
-    "tags": [
-      "misafir-icin",
-      "tek-basina",
-      "ekonomik",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Ankara Tava",
-      "Esnaf Lokantası",
-      "Ev Yemeği"
-    ],
-    "summary": "Ulus’ta gerçek kuzu etli Ankara tava, etli kuru fasulye ve günlük tencere yemekleri.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Anafartalar Mah. Ulus, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.9415,
-      "lng": 32.8573
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Sa 11:00-18:00",
-    "score": 91,
-    "badges": [
-      "editor-secimi",
-      "gizli-cevher",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutlu%20Lokantas%C4%B1%20Ulus%20Ankara"
     }
   },
   {
@@ -576,7 +644,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -605,8 +673,7 @@
     "score": 91,
     "badges": [
       "gizli-cevher",
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {
       "outdoor": true
@@ -630,8 +697,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "manzarali",
       "date-uygun",
@@ -657,11 +724,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 10:00-22:00",
     "score": 90,
-    "badges": [
-      "editor-secimi",
-      "gizli-cevher",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "outdoor": true
     },
@@ -684,8 +747,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "ekonomik",
       "grup-uygun",
@@ -710,10 +773,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Sa 11:00-20:30",
     "score": 87,
-    "badges": [
-      "gizli-cevher",
-      "yeni"
-    ],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bozo%C4%9Flu%20Pide%20Ulus%20Ankara"
@@ -740,7 +800,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -778,84 +838,6 @@
     }
   },
   {
-    "id": "bogazici-lokantasi-ulus",
-    "city": "ankara",
-    "name": "Boğaziçi Lokantası",
-    "slug": "bogazici-lokantasi-ulus",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-lok#bogazici-lokantasi-ulus",
-        "url": "https://eksisozluk.com/ankaranin-lokantalari--1505715",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-lezzet#bogazici-lokantasi-ulus",
-        "url": "https://yemek.com/ankara-lezzetleri/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "o-rest#bogazici-lokantasi-ulus",
-        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/12057076369",
-        "url": "https://www.openstreetmap.org/node/12057076369",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/12057076369",
-        "url": "https://www.openstreetmap.org/node/12057076369",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "misafir-icin",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Esnaf Lokantası",
-      "Ankara Tava"
-    ],
-    "summary": "Ulus’un köklü lokantası; Ankara tava, kuzu haşlama ve tencere yemekleri için forumların ilk andığı adreslerden.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Denizciler Caddesi No:1/A, Hacı Bayram Mahallesi, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.93791,
-      "lng": 32.85915
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 07:00-21:00",
-    "score": 82,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bo%C4%9Fazi%C3%A7i%20Lokantas%C4%B1%20Hac%C4%B1%20Bayram%20Mahallesi%20Ankara",
-      "website": "https://bogazicilokantasi.com.tr/"
-    }
-  },
-  {
     "id": "kokorecci-atilla-ulus",
     "city": "ankara",
     "name": "Kokoreççi Atilla",
@@ -870,7 +852,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -921,7 +903,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -989,7 +971,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "aile-dostu",

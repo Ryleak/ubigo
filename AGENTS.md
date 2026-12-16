@@ -34,6 +34,7 @@
 - [x] Faz 10 — Topluluk & Moderasyon Akışı: `pipeline/src/community/` Issue Form ayrıştırıcı + reklam/XSS/güvensiz-URL/yinelenen spam filtresi + `Place` aday/changelog triage (`pnpm community:triage`), Zod 4 `CommunityMetricsSchema` & `data/ankara/community-metrics.json` (`submittedAt` → `publishedAt` ortalama/medyan süre & SLA hesaplayıcı, `pnpm community:metrics`), `score.ts` yasal topluluk/kaynak sinyali entegrasyonu (Instagram/X kazıma olmadan, 5 öneri tavanı & spam cezası), `.github/PULL_REQUEST_TEMPLATE.md` + `.github/CODEOWNERS` + SHA-pin'li `community-digest.yml` (Pazartesi 09:19 TR haftalık özet), `CONTRIBUTING.md`, `/ankara/katki/` şeffaflık & katkı sayfası (OG PNG, `WebPage` JSON-LD, sitemap/SW uyumu), `pnpm audit` 0 açık, Vitest 154/154 + Playwright 24/24 (açık+koyu WCAG 2.2 AA & 0 CSP ihlali) (2026-12-08)
 - [x] Bakım modu: kaynak karantinası (tek kaynak bozulunca akış durmaz), kaynağından kaldırılan etkinliğin yayından çekilmesi, veri akışlarının yalnız `main`'de yazması, testlerin canlı veriden bağımsızlaşması, 34 rota; test verisinden sızan sahte etkinlikler silindi (2026-12-09)
 - [x] Son bakım: her gün ayrı etkinlik kartı, CSO Ada ve IF ileri tarihleri, sinema takvimi, bakımsız çalışan veri akışları (2026-12-10)
+- [x] Ayrı Yemek sayfası (`/ankara/yemek/`: semt, konum, haritadan seçme), doğrulanmış seçme listesi, çoklu etkinlik türü filtresi ([ADR 0007](docs/adr/0007-yemek-sayfasi-ve-dogrulanmis-secmeler.md)) (2026-12-16)
 - [ ] Faz 11 — Çoklu Şehir (İstanbul/İzmir şablonu)
 
 ## Veri çekme takvimi (`.github/workflows/`)

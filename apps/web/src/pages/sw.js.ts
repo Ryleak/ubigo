@@ -39,6 +39,7 @@ export const GET: APIRoute = () => {
       `${base}/${slug}/`,
       offline,
       `${base}/${slug}/kesfet/`,
+      `${base}/${slug}/yemek/`,
       `${base}/${slug}/rotalar/`,
       `${base}/${slug}/favoriler/`,
     );

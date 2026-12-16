@@ -81,12 +81,18 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 
 ### Filtreler
 - Her liste sayfasında aynı parçalar (`components/FilterControls.tsx`): arama, çip sırası, açılır seçimler, sonuç satırı.
-- En önemli ayrım çip sırasıdır; az kullanılanlar (dil, format, mevsim, sıralama) adı içinde yazan açılır seçimdir ve mobilde "Filtreler" düğmesinin ardında durur.
+- En önemli ayrım çip sırasıdır (etkinlikte tür, yemekte yemek türü); birden çok çip birlikte seçilebilir ve her çip kaç kayıt olduğunu gösterir; az kullanılanlar (dil, format, mevsim, sıralama) adı içinde yazan açılır seçimdir ve mobilde "Filtreler" düğmesinin ardında durur.
 - Sonuç satırı kaç kayıt kaldığını gösterir; filtre varsa "Filtreleri temizle" çıkar.
 
+### Yemek sayfası
+- `/ankara/yemek/` (`components/FoodApp.tsx`) yalnız yemek yerleri içindir: arama, semt ve "Yakınımdakiler" (tek ana eylem), yemek türü çipleri, hızlı seçimler.
+- Açılışta yalnız "Seçmeler" (kaynağı ve konumu doğrulanmış kayıtlar) görünür; "Tüm yerler" açık haritadaki geniş kataloğu yükler.
+- Başlangıç noktası tektir: semt, cihaz konumu ya da haritada dokunulan yer. Biri seçilince öteki kalkar. Konum adres satırına yazılmaz.
+- Harita görünümünde liste haritada görünen alanı izler; seçili yer haritanın üstünde küçük kartla açılır.
+
 ### Gezinme
-- Mobil alt menü: Keşfet, Etkinlik, Plan, Rotalar, Aktiviteler. Favoriler üst çubuktaki kalptedir.
-- Üst menü (`lg:` üstü): tüm bölümler açıkta, "Daha fazla" yok; sonda "Öneri ↗". Mobilde alt menüde olmayanlar "Menü" açılırında. Mobilde üst menü yerine **alt menü** (5 simgeli sekme, `safe-area` boşluklu).
+- Mobil alt menü: Keşfet, Yemek, Etkinlik, Plan, Aktiviteler. Favoriler üst çubuktaki kalptedir.
+- Üst menü (`lg:` üstü): tüm bölümler açıkta, "Daha fazla" yok; sonda "Öneri ↗". Gizli cevherler üst menüde değil, Keşfet başlığının altında ve mobil menüdedir. Mobilde alt menüde olmayanlar "Menü" açılırında. Mobilde üst menü yerine **alt menü** (5 simgeli sekme, `safe-area` boşluklu).
 - Uzun listelerde numaralı sayfalama (`components/Pagination.tsx`, sayfa başı 12, `?s=` URL'de).
 
 ## 4. Hareket ve erişilebilirlik

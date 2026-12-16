@@ -1,5 +1,122 @@
 [
   {
+    "id": "kokorecci-haci-aoc",
+    "city": "ankara",
+    "name": "Çiftlik Kokoreç",
+    "slug": "kokorecci-haci-aoc",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "kokorecci-haci-aoc",
+        "url": "https://www.google.com/maps/search/?api=1&query=AO%C3%87%20K%C3%B6m%C3%BCrde%20Kokore%C3%A7%20Bah%C3%A7elievler%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "oggusto",
+        "externalId": "ciftlik-kokorec",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "grup-uygun",
+      "ekonomik",
+      "misafir-icin",
+      "otopark"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kokoreç",
+      "Sokak Lezzeti",
+      "Gece Açık"
+    ],
+    "summary": "Atatürk Orman Çiftliği’nin kömürde kokoreç klasiği.",
+    "district": "Çankaya",
+    "neighborhood": "anittepe",
+    "neighborhoodLabel": "Anıttepe",
+    "address": "Gazi, Silahtar Cad. No:117, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.94074,
+      "lng": 32.80236
+    },
+    "priceLevel": 1,
+    "score": 91,
+    "badges": [
+      "editor-secimi",
+      "mahalle-favorisi"
+    ],
+    "features": {
+      "parking": true,
+      "alcohol": false,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87iftlik%20Kokore%C3%A7%20Gazi%2C%20Silahtar%20Cad.%20No%3A117%2C%20Yenimahalle%2FAnkara"
+    }
+  },
+  {
+    "id": "unique-burger-cayyolu",
+    "city": "ankara",
+    "name": "Unique Burgers",
+    "slug": "unique-burger-cayyolu",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "unique-burger-cayyolu",
+        "url": "https://www.google.com/maps/search/?api=1&query=Unique%20Burger%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14230105747",
+        "url": "https://www.openstreetmap.org/node/14230105747",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "date-uygun",
+      "otopark"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Burger"
+    ],
+    "summary": "Bahçelievler çevresinin öne çıkan burgercilerinden.",
+    "district": "Çankaya",
+    "neighborhood": "anittepe",
+    "neighborhoodLabel": "Anıttepe",
+    "address": "Anıttepe, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.93116,
+      "lng": 32.826636
+    },
+    "priceLevel": 2,
+    "score": 89,
+    "badges": [
+      "mahalle-favorisi"
+    ],
+    "features": {
+      "parking": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Unique%20Burgers%20An%C4%B1ttepe%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
     "id": "milyon-performance-hall-ankara",
     "city": "ankara",
     "name": "Milyon Performance Hall Ankara",
@@ -14,7 +131,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -73,7 +190,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -145,7 +262,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -197,7 +314,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",

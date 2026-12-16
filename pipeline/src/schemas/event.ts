@@ -7,6 +7,7 @@ export const EventTypeSchema = z.enum([
   'opera-bale',
   'klasik-muzik',
   'konser',
+  'parti',
   'stand-up',
   'festival',
   'sergi',

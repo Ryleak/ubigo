@@ -1,5 +1,61 @@
 [
   {
+    "id": "mutlu-doner-guvenlik",
+    "city": "ankara",
+    "name": "Mutlu Döner",
+    "slug": "mutlu-doner-guvenlik",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "mutlu-doner",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/mutlu-doner",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11203817930",
+        "url": "https://www.openstreetmap.org/node/11203817930",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner",
+      "Türk Mutfağı"
+    ],
+    "summary": "Gündüz açık, uygun fiyatlı dönerci. Michelin Bib Gourmand listesinde.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Güvenlik Caddesi No:59/A, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.904294,
+      "lng": 32.852913
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-We 09:00-17:00; Th-Fr 08:30-17:00; Sa 08:30-18:00",
+    "score": 95,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutlu%20D%C3%B6ner%20G%C3%BCvenlik%20Caddesi%20No%3A59%2FA%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://mutludoner.com.tr/"
+    }
+  },
+  {
     "id": "ayranci-antika-pazari",
     "city": "ankara",
     "name": "Ayrancı Antika Pazarı (Her Ayın İlk Pazarı)",
@@ -14,7 +70,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -44,12 +100,66 @@
     "badges": [
       "editor-secimi",
       "gizli-cevher",
-      "ucretsiz",
-      "yeni"
+      "ucretsiz"
     ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Antika%20Pazar%C4%B1%20(Her%20Ay%C4%B1n%20%C4%B0lk%20Pazar%C4%B1)%20Ayranc%C4%B1%20Ankara"
+    }
+  },
+  {
+    "id": "divan-brasserie-cankaya",
+    "city": "ankara",
+    "name": "Divan Brasserie Çankaya",
+    "slug": "divan-brasserie-cankaya",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "divan-brasserie-cankaya",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/divan-brasserie-cankaya",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12402630104",
+        "url": "https://www.openstreetmap.org/node/12402630104",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": [
+      "misafir-icin",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Brasserie",
+      "Türk Mutfağı",
+      "İtalyan"
+    ],
+    "summary": "Türk ve İtalyan mutfağını bir arada sunan brasserie. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "İran Caddesi No:35, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.897726,
+      "lng": 32.863613
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Divan%20Brasserie%20%C3%87ankaya%20%C4%B0ran%20Caddesi%20No%3A35%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -73,7 +183,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "dans",
@@ -102,8 +212,7 @@
     "openingHours": "We-Su 22:00-05:00",
     "score": 93,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {
       "alcohol": true,
@@ -129,7 +238,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -158,12 +267,65 @@
     "score": 92,
     "badges": [
       "gizli-cevher",
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Seramik%20%26%20%C3%87%C3%B6mlek%20At%C3%B6lyesi%20Ayranc%C4%B1%20Ankara"
+    }
+  },
+  {
+    "id": "mutlu-lokantasi-ulus",
+    "city": "ankara",
+    "name": "Mutlu Lokantası",
+    "slug": "mutlu-lokantasi-ulus",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "mutlu-lokantasi-ulus",
+        "url": "https://www.google.com/maps/search/?api=1&query=Mutlu%20Lokantas%C4%B1%20Ulus%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/7111859184",
+        "url": "https://www.openstreetmap.org/node/7111859184",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "active",
+    "tags": [
+      "misafir-icin",
+      "tek-basina",
+      "ekonomik",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Ankara Tava",
+      "Esnaf Lokantası",
+      "Ev Yemeği"
+    ],
+    "summary": "Tencere yemekleri çıkaran esnaf lokantası.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Güvenlik Caddesi No:69/D, Ayrancı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90286,
+      "lng": 32.852972
+    },
+    "priceLevel": 2,
+    "score": 91,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutlu%20Lokantas%C4%B1%20G%C3%BCvenlik%20Caddesi%20No%3A69%2FD%2C%20Ayranc%C4%B1%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -181,8 +343,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "sessiz-calisma",
       "tek-basina",
@@ -208,11 +370,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 08:30-22:00",
     "score": 90,
-    "badges": [
-      "gizli-cevher",
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "outdoor": true,
       "pets": true,
@@ -221,56 +379,6 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Mahalle%20Roastery%20Ayranc%C4%B1%20Ankara"
-    }
-  },
-  {
-    "id": "ozler-doner-ayranci",
-    "city": "ankara",
-    "name": "Özler Döner",
-    "slug": "ozler-doner-ayranci",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "ozler-doner-ayranci",
-        "url": "https://www.google.com/maps/search/?api=1&query=%C3%96zler%20D%C3%B6ner%20Ayranc%C4%B1%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "tek-basina",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Döner",
-      "İskender"
-    ],
-    "summary": "Ayrancı’da yıllardır değişmeyen odun ateşinde yaprak döner ve tereyağlı İskender.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Aşağı Ayrancı, Hoşdere Cad. Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9012,
-      "lng": 32.8559
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-21:30",
-    "score": 90,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zler%20D%C3%B6ner%20Ayranc%C4%B1%20Ankara"
     }
   },
   {
@@ -288,8 +396,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "date-uygun",
       "grup-uygun",
@@ -315,11 +423,7 @@
     "priceLevel": 3,
     "openingHours": "Tu-Su 16:00-00:30",
     "score": 89,
-    "badges": [
-      "gizli-cevher",
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "outdoor": true,
       "alcohol": true
@@ -343,8 +447,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "grup-uygun",
       "aile-dostu",
@@ -370,65 +474,10 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 11:00-22:30",
     "score": 89,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Ta%C5%9F%20F%C4%B1r%C4%B1n%20Pide%20%26%20Lahmacun%20Ayranc%C4%B1%20Ankara"
-    }
-  },
-  {
-    "id": "kalabur-balik-ayranci",
-    "city": "ankara",
-    "name": "Kalabur Balık & Meze",
-    "slug": "kalabur-balik-ayranci",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "kalabur-balik-ayranci",
-        "url": "https://www.google.com/maps/search/?api=1&query=Kalabur%20Bal%C4%B1k%20%26%20Meze%20Ayranc%C4%B1%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "grup-uygun",
-      "alkollu"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Balık",
-      "Meze"
-    ],
-    "summary": "Ayrancı’da samimi atmosfer, taze mevsim balıkları ve soğuk mezeler.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Güvenevler / Ayrancı, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8981,
-      "lng": 32.8589
-    },
-    "priceLevel": 3,
-    "openingHours": "Tu-Su 12:00-23:30",
-    "score": 88,
-    "badges": [
-      "gizli-cevher",
-      "yeni"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kalabur%20Bal%C4%B1k%20%26%20Meze%20Ayranc%C4%B1%20Ankara"
     }
   },
   {
@@ -446,7 +495,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -517,8 +566,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "aile-dostu",
       "ekonomik",
@@ -544,11 +593,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 11:00-21:00",
     "score": 87,
-    "badges": [
-      "gizli-cevher",
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Ev%20Mant%C4%B1s%C4%B1%20%26%20%C3%87ib%C3%B6rek%20Ayranc%C4%B1%20Ankara"
@@ -569,8 +614,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "ekonomik",
       "tek-basina",
@@ -595,11 +640,7 @@
     "priceLevel": 1,
     "openingHours": "Mo-Sa 11:00-17:30",
     "score": 87,
-    "badges": [
-      "gizli-cevher",
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20G%C3%BCven%20Ev%20Yemekleri%20Ayranc%C4%B1%20Ankara"
@@ -626,7 +667,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -664,6 +705,57 @@
     }
   },
   {
+    "id": "ratu-burger-house-hosdere",
+    "city": "ankara",
+    "name": "Ratu Burger House",
+    "slug": "ratu-burger-house-hosdere",
+    "sources": [
+      {
+        "source": "yeni-ankara",
+        "externalId": "ratu-burger",
+        "url": "https://www.yeniankara.com.tr/ankara/ankaranin-en-iyi-hamburgercileri-nerede-iste-en-cok-tercih-edilen-mekanlar-181395",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/9572998617",
+        "url": "https://www.openstreetmap.org/node/9572998617",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Burger"
+    ],
+    "summary": "Hoşdere Caddesi’nde burgerci.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Hoşdere Caddesi, Ayrancı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.898096,
+      "lng": 32.849242
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ratu%20Burger%20House%20Ho%C5%9Fdere%20Caddesi%2C%20Ayranc%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
     "id": "siyah-beyaz-ayranci",
     "city": "ankara",
     "name": "Siyah Beyaz",
@@ -696,7 +788,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -769,7 +861,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -828,7 +920,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -884,7 +976,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -944,7 +1036,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1012,7 +1104,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1079,7 +1171,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1148,7 +1240,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1210,7 +1302,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1279,7 +1371,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1343,7 +1435,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1407,7 +1499,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1472,7 +1564,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1533,7 +1625,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1597,7 +1689,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1656,7 +1748,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",

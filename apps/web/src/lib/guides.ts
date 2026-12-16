@@ -129,7 +129,7 @@ const THEME_GUIDES: GuideDef[] = [
     group: 'mekan',
     topics: ['yemek', 'kahve'],
     popular: true,
-    more: explore,
+    more: { path: 'yemek/?mutfak=kahvalti', label: 'Yemek sayfasında filtrele' },
     places: (p) => p.subcategories.some((s) => /kahvaltı/i.test(s)),
   },
   {
@@ -140,7 +140,7 @@ const THEME_GUIDES: GuideDef[] = [
     group: 'mekan',
     topics: ['yemek'],
     popular: true,
-    more: explore,
+    more: { path: 'yemek/?ekonomik=1', label: 'Yemek sayfasında filtrele' },
     places: (p) => p.category === 'yemek' && tagged('ekonomik')(p),
   },
   {

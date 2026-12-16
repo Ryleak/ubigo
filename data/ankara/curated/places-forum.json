@@ -28,11 +28,17 @@
         "externalId": "node/12057076369",
         "url": "https://www.openstreetmap.org/node/12057076369",
         "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "bogazici-lokantas%C4%B1",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/bogazici-lokantas%C4%B1",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["aile-dostu", "misafir-icin", "alkolsuz"],
     "verified": true,
@@ -45,17 +51,17 @@
     "neighborhoodLabel": "Ulus",
     "address": "Denizciler Caddesi No:1/A, Hacı Bayram Mahallesi, Altındağ/Ankara",
     "geo": {
-      "lat": 39.93791,
-      "lng": 32.85915
+      "lat": 39.93783,
+      "lng": 32.85912
     },
     "priceLevel": 2,
-    "score": 82,
-    "badges": ["topluluk-onerisi"],
+    "score": 96,
+    "badges": ["michelin", "topluluk-onerisi"],
     "features": {
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bo%C4%9Fazi%C3%A7i%20Lokantas%C4%B1%20Hac%C4%B1%20Bayram%20Mahallesi%20Ankara",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bo%C4%9Fazi%C3%A7i%20Lokantas%C4%B1%20Denizciler%20Caddesi%20No%3A1%2FA%2C%20Hac%C4%B1%20Bayram%20Mahallesi%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
       "website": "https://bogazicilokantasi.com.tr/"
     }
   },
@@ -5198,11 +5204,17 @@
         "externalId": "o-mey",
         "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
         "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "afitap-meyhane-tunus",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/afitap-meyhane-tunus",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["alkollu", "date-uygun", "grup-uygun"],
     "verified": true,
@@ -5213,19 +5225,19 @@
     "district": "Çankaya",
     "neighborhood": "tunus-bestekar",
     "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Tunus Caddesi No:63, Çankaya/Ankara",
+    "address": "Tunus Caddesi No:63/B, Çankaya/Ankara",
     "geo": {
-      "lat": 39.90789,
-      "lng": 32.85802
+      "lat": 39.9076,
+      "lng": 32.85897
     },
     "priceLevel": 3,
-    "score": 78,
-    "badges": ["topluluk-onerisi"],
+    "score": 96,
+    "badges": ["michelin", "topluluk-onerisi"],
     "features": {
       "alcohol": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Afitap%20Meyhane%20Tunus%20Tunus%20%2F%20Bestekar%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Afitap%20Meyhane%20Tunus%20Tunus%20Caddesi%20No%3A63%2FB%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {

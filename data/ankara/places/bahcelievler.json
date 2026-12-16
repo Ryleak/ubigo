@@ -26,7 +26,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -56,8 +56,7 @@
     "score": 99,
     "badges": [
       "editor-secimi",
-      "ucretsiz",
-      "yeni"
+      "ucretsiz"
     ],
     "features": {
       "outdoor": true,
@@ -82,7 +81,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -111,8 +110,7 @@
     "score": 93,
     "badges": [
       "editor-secimi",
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "features": {
       "wifi": true
@@ -122,61 +120,119 @@
     }
   },
   {
-    "id": "kokorecci-haci-aoc",
+    "id": "paper-roasting-coffee-tunali",
     "city": "ankara",
-    "name": "AOÇ Kömürde Kokoreç",
-    "slug": "kokorecci-haci-aoc",
+    "name": "Paper Roasting Coffee & Chocolate",
+    "slug": "paper-roasting-coffee-tunali",
     "sources": [
       {
         "source": "ubigo-curated",
-        "externalId": "kokorecci-haci-aoc",
-        "url": "https://www.google.com/maps/search/?api=1&query=AO%C3%87%20K%C3%B6m%C3%BCrde%20Kokore%C3%A7%20Bah%C3%A7elievler%20Ankara",
+        "externalId": "paper-roasting-coffee-tunali",
+        "url": "https://www.google.com/maps/search/?api=1&query=Paper%20Roasting%20Coffee%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14379185467",
+        "url": "https://www.openstreetmap.org/node/14379185467",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
-      "gece-acik",
-      "grup-uygun",
-      "ekonomik",
-      "misafir-icin",
-      "otopark"
+      "sessiz-calisma",
+      "tek-basina",
+      "date-uygun",
+      "evcil-hayvan"
     ],
     "verified": true,
     "kind": "place",
-    "category": "yemek",
+    "category": "kahve",
     "subcategories": [
-      "Kokoreç",
-      "Sokak Lezzeti",
-      "Gece Açık"
+      "3. Dalga Kahve",
+      "Çalışma Kafesi"
     ],
-    "summary": "Ankara’nın tartışmasız gece ritüeli: kömür ateşinde çıtır kokoreç ve köpüklü ayran.",
+    "summary": "Kendi kavurduğu çekirdekle demleme kahve ve çikolata.",
     "district": "Çankaya",
     "neighborhood": "bahcelievler",
     "neighborhoodLabel": "Bahçelievler",
-    "address": "Atatürk Orman Çiftliği, Yenimahalle/Ankara",
+    "address": "Bahçelievler, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9368,
-      "lng": 32.8015
+      "lat": 39.916914,
+      "lng": 32.817083
     },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 12:00-04:00",
-    "score": 91,
+    "priceLevel": 2,
+    "score": 92,
     "badges": [
-      "editor-secimi",
-      "mahalle-favorisi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {
-      "parking": true,
-      "alcohol": false,
-      "lateNight": true
+      "pets": true,
+      "wifi": true,
+      "workFriendly": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=AO%C3%87%20K%C3%B6m%C3%BCrde%20Kokore%C3%A7%20Bah%C3%A7elievler%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Paper%20Roasting%20Coffee%20%26%20Chocolate%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "rispetto-coffee-tunali",
+    "city": "ankara",
+    "name": "Rispetto Coffee",
+    "slug": "rispetto-coffee-tunali",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "rispetto-coffee-tunali",
+        "url": "https://www.google.com/maps/search/?api=1&query=Rispetto%20Coffee%20Co.%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14007069263",
+        "url": "https://www.openstreetmap.org/node/14007069263",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma",
+      "date-uygun",
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "3. Dalga Kahve",
+      "Çalışma Kafesi"
+    ],
+    "summary": "Nitelikli kahve yapan Bahçelievler kafesi.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.922997,
+      "lng": 32.825035
+    },
+    "priceLevel": 2,
+    "score": 90,
+    "badges": [
+      "editor-secimi"
+    ],
+    "features": {
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rispetto%20Coffee%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -194,7 +250,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "dans",
@@ -224,8 +280,7 @@
     "editorNote": "Partner gerekmiyor; workshop sırasında eş değiştirerek herkes dans edebiliyor.",
     "score": 90,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {},
     "links": {
@@ -247,7 +302,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -275,8 +330,7 @@
     "openingHours": "Tu-Su 12:00-20:00",
     "score": 89,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "features": {
       "kids": true
@@ -300,8 +354,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "date-uygun",
       "sessiz-calisma",
@@ -326,10 +380,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 09:00-23:30",
     "score": 89,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "outdoor": true,
       "wifi": true,
@@ -354,8 +405,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "aile-dostu",
       "grup-uygun",
@@ -381,10 +432,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 09:00-23:30",
     "score": 88,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Antep%20Baklava%20%26%20Katmer%20Ustas%C4%B1%20Bah%C3%A7elievler%20Ankara"
@@ -411,7 +459,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -460,7 +508,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -544,7 +592,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -643,7 +691,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -711,8 +759,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "grup-uygun",
       "bahce-teras",
@@ -737,10 +785,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 13:00-01:30",
     "score": 87,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "outdoor": true,
       "alcohol": true
@@ -764,7 +809,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -791,8 +836,7 @@
     "openingHours": "Mo-Su 11:30-23:30",
     "score": 87,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "features": {},
     "links": {
@@ -814,8 +858,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
+    "status": "closed",
     "tags": [
       "aile-dostu",
       "grup-uygun",
@@ -840,10 +884,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 11:00-22:30",
     "score": 86,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tavasl%C4%B1%20Pide%20Bah%C3%A7elievler%20Bah%C3%A7elievler%20Ankara"
@@ -870,7 +911,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -927,7 +968,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "yagmurlu-gun",
@@ -979,7 +1020,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1031,7 +1072,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1089,7 +1130,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -1159,7 +1200,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -1219,7 +1260,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -1273,7 +1314,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -1329,7 +1370,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1392,7 +1433,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1457,7 +1498,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1527,7 +1568,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1591,7 +1632,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1648,7 +1689,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "alkolsuz",
@@ -1698,7 +1739,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1759,7 +1800,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",

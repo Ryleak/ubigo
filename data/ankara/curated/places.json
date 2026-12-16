@@ -14,8 +14,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["grup-uygun", "aile-dostu", "ekonomik", "alkolsuz"],
     "verified": true,
     "kind": "place",
@@ -33,7 +33,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 11:00-22:30",
     "score": 89,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Ta%C5%9F%20F%C4%B1r%C4%B1n%20Pide%20%26%20Lahmacun%20Ayranc%C4%B1%20Ankara"
@@ -42,7 +42,7 @@
   {
     "id": "duveroglu-kebap-balgat",
     "city": "ankara",
-    "name": "Düveroğlu Kebap",
+    "name": "Düveroğlu",
     "slug": "duveroglu-kebap-balgat",
     "sources": [
       {
@@ -50,38 +50,50 @@
         "externalId": "duveroglu-kebap-balgat",
         "url": "https://www.google.com/maps/search/?api=1&query=D%C3%BCvero%C4%9Flu%20Kebap%20Balgat%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "duveroglu",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/duveroglu",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "oggusto",
+        "externalId": "duveroglu",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["grup-uygun", "aile-dostu", "misafir-icin", "alkolsuz", "otopark"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Lahmacun", "Kebap", "Pide"],
-    "summary": "Ankara’nın efsane Antep lahmacunu, fıstıklı kebabı ve taş fırın pideleri.",
+    "summary": "Gaziantep usulü kebap, beyti ve lahmacun; Michelin Bib Gourmand listesinde.",
     "district": "Çankaya",
-    "neighborhood": "balgat",
-    "neighborhoodLabel": "Balgat",
-    "address": "Ehlibeyt Mah. Ceyhun Atuf Kansu Cad. Balgat, Çankaya/Ankara",
+    "neighborhood": "maltepe",
+    "neighborhoodLabel": "Maltepe",
+    "address": "Anıttepe, Gençlik Caddesi No:28/B, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9041,
-      "lng": 32.8184
+      "lat": 39.92251,
+      "lng": 32.84295
     },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-22:30",
-    "score": 94,
-    "badges": ["editor-secimi", "mahalle-favorisi"],
+    "priceLevel": 1,
+    "score": 96,
+    "badges": ["michelin", "editor-secimi", "mahalle-favorisi"],
     "features": {
       "parking": true,
       "kids": true,
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%C3%BCvero%C4%9Flu%20Kebap%20Balgat%20Ankara"
-    }
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%C3%BCvero%C4%9Flu%20An%C4%B1ttepe%2C%20Gen%C3%A7lik%20Caddesi%20No%3A28%2FB%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "openingHours": "Mo-Su 11:30-21:00"
   },
   {
     "id": "masabasi-kebapcisi-balgat",
@@ -98,24 +110,23 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["grup-uygun", "aile-dostu", "misafir-icin", "otopark"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Kebap", "Ocakbaşı", "Lahmacun"],
-    "summary": "Balgat klasiği: zırh kıyması Adana, çıtır lahmacun ve zengin meze ikramları.",
+    "summary": "Geniş salonlu kebapçı; kalabalık gruplara uygun.",
     "district": "Çankaya",
-    "neighborhood": "balgat",
-    "neighborhoodLabel": "Balgat",
-    "address": "Ziyabey Cad. Balgat, Çankaya/Ankara",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Kocatepe, Mithatpaşa Cad. No:62, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9062,
-      "lng": 32.8152
+      "lat": 39.91918,
+      "lng": 32.85928
     },
     "priceLevel": 3,
-    "openingHours": "Mo-Su 11:30-23:00",
     "score": 91,
     "badges": ["editor-secimi"],
     "features": {
@@ -123,7 +134,7 @@
       "kids": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Masaba%C5%9F%C4%B1%20Kebap%C3%A7%C4%B1s%C4%B1%20Balgat%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Masaba%C5%9F%C4%B1%20Kebap%C3%A7%C4%B1s%C4%B1%20Kocatepe%2C%20Mithatpa%C5%9Fa%20Cad.%20No%3A62%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -137,33 +148,38 @@
         "externalId": "ozler-doner-ayranci",
         "url": "https://www.google.com/maps/search/?api=1&query=%C3%96zler%20D%C3%B6ner%20Ayranc%C4%B1%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4071220581",
+        "url": "https://www.openstreetmap.org/node/4071220581",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["aile-dostu", "tek-basina", "alkolsuz"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Döner", "İskender"],
-    "summary": "Ayrancı’da yıllardır değişmeyen odun ateşinde yaprak döner ve tereyağlı İskender.",
+    "summary": "Sıhhiye’de köklü yaprak dönerci.",
     "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Aşağı Ayrancı, Hoşdere Cad. Çankaya/Ankara",
+    "neighborhood": "sihhiye",
+    "neighborhoodLabel": "Sıhhiye",
+    "address": "Sıhhiye, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9012,
-      "lng": 32.8559
+      "lat": 39.928559,
+      "lng": 32.853458
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-21:30",
     "score": 90,
     "badges": ["mahalle-favorisi"],
     "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zler%20D%C3%B6ner%20Ayranc%C4%B1%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zler%20D%C3%B6ner%20S%C4%B1hhiye%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -177,33 +193,38 @@
         "externalId": "pecenek-doner-balgat",
         "url": "https://www.google.com/maps/search/?api=1&query=Pe%C3%A7enek%20D%C3%B6ner%20Balgat%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/1267247153",
+        "url": "https://www.openstreetmap.org/way/1267247153",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["misafir-icin", "aile-dostu", "alkolsuz"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Döner", "Ankara Klasiği"],
-    "summary": "Odun ateşinde ince yaprak Ankara döneri; öğlen yoğunluğundan önce gitmek şart.",
-    "district": "Çankaya",
-    "neighborhood": "balgat",
-    "neighborhoodLabel": "Balgat",
-    "address": "Nasuh Akar Mah. Balgat, Çankaya/Ankara",
+    "summary": "Ankara’nın bilinen yaprak döner adreslerinden.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Ulus, Altındağ/Ankara",
     "geo": {
-      "lat": 39.9082,
-      "lng": 32.8191
+      "lat": 39.949774,
+      "lng": 32.844782
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-21:00",
     "score": 93,
     "badges": ["editor-secimi"],
     "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pe%C3%A7enek%20D%C3%B6ner%20Balgat%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pe%C3%A7enek%20D%C3%B6ner%20Ulus%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
     }
   },
   {
@@ -257,33 +278,38 @@
         "externalId": "mutlu-lokantasi-ulus",
         "url": "https://www.google.com/maps/search/?api=1&query=Mutlu%20Lokantas%C4%B1%20Ulus%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/7111859184",
+        "url": "https://www.openstreetmap.org/node/7111859184",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["misafir-icin", "tek-basina", "ekonomik", "alkolsuz"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Ankara Tava", "Esnaf Lokantası", "Ev Yemeği"],
-    "summary": "Ulus’ta gerçek kuzu etli Ankara tava, etli kuru fasulye ve günlük tencere yemekleri.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Anafartalar Mah. Ulus, Altındağ/Ankara",
+    "summary": "Tencere yemekleri çıkaran esnaf lokantası.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Güvenlik Caddesi No:69/D, Ayrancı, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9415,
-      "lng": 32.8573
+      "lat": 39.90286,
+      "lng": 32.852972
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Sa 11:00-18:00",
     "score": 91,
-    "badges": ["editor-secimi", "gizli-cevher"],
+    "badges": [],
     "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutlu%20Lokantas%C4%B1%20Ulus%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutlu%20Lokantas%C4%B1%20G%C3%BCvenlik%20Caddesi%20No%3A69%2FD%2C%20Ayranc%C4%B1%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -301,8 +327,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["ekonomik", "grup-uygun", "alkolsuz"],
     "verified": true,
     "kind": "place",
@@ -320,7 +346,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Sa 11:00-20:30",
     "score": 87,
-    "badges": ["gizli-cevher"],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bozo%C4%9Flu%20Pide%20Ulus%20Ankara"
@@ -329,7 +355,7 @@
   {
     "id": "meshur-aspava-esat",
     "city": "ankara",
-    "name": "Meşhur Yıldız Aspava",
+    "name": "Yıldız Aspava",
     "slug": "meshur-aspava-esat",
     "sources": [
       {
@@ -337,28 +363,33 @@
         "externalId": "meshur-aspava-esat",
         "url": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20Y%C4%B1ld%C4%B1z%20Aspava%20Tunus%20%2F%20Bestekar%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12705748601",
+        "url": "https://www.openstreetmap.org/node/12705748601",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["grup-uygun", "gece-acik", "misafir-icin", "alkolsuz"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Aspava", "Döner", "Gece Açık"],
-    "summary": "SSK dürüm, sınırsız ikram mezeleri, irmik helvası ve semaver çayıyla Ankara ritüeli.",
+    "summary": "Soslu soğanlı dürüm ve masaya gelen ikramlarıyla klasik aspava.",
     "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Küçükesat Cad. Çankaya/Ankara",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Ceyhun Atuf Kansu Caddesi, Balgat, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9125,
-      "lng": 32.8632
+      "lat": 39.895948,
+      "lng": 32.817543
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 00:00-24:00",
     "score": 90,
     "badges": ["editor-secimi", "mahalle-favorisi"],
     "features": {
@@ -366,13 +397,13 @@
       "lateNight": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20Y%C4%B1ld%C4%B1z%20Aspava%20Tunus%20%2F%20Bestekar%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Y%C4%B1ld%C4%B1z%20Aspava%20Ceyhun%20Atuf%20Kansu%20Caddesi%2C%20Balgat%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
     "id": "gulcimen-aspava-esat",
     "city": "ankara",
-    "name": "Gülçimen Aspava",
+    "name": "Meşhur Gülçimen Aspava Esat",
     "slug": "gulcimen-aspava-esat",
     "sources": [
       {
@@ -380,28 +411,33 @@
         "externalId": "gulcimen-aspava-esat",
         "url": "https://www.google.com/maps/search/?api=1&query=G%C3%BCl%C3%A7imen%20Aspava%20Tunus%20%2F%20Bestekar%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/9599039242",
+        "url": "https://www.openstreetmap.org/node/9599039242",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["grup-uygun", "gece-acik", "alkolsuz"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Aspava", "Kebap", "Gece Açık"],
-    "summary": "Gece yarısı sonrası bile sıcak soslu dürüm, patates ve salata şöleni.",
+    "summary": "Esat’ta soslu dürüm, patates ve ikramlarıyla klasik aspava.",
     "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Esat Cad. Küçükesat, Çankaya/Ankara",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Esat Cd. No:110, Tunalı / Kavaklıdere, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9121,
-      "lng": 32.8639
+      "lat": 39.906493,
+      "lng": 32.86658
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 00:00-24:00",
     "score": 89,
     "badges": ["mahalle-favorisi"],
     "features": {
@@ -409,7 +445,7 @@
       "lateNight": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%BCl%C3%A7imen%20Aspava%20Tunus%20%2F%20Bestekar%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20G%C3%BCl%C3%A7imen%20Aspava%20Esat%20Esat%20Cd.%20No%3A110%2C%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -427,8 +463,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["aile-dostu", "grup-uygun", "ekonomik"],
     "verified": true,
     "kind": "place",
@@ -446,7 +482,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 11:00-22:30",
     "score": 86,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tavasl%C4%B1%20Pide%20Bah%C3%A7elievler%20Bah%C3%A7elievler%20Ankara"
@@ -467,31 +503,30 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["misafir-icin", "aile-dostu", "date-uygun"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Kebap", "Beyti", "Türk Mutfağı"],
-    "summary": "Misafir ağırlamak için kusursuz servis, nefis beyti sarma ve künefe.",
+    "summary": "Geniş kebap seçeneği ve bahçesi olan köklü restoran; fıstıklı kebabıyla bilinir.",
     "district": "Çankaya",
     "neighborhood": "tunali-kavaklidere",
     "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Güniz Sok. Kavaklıdere, Çankaya/Ankara",
+    "address": "Güniz Sokak No:48, Kavaklıdere, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9038,
-      "lng": 32.8628
+      "lat": 39.90516,
+      "lng": 32.8618
     },
     "priceLevel": 3,
-    "openingHours": "Mo-Su 11:30-23:00",
     "score": 92,
     "badges": ["editor-secimi"],
     "features": {
       "kids": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hac%C4%B1%20Arif%20Bey%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hac%C4%B1%20Arif%20Bey%20G%C3%BCniz%20Sokak%20No%3A48%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -505,11 +540,17 @@
         "externalId": "trilye-restoran-gop",
         "url": "https://www.google.com/maps/search/?api=1&query=Trilye%20Restoran%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "trilye-restaurant",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/trilye-restaurant",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["romantik", "date-uygun", "misafir-icin", "alkollu", "bahce-teras"],
     "verified": true,
@@ -520,28 +561,28 @@
     "district": "Çankaya",
     "neighborhood": "gop-filistin",
     "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Kuleli Sok. Gaziosmanpaşa, Çankaya/Ankara",
+    "address": "Kuleli Cad. No:32, Gaziosmanpaşa, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8942,
-      "lng": 32.8748
+      "lat": 39.8949,
+      "lng": 32.87197
     },
     "priceLevel": 4,
-    "openingHours": "Mo-Su 12:00-23:30",
+    "openingHours": "Mo-Su 12:00-00:00",
     "score": 95,
-    "badges": ["editor-secimi"],
+    "badges": ["michelin", "editor-secimi"],
     "features": {
       "outdoor": true,
       "parking": true,
       "alcohol": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Trilye%20Restoran%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Trilye%20Restoran%20Kuleli%20Cad.%20No%3A32%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
     "id": "kalabur-balik-ayranci",
     "city": "ankara",
-    "name": "Kalabur Balık & Meze",
+    "name": "Kalbur Balık",
     "slug": "kalabur-balik-ayranci",
     "sources": [
       {
@@ -549,35 +590,40 @@
         "externalId": "kalabur-balik-ayranci",
         "url": "https://www.google.com/maps/search/?api=1&query=Kalabur%20Bal%C4%B1k%20%26%20Meze%20Ayranc%C4%B1%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "oggusto",
+        "externalId": "kalbur-balik",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "alkollu"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Balık", "Meze"],
-    "summary": "Ayrancı’da samimi atmosfer, taze mevsim balıkları ve soğuk mezeler.",
+    "summary": "1990’dan beri açık balık restoranı.",
     "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Güvenevler / Ayrancı, Çankaya/Ankara",
+    "neighborhood": "oran",
+    "neighborhoodLabel": "Oran",
+    "address": "Oran Çarşı Merkezi, Rafet Canıtez Cad. No:23/24, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8981,
-      "lng": 32.8589
+      "lat": 39.84661,
+      "lng": 32.82261
     },
     "priceLevel": 3,
-    "openingHours": "Tu-Su 12:00-23:30",
     "score": 88,
-    "badges": ["gizli-cevher"],
+    "badges": [],
     "features": {
       "alcohol": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kalabur%20Bal%C4%B1k%20%26%20Meze%20Ayranc%C4%B1%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kalbur%20Bal%C4%B1k%20Oran%20%C3%87ar%C5%9F%C4%B1%20Merkezi%2C%20Rafet%20Can%C4%B1tez%20Cad.%20No%3A23%2F24%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -595,8 +641,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["aile-dostu", "ekonomik", "alkolsuz"],
     "verified": true,
     "kind": "place",
@@ -614,7 +660,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 11:00-21:00",
     "score": 87,
-    "badges": ["gizli-cevher", "mahalle-favorisi"],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Ev%20Mant%C4%B1s%C4%B1%20%26%20%C3%87ib%C3%B6rek%20Ayranc%C4%B1%20Ankara"
@@ -666,7 +712,7 @@
   {
     "id": "luigia-pizzeria-gop",
     "city": "ankara",
-    "name": "Mozz & Odun Fırını Pizza",
+    "name": "MOZZ.",
     "slug": "luigia-pizzeria-gop",
     "sources": [
       {
@@ -674,28 +720,33 @@
         "externalId": "luigia-pizzeria-gop",
         "url": "https://www.google.com/maps/search/?api=1&query=Mozz%20%26%20Odun%20F%C4%B1r%C4%B1n%C4%B1%20Pizza%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "oggusto",
+        "externalId": "mozz",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["date-uygun", "romantik", "grup-uygun", "alkollu"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Pizza", "İtalyan"],
-    "summary": "Ekşi mayalı Napoli usulü odun fırını pizzalar ve tiramisu; keyifli date ortamı.",
+    "summary": "Kabarık kenarlı geniş pizzalar ve salatalar.",
     "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Filistin Cad. Gaziosmanpaşa, Çankaya/Ankara",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Beştepe, Yaşam Cad. No:7/H, Yenimahalle/Ankara",
     "geo": {
-      "lat": 39.8951,
-      "lng": 32.8698
+      "lat": 39.91396,
+      "lng": 32.8056
     },
     "priceLevel": 3,
-    "openingHours": "Mo-Su 12:00-23:00",
     "score": 91,
     "badges": ["editor-secimi"],
     "features": {
@@ -703,7 +754,7 @@
       "alcohol": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mozz%20%26%20Odun%20F%C4%B1r%C4%B1n%C4%B1%20Pizza%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=MOZZ.%20Be%C5%9Ftepe%2C%20Ya%C5%9Fam%20Cad.%20No%3A7%2FH%2C%20Yenimahalle%2FAnkara"
     }
   },
   {
@@ -789,7 +840,7 @@
   {
     "id": "unique-burger-cayyolu",
     "city": "ankara",
-    "name": "Unique Burger Çayyolu",
+    "name": "Unique Burgers",
     "slug": "unique-burger-cayyolu",
     "sources": [
       {
@@ -797,41 +848,46 @@
         "externalId": "unique-burger-cayyolu",
         "url": "https://www.google.com/maps/search/?api=1&query=Unique%20Burger%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14230105747",
+        "url": "https://www.openstreetmap.org/node/14230105747",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["grup-uygun", "date-uygun", "otopark"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Burger"],
-    "summary": "Sulu smash burgerleri ve ev yapımı soslarıyla Çayyolu’nun en sevilen burgercisi.",
+    "summary": "Bahçelievler çevresinin öne çıkan burgercilerinden.",
     "district": "Çankaya",
-    "neighborhood": "cayyolu-umitkoy",
-    "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "Alacaatlı / Park Caddesi, Çayyolu, Çankaya/Ankara",
+    "neighborhood": "anittepe",
+    "neighborhoodLabel": "Anıttepe",
+    "address": "Anıttepe, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8911,
-      "lng": 32.6995
+      "lat": 39.93116,
+      "lng": 32.826636
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 12:00-23:00",
     "score": 89,
     "badges": ["mahalle-favorisi"],
     "features": {
       "parking": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Unique%20Burger%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Unique%20Burgers%20An%C4%B1ttepe%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
     "id": "quick-china-gop",
     "city": "ankara",
-    "name": "Quick China & Sushi",
+    "name": "Quick China",
     "slug": "quick-china-gop",
     "sources": [
       {
@@ -839,28 +895,39 @@
         "externalId": "quick-china-gop",
         "url": "https://www.google.com/maps/search/?api=1&query=Quick%20China%20%26%20Sushi%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/60582768",
+        "url": "https://www.openstreetmap.org/node/60582768",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "oggusto",
+        "externalId": "quick-china",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "bahce-teras", "alkollu"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Uzak Doğu", "Sushi", "Ramen"],
-    "summary": "Ankara’nın klasik Uzak Doğu ve sushi adresi; sıcak bahçe ve paylaşmalık tabaklar.",
+    "summary": "Çin, Japon ve Tayland yemeklerini bir arada sunan köklü Ankara restoranı.",
     "district": "Çankaya",
     "neighborhood": "gop-filistin",
     "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Uğur Mumcu Cad. Gaziosmanpaşa, Çankaya/Ankara",
+    "address": "Gaziosmanpaşa / Filistin, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8924,
-      "lng": 32.8725
+      "lat": 39.895932,
+      "lng": 32.87803
     },
     "priceLevel": 3,
-    "openingHours": "Mo-Su 12:00-23:00",
     "score": 89,
     "badges": ["editor-secimi"],
     "features": {
@@ -868,7 +935,8 @@
       "alcohol": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Quick%20China%20%26%20Sushi%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Quick%20China%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://www.quickchina.com.tr/"
     }
   },
   {
@@ -886,8 +954,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["date-uygun", "yagmurlu-gun", "tek-basina"],
     "verified": true,
     "kind": "place",
@@ -905,7 +973,7 @@
     "priceLevel": 3,
     "openingHours": "Tu-Su 12:30-22:30",
     "score": 88,
-    "badges": ["gizli-cevher"],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Uzak%20Do%C4%9Fu%20Ramen%20%26%20Bao%20Evi%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
@@ -914,7 +982,7 @@
   {
     "id": "vegan-dukkan-kizilay",
     "city": "ankara",
-    "name": "Veganka Mutfak",
+    "name": "Veganka",
     "slug": "vegan-dukkan-kizilay",
     "sources": [
       {
@@ -922,28 +990,33 @@
         "externalId": "vegan-dukkan-kizilay",
         "url": "https://www.google.com/maps/search/?api=1&query=Veganka%20Mutfak%20K%C4%B1z%C4%B1lay%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/6821713284",
+        "url": "https://www.openstreetmap.org/node/6821713284",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["ekonomik", "tek-basina", "alkolsuz", "evcil-hayvan"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Vegan", "Vejetaryen", "Ev Yemeği"],
-    "summary": "Tamamen bitkisel ev yemekleri, vegan lahmacun, iskender ve tatlılar.",
+    "summary": "Tamamen bitkisel yemekler yapan vegan mutfak.",
     "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Konur 2 Sok. Kızılay, Çankaya/Ankara",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus / Bestekar, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9182,
-      "lng": 32.8565
+      "lat": 39.910768,
+      "lng": 32.85841
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 11:30-21:30",
     "score": 89,
     "badges": ["gizli-cevher", "editor-secimi"],
     "features": {
@@ -951,13 +1024,13 @@
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Veganka%20Mutfak%20K%C4%B1z%C4%B1lay%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Veganka%20Tunus%20%2F%20Bestekar%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
     "id": "cafemiz-gop",
     "city": "ankara",
-    "name": "Cafemiz Bahçe & Brunch",
+    "name": "Cafemiz",
     "slug": "cafemiz-gop",
     "sources": [
       {
@@ -965,28 +1038,39 @@
         "externalId": "cafemiz-gop",
         "url": "https://www.google.com/maps/search/?api=1&query=Cafemiz%20Bah%C3%A7e%20%26%20Brunch%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/310402861",
+        "url": "https://www.openstreetmap.org/node/310402861",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yemek-com",
+        "externalId": "cafemiz",
+        "url": "https://yemek.com/ankara-mekanlari/",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["date-uygun", "romantik", "bahce-teras", "alkollu"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Kahvaltı", "Brunch", "Bistro"],
-    "summary": "Yemyeşil iç avlusu, cam serası ve özenli hafta sonu brunch tabaklarıyla GOP klasiği.",
+    "summary": "Arjantin Caddesi’nde bahçeli kafe; kahvaltı ve salatalarıyla biliniyor.",
     "district": "Çankaya",
     "neighborhood": "gop-filistin",
     "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Arjantin Cad. Gaziosmanpaşa, Çankaya/Ankara",
+    "address": "Gaziosmanpaşa, Arjantin Cad. No:19/1, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8962,
-      "lng": 32.8689
+      "lat": 39.897921,
+      "lng": 32.865783
     },
     "priceLevel": 3,
-    "openingHours": "Mo-Su 09:00-23:30",
     "score": 91,
     "badges": ["editor-secimi"],
     "features": {
@@ -994,7 +1078,7 @@
       "alcohol": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafemiz%20Bah%C3%A7e%20%26%20Brunch%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafemiz%20Gaziosmanpa%C5%9Fa%2C%20Arjantin%20Cad.%20No%3A19%2F1%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -1012,8 +1096,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["aile-dostu", "grup-uygun", "bahce-teras", "otopark"],
     "verified": true,
     "kind": "place",
@@ -1031,7 +1115,7 @@
     "priceLevel": 3,
     "openingHours": "Mo-Su 08:30-16:00",
     "score": 88,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true,
       "parking": true,
@@ -1056,8 +1140,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["aile-dostu", "bahce-teras", "otopark", "alkolsuz"],
     "verified": true,
     "kind": "place",
@@ -1075,7 +1159,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 08:30-17:00",
     "score": 86,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true,
       "parking": true
@@ -1099,8 +1183,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["romantik", "date-uygun", "misafir-icin", "manzarali", "alkollu"],
     "verified": true,
     "kind": "place",
@@ -1118,7 +1202,7 @@
     "priceLevel": 4,
     "openingHours": "Mo-Su 12:00-23:30",
     "score": 92,
-    "badges": ["editor-secimi"],
+    "badges": [],
     "features": {
       "alcohol": true
     },
@@ -1129,7 +1213,7 @@
   {
     "id": "kokorecci-haci-aoc",
     "city": "ankara",
-    "name": "AOÇ Kömürde Kokoreç",
+    "name": "Çiftlik Kokoreç",
     "slug": "kokorecci-haci-aoc",
     "sources": [
       {
@@ -1137,28 +1221,33 @@
         "externalId": "kokorecci-haci-aoc",
         "url": "https://www.google.com/maps/search/?api=1&query=AO%C3%87%20K%C3%B6m%C3%BCrde%20Kokore%C3%A7%20Bah%C3%A7elievler%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "oggusto",
+        "externalId": "ciftlik-kokorec",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["gece-acik", "grup-uygun", "ekonomik", "misafir-icin", "otopark"],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": ["Kokoreç", "Sokak Lezzeti", "Gece Açık"],
-    "summary": "Ankara’nın tartışmasız gece ritüeli: kömür ateşinde çıtır kokoreç ve köpüklü ayran.",
+    "summary": "Atatürk Orman Çiftliği’nin kömürde kokoreç klasiği.",
     "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Atatürk Orman Çiftliği, Yenimahalle/Ankara",
+    "neighborhood": "anittepe",
+    "neighborhoodLabel": "Anıttepe",
+    "address": "Gazi, Silahtar Cad. No:117, Yenimahalle/Ankara",
     "geo": {
-      "lat": 39.9368,
-      "lng": 32.8015
+      "lat": 39.94074,
+      "lng": 32.80236
     },
     "priceLevel": 1,
-    "openingHours": "Mo-Su 12:00-04:00",
     "score": 91,
     "badges": ["editor-secimi", "mahalle-favorisi"],
     "features": {
@@ -1167,7 +1256,7 @@
       "lateNight": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=AO%C3%87%20K%C3%B6m%C3%BCrde%20Kokore%C3%A7%20Bah%C3%A7elievler%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87iftlik%20Kokore%C3%A7%20Gazi%2C%20Silahtar%20Cad.%20No%3A117%2C%20Yenimahalle%2FAnkara"
     }
   },
   {
@@ -1185,8 +1274,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["gece-acik", "ekonomik", "grup-uygun", "alkolsuz"],
     "verified": true,
     "kind": "place",
@@ -1204,7 +1293,7 @@
     "priceLevel": 1,
     "openingHours": "Mo-Su 00:00-24:00",
     "score": 87,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "alcohol": false,
       "lateNight": true
@@ -1256,7 +1345,7 @@
   {
     "id": "liva-pastanesi-cayyolu",
     "city": "ankara",
-    "name": "Liva Pastanesi Çayyolu",
+    "name": "Liva Pastanesi Ümitköy",
     "slug": "liva-pastanesi-cayyolu",
     "sources": [
       {
@@ -1264,11 +1353,17 @@
         "externalId": "liva-pastanesi-cayyolu",
         "url": "https://www.google.com/maps/search/?api=1&query=Liva%20Pastanesi%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/2387214815",
+        "url": "https://www.openstreetmap.org/node/2387214815",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["aile-dostu", "grup-uygun", "otopark"],
     "verified": true,
@@ -1279,13 +1374,12 @@
     "district": "Çankaya",
     "neighborhood": "cayyolu-umitkoy",
     "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "Ümitköy / Çayyolu, Çankaya/Ankara",
+    "address": "Çayyolu / Ümitköy, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8955,
-      "lng": 32.7031
+      "lat": 39.893248,
+      "lng": 32.702308
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 07:30-23:30",
     "score": 86,
     "badges": ["mahalle-favorisi"],
     "features": {
@@ -1293,7 +1387,7 @@
       "kids": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Liva%20Pastanesi%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Liva%20Pastanesi%20%C3%9Cmitk%C3%B6y%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -1311,8 +1405,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["aile-dostu", "grup-uygun", "alkolsuz"],
     "verified": true,
     "kind": "place",
@@ -1330,7 +1424,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 09:00-23:30",
     "score": 88,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Antep%20Baklava%20%26%20Katmer%20Ustas%C4%B1%20Bah%C3%A7elievler%20Ankara"
@@ -1351,8 +1445,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["date-uygun", "tek-basina", "sessiz-calisma"],
     "verified": true,
     "kind": "place",
@@ -1370,7 +1464,7 @@
     "priceLevel": 2,
     "openingHours": "Tu-Su 08:00-19:30",
     "score": 89,
-    "badges": ["gizli-cevher"],
+    "badges": [],
     "features": {
       "outdoor": true,
       "wifi": true
@@ -1394,8 +1488,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["aile-dostu", "ekonomik", "alkolsuz"],
     "verified": true,
     "kind": "place",
@@ -1413,7 +1507,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 11:00-22:30",
     "score": 85,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Dikmen%20Ta%C5%9F%20F%C4%B1r%C4%B1n%20%26%20Pide%20Dikmen%20Ankara"
@@ -1434,8 +1528,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["aile-dostu", "grup-uygun", "ekonomik", "otopark"],
     "verified": true,
     "kind": "place",
@@ -1453,7 +1547,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 11:00-22:00",
     "score": 87,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "parking": true,
       "kids": true
@@ -1477,8 +1571,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["aile-dostu", "manzarali", "bahce-teras", "otopark"],
     "verified": true,
     "kind": "place",
@@ -1496,7 +1590,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 09:00-23:00",
     "score": 85,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true,
       "parking": true,
@@ -1521,8 +1615,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["aile-dostu", "manzarali", "bahce-teras", "otopark"],
     "verified": true,
     "kind": "place",
@@ -1540,7 +1634,7 @@
     "priceLevel": 3,
     "openingHours": "Mo-Su 09:00-23:00",
     "score": 87,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true,
       "parking": true
@@ -1564,8 +1658,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["date-uygun", "grup-uygun", "otopark", "alkollu"],
     "verified": true,
     "kind": "place",
@@ -1583,7 +1677,7 @@
     "priceLevel": 3,
     "openingHours": "Mo-Su 11:00-23:30",
     "score": 87,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "parking": true,
       "alcohol": true
@@ -1607,8 +1701,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["misafir-icin", "aile-dostu", "ekonomik", "bahce-teras"],
     "verified": true,
     "kind": "place",
@@ -1626,7 +1720,7 @@
     "priceLevel": 1,
     "openingHours": "Mo-Su 09:30-21:30",
     "score": 86,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true,
       "alcohol": false
@@ -1650,8 +1744,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["ekonomik", "grup-uygun", "gece-acik"],
     "verified": true,
     "kind": "place",
@@ -1669,7 +1763,7 @@
     "priceLevel": 1,
     "openingHours": "Mo-Su 11:00-01:00",
     "score": 86,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "lateNight": true
     },
@@ -1692,8 +1786,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["date-uygun", "grup-uygun", "tek-basina"],
     "verified": true,
     "kind": "place",
@@ -1711,7 +1805,7 @@
     "priceLevel": 2,
     "openingHours": "Tu-Su 12:00-22:30",
     "score": 88,
-    "badges": ["gizli-cevher"],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Seoul%20Sokak%20Mutfa%C4%9F%C4%B1%20Tunal%C4%B1%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
@@ -1732,8 +1826,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["ekonomik", "tek-basina", "alkolsuz"],
     "verified": true,
     "kind": "place",
@@ -1751,7 +1845,7 @@
     "priceLevel": 1,
     "openingHours": "Mo-Sa 11:00-17:30",
     "score": 87,
-    "badges": ["gizli-cevher", "mahalle-favorisi"],
+    "badges": [],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20G%C3%BCven%20Ev%20Yemekleri%20Ayranc%C4%B1%20Ankara"
@@ -1760,7 +1854,7 @@
   {
     "id": "paper-roasting-coffee-tunali",
     "city": "ankara",
-    "name": "Paper Roasting Coffee",
+    "name": "Paper Roasting Coffee & Chocolate",
     "slug": "paper-roasting-coffee-tunali",
     "sources": [
       {
@@ -1768,28 +1862,33 @@
         "externalId": "paper-roasting-coffee-tunali",
         "url": "https://www.google.com/maps/search/?api=1&query=Paper%20Roasting%20Coffee%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14379185467",
+        "url": "https://www.openstreetmap.org/node/14379185467",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["sessiz-calisma", "tek-basina", "date-uygun", "evcil-hayvan"],
     "verified": true,
     "kind": "place",
     "category": "kahve",
     "subcategories": ["3. Dalga Kahve", "Çalışma Kafesi"],
-    "summary": "Kendi kavurduğu nitelikli çekirdekler, V60 demlemeleri ve sakin çalışma masaları.",
+    "summary": "Kendi kavurduğu çekirdekle demleme kahve ve çikolata.",
     "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Bestekar / Kavaklıdere, Çankaya/Ankara",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bahçelievler, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9058,
-      "lng": 32.8612
+      "lat": 39.916914,
+      "lng": 32.817083
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 08:30-23:00",
     "score": 92,
     "badges": ["editor-secimi"],
     "features": {
@@ -1798,7 +1897,7 @@
       "workFriendly": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Paper%20Roasting%20Coffee%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Paper%20Roasting%20Coffee%20%26%20Chocolate%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -1816,8 +1915,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["sessiz-calisma", "tek-basina", "bahce-teras", "evcil-hayvan"],
     "verified": true,
     "kind": "place",
@@ -1835,7 +1934,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 08:30-22:00",
     "score": 90,
-    "badges": ["gizli-cevher", "mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true,
       "pets": true,
@@ -1861,8 +1960,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["sessiz-calisma", "tek-basina", "ekonomik", "yagmurlu-gun"],
     "verified": true,
     "kind": "place",
@@ -1880,7 +1979,7 @@
     "priceLevel": 1,
     "openingHours": "Mo-Su 09:00-22:30",
     "score": 88,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "wifi": true,
       "workFriendly": true
@@ -1904,8 +2003,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["date-uygun", "sessiz-calisma", "bahce-teras"],
     "verified": true,
     "kind": "place",
@@ -1923,7 +2022,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 09:00-23:30",
     "score": 89,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true,
       "wifi": true,
@@ -1936,7 +2035,7 @@
   {
     "id": "rispetto-coffee-tunali",
     "city": "ankara",
-    "name": "Rispetto Coffee Co.",
+    "name": "Rispetto Coffee",
     "slug": "rispetto-coffee-tunali",
     "sources": [
       {
@@ -1944,28 +2043,33 @@
         "externalId": "rispetto-coffee-tunali",
         "url": "https://www.google.com/maps/search/?api=1&query=Rispetto%20Coffee%20Co.%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14007069263",
+        "url": "https://www.openstreetmap.org/node/14007069263",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["sessiz-calisma", "date-uygun", "tek-basina"],
     "verified": true,
     "kind": "place",
     "category": "kahve",
     "subcategories": ["3. Dalga Kahve", "Çalışma Kafesi"],
-    "summary": "Modern iç mekan, istikrarlı flat white ve Kuğulu yakınında keyifli buluşma durağı.",
+    "summary": "Nitelikli kahve yapan Bahçelievler kafesi.",
     "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Tunalı Hilmi / Büklüm, Çankaya/Ankara",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bahçelievler, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9039,
-      "lng": 32.8615
+      "lat": 39.922997,
+      "lng": 32.825035
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 08:30-23:00",
     "score": 90,
     "badges": ["editor-secimi"],
     "features": {
@@ -1973,7 +2077,7 @@
       "workFriendly": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rispetto%20Coffee%20Co.%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rispetto%20Coffee%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -1991,8 +2095,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["date-uygun", "tek-basina", "bahce-teras"],
     "verified": true,
     "kind": "place",
@@ -2010,7 +2114,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 08:30-22:30",
     "score": 89,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true,
       "wifi": true
@@ -2034,8 +2138,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["misafir-icin", "date-uygun", "ekonomik", "bahce-teras"],
     "verified": true,
     "kind": "place",
@@ -2053,7 +2157,7 @@
     "priceLevel": 1,
     "openingHours": "Mo-Su 10:00-23:00",
     "score": 88,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true
     },
@@ -2118,8 +2222,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["sessiz-calisma", "bahce-teras", "otopark", "evcil-hayvan"],
     "verified": true,
     "kind": "place",
@@ -2137,7 +2241,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 08:30-23:30",
     "score": 89,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true,
       "parking": true,
@@ -2164,8 +2268,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["sessiz-calisma", "tek-basina", "yagmurlu-gun"],
     "verified": true,
     "kind": "place",
@@ -2183,7 +2287,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 09:00-22:00",
     "score": 88,
-    "badges": ["gizli-cevher"],
+    "badges": [],
     "features": {
       "wifi": true,
       "workFriendly": true
@@ -2207,8 +2311,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["manzarali", "date-uygun", "romantik", "misafir-icin"],
     "verified": true,
     "kind": "place",
@@ -2226,7 +2330,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 10:00-22:00",
     "score": 90,
-    "badges": ["editor-secimi", "gizli-cevher"],
+    "badges": [],
     "features": {
       "outdoor": true
     },
@@ -2249,8 +2353,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["sessiz-calisma", "tek-basina", "otopark"],
     "verified": true,
     "kind": "place",
@@ -2268,7 +2372,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 08:00-23:00",
     "score": 87,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "parking": true,
       "wifi": true,
@@ -2293,8 +2397,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["manzarali", "ekonomik", "bahce-teras"],
     "verified": true,
     "kind": "place",
@@ -2312,7 +2416,7 @@
     "priceLevel": 1,
     "openingHours": "Mo-Su 09:00-23:30",
     "score": 85,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true
     },
@@ -2335,8 +2439,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["date-uygun", "romantik", "yagmurlu-gun", "tek-basina"],
     "verified": true,
     "kind": "place",
@@ -2354,7 +2458,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 10:00-23:00",
     "score": 90,
-    "badges": ["gizli-cevher"],
+    "badges": [],
     "features": {
       "wifi": true
     },
@@ -2408,7 +2512,7 @@
   {
     "id": "6-45-kk-ankara",
     "city": "ankara",
-    "name": "6:45 Kaybedenler Kulübü",
+    "name": "6:45 Tunus",
     "slug": "6-45-kk-ankara",
     "sources": [
       {
@@ -2416,11 +2520,17 @@
         "externalId": "6-45-kk-ankara",
         "url": "https://www.google.com/maps/search/?api=1&query=6%3A45%20Kaybedenler%20Kul%C3%BCb%C3%BC%20Tunus%20%2F%20Bestekar%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13474620650",
+        "url": "https://www.openstreetmap.org/node/13474620650",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["canli-muzik", "grup-uygun", "gece-acik", "alkollu"],
     "verified": true,
@@ -2429,15 +2539,14 @@
     "subcategories": ["Canlı Müzik", "Bar", "Alternatif"],
     "summary": "Tunus’ta canlı gruplar, DJ performansları ve sabaha yakın süren Ankara gece enerjisi.",
     "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Tunus Cad. Kavaklıdere, Çankaya/Ankara",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Tunalı / Kavaklıdere, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9096,
-      "lng": 32.8591
+      "lat": 39.905915,
+      "lng": 32.858383
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 19:00-04:00",
     "score": 91,
     "badges": ["editor-secimi"],
     "features": {
@@ -2445,7 +2554,7 @@
       "lateNight": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=6%3A45%20Kaybedenler%20Kul%C3%BCb%C3%BC%20Tunus%20%2F%20Bestekar%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=6%3A45%20Tunus%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -2765,7 +2874,7 @@
   {
     "id": "last-penny-pub-tunali",
     "city": "ankara",
-    "name": "Last Penny Pub",
+    "name": "Last Penny Büklüm",
     "slug": "last-penny-pub-tunali",
     "sources": [
       {
@@ -2773,11 +2882,17 @@
         "externalId": "last-penny-pub-tunali",
         "url": "https://www.google.com/maps/search/?api=1&query=Last%20Penny%20Pub%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/7212639285",
+        "url": "https://www.openstreetmap.org/node/7212639285",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["grup-uygun", "date-uygun", "alkollu", "gece-acik"],
     "verified": true,
@@ -2786,15 +2901,14 @@
     "subcategories": ["Pub & Bira", "Bistro"],
     "summary": "Geniş fıçı ve craft bira seçkisi, rahat ahşap atmosfer ve arkadaş grubu buluşma klasiği.",
     "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Büklüm Sok. Kavaklıdere, Çankaya/Ankara",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus / Bestekar, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9065,
-      "lng": 32.8618
+      "lat": 39.909491,
+      "lng": 32.859846
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 14:00-02:00",
     "score": 90,
     "badges": ["mahalle-favorisi"],
     "features": {
@@ -2803,7 +2917,7 @@
       "lateNight": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Last%20Penny%20Pub%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Last%20Penny%20B%C3%BCkl%C3%BCm%20Tunus%20%2F%20Bestekar%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -2821,8 +2935,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["grup-uygun", "bahce-teras", "alkollu", "ekonomik"],
     "verified": true,
     "kind": "place",
@@ -2840,7 +2954,7 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 13:00-01:30",
     "score": 87,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true,
       "alcohol": true
@@ -2864,8 +2978,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["date-uygun", "romantik", "alkollu", "gece-acik"],
     "verified": true,
     "kind": "place",
@@ -2883,7 +2997,7 @@
     "priceLevel": 3,
     "openingHours": "Mo-Su 17:00-02:00",
     "score": 91,
-    "badges": ["editor-secimi"],
+    "badges": [],
     "features": {
       "alcohol": true,
       "lateNight": true
@@ -2907,8 +3021,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["grup-uygun", "misafir-icin", "alkollu"],
     "verified": true,
     "kind": "place",
@@ -2926,7 +3040,7 @@
     "priceLevel": 3,
     "openingHours": "Mo-Sa 12:00-00:00",
     "score": 91,
-    "badges": ["editor-secimi", "gizli-cevher"],
+    "badges": [],
     "features": {
       "alcohol": true
     },
@@ -2949,8 +3063,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["date-uygun", "grup-uygun", "alkollu", "bahce-teras"],
     "verified": true,
     "kind": "place",
@@ -2968,7 +3082,7 @@
     "priceLevel": 3,
     "openingHours": "Tu-Su 16:00-00:30",
     "score": 89,
-    "badges": ["gizli-cevher", "mahalle-favorisi"],
+    "badges": [],
     "features": {
       "outdoor": true,
       "alcohol": true
@@ -2992,8 +3106,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["romantik", "date-uygun", "alkollu", "yagmurlu-gun"],
     "verified": true,
     "kind": "place",
@@ -3011,7 +3125,7 @@
     "priceLevel": 3,
     "openingHours": "Tu-Su 17:00-00:30",
     "score": 90,
-    "badges": ["gizli-cevher"],
+    "badges": [],
     "features": {
       "alcohol": true
     },
@@ -3034,8 +3148,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
-    "status": "active",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "closed",
     "tags": ["grup-uygun", "canli-muzik", "alkollu", "otopark"],
     "verified": true,
     "kind": "place",
@@ -3053,7 +3167,7 @@
     "priceLevel": 3,
     "openingHours": "Mo-Su 15:00-02:00",
     "score": 88,
-    "badges": ["mahalle-favorisi"],
+    "badges": [],
     "features": {
       "parking": true,
       "alcohol": true,

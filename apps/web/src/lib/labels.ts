@@ -40,6 +40,7 @@ export const BADGE_LABELS: Record<
   string,
   { label: string; variant: 'accent' | 'gem' | 'new' | 'free' | 'neutral' }
 > = {
+  michelin: { label: 'Michelin Rehberi', variant: 'accent' },
   'editor-secimi': { label: 'Editör Seçimi', variant: 'accent' },
   'gizli-cevher': { label: 'Gizli Cevher', variant: 'gem' },
   'mahalle-favorisi': { label: 'Mahalle Favorisi', variant: 'neutral' },

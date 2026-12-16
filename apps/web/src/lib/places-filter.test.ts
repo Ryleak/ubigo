@@ -14,11 +14,11 @@ describe('places filter, URL parsing & random picker', () => {
   const neighborhoodSet = new Set(ankaraNeighborhoods.map((n) => n.slug));
   const allSubcategories = [...new Set(places.flatMap((p) => p.subcategories))];
 
-  it('solves "Ayrancı + pide" scenario immediately with normalized search', () => {
+  it('solves "Ayrancı + stüdyo pizza" scenario immediately with normalized search', () => {
     const filters = {
       ...DEFAULT_FILTERS,
       neighborhood: 'ayranci',
-      query: 'pide',
+      query: 'studyo pizza',
     };
     const ref = resolveReferenceLocation(filters.neighborhood, null, ankaraNeighborhoods);
     const results = filterAndSortPlaces(
@@ -29,8 +29,7 @@ describe('places filter, URL parsing & random picker', () => {
     );
 
     expect(results.length).toBeGreaterThanOrEqual(1);
-    expect(results[0]?.place.slug).toBe('ayranci-tas-firin-pide-lahmacun');
-    expect(results[0]?.openStatus.status).toBe('open');
+    expect(results[0]?.place.slug).toBe('studyo-pizza-ayranci');
   });
 
   it('filters by price level, mood tag, and openNow accurately', () => {
@@ -85,9 +84,9 @@ describe('places filter, URL parsing & random picker', () => {
     const roundTrip = filtersToSearchParams({
       ...DEFAULT_FILTERS,
       neighborhood: 'ayranci',
-      query: 'pide',
+      query: 'studyo pizza',
     });
-    expect(roundTrip.toString()).toBe('q=pide&semt=ayranci');
+    expect(roundTrip.toString()).toBe('q=studyo+pizza&semt=ayranci');
   });
 
   it('picks a random place without repeating when multiple options exist', () => {

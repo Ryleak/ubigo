@@ -1,5 +1,53 @@
 [
   {
+    "id": "yaylabasi-sirik-kebabi-ortakoy",
+    "city": "ankara",
+    "name": "Yaylabaşı Sırık Kebabı",
+    "slug": "yaylabasi-sirik-kebabi-ortakoy",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "yaylabas%C4%B1-s%C4%B1r%C4%B1k-kebab%C4%B1",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/yaylabas%C4%B1-s%C4%B1r%C4%B1k-kebab%C4%B1",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Türk Mutfağı"
+    ],
+    "summary": "Şehir çıkışında sırık kebabı. Michelin Bib Gourmand listesinde.",
+    "district": "Mamak",
+    "neighborhood": "mamak",
+    "neighborhoodLabel": "Mamak",
+    "address": "19 Mayıs Bulvarı No:224/E, Ortaköy, Mamak/Ankara",
+    "geo": {
+      "lat": 39.93503,
+      "lng": 33.02017
+    },
+    "priceLevel": 1,
+    "score": 95,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yaylaba%C5%9F%C4%B1%20S%C4%B1r%C4%B1k%20Kebab%C4%B1%2019%20May%C4%B1s%20Bulvar%C4%B1%20No%3A224%2FE%2C%20Ortak%C3%B6y%2C%20Mamak%2FAnkara"
+    }
+  },
+  {
     "id": "pasam-simit-cafe-mamak",
     "city": "ankara",
     "name": "Paşam Simit Cafe",
@@ -26,7 +74,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -79,7 +127,7 @@
     ],
     "firstSeen": "2026-12-09T03:00:00Z",
     "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-10T11:14:13.037Z",
+    "updatedAt": "2026-12-15T20:28:41.344Z",
     "status": "active",
     "tags": [
       "date-uygun",

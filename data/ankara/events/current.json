@@ -341,13 +341,10 @@
     "lastSeen": "2026-12-10T06:24:23.681Z",
     "updatedAt": "2026-12-10T06:24:23.681Z",
     "status": "active",
-    "tags": [
-      "tek-basina",
-      "yagmurlu-gun"
-    ],
+    "tags": [],
     "verified": false,
     "kind": "event",
-    "eventType": "sergi",
+    "eventType": "festival",
     "startsAt": "2026-12-04T00:00:00+03:00",
     "endsAt": "2026-12-13T23:59:00+03:00",
     "allDay": true,
@@ -1451,13 +1448,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-10T23:59:00+03:00",
     "sessions": [
       {
@@ -1578,11 +1575,12 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "misafir-icin"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "klasik-muzik",
     "startsAt": "2026-12-11T20:00:00+03:00",
     "sessions": [
       {
@@ -1678,12 +1676,13 @@
     "updatedAt": "2026-12-09T18:06:03.065Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2026-12-11T17:00:00+00:00",
     "sessions": [
       {
@@ -1730,12 +1729,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "dans",
+      "grup-uygun",
+      "gece-acik"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-11T20:00:00+03:00",
     "sessions": [
       {
@@ -2012,13 +2012,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-11T21:00:00+03:00",
     "sessions": [
       {
@@ -2222,13 +2222,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-11T23:59:00+03:00",
     "sessions": [
       {
@@ -2284,14 +2284,11 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin",
       "aile-dostu"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "opera-bale",
+    "eventType": "cocuk",
     "startsAt": "2026-12-12T13:00:00+03:00",
     "sessions": [
       {
@@ -2802,13 +2799,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-12T21:00:00+03:00",
     "sessions": [
       {
@@ -2991,13 +2988,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-12T21:00:00+03:00",
     "sessions": [
       {
@@ -3201,13 +3198,11 @@
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "summary": "Hard techno ve schranz odaklı, konuk DJ ve yerel destek isimleriyle sabaha kadar süren kulüp gecesi.",
     "startsAt": "2026-12-12T23:00:00+03:00",
     "endsAt": "2026-12-13T02:00:00.000Z",
@@ -3273,13 +3268,11 @@
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "summary": "Ankara merkezli bir parti serisinin konuk DJ ağırladığı, sert techno ağırlıklı vitrin gecesi.",
     "startsAt": "2026-12-12T23:00:00+03:00",
     "endsAt": "2026-12-13T02:00:00.000Z",
@@ -3633,13 +3626,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-13T21:00:00+03:00",
     "sessions": [
       {
@@ -4025,12 +4018,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "dans",
+      "grup-uygun",
+      "gece-acik"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-14T20:00:00+03:00",
     "sessions": [
       {
@@ -4133,14 +4127,11 @@
     "updatedAt": "2026-12-09T21:35:10.485Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin",
       "aile-dostu"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "opera-bale",
+    "eventType": "cocuk",
     "startsAt": "2026-12-15T13:00:00+03:00",
     "sessions": [
       {
@@ -4962,12 +4953,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2026-12-15T20:00:00+03:00",
     "sessions": [
       {
@@ -5649,11 +5639,12 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "misafir-icin"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "klasik-muzik",
     "startsAt": "2026-12-16T20:00:00+03:00",
     "sessions": [
       {
@@ -5772,12 +5763,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2026-12-16T17:30:00+00:00",
     "sessions": [
       {
@@ -6347,12 +6339,13 @@
     "updatedAt": "2026-12-09T20:39:40.417Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "tiyatro",
     "startsAt": "2026-12-17T17:30:00+00:00",
     "sessions": [
       {
@@ -6828,13 +6821,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-18T21:00:00+03:00",
     "sessions": [
       {
@@ -6902,13 +6895,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-18T21:00:00+03:00",
     "sessions": [
       {
@@ -7056,13 +7049,11 @@
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "summary": "Berlin kulüp sahnesinden esinlenen techno setleriyle uygun fiyatlı hafta sonu öncesi gecesi.",
     "startsAt": "2026-12-18T23:00:00+03:00",
     "endsAt": "2026-12-19T02:00:00.000Z",
@@ -7233,13 +7224,11 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "aile-dostu"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "cocuk",
     "startsAt": "2026-12-19T14:00:00+03:00",
     "sessions": [
       {
@@ -7339,13 +7328,12 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "tek-basina",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "atolye",
     "startsAt": "2026-12-19T15:00:00+03:00",
     "sessions": [
       {
@@ -7395,13 +7383,11 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "aile-dostu"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "cocuk",
     "startsAt": "2026-12-19T17:00:00+03:00",
     "sessions": [
       {
@@ -7612,12 +7598,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2026-12-19T20:00:00+03:00",
     "sessions": [
       {
@@ -7889,13 +7874,11 @@
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "summary": "Hard techno sahnesinin tanınan isimlerinden birinin solo setiyle cumartesi gecesi.",
     "startsAt": "2026-12-19T23:00:00+03:00",
     "endsAt": "2026-12-20T02:00:00.000Z",
@@ -8066,13 +8049,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
       "date-uygun",
-      "misafir-icin"
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "tiyatro",
     "startsAt": "2026-12-20T13:00:00+03:00",
     "sessions": [
       {
@@ -9786,13 +9769,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-22T21:00:00+03:00",
     "sessions": [
       {
@@ -9969,12 +9952,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2026-12-23T17:30:00+00:00",
     "sessions": [
       {
@@ -10187,13 +10171,10 @@
     "lastSeen": "2026-12-10T06:24:23.681Z",
     "updatedAt": "2026-12-10T06:24:23.681Z",
     "status": "active",
-    "tags": [
-      "tek-basina",
-      "yagmurlu-gun"
-    ],
+    "tags": [],
     "verified": false,
     "kind": "event",
-    "eventType": "atolye",
+    "eventType": "festival",
     "startsAt": "2026-12-24T00:00:00+03:00",
     "endsAt": "2026-12-29T23:59:00+03:00",
     "allDay": true,
@@ -10386,11 +10367,12 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "misafir-icin"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "klasik-muzik",
     "startsAt": "2026-12-24T20:00:00+03:00",
     "sessions": [
       {
@@ -10440,12 +10422,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2026-12-24T17:30:00+00:00",
     "sessions": [
       {
@@ -10603,13 +10586,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-24T21:00:00+03:00",
     "sessions": [
       {
@@ -11067,12 +11050,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "tiyatro",
     "startsAt": "2026-12-25T18:00:00+00:00",
     "sessions": [
       {
@@ -11136,13 +11120,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-25T21:00:00+03:00",
     "sessions": [
       {
@@ -11248,13 +11232,11 @@
     "updatedAt": "2026-12-09T21:35:10.485Z",
     "status": "active",
     "tags": [
-      "ekonomik",
-      "canli-muzik",
-      "date-uygun"
+      "ekonomik"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "festival",
     "startsAt": "2026-12-26T06:00:00+00:00",
     "sessions": [
       {
@@ -11468,13 +11450,11 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "aile-dostu"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "cocuk",
     "startsAt": "2026-12-26T17:00:00+03:00",
     "sessions": [
       {
@@ -11750,13 +11730,11 @@
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "summary": "Konuk DJ ve yerel destek setleriyle yılın son cumartesisine denk gelen techno gecesi.",
     "startsAt": "2026-12-26T23:00:00+03:00",
     "endsAt": "2026-12-27T01:00:00.000Z",
@@ -11928,13 +11906,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-27T21:00:00+03:00",
     "sessions": [
       {
@@ -11984,13 +11962,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-27T21:00:00+03:00",
     "sessions": [
       {
@@ -12238,13 +12216,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-28T21:00:00+03:00",
     "sessions": [
       {
@@ -12700,13 +12678,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-29T21:00:00+03:00",
     "sessions": [
       {
@@ -12929,12 +12907,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "dans",
+      "grup-uygun",
+      "gece-acik"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-31T20:00:00+03:00",
     "sessions": [
       {
@@ -12984,12 +12963,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "dans",
+      "grup-uygun",
+      "gece-acik"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-31T20:00:00+03:00",
     "sessions": [
       {
@@ -13042,13 +13022,11 @@
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "summary": "Melodik house ve indie elektronik setleriyle Kavaklıdere’de yeni yıla girilen kutlama gecesi.",
     "startsAt": "2026-12-31T21:00:00+03:00",
     "endsAt": "2027-01-01T02:00:00.000Z",
@@ -13185,13 +13163,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2027-01-01T21:00:00+03:00",
     "sessions": [
       {
@@ -13242,12 +13220,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2027-01-02T19:00:00+03:00",
     "sessions": [
       {
@@ -13303,13 +13280,13 @@
     "updatedAt": "2026-12-10T06:24:23.681Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2027-01-02T18:00:00+00:00",
     "sessions": [
       {
@@ -13429,12 +13406,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2027-01-03T20:00:00+03:00",
     "sessions": [
       {
@@ -13955,13 +13931,13 @@
     "updatedAt": "2026-12-10T06:24:23.681Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2027-01-08T22:30:00+03:00",
     "sessions": [
       {
@@ -14012,11 +13988,12 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "misafir-icin"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "klasik-muzik",
     "startsAt": "2027-01-09T20:00:00+03:00",
     "sessions": [
       {
@@ -14343,12 +14320,13 @@
     "updatedAt": "2026-12-09T20:39:40.417Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2027-01-10T17:30:00+00:00",
     "sessions": [
       {
@@ -14855,12 +14833,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "tiyatro",
     "startsAt": "2027-01-14T17:00:00+00:00",
     "sessions": [
       {
@@ -14909,12 +14888,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2027-01-14T17:30:00+00:00",
     "sessions": [
       {
@@ -15189,12 +15169,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "tiyatro",
     "startsAt": "2027-01-15T17:00:00+00:00",
     "sessions": [
       {
@@ -15257,13 +15238,11 @@
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "summary": "Hard techno çizgisindeki konuk DJ ile ocak ayının ilk büyük kulüp gecelerinden biri.",
     "startsAt": "2027-01-15T22:00:00+03:00",
     "endsAt": "2027-01-16T02:00:00.000Z",
@@ -15554,12 +15533,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2027-01-17T20:00:00+03:00",
     "sessions": [
       {
@@ -15610,12 +15588,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2027-01-17T20:00:00+03:00",
     "sessions": [
       {
@@ -15777,12 +15754,13 @@
     "updatedAt": "2026-12-09T21:35:10.485Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2027-01-19T17:30:00+00:00",
     "sessions": [
       {
@@ -16409,12 +16387,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2027-01-24T20:00:00+03:00",
     "sessions": [
       {
@@ -16520,12 +16497,13 @@
     "updatedAt": "2026-12-09T20:39:40.417Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "tiyatro",
     "startsAt": "2027-01-25T18:00:00+00:00",
     "sessions": [
       {
@@ -16868,12 +16846,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "tiyatro",
     "startsAt": "2027-01-27T18:00:00+00:00",
     "sessions": [
       {
@@ -17598,11 +17577,12 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "misafir-icin"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "opera-bale",
     "startsAt": "2027-02-04T17:30:00+00:00",
     "sessions": [
       {
@@ -18037,13 +18017,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2027-02-07T21:00:00+03:00",
     "sessions": [
       {

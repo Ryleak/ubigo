@@ -29,6 +29,20 @@ const totalCount = Math.max(catalogManifest.total, explorePlaces.length);
         Ankara'nın tüm ilçelerinde {totalCount.toLocaleString('tr-TR')} yemek, kahve, gece, aktivite
         ve gezilecek yer.
       </p>
+      <p class="mt-1 flex flex-wrap gap-x-5 text-sm">
+        <a
+          href={`${base}/ankara/yemek/`}
+          class="inline-flex min-h-10 items-center font-medium text-[var(--color-accent-ink)] hover:underline"
+        >
+          Yemek yeri bul
+        </a>
+        <a
+          href={`${base}/ankara/gizli-cevherler/`}
+          class="inline-flex min-h-10 items-center font-medium text-[var(--color-accent-ink)] hover:underline"
+        >
+          Gizli cevherler
+        </a>
+      </p>
     </header>
 
     <ExploreApp

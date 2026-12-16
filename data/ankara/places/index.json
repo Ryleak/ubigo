@@ -24,8 +24,7 @@
     "score": 99,
     "badges": [
       "editor-secimi",
-      "ucretsiz",
-      "yeni"
+      "ucretsiz"
     ],
     "tags": [
       "misafir-icin",
@@ -60,8 +59,7 @@
     "openingHours": "Mo-Su 08:30-17:30",
     "score": 98,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "misafir-icin",
@@ -97,8 +95,7 @@
     "openingHours": "Mo-Su 10:00-22:30",
     "score": 97,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "date-uygun",
@@ -110,6 +107,116 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=CSO%20Ada%20Ankara%20Ulus%20Ankara"
+  },
+  {
+    "id": "afitap-meyhane-tunus-tunus-bestekar",
+    "slug": "afitap-meyhane-tunus-tunus-bestekar",
+    "name": "Afitap Meyhane Tunus",
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Meze"
+    ],
+    "summary": "Tunus Caddesi’nde yaratıcı mezeleriyle, rezervasyonsuz yer bulmanın zor olduğu çok konuşulan meyhane.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus Caddesi No:63/B, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9076,
+      "lng": 32.85897
+    },
+    "priceLevel": 3,
+    "score": 96,
+    "badges": [
+      "michelin",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "tags": [
+      "alkollu",
+      "date-uygun",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Afitap%20Meyhane%20Tunus%20Tunus%20Caddesi%20No%3A63%2FB%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "bogazici-lokantasi-ulus",
+    "slug": "bogazici-lokantasi-ulus",
+    "name": "Boğaziçi Lokantası",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Esnaf Lokantası",
+      "Ankara Tava"
+    ],
+    "summary": "Ulus’un köklü lokantası; Ankara tava, kuzu haşlama ve tencere yemekleri için forumların ilk andığı adreslerden.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Denizciler Caddesi No:1/A, Hacı Bayram Mahallesi, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93783,
+      "lng": 32.85912
+    },
+    "priceLevel": 2,
+    "score": 96,
+    "badges": [
+      "michelin",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "tags": [
+      "aile-dostu",
+      "misafir-icin",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bo%C4%9Fazi%C3%A7i%20Lokantas%C4%B1%20Denizciler%20Caddesi%20No%3A1%2FA%2C%20Hac%C4%B1%20Bayram%20Mahallesi%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
+  },
+  {
+    "id": "duveroglu-kebap-balgat",
+    "slug": "duveroglu-kebap-balgat",
+    "name": "Düveroğlu",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Lahmacun",
+      "Kebap",
+      "Pide"
+    ],
+    "summary": "Gaziantep usulü kebap, beyti ve lahmacun; Michelin Bib Gourmand listesinde.",
+    "district": "Çankaya",
+    "neighborhood": "maltepe",
+    "neighborhoodLabel": "Maltepe",
+    "address": "Anıttepe, Gençlik Caddesi No:28/B, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92251,
+      "lng": 32.84295
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 11:30-21:00",
+    "score": 96,
+    "badges": [
+      "michelin",
+      "editor-secimi",
+      "mahalle-favorisi"
+    ],
+    "tags": [
+      "grup-uygun",
+      "aile-dostu",
+      "misafir-icin",
+      "alkolsuz",
+      "otopark"
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%C3%BCvero%C4%9Flu%20An%C4%B1ttepe%2C%20Gen%C3%A7lik%20Caddesi%20No%3A28%2FB%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "buyulu-fener-sinemasi-kizilay",
@@ -135,8 +242,7 @@
     "score": 95,
     "badges": [
       "editor-secimi",
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "date-uygun",
@@ -171,8 +277,7 @@
     "openingHours": "Tu-Su 10:00-18:00",
     "score": 95,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "date-uygun",
@@ -209,8 +314,7 @@
     "score": 95,
     "badges": [
       "editor-secimi",
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "tags": [
       "misafir-icin",
@@ -221,6 +325,174 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Erimtan%20Arkeoloji%20ve%20Sanat%20M%C3%BCzesi%20Ulus%20Ankara"
+  },
+  {
+    "id": "goksu-lokantasi-nenehatun",
+    "slug": "goksu-lokantasi-nenehatun",
+    "name": "Göksu Lokantası Nenehatun",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Esnaf Lokantası",
+      "Türk Mutfağı"
+    ],
+    "summary": "Köklü lokantanın Nenehatun şubesi. Michelin Bib Gourmand listesinde.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Nenehatun Caddesi No:5, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.904593,
+      "lng": 32.867682
+    },
+    "priceLevel": 2,
+    "score": 95,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "tags": [
+      "aile-dostu",
+      "misafir-icin"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%B6ksu%20Lokantas%C4%B1%20Nenehatun%20Nenehatun%20Caddesi%20No%3A5%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "halden-bistro-esat",
+    "slug": "halden-bistro-esat",
+    "name": "Halden Bistro",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Bistro",
+      "Modern Mutfak"
+    ],
+    "summary": "Esat Hali içinde modern bistro. Michelin Bib Gourmand listesinde.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Esat Semt Hali, Bülbülderesi Caddesi No:126/15, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9069,
+      "lng": 32.86804
+    },
+    "priceLevel": 2,
+    "score": 95,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "tags": [
+      "date-uygun",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Halden%20Bistro%20Esat%20Semt%20Hali%2C%20B%C3%BClb%C3%BClderesi%20Caddesi%20No%3A126%2F15%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "kebapci-emin-usta-koyunpazari",
+    "slug": "kebapci-emin-usta-koyunpazari",
+    "name": "Kebapçı Emin Usta",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Türk Mutfağı"
+    ],
+    "summary": "Kale yolunda uygun fiyatlı kebapçı. Michelin Bib Gourmand listesinde.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Koyunpazarı Sokak No:48, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93686,
+      "lng": 32.86397
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 08:30-19:00",
+    "score": 95,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "tags": [
+      "ekonomik",
+      "aile-dostu"
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kebap%C3%A7%C4%B1%20Emin%20Usta%20Koyunpazar%C4%B1%20Sokak%20No%3A48%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
+  },
+  {
+    "id": "mutlu-doner-guvenlik",
+    "slug": "mutlu-doner-guvenlik",
+    "name": "Mutlu Döner",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner",
+      "Türk Mutfağı"
+    ],
+    "summary": "Gündüz açık, uygun fiyatlı dönerci. Michelin Bib Gourmand listesinde.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Güvenlik Caddesi No:59/A, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.904294,
+      "lng": 32.852913
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-We 09:00-17:00; Th-Fr 08:30-17:00; Sa 08:30-18:00",
+    "score": 95,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "tags": [
+      "ekonomik",
+      "tek-basina"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutlu%20D%C3%B6ner%20G%C3%BCvenlik%20Caddesi%20No%3A59%2FA%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "taka-balik-sogutozu",
+    "slug": "taka-balik-sogutozu",
+    "name": "Taka Balık",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık",
+      "Deniz Ürünleri"
+    ],
+    "summary": "Karadeniz usulü balık. Michelin Bib Gourmand listesinde.",
+    "district": "Çankaya",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Ak Plaza, Yaşam Caddesi No:7/4, Söğütözü, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.91379,
+      "lng": 32.80559
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 08:00-22:30",
+    "score": 95,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "tags": [
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Taka%20Bal%C4%B1k%20Ak%20Plaza%2C%20Ya%C5%9Fam%20Caddesi%20No%3A7%2F4%2C%20S%C3%B6%C4%9F%C3%BCt%C3%B6z%C3%BC%2C%20Yenimahalle%2FAnkara"
   },
   {
     "id": "trilye-restoran-gop",
@@ -237,17 +509,17 @@
     "district": "Çankaya",
     "neighborhood": "gop-filistin",
     "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Kuleli Sok. Gaziosmanpaşa, Çankaya/Ankara",
+    "address": "Kuleli Cad. No:32, Gaziosmanpaşa, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8942,
-      "lng": 32.8748
+      "lat": 39.8949,
+      "lng": 32.87197
     },
     "priceLevel": 4,
-    "openingHours": "Mo-Su 12:00-23:30",
+    "openingHours": "Mo-Su 12:00-00:00",
     "score": 95,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "michelin",
+      "editor-secimi"
     ],
     "tags": [
       "romantik",
@@ -259,7 +531,75 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Trilye%20Restoran%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Trilye%20Restoran%20Kuleli%20Cad.%20No%3A32%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "yaylabasi-sirik-kebabi-ortakoy",
+    "slug": "yaylabasi-sirik-kebabi-ortakoy",
+    "name": "Yaylabaşı Sırık Kebabı",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Türk Mutfağı"
+    ],
+    "summary": "Şehir çıkışında sırık kebabı. Michelin Bib Gourmand listesinde.",
+    "district": "Mamak",
+    "neighborhood": "mamak",
+    "neighborhoodLabel": "Mamak",
+    "address": "19 Mayıs Bulvarı No:224/E, Ortaköy, Mamak/Ankara",
+    "geo": {
+      "lat": 39.93503,
+      "lng": 33.02017
+    },
+    "priceLevel": 1,
+    "score": 95,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "tags": [
+      "ekonomik",
+      "aile-dostu"
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yaylaba%C5%9F%C4%B1%20S%C4%B1r%C4%B1k%20Kebab%C4%B1%2019%20May%C4%B1s%20Bulvar%C4%B1%20No%3A224%2FE%2C%20Ortak%C3%B6y%2C%20Mamak%2FAnkara"
+  },
+  {
+    "id": "alma-table-incek",
+    "slug": "alma-table-incek",
+    "name": "Alma Table",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Modern Mutfak",
+      "Fine Dining"
+    ],
+    "summary": "Mevsim ürünleriyle modern Türk mutfağı. Michelin Rehberi seçkisinde.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "İncek, Susam Sokak No:1, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.81075,
+      "lng": 32.70609
+    },
+    "priceLevel": 3,
+    "openingHours": "Tu-Sa 18:00-00:00",
+    "score": 94,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "tags": [
+      "date-uygun",
+      "romantik",
+      "misafir-icin"
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Alma%20Table%20%C4%B0ncek%2C%20Susam%20Sokak%20No%3A1%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
   },
   {
     "id": "devlet-resim-heykel-muzesi",
@@ -286,8 +626,7 @@
     "score": 94,
     "badges": [
       "editor-secimi",
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "tags": [
       "misafir-icin",
@@ -323,8 +662,7 @@
     "badges": [
       "editor-secimi",
       "gizli-cevher",
-      "ucretsiz",
-      "yeni"
+      "ucretsiz"
     ],
     "tags": [
       "date-uygun",
@@ -359,8 +697,7 @@
     "openingHours": "Tu-Su 09:30-17:00",
     "score": 94,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "misafir-icin",
@@ -370,45 +707,6 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87engelhan%20Rahmi%20M.%20Ko%C3%A7%20M%C3%BCzesi%20Ulus%20Ankara"
-  },
-  {
-    "id": "duveroglu-kebap-balgat",
-    "slug": "duveroglu-kebap-balgat",
-    "name": "Düveroğlu Kebap",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Lahmacun",
-      "Kebap",
-      "Pide"
-    ],
-    "summary": "Ankara’nın efsane Antep lahmacunu, fıstıklı kebabı ve taş fırın pideleri.",
-    "district": "Çankaya",
-    "neighborhood": "balgat",
-    "neighborhoodLabel": "Balgat",
-    "address": "Ehlibeyt Mah. Ceyhun Atuf Kansu Cad. Balgat, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9041,
-      "lng": 32.8184
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-22:30",
-    "score": 94,
-    "badges": [
-      "editor-secimi",
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "grup-uygun",
-      "aile-dostu",
-      "misafir-icin",
-      "alkolsuz",
-      "otopark"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%C3%BCvero%C4%9Flu%20Kebap%20Balgat%20Ankara"
   },
   {
     "id": "eymir-bisiklet-kano-kiralama",
@@ -434,8 +732,7 @@
     "openingHours": "Mo-Su 07:00-21:00",
     "score": 94,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "date-uygun",
@@ -471,8 +768,7 @@
     "openingHours": "Mo-Su 20:00-04:00",
     "score": 94,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "canli-muzik",
@@ -483,6 +779,43 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=IF%20Performance%20Hall%20Tunus%20%2F%20Bestekar%20Ankara"
+  },
+  {
+    "id": "nakia-restaurant-atakule",
+    "slug": "nakia-restaurant-atakule",
+    "name": "Nakia Restaurant",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Manzaralı Restoran",
+      "Türk Mutfağı",
+      "Suşi"
+    ],
+    "summary": "Atakule’nin tepesinde dönen platformda şehir manzarası eşliğinde Türk mutfağı ve suşi sunan özel gün restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule, Çankaya Cad. No:1, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88618,
+      "lng": 32.8561
+    },
+    "priceLevel": 4,
+    "score": 94,
+    "badges": [
+      "michelin",
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "tags": [
+      "manzarali",
+      "romantik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nakia%20Restaurant%20Atakule%2C%20%C3%87ankaya%20Cad.%20No%3A1%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "samm-bistro-caz-gop",
@@ -509,8 +842,7 @@
     "score": 94,
     "badges": [
       "editor-secimi",
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "tags": [
       "romantik",
@@ -546,8 +878,7 @@
     "score": 93,
     "badges": [
       "gizli-cevher",
-      "ucretsiz",
-      "yeni"
+      "ucretsiz"
     ],
     "tags": [
       "misafir-icin",
@@ -557,6 +888,40 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Arslanhane%20(Ahi%20%C5%9Eerafettin)%20Camii%20Ulus%20Ankara"
+  },
+  {
+    "id": "beykoz-umitkoy",
+    "slug": "beykoz-umitkoy",
+    "name": "Beykoz Ümitköy",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Türk Mutfağı",
+      "Çorba"
+    ],
+    "summary": "Günün her saati açık lokanta. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "Ümitköy, 1927. Cadde No:3, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.892093,
+      "lng": 32.70267
+    },
+    "priceLevel": 2,
+    "openingHours": "24/7",
+    "score": 93,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "tags": [
+      "gece-acik",
+      "aile-dostu"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Beykoz%20%C3%9Cmitk%C3%B6y%20%C3%9Cmitk%C3%B6y%2C%201927.%20Cadde%20No%3A3%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "da-vinci-board-game-cafe-bahcelievler",
@@ -582,8 +947,7 @@
     "score": 93,
     "badges": [
       "editor-secimi",
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "grup-uygun",
@@ -594,6 +958,40 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Da%20Vinci%20Kutu%20Oyunu%20Kafesi%20Bah%C3%A7elievler%20Ankara"
+  },
+  {
+    "id": "divan-brasserie-cankaya",
+    "slug": "divan-brasserie-cankaya",
+    "name": "Divan Brasserie Çankaya",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Brasserie",
+      "Türk Mutfağı",
+      "İtalyan"
+    ],
+    "summary": "Türk ve İtalyan mutfağını bir arada sunan brasserie. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "İran Caddesi No:35, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.897726,
+      "lng": 32.863613
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "tags": [
+      "misafir-icin",
+      "date-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Divan%20Brasserie%20%C3%87ankaya%20%C4%B0ran%20Caddesi%20No%3A35%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "kite-ankara-club",
@@ -619,8 +1017,7 @@
     "openingHours": "We-Su 22:00-05:00",
     "score": 93,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "dans",
@@ -657,8 +1054,7 @@
     "score": 93,
     "badges": [
       "editor-secimi",
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "tags": [
       "date-uygun",
@@ -679,21 +1075,19 @@
       "Döner",
       "Ankara Klasiği"
     ],
-    "summary": "Odun ateşinde ince yaprak Ankara döneri; öğlen yoğunluğundan önce gitmek şart.",
-    "district": "Çankaya",
-    "neighborhood": "balgat",
-    "neighborhoodLabel": "Balgat",
-    "address": "Nasuh Akar Mah. Balgat, Çankaya/Ankara",
+    "summary": "Ankara’nın bilinen yaprak döner adreslerinden.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Ulus, Altındağ/Ankara",
     "geo": {
-      "lat": 39.9082,
-      "lng": 32.8191
+      "lat": 39.949774,
+      "lng": 32.844782
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-21:00",
     "score": 93,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "misafir-icin",
@@ -702,7 +1096,74 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pe%C3%A7enek%20D%C3%B6ner%20Balgat%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pe%C3%A7enek%20D%C3%B6ner%20Ulus%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
+  },
+  {
+    "id": "peras-pera-filistin",
+    "slug": "peras-pera-filistin",
+    "name": "Peras Pera",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Uzak Doğu",
+      "Asya Mutfağı"
+    ],
+    "summary": "Asya mutfağı. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Filistin Caddesi No:28, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89688,
+      "lng": 32.87208
+    },
+    "priceLevel": 3,
+    "openingHours": "Tu-Su 10:00-00:00",
+    "score": 93,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "tags": [
+      "date-uygun",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Peras%20Pera%20Filistin%20Caddesi%20No%3A28%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "saniye-gastro-esat",
+    "slug": "saniye-gastro-esat",
+    "name": "Saniye Gastro",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Modern Mutfak",
+      "Türk Mutfağı"
+    ],
+    "summary": "Esat Hali’nde modern Türk mutfağı. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Esat Semt Hali ve Çarşısı No:126/17, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90678,
+      "lng": 32.86805
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "tags": [
+      "date-uygun",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Saniye%20Gastro%20Esat%20Semt%20Hali%20ve%20%C3%87ar%C5%9F%C4%B1s%C4%B1%20No%3A126%2F17%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "segmenler-parki",
@@ -729,8 +1190,7 @@
     "score": 93,
     "badges": [
       "editor-secimi",
-      "ucretsiz",
-      "yeni"
+      "ucretsiz"
     ],
     "tags": [
       "date-uygun",
@@ -743,6 +1203,40 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Se%C4%9Fmenler%20Park%C4%B1%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+  },
+  {
+    "id": "tavaci-recep-usta-park-vadi",
+    "slug": "tavaci-recep-usta-park-vadi",
+    "name": "Tavacı Recep Usta Park Vadi",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Türk Mutfağı",
+      "Kebap"
+    ],
+    "summary": "Dikmen Vadisi’nde tava ve kebap. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Güzeltepe, 747. Sokak No:2, Park Vadi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.884707,
+      "lng": 32.845896
+    },
+    "priceLevel": 3,
+    "score": 93,
+    "badges": [
+      "michelin",
+      "yeni"
+    ],
+    "tags": [
+      "misafir-icin",
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tavac%C4%B1%20Recep%20Usta%20Park%20Vadi%20G%C3%BCzeltepe%2C%20747.%20Sokak%20No%3A2%2C%20Park%20Vadi%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "ayranci-seramik-camur-atolyesi",
@@ -768,8 +1262,7 @@
     "score": 92,
     "badges": [
       "gizli-cevher",
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "date-uygun",
@@ -792,21 +1285,19 @@
       "Beyti",
       "Türk Mutfağı"
     ],
-    "summary": "Misafir ağırlamak için kusursuz servis, nefis beyti sarma ve künefe.",
+    "summary": "Geniş kebap seçeneği ve bahçesi olan köklü restoran; fıstıklı kebabıyla bilinir.",
     "district": "Çankaya",
     "neighborhood": "tunali-kavaklidere",
     "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Güniz Sok. Kavaklıdere, Çankaya/Ankara",
+    "address": "Güniz Sokak No:48, Kavaklıdere, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9038,
-      "lng": 32.8628
+      "lat": 39.90516,
+      "lng": 32.8618
     },
     "priceLevel": 3,
-    "openingHours": "Mo-Su 11:30-23:00",
     "score": 92,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "misafir-icin",
@@ -815,45 +1306,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hac%C4%B1%20Arif%20Bey%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-  },
-  {
-    "id": "kale-washington-restoran",
-    "slug": "kale-washington-restoran",
-    "name": "Kaleiçi Tarihi Konak Restoran",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Türk Mutfağı",
-      "Fine Dining",
-      "Manzaralı"
-    ],
-    "summary": "Ankara Kalesi surlarına yaslı tarihi konakta gün batımı ve özenli Osmanlı-Anadolu mutfağı.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Kale Mah. Ulus, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.9395,
-      "lng": 32.8639
-    },
-    "priceLevel": 4,
-    "openingHours": "Mo-Su 12:00-23:30",
-    "score": 92,
-    "badges": [
-      "editor-secimi",
-      "yeni"
-    ],
-    "tags": [
-      "romantik",
-      "date-uygun",
-      "misafir-icin",
-      "manzarali",
-      "alkollu"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kalei%C3%A7i%20Tarihi%20Konak%20Restoran%20Ulus%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hac%C4%B1%20Arif%20Bey%20G%C3%BCniz%20Sokak%20No%3A48%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "kugulu-park",
@@ -879,8 +1332,7 @@
     "score": 92,
     "badges": [
       "editor-secimi",
-      "ucretsiz",
-      "yeni"
+      "ucretsiz"
     ],
     "tags": [
       "misafir-icin",
@@ -895,28 +1347,26 @@
   {
     "id": "paper-roasting-coffee-tunali",
     "slug": "paper-roasting-coffee-tunali",
-    "name": "Paper Roasting Coffee",
+    "name": "Paper Roasting Coffee & Chocolate",
     "kind": "place",
     "category": "kahve",
     "subcategories": [
       "3. Dalga Kahve",
       "Çalışma Kafesi"
     ],
-    "summary": "Kendi kavurduğu nitelikli çekirdekler, V60 demlemeleri ve sakin çalışma masaları.",
+    "summary": "Kendi kavurduğu çekirdekle demleme kahve ve çikolata.",
     "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Bestekar / Kavaklıdere, Çankaya/Ankara",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bahçelievler, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9058,
-      "lng": 32.8612
+      "lat": 39.916914,
+      "lng": 32.817083
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 08:30-23:00",
     "score": 92,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "sessiz-calisma",
@@ -926,7 +1376,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Paper%20Roasting%20Coffee%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Paper%20Roasting%20Coffee%20%26%20Chocolate%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "pixel-ankara-teras-club",
@@ -952,8 +1402,7 @@
     "openingHours": "We-Su 20:30-04:30",
     "score": 92,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "dans",
@@ -991,8 +1440,7 @@
     "score": 92,
     "badges": [
       "editor-secimi",
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "tags": [
       "misafir-icin",
@@ -1006,7 +1454,7 @@
   {
     "id": "6-45-kk-ankara",
     "slug": "6-45-kk-ankara",
-    "name": "6:45 Kaybedenler Kulübü",
+    "name": "6:45 Tunus",
     "kind": "place",
     "category": "gece-hayati",
     "subcategories": [
@@ -1016,19 +1464,17 @@
     ],
     "summary": "Tunus’ta canlı gruplar, DJ performansları ve sabaha yakın süren Ankara gece enerjisi.",
     "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Tunus Cad. Kavaklıdere, Çankaya/Ankara",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Tunalı / Kavaklıdere, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9096,
-      "lng": 32.8591
+      "lat": 39.905915,
+      "lng": 32.858383
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 19:00-04:00",
     "score": 91,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "canli-muzik",
@@ -1038,7 +1484,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=6%3A45%20Kaybedenler%20Kul%C3%BCb%C3%BC%20Tunus%20%2F%20Bestekar%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=6%3A45%20Tunus%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "alamut-cocktail-bar-latin-sali",
@@ -1065,8 +1511,7 @@
     "score": 91,
     "badges": [
       "editor-secimi",
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "tags": [
       "dans",
@@ -1077,45 +1522,6 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Alamut%20Cocktail%20Bar%20(Sal%C4%B1%20Latin%20Dans)%20Tunus%20%2F%20Bestekar%20Ankara"
-  },
-  {
-    "id": "kokorecci-haci-aoc",
-    "slug": "kokorecci-haci-aoc",
-    "name": "AOÇ Kömürde Kokoreç",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kokoreç",
-      "Sokak Lezzeti",
-      "Gece Açık"
-    ],
-    "summary": "Ankara’nın tartışmasız gece ritüeli: kömür ateşinde çıtır kokoreç ve köpüklü ayran.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Atatürk Orman Çiftliği, Yenimahalle/Ankara",
-    "geo": {
-      "lat": 39.9368,
-      "lng": 32.8015
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 12:00-04:00",
-    "score": 91,
-    "badges": [
-      "editor-secimi",
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "gece-acik",
-      "grup-uygun",
-      "ekonomik",
-      "misafir-icin",
-      "otopark"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=AO%C3%87%20K%C3%B6m%C3%BCrde%20Kokore%C3%A7%20Bah%C3%A7elievler%20Ankara"
   },
   {
     "id": "augustus-tapinagi-roma-hamami",
@@ -1141,8 +1547,7 @@
     "score": 91,
     "badges": [
       "gizli-cevher",
-      "ucretsiz",
-      "yeni"
+      "ucretsiz"
     ],
     "tags": [
       "misafir-icin",
@@ -1178,8 +1583,7 @@
     "score": 91,
     "badges": [
       "gizli-cevher",
-      "ucretsiz",
-      "yeni"
+      "ucretsiz"
     ],
     "tags": [
       "romantik",
@@ -1217,8 +1621,7 @@
     "score": 91,
     "badges": [
       "gizli-cevher",
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "date-uygun",
@@ -1233,7 +1636,7 @@
   {
     "id": "cafemiz-gop",
     "slug": "cafemiz-gop",
-    "name": "Cafemiz Bahçe & Brunch",
+    "name": "Cafemiz",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
@@ -1241,21 +1644,19 @@
       "Brunch",
       "Bistro"
     ],
-    "summary": "Yemyeşil iç avlusu, cam serası ve özenli hafta sonu brunch tabaklarıyla GOP klasiği.",
+    "summary": "Arjantin Caddesi’nde bahçeli kafe; kahvaltı ve salatalarıyla biliniyor.",
     "district": "Çankaya",
     "neighborhood": "gop-filistin",
     "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Arjantin Cad. Gaziosmanpaşa, Çankaya/Ankara",
+    "address": "Gaziosmanpaşa, Arjantin Cad. No:19/1, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8962,
-      "lng": 32.8689
+      "lat": 39.897921,
+      "lng": 32.865783
     },
     "priceLevel": 3,
-    "openingHours": "Mo-Su 09:00-23:30",
     "score": 91,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "date-uygun",
@@ -1265,43 +1666,44 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafemiz%20Bah%C3%A7e%20%26%20Brunch%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafemiz%20Gaziosmanpa%C5%9Fa%2C%20Arjantin%20Cad.%20No%3A19%2F1%2C%20%C3%87ankaya%2FAnkara"
   },
   {
-    "id": "louise-cocktail-gop",
-    "slug": "louise-cocktail-gop",
-    "name": "Filistin İmza Kokteyl Bar",
+    "id": "kokorecci-haci-aoc",
+    "slug": "kokorecci-haci-aoc",
+    "name": "Çiftlik Kokoreç",
     "kind": "place",
-    "category": "gece-hayati",
+    "category": "yemek",
     "subcategories": [
-      "Kokteyl Bar",
-      "Lounge"
+      "Kokoreç",
+      "Sokak Lezzeti",
+      "Gece Açık"
     ],
-    "summary": "Özenli barmen reçeteleri, loş aydınlatma ve akşam sohbeti için şık kokteyl durağı.",
+    "summary": "Atatürk Orman Çiftliği’nin kömürde kokoreç klasiği.",
     "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Filistin Cad. Gaziosmanpaşa, Çankaya/Ankara",
+    "neighborhood": "anittepe",
+    "neighborhoodLabel": "Anıttepe",
+    "address": "Gazi, Silahtar Cad. No:117, Yenimahalle/Ankara",
     "geo": {
-      "lat": 39.8955,
-      "lng": 32.8692
+      "lat": 39.94074,
+      "lng": 32.80236
     },
-    "priceLevel": 3,
-    "openingHours": "Mo-Su 17:00-02:00",
+    "priceLevel": 1,
     "score": 91,
     "badges": [
       "editor-secimi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
-      "date-uygun",
-      "romantik",
-      "alkollu",
-      "gece-acik"
+      "gece-acik",
+      "grup-uygun",
+      "ekonomik",
+      "misafir-icin",
+      "otopark"
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Filistin%20%C4%B0mza%20Kokteyl%20Bar%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87iftlik%20Kokore%C3%A7%20Gazi%2C%20Silahtar%20Cad.%20No%3A117%2C%20Yenimahalle%2FAnkara"
   },
   {
     "id": "masabasi-kebapcisi-balgat",
@@ -1314,21 +1716,19 @@
       "Ocakbaşı",
       "Lahmacun"
     ],
-    "summary": "Balgat klasiği: zırh kıyması Adana, çıtır lahmacun ve zengin meze ikramları.",
+    "summary": "Geniş salonlu kebapçı; kalabalık gruplara uygun.",
     "district": "Çankaya",
-    "neighborhood": "balgat",
-    "neighborhoodLabel": "Balgat",
-    "address": "Ziyabey Cad. Balgat, Çankaya/Ankara",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Kocatepe, Mithatpaşa Cad. No:62, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9062,
-      "lng": 32.8152
+      "lat": 39.91918,
+      "lng": 32.85928
     },
     "priceLevel": 3,
-    "openingHours": "Mo-Su 11:30-23:00",
     "score": 91,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "grup-uygun",
@@ -1338,33 +1738,31 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Masaba%C5%9F%C4%B1%20Kebap%C3%A7%C4%B1s%C4%B1%20Balgat%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Masaba%C5%9F%C4%B1%20Kebap%C3%A7%C4%B1s%C4%B1%20Kocatepe%2C%20Mithatpa%C5%9Fa%20Cad.%20No%3A62%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "luigia-pizzeria-gop",
     "slug": "luigia-pizzeria-gop",
-    "name": "Mozz & Odun Fırını Pizza",
+    "name": "MOZZ.",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
       "Pizza",
       "İtalyan"
     ],
-    "summary": "Ekşi mayalı Napoli usulü odun fırını pizzalar ve tiramisu; keyifli date ortamı.",
+    "summary": "Kabarık kenarlı geniş pizzalar ve salatalar.",
     "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Filistin Cad. Gaziosmanpaşa, Çankaya/Ankara",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Beştepe, Yaşam Cad. No:7/H, Yenimahalle/Ankara",
     "geo": {
-      "lat": 39.8951,
-      "lng": 32.8698
+      "lat": 39.91396,
+      "lng": 32.8056
     },
     "priceLevel": 3,
-    "openingHours": "Mo-Su 12:00-23:00",
     "score": 91,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "date-uygun",
@@ -1374,7 +1772,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mozz%20%26%20Odun%20F%C4%B1r%C4%B1n%C4%B1%20Pizza%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=MOZZ.%20Be%C5%9Ftepe%2C%20Ya%C5%9Fam%20Cad.%20No%3A7%2FH%2C%20Yenimahalle%2FAnkara"
   },
   {
     "id": "mutlu-lokantasi-ulus",
@@ -1387,23 +1785,18 @@
       "Esnaf Lokantası",
       "Ev Yemeği"
     ],
-    "summary": "Ulus’ta gerçek kuzu etli Ankara tava, etli kuru fasulye ve günlük tencere yemekleri.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Anafartalar Mah. Ulus, Altındağ/Ankara",
+    "summary": "Tencere yemekleri çıkaran esnaf lokantası.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Güvenlik Caddesi No:69/D, Ayrancı, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9415,
-      "lng": 32.8573
+      "lat": 39.90286,
+      "lng": 32.852972
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Sa 11:00-18:00",
     "score": 91,
-    "badges": [
-      "editor-secimi",
-      "gizli-cevher",
-      "yeni"
-    ],
+    "badges": [],
     "tags": [
       "misafir-icin",
       "tek-basina",
@@ -1412,7 +1805,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutlu%20Lokantas%C4%B1%20Ulus%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutlu%20Lokantas%C4%B1%20G%C3%BCvenlik%20Caddesi%20No%3A69%2FD%2C%20Ayranc%C4%B1%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "pirinc-han-avlu-cay-kahve",
@@ -1438,8 +1831,7 @@
     "score": 91,
     "badges": [
       "gizli-cevher",
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "misafir-icin",
@@ -1452,77 +1844,37 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pirin%C3%A7%20Han%20Tarihi%20Avlu%20%C3%87ay%20Evi%20Ulus%20Ankara"
   },
   {
-    "id": "tavukcu-meyhane-kizilay",
-    "slug": "tavukcu-meyhane-kizilay",
-    "name": "Tavukçu Lokantası & Meyhane",
+    "id": "aruni-restaurant-kavaklidere",
+    "slug": "aruni-restaurant-kavaklidere",
+    "name": "Aruni Restaurant & Bar",
     "kind": "place",
-    "category": "gece-hayati",
+    "category": "yemek",
     "subcategories": [
-      "Meyhane",
-      "Meze"
+      "Modern Mutfak",
+      "Fine Dining"
     ],
-    "summary": "Ankara’nın tarihi klasik meyhanesi: sakin rakı-meze sohbeti, ciğer ve nostaljik servis.",
+    "summary": "Odun ateşinde modern Türk mutfağı.",
     "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Konur / Sakarya çevresi, Çankaya/Ankara",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Şehit Ömer Haluk Sipahioğlu Sokak, Kavaklıdere, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9205,
-      "lng": 32.8559
+      "lat": 39.89962,
+      "lng": 32.86574
     },
-    "priceLevel": 3,
-    "openingHours": "Mo-Sa 12:00-00:00",
-    "score": 91,
-    "badges": [
-      "editor-secimi",
-      "gizli-cevher",
-      "yeni"
-    ],
-    "tags": [
-      "grup-uygun",
-      "misafir-icin",
-      "alkollu"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tavuk%C3%A7u%20Lokantas%C4%B1%20%26%20Meyhane%20K%C4%B1z%C4%B1lay%20Ankara"
-  },
-  {
-    "id": "walkin-coffee-ayranci",
-    "slug": "walkin-coffee-ayranci",
-    "name": "Ayrancı Mahalle Roastery",
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "3. Dalga Kahve",
-      "Bahçeli Kafe"
-    ],
-    "summary": "Ayrancı ara sokağında küçük bahçeli, sakin, yüksek kaliteli espresso ve filtre kahve.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Aşağı Ayrancı, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9001,
-      "lng": 32.8555
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 08:30-22:00",
+    "priceLevel": 4,
     "score": 90,
     "badges": [
-      "gizli-cevher",
-      "mahalle-favorisi",
       "yeni"
     ],
     "tags": [
-      "sessiz-calisma",
-      "tek-basina",
-      "bahce-teras",
-      "evcil-hayvan"
+      "date-uygun",
+      "romantik",
+      "misafir-icin"
     ],
-    "firstSeen": "2026-12-07T17:00:00Z",
+    "firstSeen": "2026-12-15T20:28:38Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Mahalle%20Roastery%20Ayranc%C4%B1%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Aruni%20Restaurant%20%26%20Bar%20%C5%9Eehit%20%C3%96mer%20Haluk%20Sipahio%C4%9Flu%20Sokak%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "cafe-des-cafes-tunali",
@@ -1548,8 +1900,7 @@
     "openingHours": "Mo-Su 09:00-00:00",
     "score": 90,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "date-uygun",
@@ -1561,6 +1912,38 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20des%20Cafes%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+  },
+  {
+    "id": "donerci-dursun-usta-samanpazari",
+    "slug": "donerci-dursun-usta-samanpazari",
+    "name": "Dönerci Dursun Usta",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner",
+      "Sokak Lezzeti"
+    ],
+    "summary": "Tamamı kuzu etinden döner.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Can Sokak No:31, Samanpazarı, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93635,
+      "lng": 32.86481
+    },
+    "priceLevel": 1,
+    "score": 90,
+    "badges": [
+      "yeni"
+    ],
+    "tags": [
+      "ekonomik",
+      "tek-basina"
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%C3%B6nerci%20Dursun%20Usta%20Can%20Sokak%20No%3A31%2C%20Samanpazar%C4%B1%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
   },
   {
     "id": "flamingo-pastanesi-tunali",
@@ -1586,8 +1969,7 @@
     "score": 90,
     "badges": [
       "editor-secimi",
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "aile-dostu",
@@ -1621,8 +2003,7 @@
     "openingHours": "We-Su 20:00-03:00",
     "score": 90,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "canli-muzik",
@@ -1635,82 +2016,9 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Jolly%20Joker%20Ankara%20K%C4%B1z%C4%B1lay%20Ankara"
   },
   {
-    "id": "kale-manzarali-teras-kahve",
-    "slug": "kale-manzarali-teras-kahve",
-    "name": "Kale Burcu Manzara Kafe",
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Manzaralı Kafe",
-      "Türk Kahvesi"
-    ],
-    "summary": "Ankara’nın tamamına tepeden bakan tarihi taş terasta gün batımı kahvesi.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Kaleiçi, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.9408,
-      "lng": 32.8647
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 10:00-22:00",
-    "score": 90,
-    "badges": [
-      "editor-secimi",
-      "gizli-cevher",
-      "yeni"
-    ],
-    "tags": [
-      "manzarali",
-      "date-uygun",
-      "romantik",
-      "misafir-icin"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kale%20Burcu%20Manzara%20Kafe%20Ulus%20Ankara"
-  },
-  {
-    "id": "kavaklidere-sarap-evi",
-    "slug": "kavaklidere-sarap-evi",
-    "name": "Kavaklıdere Butik Şarap Evi",
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Şarap Evi",
-      "Peynir Tabağı"
-    ],
-    "summary": "Anadolu üzümleri tadım menüsü, artizan peynir tabağı ve çok sakin romantik ortam.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9044,
-      "lng": 32.8634
-    },
-    "priceLevel": 3,
-    "openingHours": "Tu-Su 17:00-00:30",
-    "score": 90,
-    "badges": [
-      "gizli-cevher",
-      "yeni"
-    ],
-    "tags": [
-      "romantik",
-      "date-uygun",
-      "alkollu",
-      "yagmurlu-gun"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kavakl%C4%B1dere%20Butik%20%C5%9Earap%20Evi%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-  },
-  {
     "id": "last-penny-pub-tunali",
     "slug": "last-penny-pub-tunali",
-    "name": "Last Penny Pub",
+    "name": "Last Penny Büklüm",
     "kind": "place",
     "category": "gece-hayati",
     "subcategories": [
@@ -1719,19 +2027,17 @@
     ],
     "summary": "Geniş fıçı ve craft bira seçkisi, rahat ahşap atmosfer ve arkadaş grubu buluşma klasiği.",
     "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Büklüm Sok. Kavaklıdere, Çankaya/Ankara",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus / Bestekar, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9065,
-      "lng": 32.8618
+      "lat": 39.909491,
+      "lng": 32.859846
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 14:00-02:00",
     "score": 90,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "grup-uygun",
@@ -1741,45 +2047,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Last%20Penny%20Pub%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-  },
-  {
-    "id": "meshur-aspava-esat",
-    "slug": "meshur-aspava-esat",
-    "name": "Meşhur Yıldız Aspava",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Aspava",
-      "Döner",
-      "Gece Açık"
-    ],
-    "summary": "SSK dürüm, sınırsız ikram mezeleri, irmik helvası ve semaver çayıyla Ankara ritüeli.",
-    "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Küçükesat Cad. Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9125,
-      "lng": 32.8632
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 00:00-24:00",
-    "score": 90,
-    "badges": [
-      "editor-secimi",
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "grup-uygun",
-      "gece-acik",
-      "misafir-icin",
-      "alkolsuz"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20Y%C4%B1ld%C4%B1z%20Aspava%20Tunus%20%2F%20Bestekar%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Last%20Penny%20B%C3%BCkl%C3%BCm%20Tunus%20%2F%20Bestekar%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "ozler-doner-ayranci",
@@ -1791,21 +2059,19 @@
       "Döner",
       "İskender"
     ],
-    "summary": "Ayrancı’da yıllardır değişmeyen odun ateşinde yaprak döner ve tereyağlı İskender.",
+    "summary": "Sıhhiye’de köklü yaprak dönerci.",
     "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Aşağı Ayrancı, Hoşdere Cad. Çankaya/Ankara",
+    "neighborhood": "sihhiye",
+    "neighborhoodLabel": "Sıhhiye",
+    "address": "Sıhhiye, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9012,
-      "lng": 32.8559
+      "lat": 39.928559,
+      "lng": 32.853458
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-21:30",
     "score": 90,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "aile-dostu",
@@ -1814,33 +2080,31 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zler%20D%C3%B6ner%20Ayranc%C4%B1%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zler%20D%C3%B6ner%20S%C4%B1hhiye%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "rispetto-coffee-tunali",
     "slug": "rispetto-coffee-tunali",
-    "name": "Rispetto Coffee Co.",
+    "name": "Rispetto Coffee",
     "kind": "place",
     "category": "kahve",
     "subcategories": [
       "3. Dalga Kahve",
       "Çalışma Kafesi"
     ],
-    "summary": "Modern iç mekan, istikrarlı flat white ve Kuğulu yakınında keyifli buluşma durağı.",
+    "summary": "Nitelikli kahve yapan Bahçelievler kafesi.",
     "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Tunalı Hilmi / Büklüm, Çankaya/Ankara",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bahçelievler, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9039,
-      "lng": 32.8615
+      "lat": 39.922997,
+      "lng": 32.825035
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 08:30-23:00",
     "score": 90,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "sessiz-calisma",
@@ -1849,7 +2113,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rispetto%20Coffee%20Co.%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rispetto%20Coffee%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "salsa-ankara-cuma-dans-gecesi",
@@ -1875,8 +2139,7 @@
     "openingHours": "Fr 20:30-01:00",
     "score": 90,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "dans",
@@ -1911,8 +2174,7 @@
     "openingHours": "Mo-Su 11:00-23:30",
     "score": 90,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "grup-uygun",
@@ -1924,40 +2186,40 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tunal%C4%B1%20Ka%C3%A7%C4%B1%C5%9F%20Evi%20(Escape%20Room)%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
   },
   {
-    "id": "tunus-plak-kahve-evi",
-    "slug": "tunus-plak-kahve-evi",
-    "name": "Tunus Plak & Kahve",
+    "id": "meshur-aspava-esat",
+    "slug": "meshur-aspava-esat",
+    "name": "Yıldız Aspava",
     "kind": "place",
-    "category": "kahve",
+    "category": "yemek",
     "subcategories": [
-      "3. Dalga Kahve",
-      "Plak Kafe"
+      "Aspava",
+      "Döner",
+      "Gece Açık"
     ],
-    "summary": "Arka planda dönen caz plakları, sıcak ahşap dekor ve sakin date sohbeti.",
+    "summary": "Soslu soğanlı dürüm ve masaya gelen ikramlarıyla klasik aspava.",
     "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Tunus Cad. Kavaklıdere, Çankaya/Ankara",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Ceyhun Atuf Kansu Caddesi, Balgat, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9089,
-      "lng": 32.8582
+      "lat": 39.895948,
+      "lng": 32.817543
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 10:00-23:00",
     "score": 90,
     "badges": [
-      "gizli-cevher",
-      "yeni"
+      "editor-secimi",
+      "mahalle-favorisi"
     ],
     "tags": [
-      "date-uygun",
-      "romantik",
-      "yagmurlu-gun",
-      "tek-basina"
+      "grup-uygun",
+      "gece-acik",
+      "misafir-icin",
+      "alkolsuz"
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tunus%20Plak%20%26%20Kahve%20Tunus%20%2F%20Bestekar%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Y%C4%B1ld%C4%B1z%20Aspava%20Ceyhun%20Atuf%20Kansu%20Caddesi%2C%20Balgat%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "bahcelievler-buz-pateni-sarayi",
@@ -1982,8 +2244,7 @@
     "openingHours": "Tu-Su 12:00-20:00",
     "score": 89,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "date-uygun",
@@ -2018,8 +2279,7 @@
     "openingHours": "Mo-Su 12:00-23:00",
     "score": 89,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "grup-uygun",
@@ -2031,225 +2291,41 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ankara%20Laser%20Tag%20Arena%20Balgat%20Ankara"
   },
   {
-    "id": "ayranci-mahalle-meyhanesi",
-    "slug": "ayranci-mahalle-meyhanesi",
-    "name": "Ayrancı Bahçe Meyhanesi",
+    "id": "luigis-ristorante-atakule",
+    "slug": "luigis-ristorante-atakule",
+    "name": "Luigi’s Ristorante Bar",
     "kind": "place",
-    "category": "gece-hayati",
+    "category": "yemek",
     "subcategories": [
-      "Meyhane",
-      "Meze"
+      "İtalyan",
+      "Makarna"
     ],
-    "summary": "Gürültülü fasıldan uzak, sıcak mahalle ortamında ev yapımı mezeler ve ara sıcaklar.",
+    "summary": "Safranlı risotto ve ossobuco yapan İtalyan restoranı.",
     "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Aşağı Ayrancı, Çankaya/Ankara",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule No:54, Çankaya Cad., Çankaya/Ankara",
     "geo": {
-      "lat": 39.9006,
-      "lng": 32.8543
+      "lat": 39.88622,
+      "lng": 32.85603
     },
     "priceLevel": 3,
-    "openingHours": "Tu-Su 16:00-00:30",
     "score": 89,
     "badges": [
-      "gizli-cevher",
-      "mahalle-favorisi",
       "yeni"
     ],
     "tags": [
       "date-uygun",
-      "grup-uygun",
-      "alkollu",
-      "bahce-teras"
+      "misafir-icin"
     ],
-    "firstSeen": "2026-12-07T17:00:00Z",
+    "firstSeen": "2026-12-15T20:28:38Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Bah%C3%A7e%20Meyhanesi%20Ayranc%C4%B1%20Ankara"
-  },
-  {
-    "id": "ayranci-tas-firin-pide-lahmacun",
-    "slug": "ayranci-tas-firin-pide-lahmacun",
-    "name": "Ayrancı Taş Fırın Pide & Lahmacun",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Pide",
-      "Lahmacun"
-    ],
-    "summary": "Odun ateşinde incecik çıtır lahmacun ve bol malzemeli kuşbaşılı kaşarlı pide.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Hoşdere Cad. Yukarı Ayrancı, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8978,
-      "lng": 32.8548
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-22:30",
-    "score": 89,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "grup-uygun",
-      "aile-dostu",
-      "ekonomik",
-      "alkolsuz"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Ta%C5%9F%20F%C4%B1r%C4%B1n%20Pide%20%26%20Lahmacun%20Ayranc%C4%B1%20Ankara"
-  },
-  {
-    "id": "rubber-duck-coffee-bahcelievler",
-    "slug": "rubber-duck-coffee-bahcelievler",
-    "name": "Bahçeli 3. Dalga Kahve & Tatlı",
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "3. Dalga Kahve",
-      "Tatlı"
-    ],
-    "summary": "San Sebastian cheesecake, soğuk demleme ve ferah bahçesiyle Bahçelievler favorisi.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Yukarı Bahçelievler, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9204,
-      "lng": 32.8252
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 09:00-23:30",
-    "score": 89,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "date-uygun",
-      "sessiz-calisma",
-      "bahce-teras"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bah%C3%A7eli%203.%20Dalga%20Kahve%20%26%20Tatl%C4%B1%20Bah%C3%A7elievler%20Ankara"
-  },
-  {
-    "id": "beysukent-butik-kruvasan",
-    "slug": "beysukent-butik-kruvasan",
-    "name": "Beysukent Artizan Fırın & Kruvasan",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Fırın",
-      "Tatlı",
-      "Kahvaltı"
-    ],
-    "summary": "Sabah fırından taze çıkan tereyağlı kruvasan, ekşi mayalı ekmek ve nitelikli kahve.",
-    "district": "Çankaya",
-    "neighborhood": "beysukent",
-    "neighborhoodLabel": "Beysukent",
-    "address": "Beysukent, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8792,
-      "lng": 32.7341
-    },
-    "priceLevel": 2,
-    "openingHours": "Tu-Su 08:00-19:30",
-    "score": 89,
-    "badges": [
-      "gizli-cevher",
-      "yeni"
-    ],
-    "tags": [
-      "date-uygun",
-      "tek-basina",
-      "sessiz-calisma"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Beysukent%20Artizan%20F%C4%B1r%C4%B1n%20%26%20Kruvasan%20Beysukent%20Ankara"
-  },
-  {
-    "id": "cayyolu-park-caddesi-roastery",
-    "slug": "cayyolu-park-caddesi-roastery",
-    "name": "Çayyolu Bahçeli Roastery",
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "3. Dalga Kahve",
-      "Çalışma Kafesi",
-      "Bahçeli Kafe"
-    ],
-    "summary": "Geniş ahşap teras, hızlı Wi-Fi ve bol priz ile Çayyolu’nda uzaktan çalışma cenneti.",
-    "district": "Çankaya",
-    "neighborhood": "cayyolu-umitkoy",
-    "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "Park Caddesi, Çayyolu, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8925,
-      "lng": 32.7008
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 08:30-23:30",
-    "score": 89,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "sessiz-calisma",
-      "bahce-teras",
-      "otopark",
-      "evcil-hayvan"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87ayyolu%20Bah%C3%A7eli%20Roastery%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
-  },
-  {
-    "id": "grano-coffee-gop",
-    "slug": "grano-coffee-gop",
-    "name": "Grano Coffee & Bakery",
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "3. Dalga Kahve",
-      "Pastane"
-    ],
-    "summary": "Filistin sokaklarında sakin kahve ve taze bademli kruvasan molası.",
-    "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Filistin Cad. Gaziosmanpaşa, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8946,
-      "lng": 32.8705
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 08:30-22:30",
-    "score": 89,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "date-uygun",
-      "tek-basina",
-      "bahce-teras"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Grano%20Coffee%20%26%20Bakery%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Luigi%E2%80%99s%20Ristorante%20Bar%20Atakule%20No%3A54%2C%20%C3%87ankaya%20Cad.%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "gulcimen-aspava-esat",
     "slug": "gulcimen-aspava-esat",
-    "name": "Gülçimen Aspava",
+    "name": "Meşhur Gülçimen Aspava Esat",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
@@ -2257,21 +2333,19 @@
       "Kebap",
       "Gece Açık"
     ],
-    "summary": "Gece yarısı sonrası bile sıcak soslu dürüm, patates ve salata şöleni.",
+    "summary": "Esat’ta soslu dürüm, patates ve ikramlarıyla klasik aspava.",
     "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Esat Cad. Küçükesat, Çankaya/Ankara",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Esat Cd. No:110, Tunalı / Kavaklıdere, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9121,
-      "lng": 32.8639
+      "lat": 39.906493,
+      "lng": 32.86658
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 00:00-24:00",
     "score": 89,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "grup-uygun",
@@ -2280,12 +2354,12 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%BCl%C3%A7imen%20Aspava%20Tunus%20%2F%20Bestekar%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20G%C3%BCl%C3%A7imen%20Aspava%20Esat%20Esat%20Cd.%20No%3A110%2C%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "quick-china-gop",
     "slug": "quick-china-gop",
-    "name": "Quick China & Sushi",
+    "name": "Quick China",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
@@ -2293,21 +2367,19 @@
       "Sushi",
       "Ramen"
     ],
-    "summary": "Ankara’nın klasik Uzak Doğu ve sushi adresi; sıcak bahçe ve paylaşmalık tabaklar.",
+    "summary": "Çin, Japon ve Tayland yemeklerini bir arada sunan köklü Ankara restoranı.",
     "district": "Çankaya",
     "neighborhood": "gop-filistin",
     "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Uğur Mumcu Cad. Gaziosmanpaşa, Çankaya/Ankara",
+    "address": "Gaziosmanpaşa / Filistin, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8924,
-      "lng": 32.8725
+      "lat": 39.895932,
+      "lng": 32.87803
     },
     "priceLevel": 3,
-    "openingHours": "Mo-Su 12:00-23:00",
     "score": 89,
     "badges": [
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "date-uygun",
@@ -2317,7 +2389,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Quick%20China%20%26%20Sushi%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Quick%20China%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "rasa-brasserie-cumartesi-dans",
@@ -2343,8 +2415,7 @@
     "openingHours": "Mo-Su 12:00-02:00",
     "score": 89,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "dans",
@@ -2359,27 +2430,25 @@
   {
     "id": "unique-burger-cayyolu",
     "slug": "unique-burger-cayyolu",
-    "name": "Unique Burger Çayyolu",
+    "name": "Unique Burgers",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
       "Burger"
     ],
-    "summary": "Sulu smash burgerleri ve ev yapımı soslarıyla Çayyolu’nun en sevilen burgercisi.",
+    "summary": "Bahçelievler çevresinin öne çıkan burgercilerinden.",
     "district": "Çankaya",
-    "neighborhood": "cayyolu-umitkoy",
-    "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "Alacaatlı / Park Caddesi, Çayyolu, Çankaya/Ankara",
+    "neighborhood": "anittepe",
+    "neighborhoodLabel": "Anıttepe",
+    "address": "Anıttepe, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8911,
-      "lng": 32.6995
+      "lat": 39.93116,
+      "lng": 32.826636
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 12:00-23:00",
     "score": 89,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "grup-uygun",
@@ -2388,12 +2457,12 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Unique%20Burger%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Unique%20Burgers%20An%C4%B1ttepe%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "vegan-dukkan-kizilay",
     "slug": "vegan-dukkan-kizilay",
-    "name": "Veganka Mutfak",
+    "name": "Veganka",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
@@ -2401,22 +2470,20 @@
       "Vejetaryen",
       "Ev Yemeği"
     ],
-    "summary": "Tamamen bitkisel ev yemekleri, vegan lahmacun, iskender ve tatlılar.",
+    "summary": "Tamamen bitkisel yemekler yapan vegan mutfak.",
     "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Konur 2 Sok. Kızılay, Çankaya/Ankara",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus / Bestekar, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9182,
-      "lng": 32.8565
+      "lat": 39.910768,
+      "lng": 32.85841
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 11:30-21:30",
     "score": 89,
     "badges": [
       "gizli-cevher",
-      "editor-secimi",
-      "yeni"
+      "editor-secimi"
     ],
     "tags": [
       "ekonomik",
@@ -2426,7 +2493,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Veganka%20Mutfak%20K%C4%B1z%C4%B1lay%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Veganka%20Tunus%20%2F%20Bestekar%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "etimesgut-karting-pisti",
@@ -2451,8 +2518,7 @@
     "openingHours": "Mo-Su 11:00-23:00",
     "score": 88,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "grup-uygun",
@@ -2462,77 +2528,6 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ankara%20Go-Kart%20%26%20Yar%C4%B1%C5%9F%20Pisti%20Etimesgut%20Ankara"
-  },
-  {
-    "id": "haci-baba-baklava-bahcelievler",
-    "slug": "haci-baba-baklava-bahcelievler",
-    "name": "Antep Baklava & Katmer Ustası",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Baklava",
-      "Tatlı",
-      "Katmer"
-    ],
-    "summary": "İnce yufkalı bol fıstıklı havuç dilimi ve çıtır sıcak kaymaklı katmer.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "7. Cadde, Bahçelievler, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9188,
-      "lng": 32.8231
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 09:00-23:30",
-    "score": 88,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "aile-dostu",
-      "grup-uygun",
-      "alkolsuz"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Antep%20Baklava%20%26%20Katmer%20Ustas%C4%B1%20Bah%C3%A7elievler%20Ankara"
-  },
-  {
-    "id": "beysukent-kitap-kahve",
-    "slug": "beysukent-kitap-kahve",
-    "name": "Beysukent Sessiz Okuma & Kahve",
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kitap Kafe",
-      "3. Dalga Kahve"
-    ],
-    "summary": "Gürültüden uzak, geniş masalı okuma ve derin çalışma kafesi.",
-    "district": "Çankaya",
-    "neighborhood": "beysukent",
-    "neighborhoodLabel": "Beysukent",
-    "address": "Beysukent, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8778,
-      "lng": 32.7361
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 09:00-22:00",
-    "score": 88,
-    "badges": [
-      "gizli-cevher",
-      "yeni"
-    ],
-    "tags": [
-      "sessiz-calisma",
-      "tek-basina",
-      "yagmurlu-gun"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Beysukent%20Sessiz%20Okuma%20%26%20Kahve%20Beysukent%20Ankara"
   },
   {
     "id": "buyulu-fener-bahcelievler",
@@ -2591,8 +2586,7 @@
     "score": 88,
     "badges": [
       "mahalle-favorisi",
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "tags": [
       "ekonomik",
@@ -2604,42 +2598,6 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cici%20Piknik%20K%C4%B1z%C4%B1lay%20Ankara"
-  },
-  {
-    "id": "cayyolu-teras-pub-lounge",
-    "slug": "cayyolu-teras-pub-lounge",
-    "name": "Çayyolu Pub & Canlı Akustik",
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Pub & Bira",
-      "Canlı Müzik"
-    ],
-    "summary": "Merkeze inmeden Çayyolu’nda kaliteli fıçı bira, kokteyl ve Cuma-Cumartesi akustik sahne.",
-    "district": "Çankaya",
-    "neighborhood": "cayyolu-umitkoy",
-    "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "Park Caddesi, Çayyolu, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8938,
-      "lng": 32.7022
-    },
-    "priceLevel": 3,
-    "openingHours": "Mo-Su 15:00-02:00",
-    "score": 88,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "grup-uygun",
-      "canli-muzik",
-      "alkollu",
-      "otopark"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87ayyolu%20Pub%20%26%20Canl%C4%B1%20Akustik%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
   },
   {
     "id": "gedikli-meyhane-bahcelievler",
@@ -2677,103 +2635,27 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gedikli%20Meyhane%2068.%20Sokak%20No%3A7%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
   },
   {
-    "id": "hamamonu-kumda-kahve",
-    "slug": "hamamonu-kumda-kahve",
-    "name": "Hamamönü Kumda Türk Kahvesi",
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Türk Kahvesi",
-      "Çay Bahçesi"
-    ],
-    "summary": "Bakır cezvede ağır ağır pişen kumda kahve, lokum ve tarihi sokak manzarası.",
-    "district": "Altındağ",
-    "neighborhood": "hamamonu",
-    "neighborhoodLabel": "Hamamönü",
-    "address": "Hamamönü Meydanı, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.9328,
-      "lng": 32.8658
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 10:00-23:00",
-    "score": 88,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "misafir-icin",
-      "date-uygun",
-      "ekonomik",
-      "bahce-teras"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hamam%C3%B6n%C3%BC%20Kumda%20T%C3%BCrk%20Kahvesi%20Hamam%C3%B6n%C3%BC%20Ankara"
-  },
-  {
-    "id": "incek-bahce-serpme-kahvalti",
-    "slug": "incek-bahce-serpme-kahvalti",
-    "name": "İncek Köy Bahçesi Serpme Kahvaltı",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kahvaltı",
-      "Serpme Kahvaltı"
-    ],
-    "summary": "Çocuk oyun alanı, geniş çim bahçe ve sıcak köy bazlamasıyla Pazar kahvaltısı.",
-    "district": "Gölbaşı",
-    "neighborhood": "incek",
-    "neighborhoodLabel": "İncek",
-    "address": "İncek Bulvarı, Gölbaşı/Ankara",
-    "geo": {
-      "lat": 39.8211,
-      "lng": 32.7262
-    },
-    "priceLevel": 3,
-    "openingHours": "Mo-Su 08:30-16:00",
-    "score": 88,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "aile-dostu",
-      "grup-uygun",
-      "bahce-teras",
-      "otopark"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0ncek%20K%C3%B6y%20Bah%C3%A7esi%20Serpme%20Kahvalt%C4%B1%20%C4%B0ncek%20Ankara"
-  },
-  {
     "id": "kalabur-balik-ayranci",
     "slug": "kalabur-balik-ayranci",
-    "name": "Kalabur Balık & Meze",
+    "name": "Kalbur Balık",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
       "Balık",
       "Meze"
     ],
-    "summary": "Ayrancı’da samimi atmosfer, taze mevsim balıkları ve soğuk mezeler.",
+    "summary": "1990’dan beri açık balık restoranı.",
     "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Güvenevler / Ayrancı, Çankaya/Ankara",
+    "neighborhood": "oran",
+    "neighborhoodLabel": "Oran",
+    "address": "Oran Çarşı Merkezi, Rafet Canıtez Cad. No:23/24, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8981,
-      "lng": 32.8589
+      "lat": 39.84661,
+      "lng": 32.82261
     },
     "priceLevel": 3,
-    "openingHours": "Tu-Su 12:00-23:30",
     "score": 88,
-    "badges": [
-      "gizli-cevher",
-      "yeni"
-    ],
+    "badges": [],
     "tags": [
       "date-uygun",
       "grup-uygun",
@@ -2781,7 +2663,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kalabur%20Bal%C4%B1k%20%26%20Meze%20Ayranc%C4%B1%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kalbur%20Bal%C4%B1k%20Oran%20%C3%87ar%C5%9F%C4%B1%20Merkezi%2C%20Rafet%20Can%C4%B1tez%20Cad.%20No%3A23%2F24%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "kizilay-kutu-oyunu-frp-kulubu",
@@ -2806,8 +2688,7 @@
     "openingHours": "Mo-Su 12:00-23:30",
     "score": 88,
     "badges": [
-      "gizli-cevher",
-      "yeni"
+      "gizli-cevher"
     ],
     "tags": [
       "grup-uygun",
@@ -2853,42 +2734,6 @@
     "firstSeen": "2026-12-10T10:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kom%C5%9Fu%20Restoran%20Farabi%20Sokak%20No%3A32%2FB%2C%20G%C3%BCvenevler%2C%20%C3%87ankaya%2FAnkara"
-  },
-  {
-    "id": "kafe-bi-kitap-kizilay",
-    "slug": "kafe-bi-kitap-kizilay",
-    "name": "Konur Kitap & Kahve Evi",
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kitap Kafe",
-      "Çalışma Kafesi"
-    ],
-    "summary": "Prizli uzun masalar, sakin müzik ve bol kitapla laptop açıp saatlerce çalışma noktası.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Konur Sok. Kızılay, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9187,
-      "lng": 32.8558
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 09:00-22:30",
-    "score": 88,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "sessiz-calisma",
-      "tek-basina",
-      "ekonomik",
-      "yagmurlu-gun"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Konur%20Kitap%20%26%20Kahve%20Evi%20K%C4%B1z%C4%B1lay%20Ankara"
   },
   {
     "id": "kult-teras",
@@ -3114,8 +2959,7 @@
     "openingHours": "Mo-Su 11:30-23:00",
     "score": 88,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "date-uygun",
@@ -3125,41 +2969,6 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizza%20Il%20Forno%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-  },
-  {
-    "id": "tunali-korean-fried-chicken",
-    "slug": "tunali-korean-fried-chicken",
-    "name": "Seoul Sokak Mutfağı Tunalı",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kore Mutfağı",
-      "Uzak Doğu"
-    ],
-    "summary": "Çıtır Kore tavuğu, tteokbokki ve bibimbap ile gençlerin favorisi.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Bestekar / Tunalı, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9061,
-      "lng": 32.8599
-    },
-    "priceLevel": 2,
-    "openingHours": "Tu-Su 12:00-22:30",
-    "score": 88,
-    "badges": [
-      "gizli-cevher",
-      "yeni"
-    ],
-    "tags": [
-      "date-uygun",
-      "grup-uygun",
-      "tek-basina"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Seoul%20Sokak%20Mutfa%C4%9F%C4%B1%20Tunal%C4%B1%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
   },
   {
     "id": "terasta-meyhane-tunali",
@@ -3197,186 +3006,6 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Terasta%20Meyhane%20Tunal%C4%B1%20Tunal%C4%B1%20Hilmi%20Caddesi%20No%3A88%20Kat%3A2%2C%20Ertu%C4%9F%20Pasaj%C4%B1%2C%20%C3%87ankaya%2FAnkara"
   },
   {
-    "id": "sushico-cayyolu",
-    "slug": "sushico-cayyolu",
-    "name": "Uzak Doğu Ramen & Bao Evi",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Ramen",
-      "Uzak Doğu",
-      "Sushi"
-    ],
-    "summary": "Kış akşamlarında buharı tüten tonkotsu ramen ve buharda bao bun çeşitleri.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9041,
-      "lng": 32.8617
-    },
-    "priceLevel": 3,
-    "openingHours": "Tu-Su 12:30-22:30",
-    "score": 88,
-    "badges": [
-      "gizli-cevher",
-      "yeni"
-    ],
-    "tags": [
-      "date-uygun",
-      "yagmurlu-gun",
-      "tek-basina"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Uzak%20Do%C4%9Fu%20Ramen%20%26%20Bao%20Evi%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
-  },
-  {
-    "id": "meshur-tatar-manti-ayranci",
-    "slug": "meshur-tatar-manti-ayranci",
-    "name": "Ayrancı Ev Mantısı & Çibörek",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Mantı",
-      "Ev Yemeği",
-      "Çibörek"
-    ],
-    "summary": "İnce hamurlu el açması mantı ve sıcak Eskişehir usulü çibörek.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Aşağı Ayrancı Güvenlik Cad. Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9022,
-      "lng": 32.8531
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-21:00",
-    "score": 87,
-    "badges": [
-      "gizli-cevher",
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "aile-dostu",
-      "ekonomik",
-      "alkolsuz"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Ev%20Mant%C4%B1s%C4%B1%20%26%20%C3%87ib%C3%B6rek%20Ayranc%C4%B1%20Ankara"
-  },
-  {
-    "id": "ayranci-esnaf-corba-sulu-yemek",
-    "slug": "ayranci-esnaf-corba-sulu-yemek",
-    "name": "Ayrancı Güven Ev Yemekleri",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Ev Yemeği",
-      "Esnaf Lokantası"
-    ],
-    "summary": "Zeytinyağlılar, mercimek çorbası ve günlük ev yemekleriyle öğlenin gizli kurtarıcısı.",
-    "district": "Çankaya",
-    "neighborhood": "ayranci",
-    "neighborhoodLabel": "Ayrancı",
-    "address": "Güvenlik Cad. Aşağı Ayrancı, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9018,
-      "lng": 32.8521
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Sa 11:00-17:30",
-    "score": 87,
-    "badges": [
-      "gizli-cevher",
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "ekonomik",
-      "tek-basina",
-      "alkolsuz"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20G%C3%BCven%20Ev%20Yemekleri%20Ayranc%C4%B1%20Ankara"
-  },
-  {
-    "id": "black-pub-bahcelievler",
-    "slug": "black-pub-bahcelievler",
-    "name": "Bahçeli Craft Pub & Bahçe",
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Pub & Bira"
-    ],
-    "summary": "7. Cadde sokaklarında ferah bahçeli, uygun fiyatlı bira ve çıtır atıştırmalıklar.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Yukarı Bahçelievler, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9192,
-      "lng": 32.8256
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 13:00-01:30",
-    "score": 87,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "grup-uygun",
-      "bahce-teras",
-      "alkollu",
-      "ekonomik"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bah%C3%A7eli%20Craft%20Pub%20%26%20Bah%C3%A7e%20Bah%C3%A7elievler%20Ankara"
-  },
-  {
-    "id": "batikent-meshur-etli-ekmek",
-    "slug": "batikent-meshur-etli-ekmek",
-    "name": "Batıkent Konya Etli Ekmek & Bıçakarası",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Pide",
-      "Etli Ekmek"
-    ],
-    "summary": "Metrelerce incecik Konya etli ekmeği ve fırın kebabı; geniş aile masaları.",
-    "district": "Yenimahalle",
-    "neighborhood": "batikent",
-    "neighborhoodLabel": "Batıkent",
-    "address": "Başkent Bulvarı, Batıkent, Yenimahalle/Ankara",
-    "geo": {
-      "lat": 39.9682,
-      "lng": 32.7338
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-22:00",
-    "score": 87,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "aile-dostu",
-      "grup-uygun",
-      "ekonomik",
-      "otopark"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bat%C4%B1kent%20Konya%20Etli%20Ekmek%20%26%20B%C4%B1%C3%A7akaras%C4%B1%20Bat%C4%B1kent%20Ankara"
-  },
-  {
     "id": "bilkent-rollhouse-bowling",
     "slug": "bilkent-rollhouse-bowling",
     "name": "Bilkent Bowling & Bilardo Salonu",
@@ -3400,8 +3029,7 @@
     "openingHours": "Mo-Su 10:00-23:30",
     "score": 87,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "grup-uygun",
@@ -3413,148 +3041,6 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bilkent%20Bowling%20%26%20Bilardo%20Salonu%20Bilkent%20Ankara"
-  },
-  {
-    "id": "bilkent-kampus-roastery",
-    "slug": "bilkent-kampus-roastery",
-    "name": "Bilkent Specialty Coffee Lab",
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "3. Dalga Kahve",
-      "Çalışma Kafesi"
-    ],
-    "summary": "Öğrenci ve akademisyenlerin favorisi; yüksek hızlı internet ve cold brew seçenekleri.",
-    "district": "Çankaya",
-    "neighborhood": "bilkent",
-    "neighborhoodLabel": "Bilkent",
-    "address": "Bilkent, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8691,
-      "lng": 32.7492
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 08:00-23:00",
-    "score": 87,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "sessiz-calisma",
-      "tek-basina",
-      "otopark"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bilkent%20Specialty%20Coffee%20Lab%20Bilkent%20Ankara"
-  },
-  {
-    "id": "bilkent-bistro-teras",
-    "slug": "bilkent-bistro-teras",
-    "name": "Bilkent Station Bistro & Tapas",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Bistro",
-      "Dünya Mutfağı"
-    ],
-    "summary": "Bilkent Senfoni veya sinema öncesi rahat, modern akşam yemeği ve paylaşmalık tabaklar.",
-    "district": "Çankaya",
-    "neighborhood": "bilkent",
-    "neighborhoodLabel": "Bilkent",
-    "address": "Bilkent Center, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8665,
-      "lng": 32.7478
-    },
-    "priceLevel": 3,
-    "openingHours": "Mo-Su 11:00-23:30",
-    "score": 87,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "date-uygun",
-      "grup-uygun",
-      "otopark",
-      "alkollu"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bilkent%20Station%20Bistro%20%26%20Tapas%20Bilkent%20Ankara"
-  },
-  {
-    "id": "bozoglu-pide-ulus",
-    "slug": "bozoglu-pide-ulus",
-    "name": "Bozoğlu Pide",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Pide",
-      "Karadeniz Pidesi"
-    ],
-    "summary": "Kavurmalı ve tereyağlı kapalı Karadeniz pidesinde Ulus’un saklı ustası.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Posta Cad. Ulus, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.9402,
-      "lng": 32.8561
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Sa 11:00-20:30",
-    "score": 87,
-    "badges": [
-      "gizli-cevher",
-      "yeni"
-    ],
-    "tags": [
-      "ekonomik",
-      "grup-uygun",
-      "alkolsuz"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bozo%C4%9Flu%20Pide%20Ulus%20Ankara"
-  },
-  {
-    "id": "rumeli-iskembe-corba-kizilay",
-    "slug": "rumeli-iskembe-corba-kizilay",
-    "name": "Gece İşkembe & Kelle Paça Salonu",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Çorba",
-      "Gece Açık"
-    ],
-    "summary": "Konser veya gece çıkışı sonrası 24 saat sıcak mercimek, beyran ve kelle paça.",
-    "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Gazi Mustafa Kemal Bulvarı, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9225,
-      "lng": 32.8495
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 00:00-24:00",
-    "score": 87,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "gece-acik",
-      "ekonomik",
-      "grup-uygun",
-      "alkolsuz"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gece%20%C4%B0%C5%9Fkembe%20%26%20Kelle%20Pa%C3%A7a%20Salonu%20K%C4%B1z%C4%B1lay%20Ankara"
   },
   {
     "id": "hmbrgr-bahcelievler",
@@ -3579,8 +3065,7 @@
     "openingHours": "Mo-Su 11:30-23:30",
     "score": 87,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "grup-uygun",
@@ -3614,8 +3099,7 @@
     "openingHours": "Mo-Su 10:00-21:00",
     "score": 87,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "grup-uygun",
@@ -3626,83 +3110,72 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0ncek%20Orman%20Paintball%20Sahas%C4%B1%20%C4%B0ncek%20Ankara"
   },
   {
-    "id": "golbasi-mogan-balik-evi",
-    "slug": "golbasi-mogan-balik-evi",
-    "name": "Mogan Kıyısı Balık & Kahvaltı",
+    "id": "chinabloom-atakule",
+    "slug": "chinabloom-atakule",
+    "name": "Chinabloom Atakule",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Balık",
-      "Kahvaltı",
-      "Manzaralı"
+      "Uzak Doğu",
+      "Çin Mutfağı"
     ],
-    "summary": "Mogan Gölü kenarında gün batımı eşliğinde taze balık ve Pazar kahvaltısı.",
-    "district": "Gölbaşı",
-    "neighborhood": "golbasi",
-    "neighborhoodLabel": "Gölbaşı",
-    "address": "Haymana Yolu Mogan Kıyısı, Gölbaşı/Ankara",
+    "summary": "Pekin ördekli salata ve Moğol usulü tavuk gibi Asya yemekleri.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule Gastronom Katı, Çankaya/Ankara",
     "geo": {
-      "lat": 39.7868,
-      "lng": 32.8045
+      "lat": 39.88626,
+      "lng": 32.85617
     },
-    "priceLevel": 3,
-    "openingHours": "Mo-Su 09:00-23:00",
-    "score": 87,
+    "priceLevel": 2,
+    "score": 86,
     "badges": [
-      "mahalle-favorisi",
       "yeni"
     ],
     "tags": [
-      "aile-dostu",
-      "manzarali",
-      "bahce-teras",
-      "otopark"
+      "grup-uygun"
     ],
-    "firstSeen": "2026-12-07T17:00:00Z",
+    "firstSeen": "2026-12-15T20:28:38Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mogan%20K%C4%B1y%C4%B1s%C4%B1%20Bal%C4%B1k%20%26%20Kahvalt%C4%B1%20G%C3%B6lba%C5%9F%C4%B1%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Chinabloom%20Atakule%20Atakule%20Gastronom%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
   },
   {
-    "id": "hamamonu-gozleme-konagi",
-    "slug": "hamamonu-gozleme-konagi",
-    "name": "Hamamönü Tarihi Konak Gözleme & Mantı",
+    "id": "gunaydin-et-arjantin",
+    "slug": "gunaydin-et-arjantin",
+    "name": "Günaydın Et Arjantin",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Gözleme",
-      "Mantı",
-      "Ev Yemeği"
+      "Kebap",
+      "Steakhouse"
     ],
-    "summary": "Restore edilmiş taş avluda sac gözleme, yayık ayranı ve ev yapımı baklava.",
-    "district": "Altındağ",
-    "neighborhood": "hamamonu",
-    "neighborhoodLabel": "Hamamönü",
-    "address": "Dutlu Sok. Hamamönü, Altındağ/Ankara",
+    "summary": "Kebap, meze ve katmer.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Attar Sokak No:6, Gaziosmanpaşa, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9321,
-      "lng": 32.8669
+      "lat": 39.89799,
+      "lng": 32.86701
     },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 09:30-21:30",
+    "priceLevel": 3,
     "score": 86,
     "badges": [
-      "mahalle-favorisi",
       "yeni"
     ],
     "tags": [
       "misafir-icin",
-      "aile-dostu",
-      "ekonomik",
-      "bahce-teras"
+      "grup-uygun"
     ],
-    "firstSeen": "2026-12-07T17:00:00Z",
+    "firstSeen": "2026-12-15T20:28:38Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hamam%C3%B6n%C3%BC%20Tarihi%20Konak%20G%C3%B6zleme%20%26%20Mant%C4%B1%20Hamam%C3%B6n%C3%BC%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%BCnayd%C4%B1n%20Et%20Arjantin%20Attar%20Sokak%20No%3A6%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "liva-pastanesi-cayyolu",
     "slug": "liva-pastanesi-cayyolu",
-    "name": "Liva Pastanesi Çayyolu",
+    "name": "Liva Pastanesi Ümitköy",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
@@ -3714,17 +3187,15 @@
     "district": "Çankaya",
     "neighborhood": "cayyolu-umitkoy",
     "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "Ümitköy / Çayyolu, Çankaya/Ankara",
+    "address": "Çayyolu / Ümitköy, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8955,
-      "lng": 32.7031
+      "lat": 39.893248,
+      "lng": 32.702308
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 07:30-23:30",
     "score": 86,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "aile-dostu",
@@ -3733,113 +3204,197 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Liva%20Pastanesi%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Liva%20Pastanesi%20%C3%9Cmitk%C3%B6y%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%2C%20%C3%87ankaya%2FAnkara"
   },
   {
-    "id": "oran-orman-kahvalti-evi",
-    "slug": "oran-orman-kahvalti-evi",
-    "name": "Oran Çamlık Kahvaltı & Gözleme",
+    "id": "maromi-divan-yildiz",
+    "slug": "maromi-divan-yildiz",
+    "name": "Maromi by Divan",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Kahvaltı",
-      "Gözleme"
+      "Sushi",
+      "Japon"
     ],
-    "summary": "Eymir yürüyüşü öncesi veya sonrası açık havada demlik çay ve sac gözleme.",
+    "summary": "Divan otelinde modern Japon mutfağı ve sushi.",
     "district": "Çankaya",
-    "neighborhood": "oran",
-    "neighborhoodLabel": "Oran",
-    "address": "Oran Mah. Eymir Yolu, Çankaya/Ankara",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Yıldızevler, Jose Marti Cad. No:2, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8471,
-      "lng": 32.8392
+      "lat": 39.87772,
+      "lng": 32.85872
     },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 08:30-17:00",
+    "priceLevel": 4,
     "score": 86,
     "badges": [
-      "mahalle-favorisi",
+      "yeni"
+    ],
+    "tags": [
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Maromi%20by%20Divan%20Y%C4%B1ld%C4%B1zevler%2C%20Jose%20Marti%20Cad.%20No%3A2%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "origano-pizza-pasta-rabat",
+    "slug": "origano-pizza-pasta-rabat",
+    "name": "Origano Pizza & Pasta",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "Makarna",
+      "İtalyan"
+    ],
+    "summary": "Odun fırınında ince hamurlu pizza ve makarna.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Rabat Sokak No:13/A, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.895,
+      "lng": 32.87095
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [
+      "yeni"
+    ],
+    "tags": [
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Origano%20Pizza%20%26%20Pasta%20Rabat%20Sokak%20No%3A13%2FA%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "pizza-sapore-cigdem",
+    "slug": "pizza-sapore-cigdem",
+    "name": "Pizza Sapore",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza"
+    ],
+    "summary": "Çiğdem’de butik pizzacı.",
+    "district": "Çankaya",
+    "neighborhood": "yuzuncuyil",
+    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
+    "address": "Çiğdem, 1551. Cadde No:3/15, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88278,
+      "lng": 32.79946
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [
+      "yeni"
+    ],
+    "tags": [
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizza%20Sapore%20%C3%87i%C4%9Fdem%2C%201551.%20Cadde%20No%3A3%2F15%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "pizzeria-alla-torre-atakule",
+    "slug": "pizzeria-alla-torre-atakule",
+    "name": "Pizzeria Alla Torre",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "İtalyan"
+    ],
+    "summary": "Atakule’de İtalyan usulü pizza ve tiramisu.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule Botanik Katı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88608,
+      "lng": 32.85606
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [
       "yeni"
     ],
     "tags": [
       "aile-dostu",
-      "bahce-teras",
-      "otopark",
-      "alkolsuz"
+      "date-uygun"
     ],
-    "firstSeen": "2026-12-07T17:00:00Z",
+    "firstSeen": "2026-12-15T20:28:38Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Oran%20%C3%87aml%C4%B1k%20Kahvalt%C4%B1%20%26%20G%C3%B6zleme%20Oran%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizzeria%20Alla%20Torre%20Atakule%20Botanik%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
   },
   {
-    "id": "sakarya-balik-ekmek-kizilay",
-    "slug": "sakarya-balik-ekmek-kizilay",
-    "name": "Sakarya Caddesi Midye & Balık Ekmek",
+    "id": "scallop-seafood-atakule",
+    "slug": "scallop-seafood-atakule",
+    "name": "Scallop Seafood & Drinks",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Sokak Lezzeti",
-      "Balık"
+      "Balık",
+      "Deniz Ürünleri",
+      "Meze"
     ],
-    "summary": "Kızılay’ın ikonik sokak enerjisi: sıcak ızgara balık-ekmek, midye dolma ve şalgam.",
+    "summary": "Ege mezeleri ve kömürde balık.",
     "district": "Çankaya",
-    "neighborhood": "kizilay",
-    "neighborhoodLabel": "Kızılay",
-    "address": "Sakarya Cad. Kızılay, Çankaya/Ankara",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Atakule Kule Vale Katı, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9219,
-      "lng": 32.8568
+      "lat": 39.88612,
+      "lng": 32.85618
     },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 11:00-01:00",
+    "priceLevel": 3,
     "score": 86,
     "badges": [
-      "mahalle-favorisi",
       "yeni"
     ],
     "tags": [
-      "ekonomik",
-      "grup-uygun",
-      "gece-acik"
+      "date-uygun",
+      "alkollu"
     ],
-    "firstSeen": "2026-12-07T17:00:00Z",
+    "firstSeen": "2026-12-15T20:28:38Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sakarya%20Caddesi%20Midye%20%26%20Bal%C4%B1k%20Ekmek%20K%C4%B1z%C4%B1lay%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Scallop%20Seafood%20%26%20Drinks%20Atakule%20Kule%20Vale%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
   },
   {
-    "id": "meshur-tavasli-pide-bahcelievler",
-    "slug": "meshur-tavasli-pide-bahcelievler",
-    "name": "Tavaslı Pide Bahçelievler",
+    "id": "vicolo-italiano-cayyolu",
+    "slug": "vicolo-italiano-cayyolu",
+    "name": "Vicolo Italiano",
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Pide",
-      "Lahmacun"
+      "İtalyan",
+      "Makarna"
     ],
-    "summary": "7. Cadde yakınında çıtır Ege usulü tahinli pide ve kıymalı çeşitler.",
+    "summary": "Çayyolu’nda İtalyan restoranı.",
     "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Yukarı Bahçelievler 3. Cad. Çankaya/Ankara",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "Alacaatlı Cad. No:9, Çayyolu, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9212,
-      "lng": 32.8241
+      "lat": 39.87142,
+      "lng": 32.68798
     },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-22:30",
+    "priceLevel": 3,
     "score": 86,
     "badges": [
-      "mahalle-favorisi",
       "yeni"
     ],
     "tags": [
-      "aile-dostu",
-      "grup-uygun",
-      "ekonomik"
+      "date-uygun"
     ],
-    "firstSeen": "2026-12-07T17:00:00Z",
+    "firstSeen": "2026-12-15T20:28:38Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tavasl%C4%B1%20Pide%20Bah%C3%A7elievler%20Bah%C3%A7elievler%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vicolo%20Italiano%20Alacaatl%C4%B1%20Cad.%20No%3A9%2C%20%C3%87ayyolu%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "vr-deneyim-merkezi-cayyolu",
@@ -3865,8 +3420,7 @@
     "openingHours": "Mo-Su 12:00-23:00",
     "score": 86,
     "badges": [
-      "mahalle-favorisi",
-      "yeni"
+      "mahalle-favorisi"
     ],
     "tags": [
       "grup-uygun",
@@ -3876,114 +3430,6 @@
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=VR%20Arena%20%26%20Sim%C3%BClasyon%20Merkezi%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
-  },
-  {
-    "id": "dikmen-vadisi-tava-ocakbasi",
-    "slug": "dikmen-vadisi-tava-ocakbasi",
-    "name": "Dikmen Taş Fırın & Pide",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Pide",
-      "Lahmacun",
-      "Kebap"
-    ],
-    "summary": "Dikmen Vadisi yürüyüşü sonrası bol malzemeli kapalı pide ve acılı ezme.",
-    "district": "Çankaya",
-    "neighborhood": "dikmen",
-    "neighborhoodLabel": "Dikmen",
-    "address": "Dikmen Cad. Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8884,
-      "lng": 32.8421
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-22:30",
-    "score": 85,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "aile-dostu",
-      "ekonomik",
-      "alkolsuz"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Dikmen%20Ta%C5%9F%20F%C4%B1r%C4%B1n%20%26%20Pide%20Dikmen%20Ankara"
-  },
-  {
-    "id": "dikmen-vadi-teras-kafe",
-    "slug": "dikmen-vadi-teras-kafe",
-    "name": "Dikmen Vadisi Köprü Manzara Kafe",
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Manzaralı Kafe",
-      "Çay Bahçesi"
-    ],
-    "summary": "Vadi ışıkları altında akşam çayı ve sohbet için ferah teras.",
-    "district": "Çankaya",
-    "neighborhood": "dikmen",
-    "neighborhoodLabel": "Dikmen",
-    "address": "Dikmen Vadisi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8891,
-      "lng": 32.8452
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 09:00-23:30",
-    "score": 85,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "manzarali",
-      "ekonomik",
-      "bahce-teras"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Dikmen%20Vadisi%20K%C3%B6pr%C3%BC%20Manzara%20Kafe%20Dikmen%20Ankara"
-  },
-  {
-    "id": "etimesgut-goksu-balik-mangal",
-    "slug": "etimesgut-goksu-balik-mangal",
-    "name": "Göksu Göl Kenarı Restoran",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kahvaltı",
-      "Izgara",
-      "Manzaralı"
-    ],
-    "summary": "Göksu Parkı gölet manzarasına karşı aile kahvaltısı ve akşam ızgara çeşitleri.",
-    "district": "Etimesgut",
-    "neighborhood": "etimesgut",
-    "neighborhoodLabel": "Etimesgut",
-    "address": "Göksu Parkı, Eryaman/Etimesgut, Ankara",
-    "geo": {
-      "lat": 39.9912,
-      "lng": 32.6485
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 09:00-23:00",
-    "score": 85,
-    "badges": [
-      "mahalle-favorisi",
-      "yeni"
-    ],
-    "tags": [
-      "aile-dostu",
-      "manzarali",
-      "bahce-teras",
-      "otopark"
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%B6ksu%20G%C3%B6l%20Kenar%C4%B1%20Restoran%20Etimesgut%20Ankara"
   },
   {
     "id": "babel-pub-kizilay",
@@ -4344,6 +3790,36 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nefis%20Bah%C3%A7e%20Y%C4%B1ld%C4%B1z%20Ankara"
   },
   {
+    "id": "ratu-burger-house-hosdere",
+    "slug": "ratu-burger-house-hosdere",
+    "name": "Ratu Burger House",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Burger"
+    ],
+    "summary": "Hoşdere Caddesi’nde burgerci.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Hoşdere Caddesi, Ayrancı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.898096,
+      "lng": 32.849242
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "yeni"
+    ],
+    "tags": [
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ratu%20Burger%20House%20Ho%C5%9Fdere%20Caddesi%2C%20Ayranc%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "siyah-beyaz-ayranci",
     "slug": "siyah-beyaz-ayranci",
     "name": "Siyah Beyaz",
@@ -4661,42 +4137,6 @@
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bakal%C4%B1m%20N%E2%80%99olcak%20Dikmen%20Ankara"
-  },
-  {
-    "id": "bogazici-lokantasi-ulus",
-    "slug": "bogazici-lokantasi-ulus",
-    "name": "Boğaziçi Lokantası",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Esnaf Lokantası",
-      "Ankara Tava"
-    ],
-    "summary": "Ulus’un köklü lokantası; Ankara tava, kuzu haşlama ve tencere yemekleri için forumların ilk andığı adreslerden.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Denizciler Caddesi No:1/A, Hacı Bayram Mahallesi, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.93791,
-      "lng": 32.85915
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 07:00-21:00",
-    "score": 82,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "tags": [
-      "aile-dostu",
-      "misafir-icin",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bo%C4%9Fazi%C3%A7i%20Lokantas%C4%B1%20Hac%C4%B1%20Bayram%20Mahallesi%20Ankara"
   },
   {
     "id": "botka-meyhane-beytepe",
@@ -5608,6 +5048,38 @@
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=ROR%20Cafe%20%26%20Roastery%20Bah%C3%A7elievler%20Ankara"
+  },
+  {
+    "id": "rosso-da-sofra-tunali",
+    "slug": "rosso-da-sofra-tunali",
+    "name": "Rosso da Sofra",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Restoran"
+    ],
+    "summary": "Tunalı’da otel içinde kahvaltı.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Ramada Ankara, Tunalı Hilmi Cad. No:66, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90817,
+      "lng": 32.86143
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "yeni"
+    ],
+    "tags": [
+      "aile-dostu",
+      "misafir-icin"
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rosso%20da%20Sofra%20Ramada%20Ankara%2C%20Tunal%C4%B1%20Hilmi%20Cad.%20No%3A66%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "ruhi-bey-meyhanesi",
@@ -6948,40 +6420,6 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Le%20Porte%20Dikmen%20Ankara"
   },
   {
-    "id": "leni-artisan-cafe-uskup",
-    "slug": "leni-artisan-cafe-uskup",
-    "name": "Leni Artisan Cafe",
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahvaltı",
-      "Artizan Kafe"
-    ],
-    "summary": "Küçük bahçesinde kahvaltı tabağı ve hafta sonu sınırlı masalı serpmesiyle bilinen artizan kafe; hafta sonu rezervasyon önerilir.",
-    "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Üsküp Cad. No:37/A, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8935,
-      "lng": 32.85774
-    },
-    "priceLevel": 3,
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "tags": [
-      "bahce-teras",
-      "date-uygun",
-      "alkolsuz"
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Leni%20Artisan%20Cafe%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
-  },
-  {
     "id": "liman-kitap-kafe-emek",
     "slug": "liman-kitap-kafe-emek",
     "name": "Liman Kitap Kafe",
@@ -7304,42 +6742,6 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=My%20Mandolin%20Cafe%20G%C3%B6lba%C5%9F%C4%B1%20Ankara"
   },
   {
-    "id": "nakia-restaurant-atakule",
-    "slug": "nakia-restaurant-atakule",
-    "name": "Nakia Restaurant",
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Manzaralı Restoran",
-      "Türk Mutfağı",
-      "Suşi"
-    ],
-    "summary": "Atakule’nin tepesinde dönen platformda şehir manzarası eşliğinde Türk mutfağı ve suşi sunan özel gün restoranı.",
-    "district": "Çankaya",
-    "neighborhood": "cankaya-yildiz",
-    "neighborhoodLabel": "Yıldız",
-    "address": "Atakule, Çankaya Cad. No:1, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.88614,
-      "lng": 32.85614
-    },
-    "priceLevel": 4,
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "tags": [
-      "manzarali",
-      "romantik",
-      "date-uygun",
-      "misafir-icin"
-    ],
-    "firstSeen": "2026-12-09T12:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nakia%20Restaurant%20Y%C4%B1ld%C4%B1z%20Ankara"
-  },
-  {
     "id": "neo-foods-kizilay",
     "slug": "neo-foods-kizilay",
     "name": "Neo Foods",
@@ -7626,40 +7028,6 @@
     "firstSeen": "2026-12-09T15:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sipse%20Mant%C4%B1%20Evi%20Konutkent%20Ankara"
-  },
-  {
-    "id": "sobali-kosk-kennedy",
-    "slug": "sobali-kosk-kennedy",
-    "name": "Sobalı Köşk",
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahvaltı",
-      "Ev Usulü"
-    ],
-    "summary": "Eski bir evde, kışın yanan sobası başında acuka, pişi ve menemenle uzun kahvaltılar yapılan sıcak bir köşk.",
-    "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "John F. Kennedy Cad. No:31/E, Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90928,
-      "lng": 32.86082
-    },
-    "priceLevel": 2,
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "tags": [
-      "yagmurlu-gun",
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sobal%C4%B1%20K%C3%B6%C5%9Fk%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
   },
   {
     "id": "sungur-bey-cafe-bahcelievler",
@@ -8010,40 +7378,6 @@
     "firstSeen": "2026-12-09T03:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.946400,32.762080"
-  },
-  {
-    "id": "afitap-meyhane-tunus-tunus-bestekar",
-    "slug": "afitap-meyhane-tunus-tunus-bestekar",
-    "name": "Afitap Meyhane Tunus",
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Meyhane",
-      "Meze"
-    ],
-    "summary": "Tunus Caddesi’nde yaratıcı mezeleriyle, rezervasyonsuz yer bulmanın zor olduğu çok konuşulan meyhane.",
-    "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Tunus Caddesi No:63, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90789,
-      "lng": 32.85802
-    },
-    "priceLevel": 3,
-    "score": 78,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "tags": [
-      "alkollu",
-      "date-uygun",
-      "grup-uygun"
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Afitap%20Meyhane%20Tunus%20Tunus%20%2F%20Bestekar%20Ankara"
   },
   {
     "id": "arcadium-umitkoy",

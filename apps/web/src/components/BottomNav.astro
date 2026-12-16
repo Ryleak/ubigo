@@ -4,6 +4,7 @@ export interface Props {
   active?:
     | 'ana'
     | 'kesfet'
+    | 'yemek'
     | 'etkinlik'
     | 'rehber'
     | 'aktivite'
@@ -22,9 +23,9 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 const items = [
   { id: 'kesfet', label: 'Keşfet', href: `${base}/${city}/kesfet/` },
+  { id: 'yemek', label: 'Yemek', href: `${base}/${city}/yemek/` },
   { id: 'etkinlik', label: 'Etkinlik', href: `${base}/${city}/etkinlik/` },
   { id: 'plan', label: 'Plan', href: `${base}/${city}/plan/` },
-  { id: 'rotalar', label: 'Rotalar', href: `${base}/${city}/rotalar/` },
   { id: 'aktivite', label: 'Aktiviteler', href: `${base}/${city}/aktivite/` },
 ] as const;
 ---
@@ -62,8 +63,8 @@ const items = [
               {item.id === 'plan' && (
                 <path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7L12 3Z" />
               )}
-              {item.id === 'rotalar' && (
-                <path d="M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM8 17h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6" />
+              {item.id === 'yemek' && (
+                <path d="M7 3v7a2.5 2.5 0 0 1-5 0V3M4.5 3v18M19 14V3c-3 1-4.5 4-4.5 7.5V14zM19 14v7" />
               )}
               {item.id === 'aktivite' && (
                 <path d="M5 5h14v14H5zM9 9h.01M15 9h.01M12 12h.01M9 15h.01M15 15h.01" />

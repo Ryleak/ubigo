@@ -8,6 +8,7 @@ import {
   buildDayStrip,
   calendarDayCount,
   eventDays,
+  eventTypeIds,
   filterAndSortEvents,
   formatEventCountdownTr,
   formatEventDateParts,
@@ -18,7 +19,9 @@ import {
   isEventNew,
   isNightEvent,
   isEventNewlyAnnounced,
+  parseEventTypeParam,
   timeWindowDateKeys,
+  toggleEventType,
   type EventItem,
   type TimeWindowFilter,
 } from '../lib/events';
@@ -85,8 +88,7 @@ export default function EventsApp({
     } else if (zaman && /^day:\d{4}-\d{2}-\d{2}$/.test(zaman)) {
       setTimeWindow(zaman as `day:${string}`);
     }
-    const tur = params.get('tur');
-    if (tur && (tur === NIGHT_EVENT_FILTER || tur in EVENT_TYPE_LABELS)) setEventType(tur);
+    setEventType(parseEventTypeParam(params.get('tur') ?? ''));
     if (params.get('ucretsiz') === '1') setFreeOnly(true);
     if (params.get('yeni') === '1') setNewlyAnnouncedOnly(true);
     setNeighborhood(
@@ -114,8 +116,10 @@ export default function EventsApp({
     counts.set(NIGHT_EVENT_FILTER, dayCards.filter(isNightEvent).length);
     return Object.entries({ [NIGHT_EVENT_FILTER]: 'Gece hayatı', ...EVENT_TYPE_LABELS })
       .map(([id, label]) => ({ id, label, count: counts.get(id) ?? 0 }))
-      .filter((t) => t.count > 0);
+      .filter((t) => t.count > 0)
+      .sort((a, b) => b.count - a.count);
   }, [dayCards]);
+  const pickedTypes = eventTypeIds(eventType);
 
   const results = useMemo(
     () =>
@@ -295,35 +299,40 @@ export default function EventsApp({
 
       {/* Filtreler, hemen altında listenin takvimi */}
       <section aria-label="Etkinlik filtreleri" class="space-y-3">
+        <FilterRail label="Etkinlik türü">
+          <FilterChip active={pickedTypes.length === 0} onClick={() => setEventType('tumu')}>
+            Tüm türler
+          </FilterChip>
+          {typeCounts.map((t) => (
+            <FilterChip
+              key={t.id}
+              active={pickedTypes.includes(t.id)}
+              count={t.count}
+              onClick={() => setEventType((v) => toggleEventType(v, t.id))}
+            >
+              {t.label}
+            </FilterChip>
+          ))}
+        </FilterRail>
+
         <FilterPanel
-          activeCount={[freeOnly, newlyAnnouncedOnly, sort !== 'date'].filter(Boolean).length}
+          activeCount={[freeOnly, newlyAnnouncedOnly].filter(Boolean).length}
           primary={
             <FilterSelect
-              id="etkinlik-tur"
-              label="Tür"
-              value={eventType}
-              onChange={setEventType}
+              id="etkinlik-sirala"
+              label="Sırala"
+              value={sort}
+              defaultValue="date"
+              onChange={(v) => setSort(v as 'date' | 'distance' | 'price')}
               options={[
-                { value: 'tumu', label: 'Tüm türler' },
-                ...typeCounts.map((t) => ({ value: t.id, label: `${t.label} (${t.count})` })),
+                { value: 'date', label: 'Tarihe göre' },
+                { value: 'price', label: 'En uygun' },
+                { value: 'distance', label: 'En yakın' },
               ]}
-              class="sm:w-56"
+              class="sm:w-44"
             />
           }
         >
-          <FilterSelect
-            id="etkinlik-sirala"
-            label="Sırala"
-            value={sort}
-            defaultValue="date"
-            onChange={(v) => setSort(v as 'date' | 'distance' | 'price')}
-            options={[
-              { value: 'date', label: 'Tarihe göre' },
-              { value: 'price', label: 'En uygun' },
-              { value: 'distance', label: 'En yakın' },
-            ]}
-            class="sm:w-44"
-          />
           <div class="col-span-2 flex gap-2">
             <FilterChip active={freeOnly} onClick={() => setFreeOnly((v) => !v)}>
               Ücretsiz

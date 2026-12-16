@@ -66,7 +66,7 @@ async function assertWcagBothThemes(page: import('@playwright/test').Page) {
   await page.waitForTimeout(250);
 }
 
-test('Ayrancı + pide flow, filters, lazy map, detail page, favorites JSON import/export, CSP & WCAG 2.2 AA', async ({
+test('Ayrancı + pizza flow, filters, lazy map, detail page, favorites JSON import/export, CSP & WCAG 2.2 AA', async ({
   page,
   context,
 }) => {
@@ -99,21 +99,21 @@ test('Ayrancı + pide flow, filters, lazy map, detail page, favorites JSON impor
   // Verify initial map script was NOT eagerly downloaded on list view
   expect(mapRequests).toEqual([]);
 
-  // 2. Type "pide" (normalized Turkish search) -> immediate match
+  // 2. Type "pizza" (normalized Turkish search) -> immediate match
   const searchInput = page.locator('#mekan-ara');
-  await searchInput.fill('pide');
-  await expect(page.getByText('Ayrancı Taş Fırın Pide & Lahmacun')).toBeVisible();
+  await searchInput.fill('pizza');
+  await expect(page.getByText('Stüdyo Pizza')).toBeVisible();
 
   // Verify active removable filter chips appear and work
   const ayranciChip = page.getByRole('button', { name: /Semt: Ayrancı filtresini kaldır/i });
   await expect(ayranciChip).toBeVisible();
   await expect(
-    page.getByRole('button', { name: /Arama: "pide" filtresini kaldır/i }),
+    page.getByRole('button', { name: /Arama: "pizza" filtresini kaldır/i }),
   ).toBeVisible();
 
-  // Test ASCII query against Turkish diacritics ("tas firin")
-  await searchInput.fill('tas firin');
-  await expect(page.getByText('Ayrancı Taş Fırın Pide & Lahmacun')).toBeVisible();
+  // Test ASCII query against Turkish diacritics ("studyo pizza")
+  await searchInput.fill('studyo pizza');
+  await expect(page.getByText('Stüdyo Pizza')).toBeVisible();
 
   // Clear filters and test GPS geolocation + BottomSheet + Random picker
   await page.getByRole('button', { name: 'Filtreleri temizle' }).click();
@@ -162,11 +162,9 @@ test('Ayrancı + pide flow, filters, lazy map, detail page, favorites JSON impor
   await assertWcagBothThemes(page);
   await guards.assertClean();
 
-  // 4. Navigate to place detail page: /ankara/mekan/ayranci-tas-firin-pide-lahmacun/
-  await page.goto('/ankara/mekan/ayranci-tas-firin-pide-lahmacun/', { waitUntil: 'networkidle' });
-  await expect(
-    page.getByRole('heading', { level: 1, name: 'Ayrancı Taş Fırın Pide & Lahmacun' }),
-  ).toBeVisible();
+  // 4. Navigate to place detail page: /ankara/mekan/studyo-pizza-ayranci/
+  await page.goto('/ankara/mekan/studyo-pizza-ayranci/', { waitUntil: 'networkidle' });
+  await expect(page.getByRole('heading', { level: 1, name: 'Stüdyo Pizza' })).toBeVisible();
   await expect(page.getByRole('link', { name: /Google Haritalar Yol Tarifi/i })).toHaveAttribute(
     'href',
     /^https:\/\/www\.google\.com\/maps\/dir\/\?/,
@@ -198,7 +196,7 @@ test('Ayrancı + pide flow, filters, lazy map, detail page, favorites JSON impor
   await page.waitForURL(/\/ankara\/favoriler\//);
   await page.waitForLoadState('networkidle');
 
-  await expect(page.getByText('Ayrancı Taş Fırın Pide & Lahmacun')).toBeVisible();
+  await expect(page.getByText('Stüdyo Pizza')).toBeVisible();
 
   // Export JSON download check
   const downloadPromise = page.waitForEvent('download');
