@@ -26,7 +26,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -70,6 +70,60 @@
     }
   },
   {
+    "id": "damla-pastanesi-0985d4",
+    "city": "ankara",
+    "name": "Damla Pastanesi",
+    "slug": "damla-pastanesi-0985d4",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12985062922",
+        "url": "https://www.openstreetmap.org/node/12985062922",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DDpPLJSuKVK:damla-pastanesi-0985d4",
+        "url": "https://www.instagram.com/p/DDpPLJSuKVK/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pastane",
+      "Tatlı"
+    ],
+    "summary": "Anıttepe tarafında yılların mahalle pastanesi.",
+    "district": "Çankaya",
+    "neighborhood": "maltepe",
+    "neighborhoodLabel": "Maltepe",
+    "address": "Maltepe, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.924853,
+      "lng": 32.842112
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.924853,32.842112"
+    }
+  },
+  {
     "id": "cigerci-aydin-maltepe",
     "city": "ankara",
     "name": "Ciğerci Aydın",
@@ -96,7 +150,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -125,8 +179,7 @@
     "score": 80,
     "badges": [
       "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
@@ -150,7 +203,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -203,7 +256,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -255,7 +308,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "gece-acik",

@@ -1,8 +1,8 @@
 {
-  "version": "1t26tq6",
-  "generatedAt": "2026-12-16T00:18:27.168Z",
-  "total": 5015,
-  "featuredTotal": 327,
+  "version": "1l928x2",
+  "generatedAt": "2026-12-16T06:02:28.125Z",
+  "total": 5086,
+  "featuredTotal": 409,
   "shards": [
     {
       "file": "aktivite-1.json",
@@ -167,7 +167,7 @@
     {
       "file": "kahve-1.json",
       "category": "kahve",
-      "count": 761,
+      "count": 758,
       "neighborhoods": [
         "ayranci",
         "tunali-kavaklidere",
@@ -218,7 +218,7 @@
         "polatli",
         "haymana"
       ],
-      "gzipBytes": 33179
+      "gzipBytes": 32969
     },
     {
       "file": "sinema-1.json",
@@ -234,7 +234,7 @@
     {
       "file": "yemek-1.json",
       "category": "yemek",
-      "count": 1385,
+      "count": 1378,
       "neighborhoods": [
         "ayranci",
         "tunali-kavaklidere",
@@ -275,12 +275,12 @@
         "demetevler",
         "ostim"
       ],
-      "gzipBytes": 60395
+      "gzipBytes": 60043
     },
     {
       "file": "yemek-2.json",
       "category": "yemek",
-      "count": 409,
+      "count": 408,
       "neighborhoods": [
         "eryaman",
         "elvankent",
@@ -299,63 +299,63 @@
         "serefli-kochisar",
         "camlidere"
       ],
-      "gzipBytes": 17201
+      "gzipBytes": 17158
     }
   ],
   "countsByCategory": {
     "gezilecek": 1797,
     "etkinlik": 2,
-    "gece-hayati": 159,
-    "yemek": 1953,
+    "gece-hayati": 161,
+    "yemek": 2025,
     "sinema": 29,
     "aktivite": 265,
-    "kahve": 810
+    "kahve": 807
   },
   "countsByNeighborhood": {
-    "bahcelievler": 165,
-    "ulus": 95,
-    "tunus-bestekar": 80,
+    "bahcelievler": 170,
+    "ulus": 98,
+    "tunus-bestekar": 82,
     "maltepe": 48,
     "kizilay": 184,
-    "tunali-kavaklidere": 105,
-    "hamamonu": 73,
-    "ayranci": 115,
-    "emek": 30,
-    "gop-filistin": 91,
+    "tunali-kavaklidere": 113,
+    "hamamonu": 75,
+    "ayranci": 127,
+    "emek": 31,
+    "gop-filistin": 94,
     "mamak": 72,
-    "incek": 52,
-    "golbasi": 184,
-    "dikmen": 85,
-    "cayyolu-umitkoy": 119,
-    "anittepe": 89,
+    "incek": 54,
+    "golbasi": 185,
+    "dikmen": 86,
+    "cayyolu-umitkoy": 121,
+    "anittepe": 90,
     "sihhiye": 32,
-    "balgat": 58,
+    "balgat": 59,
     "etimesgut": 141,
     "oran": 104,
     "sogutozu": 57,
     "konutkent": 74,
     "bilkent": 80,
-    "cankaya-yildiz": 127,
-    "yuzuncuyil": 114,
-    "yasamkent": 183,
+    "beysukent": 34,
+    "cankaya-yildiz": 131,
+    "yuzuncuyil": 116,
+    "yasamkent": 184,
+    "kecioren": 208,
+    "ostim": 77,
+    "cukurambar": 36,
+    "etlik": 99,
+    "aydinlikevler": 57,
     "cebeci": 97,
-    "cukurambar": 34,
-    "siteler": 80,
-    "batikent": 180,
+    "yenimahalle": 206,
+    "batikent": 183,
+    "elvankent": 233,
+    "siteler": 81,
     "sincan": 162,
     "polatli": 53,
-    "elvankent": 233,
-    "aydinlikevler": 56,
+    "odtu": 121,
     "eryaman": 306,
-    "ostim": 76,
     "akyurt": 32,
-    "yenimahalle": 205,
-    "etlik": 95,
-    "beysukent": 29,
     "demetevler": 142,
     "baglica": 119,
-    "kecioren": 207,
-    "odtu": 120,
     "kahramankazan": 27,
     "pursaklar": 71,
     "nallihan": 19,

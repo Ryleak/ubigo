@@ -14,4 +14,4 @@ Yemek yeri arayan ziyaretçi sonuç bulamıyordu. Seçme listesinin en üstünde
 ## Sonuçlar
 - Bir yerin kapandığı ya da yanlış olduğu görülünce kayıt `closed` yapılır; rotada kullanılıyorsa durak da değiştirilir.
 - Yeni bir etkinlik yanlış türde görünürse listeye tek satır eklenir, kod değişmez.
-- Google Haritalar ve Instagram'dan veri çekilmez; ikisine yalnız bağlantı verilir.
+- Google Haritalar'dan veri çekilmez, yalnız bağlantı verilir. Instagram için [ADR 0008](0008-sosyal-medyadan-elle-kesif.md) geçerlidir.

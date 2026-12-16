@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -78,7 +78,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -132,7 +132,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -187,7 +187,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -257,7 +257,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -310,7 +310,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "closed",
     "tags": [
       "date-uygun",
@@ -361,7 +361,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "closed",
     "tags": [
       "date-uygun",
@@ -423,7 +423,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -477,7 +477,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -524,7 +524,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "grup-uygun"
@@ -557,6 +557,139 @@
     }
   },
   {
+    "id": "guava-cikolata-gop",
+    "city": "ankara",
+    "name": "Guava Çikolata",
+    "slug": "guava-cikolata-gop",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "guavacikolata",
+        "url": "https://www.instagram.com/guavacikolata/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Dbx9iVnMa1q:guava-cikolata-gop",
+        "url": "https://www.instagram.com/p/Dbx9iVnMa1q/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DYy-93Rs-5K:guava-cikolata-gop",
+        "url": "https://www.instagram.com/p/DYy-93Rs-5K/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:guava-cikolata-gop",
+        "url": "https://www.openstreetmap.org/?mlat=39.90066&mlon=32.87141",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çikolatalı Tatlı",
+      "Tatlı"
+    ],
+    "summary": "El yapımı çikolata ve profiterol.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Fıskiye Sokak No:4/A, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90066,
+      "lng": 32.87141
+    },
+    "priceLevel": 3,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Guava%20%C3%87ikolata%20F%C4%B1skiye%20Sokak%20No%3A4%2FA%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/guavacikolata/"
+    }
+  },
+  {
+    "id": "sarvizan-tahran",
+    "city": "ankara",
+    "name": "Sarvizan",
+    "slug": "sarvizan-tahran",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "sarvizann",
+        "url": "https://www.instagram.com/sarvizann/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DGXuZT4OKoJ:sarvizan-tahran",
+        "url": "https://www.instagram.com/p/DGXuZT4OKoJ/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DExR5spoI6d:sarvizan-tahran",
+        "url": "https://www.instagram.com/p/DExR5spoI6d/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:sarvizan-tahran",
+        "url": "https://www.openstreetmap.org/?mlat=39.90394&mlon=32.86539",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Serpme Kahvaltı",
+      "Mıhlama",
+      "Karadeniz Mutfağı"
+    ],
+    "summary": "Karadeniz usulü kahvaltı ve kuymak. Salı günleri kapalı, rezervasyon alıyor.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Tahran Caddesi No:21/B, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90394,
+      "lng": 32.86539
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sarvizan%20Tahran%20Caddesi%20No%3A21%2FB%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/sarvizann/"
+    }
+  },
+  {
     "id": "adiguzel-meyhane-filistin",
     "city": "ankara",
     "name": "Adıgüzel Meyhane",
@@ -571,7 +704,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -621,7 +754,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -699,7 +832,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -727,8 +860,7 @@
     "priceLevel": 2,
     "score": 82,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false,
@@ -753,7 +885,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -791,6 +923,67 @@
     }
   },
   {
+    "id": "niki-restaurant-gop",
+    "city": "ankara",
+    "name": "Niki Restaurant & Bar",
+    "slug": "niki-restaurant-gop",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "nikirestaurant",
+        "url": "https://www.instagram.com/nikirestaurant/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DOYw8QljJ7b:niki-restaurant-gop",
+        "url": "https://www.instagram.com/p/DOYw8QljJ7b/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:niki-restaurant-gop",
+        "url": "https://www.openstreetmap.org/?mlat=39.89646&mlon=32.87138",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "romantik",
+      "alkollu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Modern Mutfak",
+      "Restoran"
+    ],
+    "summary": "Gaziosmanpaşa’da akşam yemeği ve kokteyl. Pazar günleri kapalı.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Hafta Sokak No:16, Kazım Özalp Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89646,
+      "lng": 32.87138
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Niki%20Restaurant%20%26%20Bar%20Hafta%20Sokak%20No%3A16%2C%20Kaz%C4%B1m%20%C3%96zalp%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/nikirestaurant/"
+    }
+  },
+  {
     "id": "ruhi-bey-meyhanesi",
     "city": "ankara",
     "name": "Ruhi Bey",
@@ -811,7 +1004,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -837,8 +1030,7 @@
     "priceLevel": 3,
     "score": 82,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": true,
@@ -863,7 +1055,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "closed",
     "tags": [
       "bahce-teras",
@@ -919,7 +1111,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -989,7 +1181,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1015,8 +1207,7 @@
     "openingHours": "Mo-Su 11:30-22:30",
     "score": 78,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {},
     "links": {
@@ -1044,7 +1235,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1106,7 +1297,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1133,8 +1324,7 @@
     "priceLevel": 3,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": true,
@@ -1171,7 +1361,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1197,8 +1387,7 @@
     "priceLevel": 3,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": true
@@ -1234,7 +1423,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1260,8 +1449,7 @@
     "priceLevel": 3,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": true,
@@ -1299,7 +1487,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1326,8 +1514,7 @@
     "priceLevel": 2,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "outdoor": true,
@@ -1366,7 +1553,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -1393,8 +1580,7 @@
     "priceLevel": 1,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false,
@@ -1431,7 +1617,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1457,8 +1643,7 @@
     "priceLevel": 2,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
@@ -1495,7 +1680,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1521,8 +1706,7 @@
     "priceLevel": 3,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": true

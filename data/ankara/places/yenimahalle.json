@@ -1,5 +1,64 @@
 [
   {
+    "id": "fethi-pasa-sutlu-tatlilar",
+    "city": "ankara",
+    "name": "Fethi Paşa Sütlü Tatlılar",
+    "slug": "fethi-pasa-sutlu-tatlilar",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "fethipasasutlutatlilar",
+        "url": "https://www.instagram.com/fethipasasutlutatlilar/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Dbx9iVnMa1q:fethi-pasa-sutlu-tatlilar",
+        "url": "https://www.instagram.com/p/Dbx9iVnMa1q/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:fethi-pasa-sutlu-tatlilar",
+        "url": "https://www.openstreetmap.org/?mlat=39.96817&mlon=32.77076",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Sütlü Tatlı"
+    ],
+    "summary": "Hamsiköy sütlacıyla bilinen sütlü tatlıcı.",
+    "district": "Yenimahalle",
+    "neighborhood": "yenimahalle",
+    "neighborhoodLabel": "Yenimahalle",
+    "address": "Anadolu Bulvarı No:63/C, YDA Park Avenue, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.96817,
+      "lng": 32.77076
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fethi%20Pa%C5%9Fa%20S%C3%BCtl%C3%BC%20Tatl%C4%B1lar%20Anadolu%20Bulvar%C4%B1%20No%3A63%2FC%2C%20YDA%20Park%20Avenue%2C%20Yenimahalle%2FAnkara",
+      "instagram": "https://www.instagram.com/fethipasasutlutatlilar/"
+    }
+  },
+  {
     "id": "meshur-inegol-koftecisi-yenimahalle",
     "city": "ankara",
     "name": "Meşhur İnegöl Köftecisi",
@@ -26,7 +85,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -55,8 +114,7 @@
     "score": 80,
     "badges": [
       "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
@@ -86,7 +144,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -111,9 +169,7 @@
     },
     "priceLevel": 2,
     "score": 78,
-    "badges": [
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "parking": true,
       "kids": true
@@ -150,7 +206,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -178,8 +234,7 @@
     "openingHours": "Mo-Su 09:00-23:00",
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
@@ -216,7 +271,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -241,8 +296,7 @@
     "priceLevel": 2,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {},
     "links": {

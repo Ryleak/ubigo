@@ -1,5 +1,139 @@
 [
   {
+    "id": "et-i-ala-cukurambar",
+    "city": "ankara",
+    "name": "Et-i Âlâ",
+    "slug": "et-i-ala-cukurambar",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "eti.ala",
+        "url": "https://www.instagram.com/eti.ala/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Db8iSlvMkES:et-i-ala-cukurambar",
+        "url": "https://www.instagram.com/p/Db8iSlvMkES/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DFfmiZCoVu7:et-i-ala-cukurambar",
+        "url": "https://www.instagram.com/p/DFfmiZCoVu7/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:et-i-ala-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90981&mlon=32.8079",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "misafir-icin",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Steakhouse",
+      "Et"
+    ],
+    "summary": "Çukurambar’da et ağırlıklı steakhouse.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1443. Cadde No:51/B, Kızılırmak Mahallesi, Çukurambar, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90981,
+      "lng": 32.8079
+    },
+    "priceLevel": 4,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Et-i%20%C3%82l%C3%A2%201443.%20Cadde%20No%3A51%2FB%2C%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%2C%20%C3%87ukurambar%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/eti.ala/"
+    }
+  },
+  {
+    "id": "sitki-usta-cukurambar",
+    "city": "ankara",
+    "name": "Sıtkı Usta",
+    "slug": "sitki-usta-cukurambar",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "sitkiustankara",
+        "url": "https://www.instagram.com/sitkiustankara/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DJCZK-NIkhd:sitki-usta-cukurambar",
+        "url": "https://www.instagram.com/p/DJCZK-NIkhd/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DFfmiZCoVu7:sitki-usta-cukurambar",
+        "url": "https://www.instagram.com/p/DFfmiZCoVu7/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:sitki-usta-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.9046&mlon=32.80969",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "misafir-icin",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Baklava",
+      "Kadayıf",
+      "Tatlı"
+    ],
+    "summary": "Baklava ve kadayıfıyla önerilen tatlıcı; GATA tarafında da şubesi var.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "Muhsin Yazıcıoğlu Caddesi No:13, Çukurambar, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9046,
+      "lng": 32.80969
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=S%C4%B1tk%C4%B1%20Usta%20Muhsin%20Yaz%C4%B1c%C4%B1o%C4%9Flu%20Caddesi%20No%3A13%2C%20%C3%87ukurambar%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/sitkiustankara/"
+    }
+  },
+  {
     "id": "okuz-cukurambar",
     "city": "ankara",
     "name": "Öküz",
@@ -20,7 +154,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -46,9 +180,7 @@
     },
     "priceLevel": 4,
     "score": 82,
-    "badges": [
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "alcohol": true,
       "lateNight": true
@@ -72,7 +204,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "alkolsuz"

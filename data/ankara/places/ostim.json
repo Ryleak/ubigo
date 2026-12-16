@@ -1,5 +1,74 @@
 [
   {
+    "id": "bas-asci-macun",
+    "city": "ankara",
+    "name": "Baş Aşçı",
+    "slug": "bas-asci-macun",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "bas.asci",
+        "url": "https://www.instagram.com/bas.asci/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Dbx9iVnMa1q:bas-asci-macun",
+        "url": "https://www.instagram.com/p/Dbx9iVnMa1q/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DKxBbcYIt3k:bas-asci-macun",
+        "url": "https://www.instagram.com/p/DKxBbcYIt3k/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:bas-asci-macun",
+        "url": "https://www.openstreetmap.org/?mlat=39.94682&mlon=32.76876",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "misafir-icin",
+      "otopark",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Türk Mutfağı",
+      "Ev Yemeği",
+      "Kayseri Yağlaması"
+    ],
+    "summary": "Mengenli bir ailenin her gün 50’den fazla yöresel yemek çıkardığı büyük lokanta.",
+    "district": "Yenimahalle",
+    "neighborhood": "ostim",
+    "neighborhoodLabel": "Ostim / İvedik",
+    "address": "171. Sokak No:2/72, Gimart Outlet teras katı, Macun Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.94682,
+      "lng": 32.76876
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ba%C5%9F%20A%C5%9F%C3%A7%C4%B1%20171.%20Sokak%20No%3A2%2F72%2C%20Gimart%20Outlet%20teras%20kat%C4%B1%2C%20Macun%20Mahallesi%2C%20Yenimahalle%2FAnkara",
+      "instagram": "https://www.instagram.com/bas.asci/"
+    }
+  },
+  {
     "id": "kadir-dayi-piknik-ostim",
     "city": "ankara",
     "name": "Kadir Dayı Piknik",
@@ -26,7 +95,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -55,8 +124,7 @@
     "score": 80,
     "badges": [
       "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
@@ -92,7 +160,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -121,8 +189,7 @@
     "score": 80,
     "badges": [
       "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false

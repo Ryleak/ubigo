@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -46,8 +46,7 @@
     "openingHours": "24/7",
     "score": 93,
     "badges": [
-      "michelin",
-      "yeni"
+      "michelin"
     ],
     "features": {},
     "links": {
@@ -69,7 +68,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -120,7 +119,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "closed",
     "tags": [
       "sessiz-calisma",
@@ -175,7 +174,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "closed",
     "tags": [
       "grup-uygun",
@@ -233,7 +232,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -285,7 +284,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -321,6 +320,67 @@
     }
   },
   {
+    "id": "cicala-ristorante-9298fc",
+    "city": "ankara",
+    "name": "Cicala Ristorante",
+    "slug": "cicala-ristorante-9298fc",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12271185542",
+        "url": "https://www.openstreetmap.org/node/12271185542",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DGDtkAVI8Eg:cicala-ristorante-9298fc",
+        "url": "https://www.instagram.com/p/DGDtkAVI8Eg/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DL5CmTXtmhB:cicala-ristorante-9298fc",
+        "url": "https://www.instagram.com/p/DL5CmTXtmhB/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Pizza"
+    ],
+    "summary": "Çayyolu tarafında pizza ve makarna yapan İtalyan restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "Enver Türkeri Sk. No:2/D, Çayyolu / Ümitköy, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87091,
+      "lng": 32.704739
+    },
+    "priceLevel": 2,
+    "openingHours": "Tu-Su 10:00-23:00",
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.870910,32.704739",
+      "website": "https://cicala.com.tr/"
+    }
+  },
+  {
     "id": "botka-meyhane-beytepe",
     "city": "ankara",
     "name": "Botka Meyhane",
@@ -335,7 +395,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -385,6 +445,65 @@
     ]
   },
   {
+    "id": "brand-burger-cayyolu",
+    "city": "ankara",
+    "name": "Brand Burger Çayyolu",
+    "slug": "brand-burger-cayyolu",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "brandburgercayyolu",
+        "url": "https://www.instagram.com/brandburgercayyolu/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DguxQe4sd6y:brand-burger-cayyolu",
+        "url": "https://www.instagram.com/p/DguxQe4sd6y/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:brand-burger-cayyolu",
+        "url": "https://www.openstreetmap.org/?mlat=39.86885&mlon=32.68999",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Burger"
+    ],
+    "summary": "Çayyolu tarafında mahalle burgercisi.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "2841. Sokak No:3, Prof. Dr. Ahmet Taner Kışlalı Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.86885,
+      "lng": 32.68999
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Brand%20Burger%20%C3%87ayyolu%202841.%20Sokak%20No%3A3%2C%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/brandburgercayyolu/"
+    }
+  },
+  {
     "id": "fiz-meyhane-umitkoy",
     "city": "ankara",
     "name": "Fiz Meyhane",
@@ -399,7 +518,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -437,6 +556,66 @@
     }
   },
   {
+    "id": "qrabiye-koru",
+    "city": "ankara",
+    "name": "Qrabiye Boutique Patisserie",
+    "slug": "qrabiye-koru",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "qrabiye_boutique_patisserie",
+        "url": "https://www.instagram.com/qrabiye_boutique_patisserie/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DGXuZT4OKoJ:qrabiye-koru",
+        "url": "https://www.instagram.com/p/DGXuZT4OKoJ/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:qrabiye-koru",
+        "url": "https://www.openstreetmap.org/?mlat=39.88961&mlon=32.68211",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Serpme Kahvaltı",
+      "Pastane"
+    ],
+    "summary": "Koru Mahallesi’nde kahvaltısıyla öne çıkan butik pastane. Rezervasyon isteniyor.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "Ihlamur Caddesi No:2, Mesa Koru Ticaret Merkezi, Koru Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88961,
+      "lng": 32.68211
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Qrabiye%20Boutique%20Patisserie%20Ihlamur%20Caddesi%20No%3A2%2C%20Mesa%20Koru%20Ticaret%20Merkezi%2C%20Koru%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/qrabiye_boutique_patisserie/"
+    }
+  },
+  {
     "id": "kruvasante-umitkoy",
     "city": "ankara",
     "name": "Kruvasante",
@@ -451,7 +630,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -507,7 +686,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -533,9 +712,7 @@
     },
     "priceLevel": 2,
     "score": 78,
-    "badges": [
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "parking": true,
       "kids": true
@@ -566,7 +743,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -636,7 +813,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -661,8 +838,7 @@
     "priceLevel": 3,
     "score": 78,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {},
     "links": {
@@ -690,7 +866,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -715,9 +891,7 @@
     },
     "priceLevel": 2,
     "score": 78,
-    "badges": [
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "parking": true,
       "kids": true
@@ -754,7 +928,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -781,8 +955,7 @@
     "priceLevel": 3,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": true
@@ -818,7 +991,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -844,8 +1017,7 @@
     "priceLevel": 2,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "wifi": true,
@@ -882,7 +1054,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -907,8 +1079,7 @@
     "priceLevel": 2,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {},
     "links": {
@@ -942,7 +1113,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -967,8 +1138,7 @@
     "priceLevel": 2,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
@@ -992,7 +1162,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -1041,7 +1211,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "tek-basina",

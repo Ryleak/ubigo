@@ -14,7 +14,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -68,7 +68,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "closed",
     "tags": [
       "aile-dostu",
@@ -138,7 +138,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -167,14 +167,79 @@
     "score": 84,
     "badges": [
       "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hamlakit%20Karadeniz%20Yemekleri%20Gaziosmanpa%C5%9Fa%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "profesorun-konagi-golbasi",
+    "city": "ankara",
+    "name": "Profesörün Konağı",
+    "slug": "profesorun-konagi-golbasi",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "profesorunkonagi",
+        "url": "https://www.instagram.com/profesorunkonagi/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Db8iSlvMkES:profesorun-konagi-golbasi",
+        "url": "https://www.instagram.com/p/Db8iSlvMkES/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DM22-tyo4lq:profesorun-konagi-golbasi",
+        "url": "https://www.instagram.com/p/DM22-tyo4lq/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:profesorun-konagi-golbasi",
+        "url": "https://www.openstreetmap.org/?mlat=39.77431&mlon=32.80902",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "misafir-icin",
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap"
+    ],
+    "summary": "Gölbaşı’nda kalabalık masalar için kebap konağı.",
+    "district": "Gölbaşı",
+    "neighborhood": "golbasi",
+    "neighborhoodLabel": "Gölbaşı",
+    "address": "11. Cadde 26. Sokak No:54, Bahçelievler, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.77431,
+      "lng": 32.80902
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Profes%C3%B6r%C3%BCn%20Kona%C4%9F%C4%B1%2011.%20Cadde%2026.%20Sokak%20No%3A54%2C%20Bah%C3%A7elievler%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara",
+      "instagram": "https://www.instagram.com/profesorunkonagi/"
     }
   },
   {
@@ -198,7 +263,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -225,8 +290,7 @@
     "priceLevel": 2,
     "score": 80,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {},
     "links": {
@@ -254,7 +318,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "aile-dostu",

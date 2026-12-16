@@ -10,6 +10,7 @@ describe('yemek türleri', () => {
     expect(cuisinesOf(place('Suşi', 'Japon Mutfağı'))).toEqual(['dunya']);
     expect(cuisinesOf(place('Pide', 'Lahmacun', 'Çorba'))).toEqual(['pide', 'corba']);
     expect(cuisinesOf(place('Lokanta'))).toEqual(['ev-yemegi']);
+    expect(cuisinesOf(place('Sağlıklı Kase', 'Salata'))).toEqual(['saglikli']);
   });
 
   it('çiğ köfteyi köfteci, et lokantasını ev yemeği saymaz', () => {

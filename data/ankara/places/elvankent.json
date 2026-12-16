@@ -1,5 +1,58 @@
 [
   {
+    "id": "tarihi-tencere-koftecisi-abc702",
+    "city": "ankara",
+    "name": "Tarihi Tencere Köftecisi",
+    "slug": "tarihi-tencere-koftecisi-abc702",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13626789019",
+        "url": "https://www.openstreetmap.org/node/13626789019",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DGQnzdMIyKf:tarihi-tencere-koftecisi-abc702",
+        "url": "https://www.instagram.com/p/DGQnzdMIyKf/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Köfte",
+      "Esnaf Lokantası"
+    ],
+    "summary": "Uygun fiyatlı tencere köftesi.",
+    "district": "Etimesgut",
+    "neighborhood": "elvankent",
+    "neighborhoodLabel": "Elvankent",
+    "address": "Elvankent, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.953715,
+      "lng": 32.613708
+    },
+    "priceLevel": 1,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.953715,32.613708"
+    }
+  },
+  {
     "id": "corbaci-nira-polatli-usulu-elvankent",
     "city": "ankara",
     "name": "Çorbacı Nira Polatlı Usulü",
@@ -14,7 +67,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "gizli-cevher",

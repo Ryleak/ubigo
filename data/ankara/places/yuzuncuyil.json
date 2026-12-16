@@ -14,7 +14,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "grup-uygun"
@@ -42,6 +42,187 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizza%20Sapore%20%C3%87i%C4%9Fdem%2C%201551.%20Cadde%20No%3A3%2F15%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "dostlar-manti-cigdem",
+    "city": "ankara",
+    "name": "Dostlar Mantı ve Gözleme",
+    "slug": "dostlar-manti-cigdem",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "dostlarmanti1996",
+        "url": "https://www.instagram.com/dostlarmanti1996/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DE2bC7wu36E:dostlar-manti-cigdem",
+        "url": "https://www.instagram.com/p/DE2bC7wu36E/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DFfmiZCoVu7:dostlar-manti-cigdem",
+        "url": "https://www.instagram.com/p/DFfmiZCoVu7/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:dostlar-manti-cigdem",
+        "url": "https://www.openstreetmap.org/?mlat=39.88278&mlon=32.79946",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "ekonomik",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Mantı",
+      "Gözleme"
+    ],
+    "summary": "1996’dan beri Çiğdem’de el açması mantı ve gözleme.",
+    "district": "Çankaya",
+    "neighborhood": "yuzuncuyil",
+    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
+    "address": "1551. Cadde, Seğmenler İş Merkezi No:3/22, Çiğdem Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88278,
+      "lng": 32.79946
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Dostlar%20Mant%C4%B1%20ve%20G%C3%B6zleme%201551.%20Cadde%2C%20Se%C4%9Fmenler%20%C4%B0%C5%9F%20Merkezi%20No%3A3%2F22%2C%20%C3%87i%C4%9Fdem%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/dostlarmanti1996/"
+    }
+  },
+  {
+    "id": "kavas-usta-isci-bloklari",
+    "city": "ankara",
+    "name": "Kavas Usta",
+    "slug": "kavas-usta-isci-bloklari",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "kavasusta",
+        "url": "https://www.instagram.com/kavasusta/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DJ1c544smOo:kavas-usta-isci-bloklari",
+        "url": "https://www.instagram.com/p/DJ1c544smOo/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:kavas-usta-isci-bloklari",
+        "url": "https://www.openstreetmap.org/?mlat=39.89752&mlon=32.79981",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner",
+      "Pide",
+      "Kebap"
+    ],
+    "summary": "İşçi Blokları’nda Ankara döneri, pide ve lahmacun; haftanın her günü açık.",
+    "district": "Çankaya",
+    "neighborhood": "yuzuncuyil",
+    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
+    "address": "1526. Sokak No:6/B, İşçi Blokları, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89752,
+      "lng": 32.79981
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kavas%20Usta%201526.%20Sokak%20No%3A6%2FB%2C%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/kavasusta/"
+    }
+  },
+  {
+    "id": "sarimsak-izgara-durum-restaurant-d4b258",
+    "city": "ankara",
+    "name": "Sarımsak Izgara Dürüm Restaurant",
+    "slug": "sarimsak-izgara-durum-restaurant-d4b258",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13946188235",
+        "url": "https://www.openstreetmap.org/node/13946188235",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Db8iSlvMkES:sarimsak-izgara-durum-restaurant-d4b258",
+        "url": "https://www.instagram.com/p/Db8iSlvMkES/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Dürüm",
+      "Izgara"
+    ],
+    "summary": "100. Yıl tarafında ızgara ve dürüm.",
+    "district": "Çankaya",
+    "neighborhood": "yuzuncuyil",
+    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
+    "address": "Yüzüncüyıl / Balgat Güneyi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.867389,
+      "lng": 32.821562
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.867389,32.821562"
     }
   },
   {
@@ -77,7 +258,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -104,8 +285,7 @@
     "priceLevel": 3,
     "score": 78,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false

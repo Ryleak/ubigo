@@ -1,3 +1,4 @@
+import rankings from '../../../../data/ankara/listeler.json';
 import { ankaraEvents, ankaraNeighborhoods, ankaraPlaces, type PlaceItem } from './data';
 import {
   getIstanbulDateKey,
@@ -11,6 +12,7 @@ import { liveEvents } from './live';
 import { lowestFixMenuPrice } from './offers';
 
 export const GUIDE_TOPICS = [
+  { key: 'en-iyi', label: 'En iyiler' },
   { key: 'gece', label: 'Gece hayatı' },
   { key: 'etkinlik', label: 'Etkinlik' },
   { key: 'yemek', label: 'Yeme içme' },
@@ -19,6 +21,17 @@ export const GUIDE_TOPICS = [
   { key: 'semt', label: 'Semtler' },
 ] as const;
 export type GuideTopic = (typeof GUIDE_TOPICS)[number]['key'];
+
+/** `data/ankara/listeler.json` kaydı; şeması `pipeline/src/schemas/list.ts`. */
+interface PlaceRanking {
+  slug: string;
+  label: string;
+  title: string;
+  seoTitle: string;
+  lede: string;
+  cuisine?: string;
+  places: string[];
+}
 
 /** Arama motorundan gelen aramaya karşılık gelen rehber sayfası (`/ankara/rehber/[slug]/`). */
 export interface GuideDef {
@@ -277,7 +290,32 @@ function buildNeighborhoodGuides(): GuideDef[] {
     });
 }
 
-export const GUIDES: GuideDef[] = [...THEME_GUIDES, ...buildNeighborhoodGuides()];
+/** Elle sıralanmış "en iyi" listeleri; sıra `listeler.json` içindeki sıradır. */
+const RANKING_GUIDES: GuideDef[] = rankings.map((r: PlaceRanking) => {
+  const rank = new Map(r.places.map((id, i) => [id, i]));
+  return {
+    slug: r.slug,
+    title: r.title,
+    seoTitle: r.seoTitle,
+    lede: r.lede,
+    group: 'mekan',
+    topics: ['en-iyi', 'yemek'],
+    more: r.cuisine
+      ? { path: `yemek/?mutfak=${r.cuisine}`, label: 'Bu türdeki bütün yerler' }
+      : { path: 'yemek/', label: 'Bütün yemek yerleri' },
+    places: (p) => rank.has(p.id),
+    sort: (a, b) => (rank.get(a.id) ?? 0) - (rank.get(b.id) ?? 0),
+  };
+});
+
+/** Yemek sayfasındaki "en iyi" kısayolları. */
+export const RANKING_LINKS = rankings.map((r: PlaceRanking) => ({ slug: r.slug, label: r.label }));
+
+export const GUIDES: GuideDef[] = [
+  ...THEME_GUIDES,
+  ...RANKING_GUIDES,
+  ...buildNeighborhoodGuides(),
+];
 export const POPULAR_GUIDES = GUIDES.filter((g) => g.popular);
 /** Ana sayfada öne çıkanlar; sıra görünüm sırasıdır. */
 const FEATURED_SLUGS = [

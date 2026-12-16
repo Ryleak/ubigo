@@ -68,7 +68,7 @@ Teknik olarak temiz (`HTTP 200`, çoğu **Schema.org JSON-LD** yayınlıyor ve `
 | **Biletino** (`biletino.com`) | Bağımsız konser, atölye, parti | `robots`: yalnız hesap/arama yolları yasak; Ankara şehir sayfası 200 ama JSON-LD/SSR verisi yok | Collector yok (ayrıştırılabilir yapı yok); kürasyon + direkt link |
 | **etkinlik.io** (`etkinlik.io`) | Şehir etkinlik toplayıcısı | `robots: Allow /` (bilet yönlendirme yolları yasak); veriyi başka biletçilerden derliyor | Collector yok: birincil kaynak değil, ikincil toplayıcı; kaynak biletçiler tercih edilir |
 
-**Sosyal medya keşif notu (2026-12-09):** Instagram'dan veri alınmaz; en fazla ad öğrenilir, bilgi biletçinin/mekânın kendi sayfasından ya da OSM'den doğrulanır. Ankara kulüp gecelerinin önemli bir kısmı yukarıdaki BUGECE'de listeleniyor; Bubilet `/ankara` sayfası collector UA'sıyla 200 dönüyor ve RSC listesinden okunuyor; Biletinial şehir sayfası 404, mekân sayfaları JSON-LD veriyor ancak `startDate` değerleri seans saatiyle tutarsız (ör. 23:00) olduğundan collector'a alınmadı.
+**Sosyal medya keşif notu (2026-12-09):** Instagram ve TikTok elle gezilir, ad ve liste fikri alınır (ADR 0008); bilgi biletçinin/mekânın kendi sayfasından ya da OSM'den doğrulanır. Ankara kulüp gecelerinin önemli bir kısmı yukarıdaki BUGECE'de listeleniyor; Bubilet `/ankara` sayfası collector UA'sıyla 200 dönüyor ve RSC listesinden okunuyor; Biletinial şehir sayfası 404, mekân sayfaları JSON-LD veriyor ancak `startDate` değerleri seans saatiyle tutarsız (ör. 23:00) olduğundan collector'a alınmadı.
 
 ---
 
@@ -81,7 +81,7 @@ Bu sitelerden **asla** otomatik kazıma yapılmaz. Kullanıcıya fayda sağlayan
 | **Biletix** (`biletix.com`) | Ticketmaster/Biletix ToS otomatik kazımayı kısıtlar (JSON-LD olsa da hukuki risk yüksek) | Affiliate/resmi feed onayı yoksa **direkt Ankara etkinlik sayfasına link** |
 | **Passo** (`passo.com.tr`) | Sıkı ToS (spor/konser biletleme) | Resmi iş birliği yoksa **direkt link** |
 | **Google Maps / Google Travel** | ToS: veri/puan/yorum kalıcı saklama & kazıma kesin yasak | Her mekan/rota kartında **"Google'da Gör"** ve **"Yol Tarifi"** linki |
-| **Instagram / TikTok** | ToS kesin yasak + anti-bot | Kazıma YOK. Gizli cevherler **kullanıcı öneri kuyruğu (Issue Forms) + editör seçimi** ile |
+| **Instagram / TikTok** | ToS kesin yasak + anti-bot | Otomatik toplama YOK. Elle gezilip ad ve liste fikri alınır ([ADR 0008](adr/0008-sosyal-medyadan-elle-kesif.md)); ayrıca **kullanıcı önerisi + editör seçimi** |
 | **Tripadvisor / Yelp / Zomato** | Yorum/puan kazıma ToS yasak (Zomato TR aktif değil) | Kullanılmaz / isteğe bağlı dış link |
 | **Yemeksepeti / GetirYemek** | Paket servis odaklı + sıkı ToS/anti-bot | Kapsam dışı (Ubigo dışarı çıkma/mekan keşfi odaklı) |
 | **Meetup** | Resmi API ücretli (Pro) | Topluluk etkinlikleri için manuel kürasyon / dış link |

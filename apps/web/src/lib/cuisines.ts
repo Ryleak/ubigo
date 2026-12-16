@@ -28,7 +28,7 @@ export const CUISINES: readonly Cuisine[] = [
   { id: 'et', label: 'Et & Steak', match: /\b(?:et|steak|steakhouse|izgara)\b/ },
   { id: 'balik', label: 'Balık', match: /\b(?:balik|deniz urunleri)\b/ },
   { id: 'kahvalti', label: 'Kahvaltı', match: /\b(?:kahvalti|kahvaltisi|brunch|mihlama)\b/ },
-  { id: 'corba', label: 'Çorba', match: /\b(?:corba|iskembe|kelle|tarhana)\b/ },
+  { id: 'corba', label: 'Çorba', match: /\b(?:corba|iskembe|kelle|tarhana|beyran)\b/ },
   {
     id: 'dunya',
     label: 'Dünya mutfağı',
@@ -38,16 +38,25 @@ export const CUISINES: readonly Cuisine[] = [
   {
     id: 'sokak',
     label: 'Sokak lezzeti',
-    match: /\b(?:sokak|kokorec|kumpir|cig kofte|sandvic|tost|falafel|tavuk|bagel)\b/,
+    match: /\b(?:sokak|kokorec|kumpir|cig kofte|sandvic|tost|falafel|humus|tavuk|bagel)\b/,
+  },
+  {
+    id: 'saglikli',
+    label: 'Sağlıklı',
+    match: /\b(?:saglikli|salata|bowl|smoothie)\b/,
   },
   { id: 'vegan', label: 'Vegan', match: /\b(?:vegan|vejetaryen)\b/ },
   {
     id: 'tatli',
     label: 'Tatlı & Pastane',
     match:
-      /\b(?:tatli|tatlici|pastane|baklava|kunefe|dondurma|waffle|katmer|helva|kadayif|sufle)\b/,
+      /\b(?:tatli|tatlici|pastane|baklava|kunefe|dondurma|waffle|katmer|helva|kadayif|sufle|cheesecake)\b/,
   },
-  { id: 'firin', label: 'Fırın & Börek', match: /\b(?:firin|borek|simit|gozleme|ciborek)\b/ },
+  {
+    id: 'firin',
+    label: 'Fırın & Börek',
+    match: /\b(?:firin|borek|simit|gozleme|ciborek|kruvasan)\b/,
+  },
 ];
 
 const IDS = new Set(CUISINES.map((c) => c.id));

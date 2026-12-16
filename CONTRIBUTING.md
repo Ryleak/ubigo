@@ -43,7 +43,7 @@ Yeni mekan, aktivite, rota veya düzeltme eklemek için:
 
 - **Yalnızca olgusal (factual) veri:** Mekan adı, semt, koordinat (`lat`, `lng`), kategori, çalışma saati, fiyat düzeyi (`1–4`), kısa nesnel özet ve resmi/harita bağlantısı eklenir.
 - **Kesinlikle yasak olanlar:**
-  - Instagram, X (Twitter), TikTok, Google Maps yorum veya puanlarının kazınması/kopyalanması.
+  - Instagram, X (Twitter), TikTok ve Google Maps'ten otomatik veri toplanması; yorum, puan, gönderi metni ya da fotoğraf kopyalanması. Elle gezip yer adı öğrenmek serbesttir (`docs/adr/0008`).
   - Başka blog/rehber sitelerinden uzun telifli inceleme metni veya üçüncü parti görsel kopyalanması.
   - Ücretli 3. parti istemci API çağrıları veya takip/reklam/affiliate çerezleri.
 - **Dış bağlantılar:** Yalnızca `https://` protokolü kabul edilir. Google Maps için sadece yol tarifi veya `"Google'da Gör"` dış bağlantısı verilir.

@@ -14,7 +14,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -69,7 +69,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -107,6 +107,124 @@
     }
   },
   {
+    "id": "fistikcioglu-sini-emek",
+    "city": "ankara",
+    "name": "Fıstıkçıoğlu Sini",
+    "slug": "fistikcioglu-sini-emek",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "fistikciogluankara",
+        "url": "https://www.instagram.com/fistikciogluankara/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DJCZK-NIkhd:fistikcioglu-sini-emek",
+        "url": "https://www.instagram.com/p/DJCZK-NIkhd/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DH_bWGeoSAP:fistikcioglu-sini-emek",
+        "url": "https://www.instagram.com/p/DH_bWGeoSAP/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:fistikcioglu-sini-emek",
+        "url": "https://www.openstreetmap.org/?mlat=39.9275&mlon=32.8189",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "misafir-icin",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Baklava"
+    ],
+    "summary": "Tatlıları Gaziantep’ten gelen sini baklavacısı.",
+    "district": "Çankaya",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Bişkek Caddesi No:4/B, Emek, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9275,
+      "lng": 32.8189
+    },
+    "priceLevel": 3,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=F%C4%B1st%C4%B1k%C3%A7%C4%B1o%C4%9Flu%20Sini%20Bi%C5%9Fkek%20Caddesi%20No%3A4%2FB%2C%20Emek%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/fistikciogluankara/"
+    }
+  },
+  {
+    "id": "ozlem-pide-restoran-37dc89",
+    "city": "ankara",
+    "name": "Özlem Pide Restoran",
+    "slug": "ozlem-pide-restoran-37dc89",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/8338590165",
+        "url": "https://www.openstreetmap.org/node/8338590165",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Db8iSlvMkES:ozlem-pide-restoran-37dc89",
+        "url": "https://www.instagram.com/p/Db8iSlvMkES/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide",
+      "Türk Mutfağı"
+    ],
+    "summary": "Emek’te pidesiyle önerilen mahalle lokantası.",
+    "district": "Çankaya",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Emek, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.923164,
+      "lng": 32.805722
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.923164,32.805722"
+    }
+  },
+  {
     "id": "liman-kitap-kafe-emek",
     "city": "ankara",
     "name": "Liman Kitap Kafe",
@@ -133,7 +251,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -164,8 +282,7 @@
     "score": 80,
     "badges": [
       "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false,
@@ -199,7 +316,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T00:18:27.168Z",
+    "updatedAt": "2026-12-16T06:02:28.125Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -224,9 +341,7 @@
     },
     "priceLevel": 2,
     "score": 78,
-    "badges": [
-      "yeni"
-    ],
+    "badges": [],
     "features": {
       "parking": true,
       "kids": true

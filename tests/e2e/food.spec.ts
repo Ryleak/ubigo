@@ -110,3 +110,15 @@ test('etkinlikte birden çok tür birlikte seçilir', async ({ page }) => {
   await rail.getByRole('button', { name: 'Tüm türler' }).click();
   await expect(page).not.toHaveURL(/tur=/);
 });
+
+test('"en iyi" listesi yemek sayfasından açılır, telefonda taşmaz', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto('/ankara/yemek/', { waitUntil: 'networkidle' });
+  const lists = page.getByRole('navigation', { name: 'Ankara’nın en iyileri' });
+  await lists.getByRole('link', { name: 'Burger' }).click();
+  await expect(page).toHaveURL(/\/rehber\/en-iyi-burgerciler\/$/);
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('burgerci');
+  expect(
+    await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth),
+  ).toBeLessThanOrEqual(0);
+});

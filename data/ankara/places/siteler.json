@@ -1,1 +1,64 @@
-[]
+[
+  {
+    "id": "tiryakioglu-doner-siteler",
+    "city": "ankara",
+    "name": "Tiryakioğlu Döner",
+    "slug": "tiryakioglu-doner-siteler",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "tiryakiogludoner",
+        "url": "https://www.instagram.com/tiryakiogludoner/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DKKcEbhIFo7:tiryakioglu-doner-siteler",
+        "url": "https://www.instagram.com/p/DKKcEbhIFo7/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:tiryakioglu-doner-siteler",
+        "url": "https://www.openstreetmap.org/?mlat=39.95754&mlon=32.89703",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "tek-basina",
+      "gizli-cevher",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner"
+    ],
+    "summary": "Siteler’in mobilyacıları arasında öğle döneri.",
+    "district": "Altındağ",
+    "neighborhood": "siteler",
+    "neighborhoodLabel": "Siteler",
+    "address": "Kopça Sokak No:37, Siteler, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.95754,
+      "lng": 32.89703
+    },
+    "priceLevel": 1,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "gizli-cevher"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tiryakio%C4%9Flu%20D%C3%B6ner%20Kop%C3%A7a%20Sokak%20No%3A37%2C%20Siteler%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
+      "instagram": "https://www.instagram.com/tiryakiogludoner/"
+    }
+  }
+]
