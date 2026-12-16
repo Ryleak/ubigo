@@ -23,7 +23,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 const items = [
   { id: 'kesfet', label: 'Keşfet', href: `${base}/${city}/kesfet/` },
-  { id: 'yemek', label: 'Yemek', href: `${base}/${city}/yemek/` },
+  { id: 'yemek', label: 'Yemek & Kahve', href: `${base}/${city}/yemek/` },
   { id: 'etkinlik', label: 'Etkinlik', href: `${base}/${city}/etkinlik/` },
   { id: 'plan', label: 'Plan', href: `${base}/${city}/plan/` },
   { id: 'aktivite', label: 'Aktiviteler', href: `${base}/${city}/aktivite/` },
@@ -34,7 +34,7 @@ const items = [
   aria-label="Mobil hızlı menü"
   class="no-print fixed inset-x-0 bottom-0 z-40 border-t border-[var(--color-border)] bg-[var(--color-surface)] pb-[env(safe-area-inset-bottom)] lg:hidden"
 >
-  <ul class="mx-auto grid max-w-lg grid-cols-5">
+  <ul class="mx-auto grid max-w-lg grid-cols-[1fr_1.35fr_1fr_1fr_1fr]">
     {items.map((item) => {
       const isCurrent = item.id === active;
       return (
@@ -42,7 +42,7 @@ const items = [
           <a
             href={item.href}
             aria-current={isCurrent ? 'page' : undefined}
-            class={`flex h-16 flex-col items-center justify-center gap-1 text-[11px] font-medium ${
+            class={`flex h-16 flex-col items-center justify-center gap-1 text-[11px] font-medium whitespace-nowrap ${
               isCurrent
                 ? 'text-[var(--color-accent)]'
                 : 'text-[var(--color-muted)] active:text-[var(--color-ink)]'
