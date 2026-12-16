@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -80,7 +80,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "closed",
     "tags": [
       "aile-dostu",
@@ -134,7 +134,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -191,7 +191,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -272,7 +272,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "grup-uygun"
@@ -340,7 +340,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "grup-uygun"
@@ -408,7 +408,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -449,6 +449,66 @@
     }
   },
   {
+    "id": "attendo-vino-incek",
+    "city": "ankara",
+    "name": "Attendo Vino",
+    "slug": "attendo-vino-incek",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:attendo-vino-incek",
+        "url": "https://www.openstreetmap.org/?mlat=39.83367&mlon=32.75602",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "isletme-profili",
+        "externalId": "attendovino:attendo-vino-incek",
+        "url": "https://www.instagram.com/attendovino/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Şarap Evi"
+    ],
+    "summary": "Şarap Evi. Öne çıkanlar: tapas, şarap tadımı.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "İncek Şehit Savcı Mehmet Selim Kiraz Bulvarı, Kızılcaşar, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.83367,
+      "lng": 32.75602
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Attendo%20Vino%20%C4%B0ncek%20%C5%9Eehit%20Savc%C4%B1%20Mehmet%20Selim%20Kiraz%20Bulvar%C4%B1%2C%20K%C4%B1z%C4%B1lca%C5%9Far%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara",
+      "instagram": "https://www.instagram.com/attendovino/"
+    },
+    "highlights": {
+      "dishes": [
+        "Tapas",
+        "Şarap tadımı"
+      ],
+      "why": "İncek’te geniş şarap seçkisi ve tadım için gidilen şarap evi.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/attendovino/",
+      "date": "2026-12-16"
+    }
+  },
+  {
     "id": "gola-pide-incek",
     "city": "ankara",
     "name": "Gola Pide İncek",
@@ -469,7 +529,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "bahce-teras"
@@ -532,7 +592,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -596,7 +656,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "bahce-teras",
@@ -660,7 +720,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -717,7 +777,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "bahce-teras",
@@ -782,7 +842,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "bahce-teras",

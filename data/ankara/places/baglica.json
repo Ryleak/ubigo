@@ -1,5 +1,64 @@
 [
   {
+    "id": "mavi-balik-baglica",
+    "city": "ankara",
+    "name": "Mavi Balık",
+    "slug": "mavi-balik-baglica",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:mavi-balik-baglica",
+        "url": "https://www.openstreetmap.org/?mlat=39.88838&mlon=32.63445",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DguIzGkDFAR:mavi-balik-baglica",
+        "url": "https://www.instagram.com/p/DguIzGkDFAR/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık"
+    ],
+    "summary": "Balık; Bağlıca.",
+    "district": "Etimesgut",
+    "neighborhood": "baglica",
+    "neighborhoodLabel": "Bağlıca",
+    "address": "Mermeroğlu Caddesi No:72, Bağlıca Mahallesi, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.88838,
+      "lng": 32.63445
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mavi%20Bal%C4%B1k%20Mermero%C4%9Flu%20Caddesi%20No%3A72%2C%20Ba%C4%9Fl%C4%B1ca%20Mahallesi%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [],
+      "why": "Bağlıca’da haftanın her günü açık balıkçı; ailece balık sofrası kurmak için.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DguIzGkDFAR/",
+      "date": "2026-12-09"
+    }
+  },
+  {
     "id": "osmanogullari-kebapcisi-baglica",
     "city": "ankara",
     "name": "Osmanoğulları Kebapçısı",
@@ -20,7 +79,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -81,7 +140,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -142,7 +201,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "gece-acik"

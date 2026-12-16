@@ -26,7 +26,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -96,7 +96,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -135,6 +135,69 @@
     }
   },
   {
+    "id": "urga-manti-yenimahalle",
+    "city": "ankara",
+    "name": "Urga Mantı",
+    "slug": "urga-manti-yenimahalle",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:urga-manti-yenimahalle",
+        "url": "https://www.openstreetmap.org/?mlat=39.96817&mlon=32.77076",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DZueYy0jCrk:urga-manti-yenimahalle",
+        "url": "https://www.instagram.com/p/DZueYy0jCrk/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Mantı",
+      "Kahvaltı"
+    ],
+    "summary": "Mantı ve kahvaltı. Öne çıkanlar: mantı, kahvaltı, köfte, kavurma.",
+    "district": "Yenimahalle",
+    "neighborhood": "yenimahalle",
+    "neighborhoodLabel": "Yenimahalle",
+    "address": "Anadolu Bulvarı No:63, YDA Park Avenue, Mehmet Akif Ersoy Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.96817,
+      "lng": 32.77076
+    },
+    "priceLevel": 3,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Urga%20Mant%C4%B1%20Anadolu%20Bulvar%C4%B1%20No%3A63%2C%20YDA%20Park%20Avenue%2C%20Mehmet%20Akif%20Ersoy%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Mantı",
+        "Kahvaltı",
+        "Köfte",
+        "Kavurma"
+      ],
+      "why": "YDA Park’ta kahvaltıdan akşama açık, mantısıyla bilinen ev yemeği adresi.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DZueYy0jCrk/",
+      "date": "2026-06-18"
+    }
+  },
+  {
     "id": "zigana-pide-macunkoy-yenimahalle",
     "city": "ankara",
     "name": "Zigana Pide Macunköy",
@@ -155,7 +218,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -219,7 +282,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -283,7 +346,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -345,7 +408,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -410,7 +473,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -471,7 +534,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -527,7 +590,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -571,6 +634,66 @@
     }
   },
   {
+    "id": "white-burger-yenimahalle",
+    "city": "ankara",
+    "name": "White Burger",
+    "slug": "white-burger-yenimahalle",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:white-burger-yenimahalle",
+        "url": "https://www.openstreetmap.org/?mlat=39.95395&mlon=32.77089",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "yab:white-burger-yenimahalle",
+        "url": "https://www.yeniankara.com.tr/ankara/ankaranin-en-iyi-hamburgercileri-nerede-iste-en-cok-tercih-edilen-mekanlar-181395",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Burger"
+    ],
+    "summary": "Burger. Öne çıkanlar: burger.",
+    "district": "Yenimahalle",
+    "neighborhood": "yenimahalle",
+    "neighborhoodLabel": "Yenimahalle",
+    "address": "Anadolu Bulvarı No:27/F, Macun Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.95395,
+      "lng": 32.77089
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=White%20Burger%20Anadolu%20Bulvar%C4%B1%20No%3A27%2FF%2C%20Macun%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Burger"
+      ],
+      "why": "Anadolu Bulvarı üzerinde, şehir rehberlerinin burger seçkisine giren durak.",
+      "sourceName": "Yeni Ankara",
+      "sourceUrl": "https://www.yeniankara.com.tr/ankara/ankaranin-en-iyi-hamburgercileri-nerede-iste-en-cok-tercih-edilen-mekanlar-181395",
+      "date": "2026-09-01"
+    }
+  },
+  {
     "id": "fevzi-hoca-balik-lokantasi-yenimahalle",
     "city": "ankara",
     "name": "Fevzi Hoca Balık Lokantası",
@@ -597,7 +720,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -672,7 +795,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "ekonomik",

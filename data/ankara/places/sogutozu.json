@@ -14,7 +14,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -82,7 +82,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -139,7 +139,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -180,6 +180,73 @@
     }
   },
   {
+    "id": "kita-mu-ankara-a6d2fb",
+    "city": "ankara",
+    "name": "KITA MU",
+    "slug": "kita-mu-ankara-a6d2fb",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14061810003",
+        "url": "https://www.openstreetmap.org/node/14061810003",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DguIzGkDFAR:kita-mu-ankara-a6d2fb",
+        "url": "https://www.instagram.com/p/DguIzGkDFAR/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "gece-acik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık & Deniz Ürünleri",
+      "Modern Mutfak"
+    ],
+    "summary": "Balık & Deniz Ürünleri ve modern mutfak. Öne çıkanlar: deniz lezzetleri.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "Dumlupınar Bulvarı No:274/7A-71, Mahall Ankara, Mustafa Kemal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.908003,
+      "lng": 32.753104
+    },
+    "priceLevel": 4,
+    "openingHours": "Mo-Su 12:00-01:00",
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=KITA%20MU%20Dumlup%C4%B1nar%20Bulvar%C4%B1%20No%3A274%2F7A-71%2C%20Mahall%20Ankara%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://www.instagram.com/kitamu.ankara/"
+    },
+    "highlights": {
+      "dishes": [
+        "Deniz lezzetleri"
+      ],
+      "why": "Mahall’de paylaşmalık deniz ürünleriyle özel akşam yemeği için.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DguIzGkDFAR/",
+      "date": "2026-12-09"
+    }
+  },
+  {
     "id": "afitap-muhur-sogutozu",
     "city": "ankara",
     "name": "Afitap Mühür Söğütözü",
@@ -200,7 +267,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -265,7 +332,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -326,7 +393,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -387,7 +454,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "bahce-teras"
@@ -451,7 +518,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -507,7 +574,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -543,6 +610,70 @@
     }
   },
   {
+    "id": "rossa-butcha-sogutozu",
+    "city": "ankara",
+    "name": "Rossa Butcha",
+    "slug": "rossa-butcha-sogutozu",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:rossa-butcha-sogutozu",
+        "url": "https://www.openstreetmap.org/?mlat=39.90948&mlon=32.75517",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "isletme-profili",
+        "externalId": "rossabutcha:rossa-butcha-sogutozu",
+        "url": "https://www.instagram.com/rossabutcha/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Pizza"
+    ],
+    "summary": "İtalyan ve pizza. Öne çıkanlar: pizza, makarna, ızgara et.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "Dumlupınar Bulvarı No:266 B/10, Tepe Prime, Mustafa Kemal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90948,
+      "lng": 32.75517
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rossa%20Butcha%20Dumlup%C4%B1nar%20Bulvar%C4%B1%20No%3A266%20B%2F10%2C%20Tepe%20Prime%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/rossabutcha/"
+    },
+    "highlights": {
+      "dishes": [
+        "Pizza",
+        "Makarna",
+        "Izgara et"
+      ],
+      "why": "Tepe Prime’da pizza, makarna ve ızgara eti aynı masada birleştiren İtalyan.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/rossabutcha/",
+      "date": "2026-12-16"
+    }
+  },
+  {
     "id": "sirali-kebap-sogutozu",
     "city": "ankara",
     "name": "Sıralı Kebap",
@@ -563,7 +694,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [],
     "verified": true,

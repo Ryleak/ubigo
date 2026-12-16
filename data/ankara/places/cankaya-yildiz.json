@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -78,7 +78,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -135,7 +135,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -213,7 +213,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -280,7 +280,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "bahce-teras",
@@ -362,7 +362,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -434,7 +434,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -507,7 +507,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "grup-uygun"
@@ -569,7 +569,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "manzarali",
@@ -643,7 +643,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -682,6 +682,71 @@
     }
   },
   {
+    "id": "kulealti-cankaya-yildiz",
+    "city": "ankara",
+    "name": "Kulealtı",
+    "slug": "kulealti-cankaya-yildiz",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:kulealti-cankaya-yildiz",
+        "url": "https://www.openstreetmap.org/?mlat=39.88618&mlon=32.8561",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DguIzGkDFAR:kulealti-cankaya-yildiz",
+        "url": "https://www.instagram.com/p/DguIzGkDFAR/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "manzarali",
+      "alkollu",
+      "grup-uygun",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Manzaralı Restoran"
+    ],
+    "summary": "Meyhane ve manzaralı restoran. Öne çıkanlar: mezeler.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Çankaya Caddesi No:1/B, Atakule Ankara Katı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88618,
+      "lng": 32.8561
+    },
+    "priceLevel": 3,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kulealt%C4%B1%20%C3%87ankaya%20Caddesi%20No%3A1%2FB%2C%20Atakule%20Ankara%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Mezeler"
+      ],
+      "why": "Atakule’de Ankara manzarasına karşı meze sofrası.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DguIzGkDFAR/",
+      "date": "2026-12-09"
+    }
+  },
+  {
     "id": "nry-pub-cankaya-yildiz",
     "city": "ankara",
     "name": "NRY Pub",
@@ -708,7 +773,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -767,7 +832,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "manzarali",
@@ -832,7 +897,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -888,7 +953,7 @@
     ],
     "firstSeen": "2026-12-09T03:00:00Z",
     "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -945,7 +1010,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "aile-dostu"
@@ -1019,7 +1084,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1094,7 +1159,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -1153,7 +1218,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "bahce-teras",
@@ -1217,7 +1282,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1280,7 +1345,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "manzarali",
@@ -1345,7 +1410,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -1407,7 +1472,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1476,7 +1541,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1537,7 +1602,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -1611,7 +1676,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:42:08.318Z",
+    "updatedAt": "2026-12-16T16:11:30.648Z",
     "status": "active",
     "tags": [
       "alkollu",

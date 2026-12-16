@@ -3957,6 +3957,36 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Dostlar%20Mant%C4%B1%20ve%20G%C3%B6zleme%201551.%20Cadde%2C%20Se%C4%9Fmenler%20%C4%B0%C5%9F%20Merkezi%20No%3A3%2F22%2C%20%C3%87i%C4%9Fdem%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
   },
   {
+    "id": "esat-hal-kucukesat",
+    "slug": "esat-hal-kucukesat",
+    "name": "Esat HÂL",
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": [
+      "Kültür Merkezi",
+      "Sanat Galerisi"
+    ],
+    "summary": "Yenilenen Esat Semt Hali: galeri, kütüphane, atölyeler ve küçük dükkanlar bir arada.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Bülbülderesi Caddesi No:126/D, Küçükesat, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90678,
+      "lng": 32.86805
+    },
+    "priceLevel": 1,
+    "score": 84,
+    "badges": [],
+    "tags": [
+      "yagmurlu-gun",
+      "tek-basina"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Esat%20H%C3%82L%20B%C3%BClb%C3%BClderesi%20Caddesi%20No%3A126%2FD%2C%20K%C3%BC%C3%A7%C3%BCkesat%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "et-i-ala-cukurambar",
     "slug": "et-i-ala-cukurambar",
     "name": "Et-i Âlâ",
@@ -4869,6 +4899,37 @@
     "firstSeen": "2026-12-16T09:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tuz%20801%20S%C3%BCleyman%20Nazif%20Sokak%20No%3A10%2F5%2C%20G%C3%BCzeltepe%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "unite-ortak-mekan-cinnah",
+    "slug": "unite-ortak-mekan-cinnah",
+    "name": "UNITE Ortak Mekan",
+    "kind": "sight",
+    "category": "gezilecek",
+    "subcategories": [
+      "Sanat Merkezi",
+      "Sanat Galerisi"
+    ],
+    "summary": "Üç sergi alanı, karanlık oda, fotoğraf ve seramik stüdyosu olan ortak üretim mekanı; söyleşi ve atölye programı sürüyor.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Cinnah Caddesi No:7/A, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.899337,
+      "lng": 32.859167
+    },
+    "priceLevel": 1,
+    "openingHours": "Tu-Su 09:30-19:30",
+    "score": 84,
+    "badges": [],
+    "tags": [
+      "yagmurlu-gun",
+      "tek-basina"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=UNITE%20Ortak%20Mekan%20Cinnah%20Caddesi%20No%3A7%2FA%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "unicas-pizza-simsek",
@@ -7872,6 +7933,38 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=42%20Bi%20Konya%20Etli%20Ekmek%202652.%20Cadde%2C%201071%20Sitesi%2C%20%C5%9Eehit%20Osman%20Avc%C4%B1%20Mahallesi%2C%20Etimesgut%2FAnkara"
   },
   {
+    "id": "adana-lezzet-atesi-dikmen",
+    "slug": "adana-lezzet-atesi-dikmen",
+    "name": "Adana Lezzet Ateşi",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Lahmacun"
+    ],
+    "summary": "Kebap ve lahmacun. Öne çıkanlar: Adana kebap.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "1314. Cadde No:21, Aşağı Öveçler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89081,
+      "lng": 32.82658
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "tags": [
+      "aile-dostu"
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Adana%20Lezzet%20Ate%C5%9Fi%201314.%20Cadde%20No%3A21%2C%20A%C5%9Fa%C4%9F%C4%B1%20%C3%96ve%C3%A7ler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "always-rock-bar-kizilay",
     "slug": "always-rock-bar-kizilay",
     "name": "Always Rock Bar",
@@ -9245,6 +9338,40 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kazan%20Dede%20%C3%87orba%20Sincan%20Ankara"
   },
   {
+    "id": "kita-mu-ankara-a6d2fb",
+    "slug": "kita-mu-ankara-a6d2fb",
+    "name": "KITA MU",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık & Deniz Ürünleri",
+      "Modern Mutfak"
+    ],
+    "summary": "Balık & Deniz Ürünleri ve modern mutfak. Öne çıkanlar: deniz lezzetleri.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "Dumlupınar Bulvarı No:274/7A-71, Mahall Ankara, Mustafa Kemal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.908003,
+      "lng": 32.753104
+    },
+    "priceLevel": 4,
+    "openingHours": "Mo-Su 12:00-01:00",
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "tags": [
+      "date-uygun",
+      "gece-acik",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=KITA%20MU%20Dumlup%C4%B1nar%20Bulvar%C4%B1%20No%3A274%2F7A-71%2C%20Mahall%20Ankara%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "kitapca-kizilay",
     "slug": "kitapca-kizilay",
     "name": "Kitapça",
@@ -9450,6 +9577,41 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kule%E2%80%99de%20Kebap%20Ho%C5%9Fdere%20Caddesi%20No%3A203%2FB%2C%20Aziziye%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
   },
   {
+    "id": "kulealti-cankaya-yildiz",
+    "slug": "kulealti-cankaya-yildiz",
+    "name": "Kulealtı",
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Manzaralı Restoran"
+    ],
+    "summary": "Meyhane ve manzaralı restoran. Öne çıkanlar: mezeler.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Çankaya Caddesi No:1/B, Atakule Ankara Katı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88618,
+      "lng": 32.8561
+    },
+    "priceLevel": 3,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "tags": [
+      "manzarali",
+      "alkollu",
+      "grup-uygun",
+      "date-uygun"
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kulealt%C4%B1%20%C3%87ankaya%20Caddesi%20No%3A1%2FB%2C%20Atakule%20Ankara%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "kus-sutu-meze-evi-ayranci",
     "slug": "kus-sutu-meze-evi-ayranci",
     "name": "Kuş Sütü Meze Evi",
@@ -9616,6 +9778,37 @@
     "firstSeen": "2026-12-16T15:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mahalle%20Zeyrek%20Park%20Caddesi%20No%3A36%2FE%2C%20%C3%87ayyolu%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "mavi-balik-baglica",
+    "slug": "mavi-balik-baglica",
+    "name": "Mavi Balık",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık"
+    ],
+    "summary": "Balık; Bağlıca.",
+    "district": "Etimesgut",
+    "neighborhood": "baglica",
+    "neighborhoodLabel": "Bağlıca",
+    "address": "Mermeroğlu Caddesi No:72, Bağlıca Mahallesi, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.88838,
+      "lng": 32.63445
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "tags": [
+      "aile-dostu"
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mavi%20Bal%C4%B1k%20Mermero%C4%9Flu%20Caddesi%20No%3A72%2C%20Ba%C4%9Fl%C4%B1ca%20Mahallesi%2C%20Etimesgut%2FAnkara"
   },
   {
     "id": "mazali-patisserie-batikent",
@@ -10737,6 +10930,36 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Urfal%C4%B1%20Hayra%C4%9F%E2%80%99%C4%B1n%20Yeri%20K%C4%B1z%C4%B1lay%20Ankara"
   },
   {
+    "id": "urga-manti-yenimahalle",
+    "slug": "urga-manti-yenimahalle",
+    "name": "Urga Mantı",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Mantı",
+      "Kahvaltı"
+    ],
+    "summary": "Mantı ve kahvaltı. Öne çıkanlar: mantı, kahvaltı, köfte, kavurma.",
+    "district": "Yenimahalle",
+    "neighborhood": "yenimahalle",
+    "neighborhoodLabel": "Yenimahalle",
+    "address": "Anadolu Bulvarı No:63, YDA Park Avenue, Mehmet Akif Ersoy Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.96817,
+      "lng": 32.77076
+    },
+    "priceLevel": 3,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "tags": [],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Urga%20Mant%C4%B1%20Anadolu%20Bulvar%C4%B1%20No%3A63%2C%20YDA%20Park%20Avenue%2C%20Mehmet%20Akif%20Ersoy%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+  },
+  {
     "id": "usul-u-hatay-pursaklar",
     "slug": "usul-u-hatay-pursaklar",
     "name": "Usul-ü Hatay Pursaklar",
@@ -11783,6 +12006,34 @@
     "firstSeen": "2026-12-16T15:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ataman%20B%C3%BCfe%20G%C3%B6zleme%20Evi%20632.%20Cadde%2C%20Kar%C5%9F%C4%B1yaka%20Mahallesi%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
+  },
+  {
+    "id": "attendo-vino-incek",
+    "slug": "attendo-vino-incek",
+    "name": "Attendo Vino",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Şarap Evi"
+    ],
+    "summary": "Şarap Evi. Öne çıkanlar: tapas, şarap tadımı.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "İncek Şehit Savcı Mehmet Selim Kiraz Bulvarı, Kızılcaşar, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.83367,
+      "lng": 32.75602
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "tags": [],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Attendo%20Vino%20%C4%B0ncek%20%C5%9Eehit%20Savc%C4%B1%20Mehmet%20Selim%20Kiraz%20Bulvar%C4%B1%2C%20K%C4%B1z%C4%B1lca%C5%9Far%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
   },
   {
     "id": "austin-kaffee-tunali-kavaklidere",
@@ -13450,6 +13701,37 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Divan%20Pastanesi%20K%C4%B1z%C4%B1lay%20Atat%C3%BCrk%20Bulvar%C4%B1%20No%3A58%2C%20K%C4%B1z%C4%B1lay%2C%20%C3%87ankaya%2FAnkara"
   },
   {
+    "id": "diyarbakir-cigeri-21-balgat",
+    "slug": "diyarbakir-cigeri-21-balgat",
+    "name": "Diyarbakır Ciğeri 21",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Ciğer",
+      "Kebap"
+    ],
+    "summary": "Ciğer ve kebap. Öne çıkanlar: Diyarbakır ciğeri, kebap, mezeler.",
+    "district": "Çankaya",
+    "neighborhood": "balgat",
+    "neighborhoodLabel": "Balgat",
+    "address": "Barış Manço Caddesi No:27/A, Oğuzlar Mahallesi, Balgat, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90225,
+      "lng": 32.81845
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "tags": [
+      "tek-basina"
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Diyarbak%C4%B1r%20Ci%C4%9Feri%2021%20Bar%C4%B1%C5%9F%20Man%C3%A7o%20Caddesi%20No%3A27%2FA%2C%20O%C4%9Fuzlar%20Mahallesi%2C%20Balgat%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "donas-doner-kizilay",
     "slug": "donas-doner-kizilay",
     "name": "Donas Döner Kızılay",
@@ -14615,6 +14897,37 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Heleg%C3%B6r%20Haymana%20Yolu%20Bulvar%C4%B1%20No%3A142%2FB%2C%20Kar%C5%9F%C4%B1yaka%20Mahallesi%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
   },
   {
+    "id": "hey-stefan-a92d0f",
+    "slug": "hey-stefan-a92d0f",
+    "name": "Hey Stefan!",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "Sandviç"
+    ],
+    "summary": "Pizza ve sandviç. Öne çıkanlar: artizan pizza, focaccia sandviç, taze kahve.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bişkek Caddesi No:213/A, Emek Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.917353,
+      "lng": 32.817525
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [],
+    "tags": [
+      "tek-basina",
+      "bahce-teras",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hey%20Stefan!%20Bi%C5%9Fkek%20Caddesi%20No%3A213%2FA%2C%20Emek%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "hmbrgr-atakule-cankaya-yildiz",
     "slug": "hmbrgr-atakule-cankaya-yildiz",
     "name": "HMBRGR Atakule",
@@ -15459,6 +15772,38 @@
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=K%C3%BC%C3%A7%C3%BCk%20%C4%B0talya%20Tunal%C4%B1%20Tunal%C4%B1%20Hilmi%20Caddesi%20No%3A100%2F4%2C%20Kavakl%C4%B1dere%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "lavare-alice-cayyolu-umitkoy",
+    "slug": "lavare-alice-cayyolu-umitkoy",
+    "name": "L’avare Alice",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Modern Mutfak",
+      "Canlı Müzik"
+    ],
+    "summary": "Modern Mutfak ve canlı müzik; Çayyolu / Ümitköy.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "2870. Sokak No:4/1, Prof. Dr. Ahmet Taner Kışlalı Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87129,
+      "lng": 32.68172
+    },
+    "priceLevel": 4,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "tags": [
+      "date-uygun",
+      "canli-muzik"
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99avare%20Alice%202870.%20Sokak%20No%3A4%2F1%2C%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "la-gems-brunch-batikent",
@@ -18045,6 +18390,37 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Roma%20Dondurma%20T%C4%B1p%20Fak%C3%BCltesi%20Caddesi%20No%3A113%2C%20Saimekad%C4%B1n%20Mahallesi%2C%20Mamak%2FAnkara"
   },
   {
+    "id": "rossa-butcha-sogutozu",
+    "slug": "rossa-butcha-sogutozu",
+    "name": "Rossa Butcha",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Pizza"
+    ],
+    "summary": "İtalyan ve pizza. Öne çıkanlar: pizza, makarna, ızgara et.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "Dumlupınar Bulvarı No:266 B/10, Tepe Prime, Mustafa Kemal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90948,
+      "lng": 32.75517
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "tags": [
+      "date-uygun"
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rossa%20Butcha%20Dumlup%C4%B1nar%20Bulvar%C4%B1%20No%3A266%20B%2F10%2C%20Tepe%20Prime%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "rumeli-iskembecisi-kizilay",
     "slug": "rumeli-iskembecisi-kizilay",
     "name": "Rumeli İşkembecisi",
@@ -19904,6 +20280,37 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ver%C3%A7enik%20Lokantas%C4%B1%20Haymana%20Yolu%20Bulvar%C4%B1%20No%3A144%2FB%2C%20Kar%C5%9F%C4%B1yaka%20Mahallesi%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
   },
   {
+    "id": "vinozza-cukurambar",
+    "slug": "vinozza-cukurambar",
+    "name": "Vinozza",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "Sandviç"
+    ],
+    "summary": "Pizza ve sandviç. Öne çıkanlar: pizza, sandviç.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1480. Sokak No:2B/5, Besa Kule, Çukurambar, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90907,
+      "lng": 32.80344
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "tags": [
+      "tek-basina"
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vinozza%201480.%20Sokak%20No%3A2B%2F5%2C%20Besa%20Kule%2C%20%C3%87ukurambar%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "viya-coffee-more-tunus-bestekar",
     "slug": "viya-coffee-more-tunus-bestekar",
     "name": "Viya Coffee & More",
@@ -19934,6 +20341,36 @@
     "firstSeen": "2026-12-16T15:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Viya%20Coffee%20%26%20More%20B%C3%BClten%20Sokak%20No%3A20%2FA%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "white-burger-yenimahalle",
+    "slug": "white-burger-yenimahalle",
+    "name": "White Burger",
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Burger"
+    ],
+    "summary": "Burger. Öne çıkanlar: burger.",
+    "district": "Yenimahalle",
+    "neighborhood": "yenimahalle",
+    "neighborhoodLabel": "Yenimahalle",
+    "address": "Anadolu Bulvarı No:27/F, Macun Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.95395,
+      "lng": 32.77089
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "tags": [
+      "tek-basina"
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=White%20Burger%20Anadolu%20Bulvar%C4%B1%20No%3A27%2FF%2C%20Macun%20Mahallesi%2C%20Yenimahalle%2FAnkara"
   },
   {
     "id": "wok-and-fish-gop-filistin",
