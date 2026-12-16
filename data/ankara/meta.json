@@ -1,13 +1,13 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-16T08:20:12.781Z",
+  "updatedAt": "2026-12-16T19:15:46.374Z",
   "counts": {
     "places": 4784,
     "activities": 265,
     "totalVenues": 5049,
     "hiddenGems": 86,
-    "events": 269,
+    "events": 261,
     "movies": 77,
     "routes": 34,
     "daytrips": 91,
@@ -24,13 +24,13 @@
     {
       "name": "devtiyatro",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
-      "itemCount": 124
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
+      "itemCount": 116
     },
     {
       "name": "operabale",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
       "itemCount": 8
     },
     {
@@ -42,28 +42,29 @@
     },
     {
       "name": "abb-kultur",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-16T08:10:31.922Z",
-      "itemCount": 1
+      "itemCount": 1,
+      "error": "robots.txt tarafından engellendi: /event"
     },
     {
       "name": "cankaya-kultur",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
       "itemCount": 0
     },
     {
       "name": "cermodern",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
-      "itemCount": 13
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
+      "itemCount": 12
     },
     {
       "name": "ifturquie",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
       "itemCount": 4,
-      "lastModified": "Wed, 16 Dec 2026 08:10:41 GMT"
+      "lastModified": "Wed, 16 Dec 2026 09:02:42 GMT"
     },
     {
       "name": "dansara",
@@ -82,14 +83,14 @@
     {
       "name": "bachatahub",
       "status": "not-modified",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
       "itemCount": 0,
       "etag": "\"mik96svwax1leb\""
     },
     {
       "name": "u-concert",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
       "itemCount": 6
     },
     {
@@ -102,7 +103,7 @@
     {
       "name": "biletmio",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
       "itemCount": 0
     },
     {
@@ -171,15 +172,15 @@
     {
       "name": "cermodern-sergi",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
       "itemCount": 1
     },
     {
       "name": "jollyjoker",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
       "itemCount": 29,
-      "etag": "\"18bkyxg7efs30df\""
+      "etag": "\"uc0w03x7je30ej\""
     },
     {
       "name": "ifperformance",
@@ -191,26 +192,26 @@
     {
       "name": "erimtan",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
-      "itemCount": 6
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
+      "itemCount": 7
     },
     {
       "name": "erimtan-sergi",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
       "itemCount": 1
     },
     {
       "name": "bugece",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
       "itemCount": 6
     },
     {
       "name": "bilkent-ticket",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
-      "itemCount": 13
+      "lastFetchedAt": "2026-12-16T19:09:27.176Z",
+      "itemCount": 12
     },
     {
       "name": "biletiva",
@@ -228,7 +229,7 @@
     {
       "name": "met-norway",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:17:16.088Z",
+      "lastFetchedAt": "2026-12-16T19:15:46.374Z",
       "itemCount": 200
     }
   ]

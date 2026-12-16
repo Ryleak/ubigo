@@ -78,6 +78,550 @@
     ]
   },
   {
+    "id": "pera-konseri-soldout-performance-hall-ankara-bcf27c",
+    "city": "ankara",
+    "name": "Pera Konseri",
+    "slug": "pera-konseri-soldout-performance-hall-ankara-bcf27c",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-208",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/pera-konseri",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-16T19:09:27.176Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-16T19:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-16T19:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "SoldOut Performance Hall Ankara",
+      "placeId": "soldout-performance-hall-ankara",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9066,
+        "lng": 32.8591
+      }
+    },
+    "isFree": false,
+    "priceMin": 500,
+    "priceMax": 500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/pera-konseri",
+        "priceMin": 500,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "basar-keklik-if-performance-hall-tunus-4fbbab",
+    "city": "ankara",
+    "name": "Başar Keklik",
+    "slug": "basar-keklik-if-performance-hall-tunus-4fbbab",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4179",
+        "url": "https://www.ifperformance.com/etkinlik/1265/basar-keklik/4179",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-16T19:09:27.176Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-16T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-16T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1265/basar-keklik/4179"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1265/basar-keklik/4179",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "crowd-control-if-performance-tepe-prime-fbc527",
+    "city": "ankara",
+    "name": "Crowd Control",
+    "slug": "crowd-control-if-performance-tepe-prime-fbc527",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4296",
+        "url": "https://www.ifperformance.com/etkinlik/1630/crowd-control/4296",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-16T19:09:27.176Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-16T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-16T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1630/crowd-control/4296"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Tepe Prime",
+      "placeId": "if-performance-hall-tepe-prime",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9086,
+        "lng": 32.7552
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1630/crowd-control/4296",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "the-imperial-russian-ballet-company-the-nutcrakcer-findikkiran-balesi-congresium-ce16e3",
+    "city": "ankara",
+    "name": "The Imperial Russian Ballet Company / The Nutcrakcer - Fındıkkıran Balesi",
+    "slug": "the-imperial-russian-ballet-company-the-nutcrakcer-findikkiran-balesi-congresium-ce16e3",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-22978",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/the-imperial-russian-ballet-company-the-nutcrakcer-findikkiran-balesi",
+        "fetchedAt": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T21:35:10.485Z",
+    "updatedAt": "2026-12-16T19:09:27.176Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "startsAt": "2026-12-16T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      },
+      {
+        "startsAt": "2026-12-16T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 1819,
+    "priceMax": 1819,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/the-imperial-russian-ballet-company-the-nutcrakcer-findikkiran-balesi",
+        "priceMin": 1819,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "siyahli-kadin-bir-hayalet-oyunu-etimesgut-ckm-sahnesi-267db4",
+    "city": "ankara",
+    "name": "SİYAHLI KADIN (BİR HAYALET OYUNU)",
+    "slug": "siyahli-kadin-bir-hayalet-oyunu-etimesgut-ckm-sahnesi-267db4",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-d1c4233b",
+        "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
+        "fetchedAt": "2026-12-14T23:30:04.455Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-102d8bd7",
+        "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
+        "fetchedAt": "2026-12-16T08:10:31.922Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-16T08:10:31.922Z",
+    "updatedAt": "2026-12-16T19:09:27.176Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "“Etraf Noel kokuyordu. Eve girince heyecanlı bir sohbeti böldüğümü fark ettim. ‘Hortlak hikâyeleri anlatıyorduk. Noel için biçilmiş kaftan! Şimdi sıra sende.’ dedi biri… Evet anlatıyorlardı. En korkunç, en tüyler ürpertici hikâyeyi anlatmak için birbirleriyle",
+    "startsAt": "2026-12-16T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu"
+        ],
+        "lastSeen": "2026-12-14T23:30:04.455Z"
+      },
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu"
+        ],
+        "lastSeen": "2026-12-16T08:10:31.922Z"
+      }
+    ],
+    "venue": {
+      "name": "ETİMESGUT CKM SAHNESİ",
+      "district": "Etimesgut",
+      "neighborhood": "etimesgut",
+      "geo": {
+        "lat": 39.9462,
+        "lng": 32.6815
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "simyaci-cermodern-f2e944",
+    "city": "ankara",
+    "name": "Simyacı",
+    "slug": "simyaci-cermodern-f2e944",
+    "sources": [
+      {
+        "source": "cermodern",
+        "externalId": "cermodern-simyaci",
+        "url": "https://www.cermodern.org/simyaci",
+        "fetchedAt": "2026-12-16T08:10:31.922Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-16T08:10:31.922Z",
+    "updatedAt": "2026-12-16T19:09:27.176Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2026-12-16T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.cermodern.org/simyaci"
+        ],
+        "lastSeen": "2026-12-16T08:10:31.922Z"
+      }
+    ],
+    "venue": {
+      "name": "CerModern",
+      "placeId": "cermodern-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9329,
+        "lng": 32.8492
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CerModern",
+        "url": "https://www.cermodern.org/simyaci",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "bilkent-musica-antiqua-pera-2026-12-16",
+    "city": "ankara",
+    "name": "Musica Antiqua Pera — Bilkent Müzik Günleri XI",
+    "slug": "bilkent-musica-antiqua-pera-2026-12-16",
+    "sources": [
+      {
+        "source": "bilkent-ticket",
+        "externalId": "3587",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3587",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      },
+      {
+        "source": "bilkent-ticket",
+        "externalId": "bilet-3587",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3587",
+        "fetchedAt": "2026-12-16T08:10:31.922Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-16T08:10:31.922Z",
+    "updatedAt": "2026-12-16T19:09:27.176Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "misafir-icin",
+      "alkolsuz",
+      "canli-muzik"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "summary": "Erken dönem ve barok repertuvara odaklanan topluluğun Bilkent Müzik Günleri kapsamındaki konseri.",
+    "startsAt": "2026-12-16T20:00:00+03:00",
+    "endsAt": "2026-12-16T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "endsAt": "2026-12-16T22:00:00+03:00",
+        "hall": "Ana Salon",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://ticket.bilkent.edu.tr/bilet/3587"
+        ],
+        "lastSeen": "2026-12-16T08:10:31.922Z"
+      }
+    ],
+    "venue": {
+      "name": "Bilkent Konser Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bilkent",
+      "geo": {
+        "lat": 39.8682,
+        "lng": 32.7488
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bilkent Bilet",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3587",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "olume-mahkum-seyirci-cso-ada-ankara-ziraat-bankasi-ana-salon-075c08",
+    "city": "ankara",
+    "name": "ÖLÜME MAHKÛM SEYİRCİ",
+    "slug": "olume-mahkum-seyirci-cso-ada-ankara-ziraat-bankasi-ana-salon-075c08",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-fc396cf6",
+        "url": "https://devtiyatro.gov.tr/oyunlar/olume-mahkum-seyirci",
+        "fetchedAt": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "source": "csoada",
+        "externalId": "csoada-16053-2026-12-16",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16038/16053/olume-mahkum-seyirci-diyarbakir-dt",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-16T08:10:31.922Z",
+    "updatedAt": "2026-12-16T19:09:27.176Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "“Hanımlar beyler, aramızda bir suçlu var!” diye başlıyor oyun. Peki, suçlu kim? Suçu ne? Bir mahkeme dolusu insan bozuk yargı sistemi ile adalet dağıtıyor! Derken, herkes suça ortak oluyor. Yapanlar kadar, susanlar da. Ne de olsa adalet olmayınca herkes suçlud",
+    "startsAt": "2026-12-16T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/olume-mahkum-seyirci",
+          "https://csoadaankara.gov.tr/tr/event/detail/16038/16053/olume-mahkum-seyirci-diyarbakir-dt"
+        ],
+        "lastSeen": "2026-12-16T08:10:31.922Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO ADA ANKARA ZİRAAT BANKASI ANA SALON",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/olume-mahkum-seyirci",
+        "soldOut": false
+      },
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16038/16053/olume-mahkum-seyirci-diyarbakir-dt",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "lumera-film-muzikleri-cso-ada-ankara-c1df85",
+    "city": "ankara",
+    "name": "Lumera Film Müzikleri",
+    "slug": "lumera-film-muzikleri-cso-ada-ankara-c1df85",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16104-2026-12-16",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16089/16104/lumera-film-muzikleri",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-16T19:09:27.176Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-16T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16089/16104/lumera-film-muzikleri"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16089/16104/lumera-film-muzikleri",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "soul-shaker-and-the-brass-brothers-if-performance-hall-tunus-95ff88",
     "city": "ankara",
     "name": "Soul Shaker and The Brass Brothers",
@@ -1371,7 +1915,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-16T08:10:31.922Z",
+    "updatedAt": "2026-12-16T19:09:27.176Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -1431,7 +1975,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-16T08:10:31.922Z",
+    "updatedAt": "2026-12-16T19:09:27.176Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -2304,7 +2848,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-16T08:10:31.922Z",
+    "updatedAt": "2026-12-16T19:09:27.176Z",
     "status": "past",
     "tags": [
       "gece-acik",
