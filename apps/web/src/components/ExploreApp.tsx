@@ -1,17 +1,18 @@
-import type { ComponentType } from 'preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import BottomSheet from './BottomSheet';
 import { FilterChip, FilterRail } from './FilterControls';
+import LazyMap from './LazyMap';
 import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
 import Pagination from './Pagination';
 import PlaceListCard from './PlaceListCard';
-import type { PlacesMapProps } from './PlacesMap';
+import ViewToggle, { readViewParam, type ListView } from './ViewToggle';
 import type { ExplorePlace, NeighborhoodItem } from '../lib/data';
 import { EMPTY_MANIFEST, placeDetailHref, type CatalogManifest } from '../lib/place-catalog';
 import { usePlaceCatalog } from '../lib/use-place-catalog';
 import { BADGE_LABELS, CATEGORY_LABELS, MOOD_LABELS, formatPriceLevel } from '../lib/labels';
 import { readFavorites, toggleFavorite } from '../lib/favorites';
 import { formatDistance, type Geo } from '../lib/geo';
+import { resultToMapItem } from '../lib/map-items';
 import { clampPage, parsePageParam, totalPages } from '../lib/pagination';
 import { joinNeighborhoods, matchesNeighborhood, neighborhoodSlugs } from '../lib/semt';
 import {
@@ -102,10 +103,7 @@ export default function ExploreApp({
   const [gpsMessage, setGpsMessage] = useState('');
 
   const [sheetOpen, setSheetOpen] = useState(false);
-  const [viewMode, setViewMode] = useState<'list' | 'map'>('list');
-  const [MapComponent, setMapComponent] = useState<ComponentType<PlacesMapProps> | null>(null);
-  const [mapLoading, setMapLoading] = useState(false);
-  const [mapError, setMapError] = useState('');
+  const [view, setView] = useState<ListView>('liste');
 
   const [favorites, setFavorites] = useState<string[]>([]);
   const [pickedSlug, setPickedSlug] = useState<string | null>(null);
@@ -124,6 +122,7 @@ export default function ExploreApp({
     );
     setFilters(parsed);
     setPage(parsePageParam(window.location.search));
+    setView(readViewParam(new URLSearchParams(window.location.search)));
     setHydrated(true);
 
     // Geri/ileri tuşu: sayfa ve filtreleri URL'den yeniden oku
@@ -156,6 +155,7 @@ export default function ExploreApp({
 
   function buildUrl(nextFilters: PlaceFilters, nextPage: number): string {
     const params = filtersToSearchParams(nextFilters);
+    if (view === 'harita') params.set('gorunum', 'harita');
     if (nextPage > 1) params.set('s', String(nextPage));
     const qs = params.toString();
     return qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
@@ -167,7 +167,7 @@ export default function ExploreApp({
     if (nextUrl !== `${window.location.pathname}${window.location.search}`) {
       window.history.replaceState(null, '', nextUrl);
     }
-  }, [filters, page, hydrated]);
+  }, [filters, page, view, hydrated]);
 
   const refLocation = useMemo(
     () => resolveReferenceLocation(filters.neighborhood, gpsGeo, neighborhoods),
@@ -180,6 +180,11 @@ export default function ExploreApp({
   const results = useMemo(
     () => filterAndSortPlaces(places, filters, refLocation, now),
     [places, filters, refLocation, now],
+  );
+
+  const mapItems = useMemo(
+    () => (view === 'harita' ? results.map((r) => resultToMapItem(r, base, city)) : []),
+    [view, results, base, city],
   );
 
   // Contextual subcategories based on active category & neighborhood
@@ -284,24 +289,6 @@ export default function ExploreApp({
     }, 20);
   }
 
-  function handleSwitchToMap() {
-    setViewMode('map');
-    if (!MapComponent && !mapLoading) {
-      setMapLoading(true);
-      setMapError('');
-      import('./PlacesMap')
-        .then((mod) => {
-          setMapComponent(() => mod.default);
-        })
-        .catch(() => {
-          setMapError('Harita yüklenemedi. Liste görünümünü kullanabilirsiniz.');
-        })
-        .finally(() => {
-          setMapLoading(false);
-        });
-    }
-  }
-
   function handleToggleFav(slug: string) {
     setFavorites(toggleFavorite(slug));
   }
@@ -385,7 +372,6 @@ export default function ExploreApp({
   const pageStart = (currentPage - 1) * PAGE_SIZE;
   const visibleResults = results.slice(pageStart, pageStart + PAGE_SIZE);
 
-  const chipActive = 'bg-[var(--color-ink)] text-[var(--color-canvas)]';
   const toolBtn =
     'inline-flex h-10 items-center gap-1.5 rounded-full border px-4 text-sm font-medium transition-colors';
   const toolIdle =
@@ -602,36 +588,7 @@ export default function ExploreApp({
             <span class="hidden sm:inline">Bana seç</span>
           </button>
 
-          <div
-            role="group"
-            aria-label="Görünüm seçimi"
-            class="inline-flex h-10 rounded-full border border-[var(--color-border)] p-0.5"
-          >
-            <button
-              type="button"
-              aria-pressed={viewMode === 'list'}
-              onClick={() => setViewMode('list')}
-              class={`rounded-full px-3.5 text-sm font-medium ${
-                viewMode === 'list'
-                  ? chipActive
-                  : 'text-[var(--color-muted)] hover:text-[var(--color-ink)]'
-              }`}
-            >
-              Liste
-            </button>
-            <button
-              type="button"
-              aria-pressed={viewMode === 'map'}
-              onClick={handleSwitchToMap}
-              class={`rounded-full px-3.5 text-sm font-medium ${
-                viewMode === 'map'
-                  ? chipActive
-                  : 'text-[var(--color-muted)] hover:text-[var(--color-ink)]'
-              }`}
-            >
-              Harita
-            </button>
-          </div>
+          <ViewToggle view={view} onChange={setView} />
         </div>
       </section>
 
@@ -709,29 +666,14 @@ export default function ExploreApp({
       )}
 
       {/* Liste ya da harita */}
-      {viewMode === 'map' ? (
-        <div>
-          {mapLoading && (
-            <div class="rounded-2xl border border-[var(--color-border)] p-10 text-center text-sm text-[var(--color-muted)]">
-              Harita yükleniyor...
-            </div>
-          )}
-          {mapError && (
-            <div class="rounded-2xl border border-[var(--color-border)] p-6 text-sm text-[var(--color-ink)]">
-              {mapError}
-            </div>
-          )}
-          {MapComponent && (
-            <MapComponent
-              results={results}
-              refLocation={refLocation}
-              maxDistanceKm={filters.maxDistanceKm}
-              favorites={favorites}
-              onToggleFavorite={handleToggleFav}
-              base={base}
-            />
-          )}
-        </div>
+      {view === 'harita' ? (
+        <LazyMap
+          items={mapItems}
+          refLocation={refLocation}
+          maxDistanceKm={filters.maxDistanceKm}
+          favorites={favorites}
+          onToggleFavorite={handleToggleFav}
+        />
       ) : results.length === 0 ? (
         <div class="py-16 text-center">
           <h2 class="text-lg font-semibold text-[var(--color-ink)]">Sonuç bulunamadı</h2>

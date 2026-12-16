@@ -92,12 +92,6 @@ const suggestUrl = getSuggestFormUrl();
       title="Aktiviteler"
       lede={`Ankara genelinde ${totalCount.toLocaleString('tr-TR')} aktivite: kaçış odası, bowling, tırmanış, havuz, atölyeler ve daha fazlası.`}
     >
-      <a
-        href={`${base}/ankara/kesfet/?kategori=aktivite`}
-        class="font-medium text-[var(--color-accent-ink)] hover:underline underline-offset-4"
-      >
-        Haritada gör
-      </a>
       {suggestUrl && (
         <a
           href={suggestUrl}

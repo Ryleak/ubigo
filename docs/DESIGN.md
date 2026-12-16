@@ -90,7 +90,14 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 - Başlığın altında "Ankara’nın en iyileri" şeridi durur: `data/ankara/listeler.json` içindeki her liste bir bağlantıdır ve rehber sayfasını açar. Filtre değildir; filtre çipleriyle karışmasın diye çip değil düz bağlantıdır.
 - Açılışta "Tüm yerler" seçilidir; arama ya da konum yoksa önerilenler yine üstte durur. "Önerilenler" yalnız elle seçilmiş, adı ve adresi kaynaktan doğrulanmış yerleri gösterir. Altındaki satır hangi listeye bakıldığını söyler.
 - Başlangıç noktası tektir: semt, cihaz konumu ya da haritada dokunulan yer. Biri seçilince öteki kalkar. Konum adres satırına yazılmaz.
-- Harita görünümünde liste haritada görünen alanı izler; seçili yer haritanın üstünde küçük kartla açılır.
+- Harita görünümünde liste haritada görünen alanı izler.
+
+### Harita
+- Liste sayfalarında (Keşfet, Yemek, Etkinlik, Aktivite, Gezilecek, Gizli cevherler, Günübirlik, Rehber, Favoriler) sonuç satırının yanında "Liste / Harita" düğmesi durur (`components/ViewToggle.tsx`); seçim `?gorunum=harita` ile adreste kalır. Rota sayfasında harita, durakların üstündeki "Durakları haritada gör" düğmesiyle açılır; hiçbir sayfada kendiliğinden yüklenmez (ADR 0003). Hepsi aynı bileşendir (`components/PlacesMap.tsx`).
+- Yer, türünün simgesi ve **adıyla** yazılır; sayı balonu yok. Yakınlaştıkça adlar tıklamadan açılır, sığmayan yer küçük nokta kalır. Uzakta yazı yoktur, yalnız noktalar.
+- **Üst üste binme yasak:** simge, ad, nokta, harita düğmesi ve açık kart birbirinin üstüne gelmez; yer darsa listede önde olan yazılır (`lib/map-layout.ts`). `tests/e2e/map.spec.ts` her sayfada 375 ve 1280 px'te, yakın ve uzak görünümde ölçer.
+- Seçilen yer haritanın alt kenarında küçük kartla açılır; aynı binadaki öteki yerler kartta sıralanır.
+- Tür renkleri `--color-map-*` token'larıdır, yalnız haritada kullanılır.
 
 ### Gezinme
 - Mobil alt menü: Keşfet, Yemek, Etkinlik, Plan, Aktiviteler. Favoriler üst çubuktaki kalptedir.

@@ -1,10 +1,11 @@
-import type { ComponentType } from 'preact';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { FilterChip, FilterRail, ResultBar } from './FilterControls';
+import LazyMap from './LazyMap';
 import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
 import Pagination from './Pagination';
 import PlaceListCard from './PlaceListCard';
-import type { MapBounds, PlacesMapProps } from './PlacesMap';
+import type { MapBounds } from './PlacesMap';
+import ViewToggle, { readViewParam, type ListView } from './ViewToggle';
 import {
   cuisinesOf,
   kindsFor,
@@ -15,6 +16,7 @@ import {
 import type { ExplorePlace, NeighborhoodItem } from '../lib/data';
 import { readFavorites, toggleFavorite } from '../lib/favorites';
 import type { Geo } from '../lib/geo';
+import { resultToMapItem } from '../lib/map-items';
 import type { CatalogManifest } from '../lib/place-catalog';
 import {
   DEFAULT_FILTERS,
@@ -82,7 +84,7 @@ export default function FoodApp({
   const [cheap, setCheap] = useState(false);
   const [michelin, setMichelin] = useState(false);
   const [showAll, setShowAll] = useState(true);
-  const [view, setView] = useState<'liste' | 'harita'>('liste');
+  const [view, setView] = useState<ListView>('liste');
 
   const [gpsGeo, setGpsGeo] = useState<Geo | null>(null);
   const [mapPoint, setMapPoint] = useState<Geo | null>(null);
@@ -90,8 +92,6 @@ export default function FoodApp({
   const [gpsError, setGpsError] = useState('');
   const [bounds, setBounds] = useState<MapBounds | null>(null);
 
-  const [MapComponent, setMapComponent] = useState<ComponentType<PlacesMapProps> | null>(null);
-  const [mapFailed, setMapFailed] = useState(false);
   const [favorites, setFavorites] = useState<string[]>([]);
   const [hydrated, setHydrated] = useState(false);
   const [now, setNow] = useState<Date>(() => new Date('2026-12-08T12:00:00+03:00'));
@@ -109,7 +109,7 @@ export default function FoodApp({
     setCheap(params.get('ekonomik') === '1');
     setMichelin(urlKind === 'yemek' && params.get('michelin') === '1');
     setShowAll(params.get('liste') !== 'onerilen');
-    if (params.get('gorunum') === 'harita') setView('harita');
+    setView(readViewParam(params));
     setNow(new Date());
     setFavorites(readFavorites());
     setHydrated(true);
@@ -197,6 +197,11 @@ export default function FoodApp({
     [beforeCuisine, cuisines],
   );
 
+  const mapItems = useMemo(
+    () => (view === 'harita' ? results.map((r) => resultToMapItem(r, base, city)) : []),
+    [view, results, base, city],
+  );
+
   // Harita açıkken liste, haritada görünen alanı izler.
   const visibleArea = view === 'harita' ? bounds : null;
   const listed = useMemo(
@@ -262,14 +267,6 @@ export default function FoodApp({
     view,
     rawPage,
   ]);
-
-  useEffect(() => {
-    if (view !== 'harita' || MapComponent) return;
-    setMapFailed(false);
-    import('./PlacesMap')
-      .then((mod) => setMapComponent(() => mod.default))
-      .catch(() => setMapFailed(true));
-  }, [view, MapComponent]);
 
   const clearLocation = useCallback(() => {
     setGpsGeo(null);
@@ -516,28 +513,7 @@ export default function FoodApp({
                 Tüm yerler
               </button>
             </div>
-            <div
-              role="group"
-              aria-label="Görünüm seçimi"
-              class="inline-flex h-11 rounded-full border border-[var(--color-border)] p-0.5"
-            >
-              <button
-                type="button"
-                aria-pressed={view === 'liste'}
-                onClick={() => setView('liste')}
-                class={segment(view === 'liste')}
-              >
-                Liste
-              </button>
-              <button
-                type="button"
-                aria-pressed={view === 'harita'}
-                onClick={() => setView('harita')}
-                class={segment(view === 'harita')}
-              >
-                Harita
-              </button>
-            </div>
+            <ViewToggle view={view} onChange={setView} />
           </div>
         </div>
         <p class="text-sm text-[var(--color-muted)] lg:text-right">
@@ -547,22 +523,15 @@ export default function FoodApp({
         </p>
       </section>
 
-      {view === 'harita' &&
-        (MapComponent ? (
-          <MapComponent
-            results={results}
-            refLocation={refLocation}
-            maxDistanceKm={null}
-            favorites={favorites}
-            onToggleFavorite={(slug) => setFavorites(toggleFavorite(slug))}
-            base={base}
-            picker={picker}
-          />
-        ) : (
-          <p class="rounded-2xl border border-[var(--color-border)] p-10 text-center text-sm text-[var(--color-muted)]">
-            {mapFailed ? 'Harita yüklenemedi. Liste görünümünü kullan.' : 'Harita yükleniyor…'}
-          </p>
-        ))}
+      {view === 'harita' && (
+        <LazyMap
+          items={mapItems}
+          refLocation={refLocation}
+          favorites={favorites}
+          onToggleFavorite={(slug) => setFavorites(toggleFavorite(slug))}
+          picker={picker}
+        />
+      )}
 
       <div ref={topRef} class="scroll-mt-24 space-y-4">
         <ResultBar

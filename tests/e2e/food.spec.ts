@@ -76,8 +76,16 @@ test('yemek sayfası: tür, konum ve haritadan seçim', async ({ page, context }
 
   const box = await map.locator('canvas').boundingBox();
   if (!box) throw new Error('harita görünmüyor');
-  await page.mouse.click(box.x + 12, box.y + box.height / 2);
-  await expect(page.getByRole('status')).toContainText('Haritadaki nokta');
+  // Dokunulan yerde mekan varsa kartı açılır; boş yer bulunana dek sol kenar boyunca denenir.
+  const status = page.getByRole('status');
+  for (let part = 0.3; part < 0.9; part += 0.1) {
+    await page.mouse.click(box.x + 12, box.y + box.height * part);
+    await page.waitForTimeout(300);
+    if ((await status.textContent())?.includes('Haritadaki nokta')) break;
+    const close = map.getByRole('button', { name: 'Seçili yeri kapat' });
+    if (await close.isVisible()) await close.click();
+  }
+  await expect(status).toContainText('Haritadaki nokta');
 
   await page.getByRole('button', { name: /^(Açık|Koyu) tema$/ }).click();
   await assertAccessible(page);
