@@ -10,6 +10,8 @@ export const PlaceRankingSchema = z.object({
   title: SafeTextSchema(80),
   seoTitle: SafeTextSchema(70),
   lede: SafeTextSchema(140),
+  /** Kahve listesi yemek sayfasının Kahve sekmesinde durur; yazılmazsa yemektir. */
+  category: z.enum(['yemek', 'kahve']).optional(),
   /** "Tümünü gör" bağlantısının açacağı yemek türü (`lib/cuisines.ts`). */
   cuisine: SlugSchema.optional(),
   /** Mekan kimlikleri, gösterim sırasıyla. */

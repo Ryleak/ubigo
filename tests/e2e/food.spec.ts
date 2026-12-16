@@ -122,3 +122,37 @@ test('"en iyi" listesi yemek sayfasından açılır, telefonda taşmaz', async (
     await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth),
   ).toBeLessThanOrEqual(0);
 });
+
+test('kahve sekmesi: kahveciler, kahve türleri ve kendi "en iyi" listeleri', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto('/ankara/yemek/?semt=tunali-kavaklidere', { waitUntil: 'networkidle' });
+  await page.getByRole('button', { name: 'Kahve', exact: true }).click();
+  const status = page.getByRole('status');
+  await expect(status).toContainText('kahveci ve kafe');
+  // Semt seçimi sekme değişince korunur
+  await expect(page).toHaveURL(/tur=kahve&semt=tunali-kavaklidere/);
+  const count = status.locator('strong');
+  const all = Number(await count.textContent());
+  expect(all).toBeGreaterThan(5);
+  await page.getByRole('button', { name: /^Nitelikli kahve/ }).click();
+  await expect.poll(async () => Number(await count.textContent())).toBeLessThan(all);
+  await expect(page).toHaveURL(/mutfak=nitelikli/);
+  await page.reload({ waitUntil: 'networkidle' });
+  await expect(page.getByRole('button', { name: /^Nitelikli kahve/ })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
+  await assertAccessible(page);
+  expect(
+    await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth),
+  ).toBeLessThanOrEqual(0);
+  const lists = page.getByRole('navigation', { name: 'Ankara’nın en iyileri' });
+  await expect(lists.getByRole('link', { name: 'Burger' })).toHaveCount(0);
+  await lists.getByRole('link', { name: 'Kahveci' }).click();
+  await expect(page).toHaveURL(/\/rehber\/en-iyi-kahveciler\/$/);
+  await page
+    .getByRole('link', { name: /Bu türdeki bütün yerler/ })
+    .first()
+    .click();
+  await expect(page).toHaveURL(/tur=kahve&mutfak=nitelikli/);
+});

@@ -18,10 +18,10 @@ const websiteJsonLd = buildWebsiteJsonLd(
   buildCanonicalUrl(siteOrigin, rawBase, '/og/ankara.png'),
 );
 
-// Arama kısayolları: yemek kendi sayfasına, ötekiler Keşfet kategorisine gider
+// Arama kısayolları: yemek ve kahve kendi sayfasına, gece Keşfet kategorisine gider
 const shortcuts = [
   { label: 'Yemek', href: `${base}/ankara/yemek/` },
-  { label: 'Kahve', href: `${base}/ankara/kesfet/?kategori=kahve` },
+  { label: 'Kahve', href: `${base}/ankara/yemek/?tur=kahve` },
   { label: 'Gece', href: `${base}/ankara/kesfet/?kategori=gece-hayati` },
 ];
 

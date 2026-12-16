@@ -6,6 +6,7 @@ export interface Cuisine {
   id: string;
   label: string;
   match: RegExp;
+  tag?: string;
 }
 
 export const CUISINES: readonly Cuisine[] = [
@@ -60,28 +61,62 @@ export const CUISINES: readonly Cuisine[] = [
   },
 ];
 
-const IDS = new Set(CUISINES.map((c) => c.id));
+/** Kahve sekmesindeki türler; etiketten de anlaşılabilen türde `tag` yeter. */
+export const COFFEE_KINDS: readonly Cuisine[] = [
+  {
+    id: 'nitelikli',
+    label: 'Nitelikli kahve',
+    match: /\b(?:3 dalga|demleme|espresso|kavurmaci|cold (?:brew|drip))\b/,
+  },
+  { id: 'calisma', label: 'Ders & çalışma', match: /\bcalisma\b/, tag: 'sessiz-calisma' },
+  { id: 'kitap', label: 'Kitap kafe', match: /\bkitap\b/ },
+  { id: 'bahceli', label: 'Bahçeli', match: /\b(?:bahceli|bahcesi)\b/, tag: 'bahce-teras' },
+  { id: 'turk-kahvesi', label: 'Türk kahvesi & çay', match: /\b(?:turk kahvesi|dibek|cay)\b/ },
+  { id: 'kahvalti', label: 'Kahvaltı', match: /\b(?:kahvalti|kahvaltisi|brunch|pankek)\b/ },
+  {
+    id: 'tatli',
+    label: 'Tatlı & Pastane',
+    match: /\b(?:tatli|pastane|pasta|dondurma|waffle|cheesecake|nata)\b/,
+  },
+  {
+    id: 'firin',
+    label: 'Fırın & Sandviç',
+    match: /\b(?:firin|kruvasan|simit|sandvic|bagel|tartin)\b/,
+  },
+];
+
+/** Yemek sayfasının iki sekmesi. */
+export type FoodKind = 'yemek' | 'kahve';
+export const kindsFor = (kind: FoodKind): readonly Cuisine[] =>
+  kind === 'kahve' ? COFFEE_KINDS : CUISINES;
+
+type KindFields = Pick<ExplorePlace, 'subcategories'> &
+  Partial<Pick<ExplorePlace, 'category' | 'tags'>>;
 const cache = new WeakMap<object, readonly string[]>();
 
-export function cuisinesOf(place: Pick<ExplorePlace, 'subcategories'>): readonly string[] {
+export function cuisinesOf(place: KindFields): readonly string[] {
   let ids = cache.get(place);
   if (!ids) {
     const subs = place.subcategories.map(normalizeTurkish);
-    ids = CUISINES.filter((c) => subs.some((s) => c.match.test(s))).map((c) => c.id);
+    ids = kindsFor(place.category === 'kahve' ? 'kahve' : 'yemek')
+      .filter(
+        (c) =>
+          subs.some((s) => c.match.test(s)) ||
+          (c.tag !== undefined && place.tags?.includes(c.tag) === true),
+      )
+      .map((c) => c.id);
     cache.set(place, ids);
   }
   return ids;
 }
 
 /** Yer seçili yemeklerden en az birini yapıyor mu? Seçim yoksa hepsi geçer. */
-export function matchesCuisine(
-  place: Pick<ExplorePlace, 'subcategories'>,
-  picked: readonly string[],
-): boolean {
+export function matchesCuisine(place: KindFields, picked: readonly string[]): boolean {
   return picked.length === 0 || cuisinesOf(place).some((id) => picked.includes(id));
 }
 
 /** URL'deki `mutfak` değerini bilinen yemek adlarıyla süzer. */
-export function parseCuisineParam(raw: string): string[] {
-  return [...new Set(raw.slice(0, 200).split(','))].filter((id) => IDS.has(id));
+export function parseCuisineParam(raw: string, kind: FoodKind = 'yemek'): string[] {
+  const known = kindsFor(kind);
+  return [...new Set(raw.slice(0, 200).split(','))].filter((id) => known.some((c) => c.id === id));
 }

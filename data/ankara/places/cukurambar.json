@@ -32,7 +32,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -108,7 +108,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -155,6 +155,68 @@
     }
   },
   {
+    "id": "tetra-n-roastery-9e8abb",
+    "city": "ankara",
+    "name": "Tetra N Roastery",
+    "slug": "tetra-n-roastery-9e8abb",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12921944762",
+        "url": "https://www.openstreetmap.org/node/12921944762",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kahve:tetra-n-roastery-9e8abb",
+        "url": "https://perfectdailygrind.com/2026/03/specialty-coffee-in-turkey/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve"
+    ],
+    "summary": "ODTÜ tarafında, Türkiye’nin tanınan kavurmacılarından birinin kendi dükkanı.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1516. Cadde No:50/3, İşçi Blokları Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.895599,
+      "lng": 32.796833
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 09:00-23:00",
+    "score": 84,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tetra%20N%20Roastery%201516.%20Cadde%20No%3A50%2F3%2C%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://tetranroastery.com/"
+    },
+    "highlights": {
+      "dishes": [
+        "Açık kavrum demleme kahve"
+      ],
+      "why": "ODTÜ tarafında, Türkiye’nin tanınan kavurmacılarından birinin kendi dükkanı.",
+      "sourceName": "Perfect Daily Grind",
+      "sourceUrl": "https://perfectdailygrind.com/2026/03/specialty-coffee-in-turkey/",
+      "date": "2026-03-16"
+    }
+  },
+  {
     "id": "okuz-cukurambar",
     "city": "ankara",
     "name": "Öküz",
@@ -175,7 +237,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -231,7 +293,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -288,7 +350,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -350,7 +412,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -414,7 +476,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -478,7 +540,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -540,7 +602,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "gece-acik"
@@ -604,7 +666,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -665,7 +727,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "gece-acik"
@@ -728,7 +790,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -787,7 +849,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -848,7 +910,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -911,7 +973,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -962,7 +1024,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "alkolsuz"

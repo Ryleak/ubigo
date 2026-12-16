@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -80,7 +80,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -131,7 +131,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "closed",
     "tags": [
       "sessiz-calisma",
@@ -188,7 +188,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "closed",
     "tags": [
       "grup-uygun",
@@ -248,7 +248,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -301,7 +301,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -363,7 +363,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -398,6 +398,67 @@
     }
   },
   {
+    "id": "ror-cafe-roastery-umitkoy",
+    "city": "ankara",
+    "name": "ROR Cafe & Roastery Ümitköy",
+    "slug": "ror-cafe-roastery-umitkoy",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:ror-cafe-roastery-umitkoy",
+        "url": "https://www.openstreetmap.org/?mlat=39.89482&mlon=32.7045",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kahve:ror-cafe-roastery-umitkoy",
+        "url": "https://perfectdailygrind.com/2026/03/specialty-coffee-in-turkey/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve"
+    ],
+    "summary": "Bahçelievler’e inmeden ROR kahvesi içmek için.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "1948. Sokak No:2, Mutlukent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89482,
+      "lng": 32.7045
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=ROR%20Cafe%20%26%20Roastery%20%C3%9Cmitk%C3%B6y%201948.%20Sokak%20No%3A2%2C%20Mutlukent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/rorcaferoastery/"
+    },
+    "highlights": {
+      "dishes": [
+        "Cold drip",
+        "Filtre kahve"
+      ],
+      "why": "Bahçelievler’e inmeden ROR kahvesi içmek için.",
+      "sourceName": "Perfect Daily Grind",
+      "sourceUrl": "https://perfectdailygrind.com/2026/03/specialty-coffee-in-turkey/",
+      "date": "2026-03-16"
+    }
+  },
+  {
     "id": "botka-meyhane-beytepe",
     "city": "ankara",
     "name": "Botka Meyhane",
@@ -412,7 +473,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -488,7 +549,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -545,7 +606,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -609,7 +670,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -668,7 +729,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -714,6 +775,67 @@
     }
   },
   {
+    "id": "lagetom-coffee-roasters-umitkoy",
+    "city": "ankara",
+    "name": "Lagetom Coffee Roasters Ümitköy",
+    "slug": "lagetom-coffee-roasters-umitkoy",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:lagetom-coffee-roasters-umitkoy",
+        "url": "https://www.openstreetmap.org/?mlat=39.89558&mlon=32.70546",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "kahve:lagetom-coffee-roasters-umitkoy",
+        "url": "https://www.instagram.com/p/DgiOJjajU4v/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve",
+      "Çalışma Kafesi"
+    ],
+    "summary": "Farklı fermantasyonlu kahveleri tatmak ve sakin sakin ders çalışmak için.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "1950. Sokak No:21, Mutlukent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89558,
+      "lng": 32.70546
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Lagetom%20Coffee%20Roasters%20%C3%9Cmitk%C3%B6y%201950.%20Sokak%20No%3A21%2C%20Mutlukent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/lagetomcoffee.umitkoy/"
+    },
+    "highlights": {
+      "dishes": [
+        "Deneysel fermantasyonlu kahveler"
+      ],
+      "why": "Farklı fermantasyonlu kahveleri tatmak ve sakin sakin ders çalışmak için.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgiOJjajU4v/",
+      "date": "2026-12-04"
+    }
+  },
+  {
     "id": "mahalle-zeyrek-cayyolu-umitkoy",
     "city": "ankara",
     "name": "Mahalle Zeyrek",
@@ -734,7 +856,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -777,6 +899,193 @@
     }
   },
   {
+    "id": "no-29-dukkan",
+    "city": "ankara",
+    "name": "No.29 Dükkan",
+    "slug": "no-29-dukkan",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:no-29-dukkan",
+        "url": "https://www.openstreetmap.org/?mlat=39.87063&mlon=32.6796",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "kahve:no-29-dukkan",
+        "url": "https://www.instagram.com/p/DfReg-sERdg/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
+    "status": "active",
+    "tags": [
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Tasarım Dükkanı"
+    ],
+    "summary": "Kahve içerken tasarım ürünlerine bakılan, fotoğraflık bir dükkan.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "2866. Cadde No:29/D, Prof. Dr. Ahmet Taner Kışlalı Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87063,
+      "lng": 32.6796
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Sa 08:30-20:30; Su 11:00-20:30",
+    "score": 80,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=No.29%20D%C3%BCkkan%202866.%20Cadde%20No%3A29%2FD%2C%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/dukkan.no29/"
+    },
+    "highlights": {
+      "dishes": [
+        "Kahve"
+      ],
+      "why": "Kahve içerken tasarım ürünlerine bakılan, fotoğraflık bir dükkan.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DfReg-sERdg/",
+      "date": "2026-11-03"
+    }
+  },
+  {
+    "id": "noon-coffee-shop",
+    "city": "ankara",
+    "name": "Noon Coffee & Shop",
+    "slug": "noon-coffee-shop",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:noon-coffee-shop",
+        "url": "https://www.openstreetmap.org/?mlat=39.86803&mlon=32.68491",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "kahve:noon-coffee-shop",
+        "url": "https://www.instagram.com/p/Dgp78IDDfYy/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Pastane",
+      "Bahçeli Kafe"
+    ],
+    "summary": "Ferah, bahçeli ve uzun sohbete uygun; unlu mamulleri kendi tezgahından.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "2886/1. Sokak No:3, Prof. Dr. Ahmet Taner Kışlalı Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.86803,
+      "lng": 32.68491
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 08:00-23:00",
+    "score": 80,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Noon%20Coffee%20%26%20Shop%202886%2F1.%20Sokak%20No%3A3%2C%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/nooncoffee.co/"
+    },
+    "highlights": {
+      "dishes": [
+        "Kahve",
+        "Fırın ürünleri",
+        "Kahvaltı"
+      ],
+      "why": "Ferah, bahçeli ve uzun sohbete uygun; unlu mamulleri kendi tezgahından.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/Dgp78IDDfYy/",
+      "date": "2026-12-07"
+    }
+  },
+  {
+    "id": "cups-840581",
+    "city": "ankara",
+    "name": "The Cups Ümitköy",
+    "slug": "cups-840581",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12783536476",
+        "url": "https://www.openstreetmap.org/node/12783536476",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "kahve:cups-840581",
+        "url": "https://www.instagram.com/p/DfReg-sERdg/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "Kahve"
+    ],
+    "summary": "Dekoru için uğranan kahvecinin Ümitköy şubesi.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "1950. Sokak No:4, Mutlukent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.895347,
+      "lng": 32.704947
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=The%20Cups%20%C3%9Cmitk%C3%B6y%201950.%20Sokak%20No%3A4%2C%20Mutlukent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/thecupscoffeehouse/"
+    },
+    "highlights": {
+      "dishes": [
+        "Kahve"
+      ],
+      "why": "Dekoru için uğranan kahvecinin Ümitköy şubesi.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DfReg-sERdg/",
+      "date": "2026-11-03"
+    }
+  },
+  {
     "id": "alaz-restoran-cayyolu-umitkoy",
     "city": "ankara",
     "name": "Alaz Restoran",
@@ -797,7 +1106,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun"
@@ -856,7 +1165,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -918,7 +1227,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -975,7 +1284,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1039,7 +1348,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "bahce-teras"
@@ -1102,7 +1411,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1166,7 +1475,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun"
@@ -1230,7 +1539,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "aile-dostu"
@@ -1294,7 +1603,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -1357,7 +1666,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1420,7 +1729,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -1481,7 +1790,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1549,7 +1858,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1610,7 +1919,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "sessiz-calisma"
@@ -1672,7 +1981,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "bahce-teras"
@@ -1735,7 +2044,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun"
@@ -1797,7 +2106,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1860,7 +2169,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1922,7 +2231,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "aile-dostu"
@@ -1984,7 +2293,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "bahce-teras"
@@ -2058,7 +2367,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -2120,7 +2429,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -2181,7 +2490,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -2237,7 +2546,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "aile-dostu"
@@ -2306,7 +2615,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -2379,7 +2688,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -2442,7 +2751,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -2510,7 +2819,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -2559,7 +2868,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -2616,7 +2925,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina",

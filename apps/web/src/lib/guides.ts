@@ -29,6 +29,7 @@ interface PlaceRanking {
   title: string;
   seoTitle: string;
   lede: string;
+  category?: string;
   cuisine?: string;
   places: string[];
 }
@@ -163,7 +164,7 @@ const THEME_GUIDES: GuideDef[] = [
     lede: 'Üçüncü dalga kahvecilerden bahçeli ve kitaplı kafelere.',
     group: 'mekan',
     topics: ['kahve'],
-    more: explore,
+    more: { path: 'yemek/?tur=kahve', label: 'Kahve sayfasında filtrele' },
     places: (p) => p.category === 'kahve',
   },
   {
@@ -174,7 +175,7 @@ const THEME_GUIDES: GuideDef[] = [
     group: 'mekan',
     topics: ['kahve'],
     popular: true,
-    more: explore,
+    more: { path: 'yemek/?tur=kahve&mutfak=calisma', label: 'Kahve sayfasında filtrele' },
     places: tagged('sessiz-calisma'),
   },
   {
@@ -293,23 +294,32 @@ function buildNeighborhoodGuides(): GuideDef[] {
 /** Elle sıralanmış "en iyi" listeleri; sıra `listeler.json` içindeki sıradır. */
 const RANKING_GUIDES: GuideDef[] = rankings.map((r: PlaceRanking) => {
   const rank = new Map(r.places.map((id, i) => [id, i]));
+  const coffee = r.category === 'kahve';
+  const params = [coffee ? 'tur=kahve' : '', r.cuisine ? `mutfak=${r.cuisine}` : ''].filter(
+    Boolean,
+  );
   return {
     slug: r.slug,
     title: r.title,
     seoTitle: r.seoTitle,
     lede: r.lede,
     group: 'mekan',
-    topics: ['en-iyi', 'yemek'],
-    more: r.cuisine
-      ? { path: `yemek/?mutfak=${r.cuisine}`, label: 'Bu türdeki bütün yerler' }
-      : { path: 'yemek/', label: 'Bütün yemek yerleri' },
+    topics: ['en-iyi', coffee ? 'kahve' : 'yemek'],
+    more: {
+      path: params.length > 0 ? `yemek/?${params.join('&')}` : 'yemek/',
+      label: r.cuisine ? 'Bu türdeki bütün yerler' : 'Bütün yemek yerleri',
+    },
     places: (p) => rank.has(p.id),
     sort: (a, b) => (rank.get(a.id) ?? 0) - (rank.get(b.id) ?? 0),
   };
 });
 
 /** Yemek sayfasındaki "en iyi" kısayolları. */
-export const RANKING_LINKS = rankings.map((r: PlaceRanking) => ({ slug: r.slug, label: r.label }));
+export const RANKING_LINKS = rankings.map((r: PlaceRanking) => ({
+  slug: r.slug,
+  label: r.label,
+  kind: r.category === 'kahve' ? ('kahve' as const) : ('yemek' as const),
+}));
 
 export const GUIDES: GuideDef[] = [
   ...THEME_GUIDES,

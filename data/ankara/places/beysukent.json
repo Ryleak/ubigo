@@ -14,7 +14,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "closed",
     "tags": [
       "date-uygun",
@@ -67,7 +67,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "closed",
     "tags": [
       "sessiz-calisma",
@@ -143,7 +143,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -214,7 +214,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -288,7 +288,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -353,7 +353,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -399,6 +399,68 @@
     }
   },
   {
+    "id": "mio-coffee",
+    "city": "ankara",
+    "name": "Mio Coffee",
+    "slug": "mio-coffee",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:mio-coffee",
+        "url": "https://www.openstreetmap.org/?mlat=39.86432&mlon=32.70902",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "kahve:mio-coffee",
+        "url": "https://www.instagram.com/p/DgiOJjajU4v/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve",
+      "Çalışma Kafesi"
+    ],
+    "summary": "Beytepe tarafında ders çalışmak için önerilen kavurmacı.",
+    "district": "Çankaya",
+    "neighborhood": "beysukent",
+    "neighborhoodLabel": "Beysukent",
+    "address": "5387. Cadde No:15/5, Beytepe Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.86432,
+      "lng": 32.70902
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mio%20Coffee%205387.%20Cadde%20No%3A15%2F5%2C%20Beytepe%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/miocoffeeturkey/"
+    },
+    "highlights": {
+      "dishes": [
+        "Demleme kahve",
+        "Tatlılar"
+      ],
+      "why": "Beytepe tarafında ders çalışmak için önerilen kavurmacı.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgiOJjajU4v/",
+      "date": "2026-12-04"
+    }
+  },
+  {
     "id": "vinus-wine-house-angora",
     "city": "ankara",
     "name": "Vinus Wine House",
@@ -419,7 +481,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -484,7 +546,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -549,7 +611,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -611,7 +673,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -675,7 +737,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "grup-uygun",

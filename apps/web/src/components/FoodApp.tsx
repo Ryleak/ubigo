@@ -5,7 +5,13 @@ import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
 import Pagination from './Pagination';
 import PlaceListCard from './PlaceListCard';
 import type { MapBounds, PlacesMapProps } from './PlacesMap';
-import { CUISINES, cuisinesOf, matchesCuisine, parseCuisineParam } from '../lib/cuisines';
+import {
+  cuisinesOf,
+  kindsFor,
+  matchesCuisine,
+  parseCuisineParam,
+  type FoodKind,
+} from '../lib/cuisines';
 import type { ExplorePlace, NeighborhoodItem } from '../lib/data';
 import { readFavorites, toggleFavorite } from '../lib/favorites';
 import type { Geo } from '../lib/geo';
@@ -21,24 +27,52 @@ import { usePagination } from '../lib/use-pagination';
 import { usePlaceCatalog } from '../lib/use-place-catalog';
 
 export interface FoodAppProps {
-  /** Derleme zamanında gömülen, elle seçilmiş yemek yerleri. */
+  /** Derleme zamanında gömülen, elle seçilmiş yemek yerleri ve kahveciler. */
   places: readonly ExplorePlace[];
   neighborhoods: readonly NeighborhoodItem[];
   base: string;
   city?: string;
   catalogManifest: CatalogManifest;
+  /** "En iyi" listelerinin bağlantıları; her sekme kendininkini gösterir. */
+  rankings: readonly { slug: string; label: string; kind: FoodKind }[];
 }
+
+const KINDS: readonly { id: FoodKind; label: string }[] = [
+  { id: 'yemek', label: 'Yemek' },
+  { id: 'kahve', label: 'Kahve' },
+];
+
+const TEXT = {
+  yemek: {
+    placeholder: 'Ne yemek istersin?',
+    types: 'Yemek türü',
+    noun: 'yemek yeri',
+    all: 'yemek yerlerini',
+    allOf: 'yemek yerlerine',
+  },
+  kahve: {
+    placeholder: 'Kahveci ya da kafe ara',
+    types: 'Kahve türü',
+    noun: 'kahveci ve kafe',
+    all: 'kahvecileri',
+    allOf: 'kahvecilere',
+  },
+} as const;
 
 /** Seçme listede bundan az sonuç kalınca bütün yerlere geçiş önerilir. */
 const FEW_RESULTS = 6;
 
 export default function FoodApp({
-  places: picks,
+  places: allPicks,
   neighborhoods,
   base,
   city = 'ankara',
   catalogManifest,
+  rankings,
 }: FoodAppProps) {
+  const [kind, setKind] = useState<FoodKind>('yemek');
+  const text = TEXT[kind];
+  const picks = useMemo(() => allPicks.filter((p) => p.category === kind), [allPicks, kind]);
   const [query, setQuery] = useState('');
   const [neighborhood, setNeighborhood] = useState('tumu');
   const [cuisines, setCuisines] = useState<string[]>([]);
@@ -66,10 +100,12 @@ export default function FoodApp({
     setNeighborhood(
       parseNeighborhoodParam(params.get('semt') ?? '', new Set(neighborhoods.map((n) => n.slug))),
     );
-    setCuisines(parseCuisineParam(params.get('mutfak') ?? ''));
+    const urlKind: FoodKind = params.get('tur') === 'kahve' ? 'kahve' : 'yemek';
+    setKind(urlKind);
+    setCuisines(parseCuisineParam(params.get('mutfak') ?? '', urlKind));
     setOpenNow(params.get('acik') === '1');
     setCheap(params.get('ekonomik') === '1');
-    setMichelin(params.get('michelin') === '1');
+    setMichelin(urlKind === 'yemek' && params.get('michelin') === '1');
     setShowAll(params.get('hepsi') === '1');
     if (params.get('gorunum') === 'harita') setView('harita');
     setNow(new Date());
@@ -83,7 +119,7 @@ export default function FoodApp({
     neighborhoods,
     base,
     city,
-    category: 'yemek',
+    category: kind,
     neighborhood,
     enabled: hydrated && showAll,
   });
@@ -105,7 +141,7 @@ export default function FoodApp({
         places,
         {
           ...DEFAULT_FILTERS,
-          category: 'yemek',
+          category: kind,
           query,
           neighborhood,
           openNow,
@@ -116,7 +152,7 @@ export default function FoodApp({
         refLocation,
         now,
       ),
-    [places, query, neighborhood, openNow, cheap, michelin, nearMode, refLocation, now],
+    [places, kind, query, neighborhood, openNow, cheap, michelin, nearMode, refLocation, now],
   );
 
   const cuisineCounts = useMemo(() => {
@@ -129,9 +165,11 @@ export default function FoodApp({
 
   const neighborhoodCounts = useMemo(() => {
     const map = new Map<string, number>();
-    for (const p of places) map.set(p.neighborhood, (map.get(p.neighborhood) ?? 0) + 1);
+    for (const p of places) {
+      if (p.category === kind) map.set(p.neighborhood, (map.get(p.neighborhood) ?? 0) + 1);
+    }
     return map;
-  }, [places]);
+  }, [places, kind]);
 
   const results = useMemo(
     () => beforeCuisine.filter((r) => matchesCuisine(r.place, cuisines)),
@@ -157,6 +195,7 @@ export default function FoodApp({
   const { page, rawPage, pages, visible, topRef, goToPage } = usePagination(
     listed,
     JSON.stringify([
+      kind,
       query,
       neighborhood,
       cuisines,
@@ -173,6 +212,7 @@ export default function FoodApp({
   useEffect(() => {
     if (!hydrated) return;
     const params = new URLSearchParams();
+    if (kind !== 'yemek') params.set('tur', kind);
     if (query.trim()) params.set('q', query.trim());
     if (neighborhood !== 'tumu') params.set('semt', neighborhood);
     if (cuisines.length > 0) params.set('mutfak', cuisines.join(','));
@@ -188,7 +228,19 @@ export default function FoodApp({
       '',
       qs ? `${window.location.pathname}?${qs}` : window.location.pathname,
     );
-  }, [hydrated, query, neighborhood, cuisines, openNow, cheap, michelin, showAll, view, rawPage]);
+  }, [
+    hydrated,
+    kind,
+    query,
+    neighborhood,
+    cuisines,
+    openNow,
+    cheap,
+    michelin,
+    showAll,
+    view,
+    rawPage,
+  ]);
 
   useEffect(() => {
     if (view !== 'harita' || MapComponent) return;
@@ -256,6 +308,14 @@ export default function FoodApp({
     clearLocation();
   }
 
+  // Tür çipleri sekmeye özeldir; semt, konum ve arama sekme değişince korunur.
+  function switchKind(next: FoodKind) {
+    if (next === kind) return;
+    setKind(next);
+    setCuisines([]);
+    setMichelin(false);
+  }
+
   function toggleCuisine(id: string) {
     setCuisines((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
   }
@@ -285,11 +345,49 @@ export default function FoodApp({
 
   return (
     <div class="space-y-5">
+      <div
+        role="group"
+        aria-label="Yemek mi kahve mi"
+        class="inline-flex h-12 w-full rounded-full border border-[var(--color-border)] p-0.5 sm:w-auto"
+      >
+        {KINDS.map((k) => (
+          <button
+            key={k.id}
+            type="button"
+            aria-pressed={kind === k.id}
+            onClick={() => switchKind(k.id)}
+            class={`${segment(kind === k.id)} flex-1 sm:min-w-32`}
+          >
+            {k.label}
+          </button>
+        ))}
+      </div>
+
+      <nav aria-labelledby="en-iyiler-baslik">
+        <h2 id="en-iyiler-baslik" class="text-base font-semibold">
+          Ankara’nın en iyileri
+        </h2>
+        <ul class="rail rail-fade -mx-4 gap-x-5 gap-y-0 px-4 sm:mx-0 sm:px-0">
+          {rankings
+            .filter((l) => l.kind === kind)
+            .map((l) => (
+              <li key={l.slug} class="shrink-0">
+                <a
+                  href={`${base}/${city}/rehber/${l.slug}/`}
+                  class="inline-flex min-h-11 items-center text-sm font-medium whitespace-nowrap text-[var(--color-accent-ink)] underline-offset-4 hover:underline"
+                >
+                  {l.label}
+                </a>
+              </li>
+            ))}
+        </ul>
+      </nav>
+
       <section aria-label="Yemek yeri arama" class="space-y-2">
         <div class="flex flex-col gap-2 lg:flex-row">
           <div class="relative flex-1" role="search">
             <label for="yemek-ara" class="sr-only">
-              Yemek ya da yer adı ara
+              {kind === 'kahve' ? 'Kahveci ara' : 'Yemek ya da yer adı ara'}
             </label>
             <svg
               aria-hidden="true"
@@ -307,7 +405,7 @@ export default function FoodApp({
               type="search"
               value={query}
               onInput={(e) => setQuery((e.currentTarget as HTMLInputElement).value.slice(0, 80))}
-              placeholder="Ne yemek istersin?"
+              placeholder={text.placeholder}
               class="h-12 w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] pr-3.5 pl-10 text-base text-[var(--color-ink)] placeholder:text-[var(--color-muted)] focus:border-[var(--color-ink)] focus:outline-none"
             />
           </div>
@@ -341,20 +439,22 @@ export default function FoodApp({
       </section>
 
       <section aria-label="Yemek filtreleri" class="space-y-3">
-        <FilterRail label="Yemek türü">
+        <FilterRail label={text.types}>
           <FilterChip active={cuisines.length === 0} onClick={() => setCuisines([])}>
             Hepsi
           </FilterChip>
-          {CUISINES.filter((c) => cuisineCounts.has(c.id) || cuisines.includes(c.id)).map((c) => (
-            <FilterChip
-              key={c.id}
-              active={cuisines.includes(c.id)}
-              count={cuisineCounts.get(c.id) ?? 0}
-              onClick={() => toggleCuisine(c.id)}
-            >
-              {c.label}
-            </FilterChip>
-          ))}
+          {kindsFor(kind)
+            .filter((c) => cuisineCounts.has(c.id) || cuisines.includes(c.id))
+            .map((c) => (
+              <FilterChip
+                key={c.id}
+                active={cuisines.includes(c.id)}
+                count={cuisineCounts.get(c.id) ?? 0}
+                onClick={() => toggleCuisine(c.id)}
+              >
+                {c.label}
+              </FilterChip>
+            ))}
         </FilterRail>
 
         <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
@@ -365,9 +465,11 @@ export default function FoodApp({
             <FilterChip active={cheap} onClick={() => setCheap((v) => !v)}>
               Ekonomik
             </FilterChip>
-            <FilterChip active={michelin} onClick={() => setMichelin((v) => !v)}>
-              Michelin Rehberi
-            </FilterChip>
+            {kind === 'yemek' && (
+              <FilterChip active={michelin} onClick={() => setMichelin((v) => !v)}>
+                Michelin Rehberi
+              </FilterChip>
+            )}
           </FilterRail>
 
           <div class="flex items-center justify-between gap-2">
@@ -439,7 +541,7 @@ export default function FoodApp({
       <div ref={topRef} class="scroll-mt-24 space-y-4">
         <ResultBar
           count={listed.length}
-          noun={visibleArea ? 'yer haritada görünen alanda' : 'yemek yeri'}
+          noun={visibleArea ? 'yer haritada görünen alanda' : text.noun}
           note={note}
           hasFilter={hasFilter}
           onReset={resetAll}
@@ -455,7 +557,7 @@ export default function FoodApp({
                 onToggleFavorite={(slug) => setFavorites(toggleFavorite(slug))}
                 base={base}
                 city={city}
-                kindLabel={result.place.subcategories[0] ?? 'Yemek'}
+                kindLabel={result.place.subcategories[0] ?? (kind === 'kahve' ? 'Kahve' : 'Yemek')}
               />
             ))}
           </ul>
@@ -469,7 +571,7 @@ export default function FoodApp({
             <p class="mt-1 text-sm text-[var(--color-muted)]">
               {showAll
                 ? 'Filtreleri azalt ya da haritada alanı genişlet.'
-                : 'Seçmeler bu kadar. Kayıtlı bütün yemek yerlerine de bakabilirsin.'}
+                : `Seçmeler bu kadar. Kayıtlı bütün ${text.allOf} de bakabilirsin.`}
             </p>
             {!showAll && (
               <button
@@ -477,7 +579,7 @@ export default function FoodApp({
                 onClick={() => setShowAll(true)}
                 class="mt-4 inline-flex h-11 items-center rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-5 text-sm font-medium text-[var(--color-ink)] hover:border-[var(--color-ink)]"
               >
-                Tüm yemek yerlerini göster
+                Tüm {text.all} göster
               </button>
             )}
           </div>

@@ -2107,13 +2107,13 @@
     "district": "Çankaya",
     "neighborhood": "bahcelievler",
     "neighborhoodLabel": "Bahçelievler",
-    "address": "Bahçelievler, Çankaya/Ankara",
+    "address": "59. Sokak No:15/C, Yukarı Bahçelievler, Çankaya/Ankara",
     "geo": {
       "lat": 39.922997,
       "lng": 32.825035
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 08:30-23:00",
+    "openingHours": "Mo-Sa 10:30-22:30; Su 13:00-22:30",
     "score": 90,
     "badges": [
       "editor-secimi"
@@ -2125,7 +2125,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rispetto%20Coffee%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rispetto%20Coffee%2059.%20Sokak%20No%3A15%2FC%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "salsa-ankara-cuma-dans-gecesi",
@@ -3785,6 +3785,37 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.870910,32.704739"
   },
   {
+    "id": "coffee-lab-e31dcd",
+    "slug": "coffee-lab-e31dcd",
+    "name": "Coffee Lab Tunalı",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve",
+      "Pastane"
+    ],
+    "summary": "2012’den beri kendi kavuran, şehrin ilk yeni nesil kahvecilerinden.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Tunalı Hilmi Caddesi, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.906168,
+      "lng": 32.860738
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [],
+    "tags": [
+      "grup-uygun",
+      "bahce-teras"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Coffee%20Lab%20Tunal%C4%B1%20Tunal%C4%B1%20Hilmi%20Caddesi%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "cumcuk-makarna-birlik",
     "slug": "cumcuk-makarna-birlik",
     "name": "Cümcük Makarna & Restoran",
@@ -4187,6 +4218,37 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziantepli%20Erol%20Usta%20Dikmen%20Ankara"
   },
   {
+    "id": "grano-coffee-sandwiches-c80425",
+    "slug": "grano-coffee-sandwiches-c80425",
+    "name": "Grano Coffee & Sandwiches",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "3. Dalga Kahve",
+      "Sandviç",
+      "Kahvaltı"
+    ],
+    "summary": "2014’ten beri açık; demleme kahve ile İtalyan espressosu bir arada.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bişkek Caddesi, Emek, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.917412,
+      "lng": 32.816629
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [],
+    "tags": [
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Grano%20Coffee%20%26%20Sandwiches%20Bi%C5%9Fkek%20Caddesi%2C%20Emek%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "guava-cikolata-gop",
     "slug": "guava-cikolata-gop",
     "name": "Guava Çikolata",
@@ -4400,11 +4462,11 @@
     "slug": "kuzgundokuz-ayranci",
     "name": "Kuzgun Dokuz",
     "kind": "place",
-    "category": "yemek",
+    "category": "kahve",
     "subcategories": [
+      "Türk Kahvesi",
       "Cheesecake",
-      "Tatlı",
-      "Türk Kahvesi"
+      "Tatlı"
     ],
     "summary": "Cheesecake ve nitelikli Türk kahvesi üzerine küçük dükkan.",
     "district": "Çankaya",
@@ -4462,6 +4524,37 @@
     "firstSeen": "2026-12-09T15:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Leni%20Artisan%20Cafe%20Ayranc%C4%B1%20Ankara"
+  },
+  {
+    "id": "lithops-botanic-coffee",
+    "slug": "lithops-botanic-coffee",
+    "name": "Lithops Botanic Coffee",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Bitki Temalı Kafe",
+      "Tatlı"
+    ],
+    "summary": "Botanik Parkı’nın serasında, bitkilerin arasında kahve içmek için.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Botanik Parkı, Çankaya, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8879,
+      "lng": 32.8568
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [],
+    "tags": [
+      "bahce-teras",
+      "date-uygun"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Lithops%20Botanic%20Coffee%20Botanik%20Park%C4%B1%2C%20%C3%87ankaya%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "lokanta-hatti-buklum",
@@ -4566,6 +4659,35 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nefis%20Bah%C3%A7e%20Y%C4%B1ld%C4%B1z%20Ankara"
   },
   {
+    "id": "nitka-coffee-roastery",
+    "slug": "nitka-coffee-roastery",
+    "name": "Nitka Coffee & Roastery",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve"
+    ],
+    "summary": "Küçük bir kavurma atölyesi; tadım ve demleme atölyeleri de yapılıyor.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Mesnevi Caddesi No:43/B, Aziziye Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89532,
+      "lng": 32.85345
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [],
+    "tags": [
+      "tek-basina"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nitka%20Coffee%20%26%20Roastery%20Mesnevi%20Caddesi%20No%3A43%2FB%2C%20Aziziye%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "onur-kuzu-doner-etlik",
     "slug": "onur-kuzu-doner-etlik",
     "name": "Onur Kuzu Döner",
@@ -4633,6 +4755,36 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Poche%20Paris%20Caddesi%20No%3A32%2FA%2C%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
   },
   {
+    "id": "prod-coffee-roastery",
+    "slug": "prod-coffee-roastery",
+    "name": "PROD Coffee & Roastery",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve"
+    ],
+    "summary": "Açık kavrum ve yeni demleme yöntemleriyle Ankara’da adı geçen kavurmacılardan.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "49. Sokak No:14, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92814,
+      "lng": 32.8248
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 10:00-24:00",
+    "score": 84,
+    "badges": [],
+    "tags": [
+      "tek-basina"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=PROD%20Coffee%20%26%20Roastery%2049.%20Sokak%20No%3A14%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "profesorun-konagi-golbasi",
     "slug": "profesorun-konagi-golbasi",
     "name": "Profesörün Konağı",
@@ -4694,14 +4846,73 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ratu%20Burger%20House%20Ho%C5%9Fdere%20Caddesi%2C%20Ayranc%C4%B1%2C%20%C3%87ankaya%2FAnkara"
   },
   {
+    "id": "ror-227aed",
+    "slug": "ror-227aed",
+    "name": "ROR Cafe & Roastery Tunalı",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve"
+    ],
+    "summary": "Bahçelievler’in bilinen kavurmacısının Tunalı’daki şubesi.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Güniz Sokak No:1/C, Barbaros Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90593,
+      "lng": 32.862356
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [],
+    "tags": [
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=ROR%20Cafe%20%26%20Roastery%20Tunal%C4%B1%20G%C3%BCniz%20Sokak%20No%3A1%2FC%2C%20Barbaros%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "ror-cafe-roastery-umitkoy",
+    "slug": "ror-cafe-roastery-umitkoy",
+    "name": "ROR Cafe & Roastery Ümitköy",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve"
+    ],
+    "summary": "Bahçelievler’e inmeden ROR kahvesi içmek için.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "1948. Sokak No:2, Mutlukent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89482,
+      "lng": 32.7045
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [],
+    "tags": [
+      "tek-basina"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=ROR%20Cafe%20%26%20Roastery%20%C3%9Cmitk%C3%B6y%201948.%20Sokak%20No%3A2%2C%20Mutlukent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "rubber-soul-650e2f",
     "slug": "rubber-soul-650e2f",
     "name": "Rubber Soul",
     "kind": "place",
-    "category": "yemek",
+    "category": "kahve",
     "subcategories": [
-      "Fırın",
-      "Kahve"
+      "3. Dalga Kahve",
+      "Fırın"
     ],
     "summary": "Tunalı’da fırın ürünleri ve kahve.",
     "district": "Çankaya",
@@ -4865,6 +5076,37 @@
     "firstSeen": "2026-12-09T15:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sobal%C4%B1%20K%C3%B6%C5%9Fk%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+  },
+  {
+    "id": "tetra-n-roastery-9e8abb",
+    "slug": "tetra-n-roastery-9e8abb",
+    "name": "Tetra N Roastery",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve"
+    ],
+    "summary": "ODTÜ tarafında, Türkiye’nin tanınan kavurmacılarından birinin kendi dükkanı.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1516. Cadde No:50/3, İşçi Blokları Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.895599,
+      "lng": 32.796833
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 09:00-23:00",
+    "score": 84,
+    "badges": [],
+    "tags": [
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tetra%20N%20Roastery%201516.%20Cadde%20No%3A50%2F3%2C%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "tuz-801-guzeltepe",
@@ -7141,7 +7383,7 @@
     "district": "Çankaya",
     "neighborhood": "bahcelievler",
     "neighborhoodLabel": "Bahçelievler",
-    "address": "70. Sok. No:17, Yukarı Bahçelievler, Çankaya/Ankara",
+    "address": "70. Sokak No:26/A, Yukarı Bahçelievler, Çankaya/Ankara",
     "geo": {
       "lat": 39.9221,
       "lng": 32.82542
@@ -7161,7 +7403,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "status": "active",
-    "googleMaps": "https://www.google.com/maps/search/?api=1&query=ROR%20Cafe%20%26%20Roastery%20Bah%C3%A7elievler%20Ankara"
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=ROR%20Cafe%20%26%20Roastery%2070.%20Sokak%20No%3A26%2FA%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "rosso-da-sofra-tunali",
@@ -7933,6 +8175,70 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=42%20Bi%20Konya%20Etli%20Ekmek%202652.%20Cadde%2C%201071%20Sitesi%2C%20%C5%9Eehit%20Osman%20Avc%C4%B1%20Mahallesi%2C%20Etimesgut%2FAnkara"
   },
   {
+    "id": "a4-kahve-46f476",
+    "slug": "a4-kahve-46f476",
+    "name": "A4 Kahve Bahçelievler",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "3. Dalga Kahve",
+      "Tatlı",
+      "Çalışma Kafesi"
+    ],
+    "summary": "7. Cadde’nin köşesinde kahve, tatlı ve çalışma masası bir arada.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "70. Sokak No:17, Yukarı Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.921973,
+      "lng": 32.82573
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [],
+    "tags": [
+      "sessiz-calisma",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=A4%20Kahve%20Bah%C3%A7elievler%2070.%20Sokak%20No%3A17%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "a4-kahve-769007",
+    "slug": "a4-kahve-769007",
+    "name": "A4 Kahve Kuğulu",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "3. Dalga Kahve",
+      "Tatlı",
+      "Çalışma Kafesi"
+    ],
+    "summary": "Kuğulu Park’ın yanında ders çalışma listelerine giren kahveci.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Atatürk Bulvarı No:237, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.902731,
+      "lng": 32.859517
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 07:30-00:00",
+    "score": 80,
+    "badges": [],
+    "tags": [
+      "sessiz-calisma",
+      "gece-acik",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=A4%20Kahve%20Ku%C4%9Fulu%20Atat%C3%BCrk%20Bulvar%C4%B1%20No%3A237%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "adana-lezzet-atesi-dikmen",
     "slug": "adana-lezzet-atesi-dikmen",
     "name": "Adana Lezzet Ateşi",
@@ -7963,6 +8269,39 @@
     "firstSeen": "2026-12-16T15:00:00Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Adana%20Lezzet%20Ate%C5%9Fi%201314.%20Cadde%20No%3A21%2C%20A%C5%9Fa%C4%9F%C4%B1%20%C3%96ve%C3%A7ler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "ade-miel-coffee-shop-94dae4",
+    "slug": "ade-miel-coffee-shop-94dae4",
+    "name": "Ade Miel Coffee & Roastery",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve"
+    ],
+    "summary": "Kızılay’ın göbeğinde kendi çekirdeğini kavuran mahalle kahvecisi.",
+    "district": "Çankaya",
+    "neighborhood": "kizilay",
+    "neighborhoodLabel": "Kızılay",
+    "address": "Hatay Sokak No:15/A, Kızılay, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.918093,
+      "lng": 32.858539
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 09:00-00:00",
+    "score": 80,
+    "badges": [],
+    "tags": [
+      "tek-basina",
+      "bahce-teras",
+      "gece-acik",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ade%20Miel%20Coffee%20%26%20Roastery%20Hatay%20Sokak%20No%3A15%2FA%2C%20K%C4%B1z%C4%B1lay%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "always-rock-bar-kizilay",
@@ -8981,6 +9320,37 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hisar%20Kasr%C4%B1%20Kap%C4%B1da%C4%9F%C4%B1%20Yoku%C5%9Fu%20Sokak%20No%3A17%2C%20Hisar%20Park%C4%B1%20i%C3%A7i%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
   },
   {
+    "id": "hound-coffee-eatery",
+    "slug": "hound-coffee-eatery",
+    "name": "Hound Coffee & Eatery",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve",
+      "Kahvaltı"
+    ],
+    "summary": "Kendi kavurduğu kahve, kahvaltı ve tatlı aynı yerde, gece yarısına kadar.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "702. Sokak No:5/B, Hilal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87002,
+      "lng": 32.85776
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 08:00-24:00",
+    "score": 80,
+    "badges": [],
+    "tags": [
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hound%20Coffee%20%26%20Eatery%20702.%20Sokak%20No%3A5%2FB%2C%20Hilal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "hypatia-kutuphane-kafe-kizilay",
     "slug": "hypatia-kutuphane-kafe-kizilay",
     "name": "Hypatia Kütüphane Kafe",
@@ -9646,6 +10016,36 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ku%C5%9F%20S%C3%BCt%C3%BC%20Meze%20Evi%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
   },
   {
+    "id": "lagetom-coffee-roasters-umitkoy",
+    "slug": "lagetom-coffee-roasters-umitkoy",
+    "name": "Lagetom Coffee Roasters Ümitköy",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve",
+      "Çalışma Kafesi"
+    ],
+    "summary": "Farklı fermantasyonlu kahveleri tatmak ve sakin sakin ders çalışmak için.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "1950. Sokak No:21, Mutlukent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89558,
+      "lng": 32.70546
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [],
+    "tags": [
+      "sessiz-calisma"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Lagetom%20Coffee%20Roasters%20%C3%9Cmitk%C3%B6y%201950.%20Sokak%20No%3A21%2C%20Mutlukent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "le-porte-guzeltepe",
     "slug": "le-porte-guzeltepe",
     "name": "Le Porte",
@@ -10050,6 +10450,36 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Metin%20Usta%20Ca%C4%9F%20Kebap%20Bah%C3%A7elievler%20Ankara"
   },
   {
+    "id": "mio-coffee",
+    "slug": "mio-coffee",
+    "name": "Mio Coffee",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve",
+      "Çalışma Kafesi"
+    ],
+    "summary": "Beytepe tarafında ders çalışmak için önerilen kavurmacı.",
+    "district": "Çankaya",
+    "neighborhood": "beysukent",
+    "neighborhoodLabel": "Beysukent",
+    "address": "5387. Cadde No:15/5, Beytepe Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.86432,
+      "lng": 32.70902
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [],
+    "tags": [
+      "sessiz-calisma"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mio%20Coffee%205387.%20Cadde%20No%3A15%2F5%2C%20Beytepe%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "mogaf-doner-pursaklar",
     "slug": "mogaf-doner-pursaklar",
     "name": "Mogaf Döner",
@@ -10222,6 +10652,68 @@
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Net%20Piknik%20Cumhuriyet%20Mahallesi%20Ankara"
+  },
+  {
+    "id": "no-29-dukkan",
+    "slug": "no-29-dukkan",
+    "name": "No.29 Dükkan",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Tasarım Dükkanı"
+    ],
+    "summary": "Kahve içerken tasarım ürünlerine bakılan, fotoğraflık bir dükkan.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "2866. Cadde No:29/D, Prof. Dr. Ahmet Taner Kışlalı Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87063,
+      "lng": 32.6796
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Sa 08:30-20:30; Su 11:00-20:30",
+    "score": 80,
+    "badges": [],
+    "tags": [
+      "date-uygun"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=No.29%20D%C3%BCkkan%202866.%20Cadde%20No%3A29%2FD%2C%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "noon-coffee-shop",
+    "slug": "noon-coffee-shop",
+    "name": "Noon Coffee & Shop",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Pastane",
+      "Bahçeli Kafe"
+    ],
+    "summary": "Ferah, bahçeli ve uzun sohbete uygun; unlu mamulleri kendi tezgahından.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "2886/1. Sokak No:3, Prof. Dr. Ahmet Taner Kışlalı Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.86803,
+      "lng": 32.68491
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 08:00-23:00",
+    "score": 80,
+    "badges": [],
+    "tags": [
+      "bahce-teras",
+      "date-uygun"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Noon%20Coffee%20%26%20Shop%202886%2F1.%20Sokak%20No%3A3%2C%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "nry-pub-cankaya-yildiz",
@@ -10560,6 +11052,36 @@
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Retrox%20Pub%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
   },
   {
+    "id": "sanki-cafe",
+    "slug": "sanki-cafe",
+    "name": "Sanki Cafe",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Türk Kahvesi",
+      "Kahve"
+    ],
+    "summary": "Türk kahvesini yeni nesil bir kahveci düzeninde sunuyor.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "İran Caddesi No:17/D, Barbaros Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89895,
+      "lng": 32.86264
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 08:00-23:30",
+    "score": 80,
+    "badges": [],
+    "tags": [
+      "tek-basina"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sanki%20Cafe%20%C4%B0ran%20Caddesi%20No%3A17%2FD%2C%20Barbaros%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
     "id": "sipse-manti-evi-konutkent",
     "slug": "sipse-manti-evi-konutkent",
     "name": "Sipse Mantı Evi",
@@ -10861,6 +11383,65 @@
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "status": "active",
     "googleMaps": "https://www.google.com/maps/search/?api=1&query=Terradan%20Vegan%20Pub%20%26%20Mutfak%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+  },
+  {
+    "id": "the-cups-tunali",
+    "slug": "the-cups-tunali",
+    "name": "The Cups Tunalı",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "Kahve"
+    ],
+    "summary": "Dekoru için uğranan, kendi çekirdeğini kavuran kahveci.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Bülten Caddesi No:15/A, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90678,
+      "lng": 32.86187
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [],
+    "tags": [
+      "date-uygun"
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=The%20Cups%20Tunal%C4%B1%20B%C3%BClten%20Caddesi%20No%3A15%2FA%2C%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+  },
+  {
+    "id": "cups-840581",
+    "slug": "cups-840581",
+    "name": "The Cups Ümitköy",
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "Kahve"
+    ],
+    "summary": "Dekoru için uğranan kahvecinin Ümitköy şubesi.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "1950. Sokak No:4, Mutlukent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.895347,
+      "lng": 32.704947
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [],
+    "tags": [
+      "date-uygun",
+      "grup-uygun"
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "status": "active",
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=The%20Cups%20%C3%9Cmitk%C3%B6y%201950.%20Sokak%20No%3A4%2C%20Mutlukent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
   },
   {
     "id": "un-festa-emek",
@@ -15870,11 +16451,11 @@
     "slug": "lemonde-via-flat-sogutozu",
     "name": "Lemonde Via Flat",
     "kind": "place",
-    "category": "yemek",
+    "category": "kahve",
     "subcategories": [
-      "Kahvaltı",
       "Kahve",
-      "Bahçeli Kafe"
+      "Bahçeli Kafe",
+      "Kahvaltı"
     ],
     "summary": "Kahvaltı ve kahve. Öne çıkanlar: çift kişilik serpme kahvaltı, sucuklu acukalı tost, latte.",
     "district": "Yenimahalle",

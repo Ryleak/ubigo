@@ -30,4 +30,24 @@ describe('yemek türleri', () => {
     expect(parseCuisineParam('kebap,<script>,kebap,balik')).toEqual(['kebap', 'balik']);
     expect(parseCuisineParam('')).toEqual([]);
   });
+
+  it('kahveciyi kahve türlerine, etiketi varsa etiketinden ayırır', () => {
+    const cafe = (subcategories: string[], tags: string[] = []) => ({
+      category: 'kahve',
+      subcategories,
+      tags,
+    });
+    expect(cuisinesOf(cafe(['3. Dalga Kahve', 'Çalışma Kafesi']))).toEqual([
+      'nitelikli',
+      'calisma',
+    ]);
+    expect(cuisinesOf(cafe(['Kahve'], ['sessiz-calisma', 'bahce-teras']))).toEqual([
+      'calisma',
+      'bahceli',
+    ]);
+    expect(cuisinesOf(cafe(['Kavurmacı', 'Kruvasan']))).toEqual(['nitelikli', 'firin']);
+    expect(cuisinesOf(cafe(['Kafe']))).toEqual([]);
+    expect(parseCuisineParam('nitelikli,kebap', 'kahve')).toEqual(['nitelikli']);
+    expect(parseCuisineParam('nitelikli,kebap')).toEqual(['kebap']);
+  });
 });

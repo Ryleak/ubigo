@@ -12,43 +12,28 @@ import { RANKING_LINKS } from '../../../lib/guides';
 import { slimManifest } from '../../../lib/place-catalog';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const picks = ankaraPlaces.filter((p) => p.category === 'yemek').map(toExplorePlace);
+const picks = ankaraPlaces
+  .filter((p) => p.category === 'yemek' || p.category === 'kahve')
+  .map(toExplorePlace);
 const manifest = slimManifest(ankaraCatalogManifest);
 const catalogManifest = {
   ...manifest,
-  shards: manifest.shards.filter((s) => s.category === 'yemek'),
+  shards: manifest.shards.filter((s) => s.category === 'yemek' || s.category === 'kahve'),
 };
 ---
 
 <BaseLayout
-  title="Ankara’da Ne Yenir? Semte ve Konuma Göre Yemek Yerleri — Ubigo"
-  description="Ankara’da yemek yiyecek yer bul: kebap, döner, pide, burger, balık, kahvaltı, tatlı. Semtine, konumuna ya da haritada seçtiğin noktaya göre sırala."
+  title="Ankara’da Ne Yenir? Yemek Yerleri ve Kahveciler — Ubigo"
+  description="Ankara’da yemek yiyecek yer bul: kebap, döner, pide, burger, kahvaltı, tatlı ve kahveciler. Semtine, konumuna ya da haritada seçtiğin noktaya göre sırala."
   activeNav="yemek"
   canonicalPath="/ankara/yemek/"
   ogImage="og/yemek.png"
 >
   <div class="space-y-6">
     <PageHeader
-      title="Yemek"
-      lede="Ne yiyeceğini ve nerede olduğunu seç, en uygun yerleri sıralayalım."
+      title="Yemek ve kahve"
+      lede="Ne istediğini ve nerede olduğunu seç, en uygun yerleri sıralayalım."
     />
-    <nav aria-labelledby="en-iyiler-baslik">
-      <h2 id="en-iyiler-baslik" class="text-base font-semibold">
-        Ankara’nın en iyileri
-      </h2>
-      <ul class="rail rail-fade -mx-4 gap-x-5 gap-y-0 px-4 sm:mx-0 sm:px-0">
-        {RANKING_LINKS.map((l) => (
-          <li class="shrink-0">
-            <a
-              href={`${base}/ankara/rehber/${l.slug}/`}
-              class="inline-flex min-h-11 items-center text-sm font-medium whitespace-nowrap text-[var(--color-accent-ink)] underline-offset-4 hover:underline"
-            >
-              {l.label}
-            </a>
-          </li>
-        ))}
-      </ul>
-    </nav>
     <FoodApp
       client:load
       places={picks}
@@ -56,6 +41,7 @@ const catalogManifest = {
       base={base}
       city="ankara"
       catalogManifest={catalogManifest}
+      rankings={RANKING_LINKS}
     />
   </div>
 </BaseLayout>

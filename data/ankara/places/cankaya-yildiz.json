@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -78,7 +78,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -135,7 +135,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -213,7 +213,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -260,6 +260,68 @@
     }
   },
   {
+    "id": "lithops-botanic-coffee",
+    "city": "ankara",
+    "name": "Lithops Botanic Coffee",
+    "slug": "lithops-botanic-coffee",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:lithops-botanic-coffee",
+        "url": "https://www.openstreetmap.org/?mlat=39.8879&mlon=32.8568",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kahve:lithops-botanic-coffee",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvecileri",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Bitki Temalı Kafe",
+      "Tatlı"
+    ],
+    "summary": "Botanik Parkı’nın serasında, bitkilerin arasında kahve içmek için.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Botanik Parkı, Çankaya, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8879,
+      "lng": 32.8568
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Lithops%20Botanic%20Coffee%20Botanik%20Park%C4%B1%2C%20%C3%87ankaya%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kahve",
+        "Tatlılar"
+      ],
+      "why": "Botanik Parkı’nın serasında, bitkilerin arasında kahve içmek için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvecileri",
+      "date": "2026-10-15"
+    }
+  },
+  {
     "id": "nefis-bahce-cankaya-yildiz",
     "city": "ankara",
     "name": "Nefis Bahçe",
@@ -280,7 +342,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "bahce-teras",
@@ -362,7 +424,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -434,7 +496,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -507,7 +569,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "grup-uygun"
@@ -569,7 +631,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "manzarali",
@@ -617,6 +679,70 @@
     }
   },
   {
+    "id": "hound-coffee-eatery",
+    "city": "ankara",
+    "name": "Hound Coffee & Eatery",
+    "slug": "hound-coffee-eatery",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:hound-coffee-eatery",
+        "url": "https://www.openstreetmap.org/?mlat=39.87002&mlon=32.85776",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "isletme-profili",
+        "externalId": "kahve:hound-coffee-eatery",
+        "url": "https://www.instagram.com/hound_coffee/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve",
+      "Kahvaltı"
+    ],
+    "summary": "Kendi kavurduğu kahve, kahvaltı ve tatlı aynı yerde, gece yarısına kadar.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "702. Sokak No:5/B, Hilal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87002,
+      "lng": 32.85776
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 08:00-24:00",
+    "score": 80,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hound%20Coffee%20%26%20Eatery%20702.%20Sokak%20No%3A5%2FB%2C%20Hilal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/hound_coffee/"
+    },
+    "highlights": {
+      "dishes": [
+        "Taze kavrulmuş kahve",
+        "Kahvaltı",
+        "Tatlılar"
+      ],
+      "why": "Kendi kavurduğu kahve, kahvaltı ve tatlı aynı yerde, gece yarısına kadar.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/hound_coffee/",
+      "date": "2026-12-16"
+    }
+  },
+  {
     "id": "kayseri-tepsi-manticisi-cankaya-yildiz",
     "city": "ankara",
     "name": "Kayseri Tepsi Mantıcısı",
@@ -643,7 +769,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -702,7 +828,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "manzarali",
@@ -773,7 +899,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -832,7 +958,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "manzarali",
@@ -897,7 +1023,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -953,7 +1079,7 @@
     ],
     "firstSeen": "2026-12-09T03:00:00Z",
     "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1010,7 +1136,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "aile-dostu"
@@ -1084,7 +1210,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1159,7 +1285,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -1218,7 +1344,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "bahce-teras",
@@ -1282,7 +1408,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1345,7 +1471,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "manzarali",
@@ -1410,7 +1536,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -1472,7 +1598,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1541,7 +1667,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1602,7 +1728,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -1676,7 +1802,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T16:11:30.648Z",
+    "updatedAt": "2026-12-16T16:44:59.180Z",
     "status": "active",
     "tags": [
       "alkollu",
