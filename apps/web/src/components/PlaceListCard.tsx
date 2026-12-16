@@ -81,10 +81,21 @@ export default function PlaceListCard({
       </div>
 
       <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-[var(--color-muted)]">
-        {place.summary}
+        {place.why ?? place.summary}
       </p>
 
-      <div class="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 pt-4 text-xs text-[var(--color-muted)]">
+      {place.dishes && (
+        <p class="mt-auto truncate pt-3 text-sm text-[var(--color-ink)]">
+          <span class="sr-only">Öne çıkan: </span>
+          {place.dishes.join(', ')}
+        </p>
+      )}
+
+      <div
+        class={`flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[var(--color-muted)] ${
+          place.dishes ? 'pt-2' : 'mt-auto pt-4'
+        }`}
+      >
         <span class="font-medium text-[var(--color-ink)]">{formatDistance(distanceKm)}</span>
         <span>
           {place.fixMenuFrom === undefined

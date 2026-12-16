@@ -36,6 +36,7 @@
 - [x] Son bakım: her gün ayrı etkinlik kartı, CSO Ada ve IF ileri tarihleri, sinema takvimi, bakımsız çalışan veri akışları (2026-12-10)
 - [x] Ayrı Yemek sayfası (`/ankara/yemek/`: semt, konum, haritadan seçme), doğrulanmış seçme listesi, çoklu etkinlik türü filtresi ([ADR 0007](docs/adr/0007-yemek-sayfasi-ve-dogrulanmis-secmeler.md)) (2026-12-16)
 - [x] "En iyi" listeleri (`data/ankara/listeler.json`, `/ankara/rehber/en-iyi-…/`) ve sosyal medyadan elle keşifle 71 yeni yer ([ADR 0008](docs/adr/0008-sosyal-medyadan-elle-kesif.md)) (2026-12-16)
+- [x] Yemek rehberi genişletildi: 288 yeni yer, 500’den fazla yerde kaynaklı "öne çıkan lezzetler" ve "neden gitmeli", 8 yeni "en iyi" listesi ([ADR 0008](docs/adr/0008-sosyal-medyadan-elle-kesif.md)) (2026-12-16)
 - [ ] Faz 11 — Çoklu Şehir (İstanbul/İzmir şablonu)
 
 ## Veri çekme takvimi (`.github/workflows/`)

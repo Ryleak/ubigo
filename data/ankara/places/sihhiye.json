@@ -1,59 +1,5 @@
 [
   {
-    "id": "ozler-doner-ayranci",
-    "city": "ankara",
-    "name": "Özler Döner",
-    "slug": "ozler-doner-ayranci",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "ozler-doner-ayranci",
-        "url": "https://www.google.com/maps/search/?api=1&query=%C3%96zler%20D%C3%B6ner%20Ayranc%C4%B1%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4071220581",
-        "url": "https://www.openstreetmap.org/node/4071220581",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "tek-basina",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Döner",
-      "İskender"
-    ],
-    "summary": "Sıhhiye’de köklü yaprak dönerci.",
-    "district": "Çankaya",
-    "neighborhood": "sihhiye",
-    "neighborhoodLabel": "Sıhhiye",
-    "address": "Sıhhiye, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.928559,
-      "lng": 32.853458
-    },
-    "priceLevel": 2,
-    "score": 90,
-    "badges": [
-      "mahalle-favorisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zler%20D%C3%B6ner%20S%C4%B1hhiye%2C%20%C3%87ankaya%2FAnkara"
-    }
-  },
-  {
     "id": "tarihi-cicek-lokantasi-sihhiye",
     "city": "ankara",
     "name": "Tarihi Çiçek Lokantası",
@@ -80,7 +26,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -105,14 +51,88 @@
     "priceLevel": 2,
     "score": 82,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20%C3%87i%C3%A7ek%20Lokantas%C4%B1%20S%C4%B1hhiye%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Ev yapımı tarhana",
+        "Düğün çorbası",
+        "Sebzeli et"
+      ],
+      "why": "1949’dan beri esnaf lokantası; 21.00 gibi kapanıyor, pazar kapalı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "selale-borek-kir-pidesi-sihhiye",
+    "city": "ankara",
+    "name": "Şelale Börek & Kır Pidesi",
+    "slug": "selale-borek-kir-pidesi-sihhiye",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:selale-borek-kir-pidesi-sihhiye",
+        "url": "https://www.openstreetmap.org/?mlat=39.92668&mlon=32.85474",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "sub:selale-borek-kir-pidesi-sihhiye",
+        "url": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Börek",
+      "Pide",
+      "Fırın"
+    ],
+    "summary": "Börek ve pide. Öne çıkanlar: su böreği, karaköy böreği, poğaça.",
+    "district": "Çankaya",
+    "neighborhood": "sihhiye",
+    "neighborhoodLabel": "Sıhhiye",
+    "address": "Necatibey Caddesi No:27, Kızılay Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92668,
+      "lng": 32.85474
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C5%9Eelale%20B%C3%B6rek%20%26%20K%C4%B1r%20Pidesi%20Necatibey%20Caddesi%20No%3A27%2C%20K%C4%B1z%C4%B1lay%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Su böreği",
+        "Karaköy böreği",
+        "Poğaça"
+      ],
+      "why": "Sıhhiye’de sabah 07.00’den itibaren hızlı börek kahvaltısı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+      "date": "2026-10-15"
     }
   }
 ]

@@ -30,6 +30,7 @@ Hiçbir kayıt kalıcı olarak silinmez; geçmiş korunur:
    - `links.googleMaps`: Yalnızca `google.com`, `maps.google.com` veya `maps.app.goo.gl` HTTPS linki. **Google puan/yorum metni asla saklanmaz.**
    - `score` (`0–100`): OSM + (uygunsa Foursquare) + editör/topluluk kürasyon skoru.
    - `offers[]`: fix menü ve kampanyalar; kaynak bağlantısı ve fiyat tarihi zorunlu, yalnız `curated/` içinde elle yazılır (`docs/adr/0006`).
+   - `highlights`: öne çıkan lezzetler (`dishes`, en çok 5), gitme nedeni (`why`, kendi cümlemiz), kaynak bağlantısı ve tarihi. Yalnız `curated/` içinde elle yazılır; bir yıldan eski kaynak eklenmez, eskiyen de sitede görünmez (`docs/adr/0008`).
 2. **Event (`event.ts`)**: Tiyatro, opera/bale, CSO, konser, stand-up, sergi, dans gecesi, festival.
    - Çoklu seans (`sessions[]`) ve çoklu bilet satıcısı (`tickets[]`) tek kayıtta birleşir (kopya kayıt yok). Listede her gün ayrı karttır: `docs/adr/0004`.
    - Seansta `ticketUrls` yalnız o tarihin bilet sayfaları, `lastSeen` seansın kaynakta son görüldüğü andır; 4 gün görünmeyen gelecek seans düşer.

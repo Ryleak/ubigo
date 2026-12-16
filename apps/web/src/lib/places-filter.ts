@@ -119,7 +119,7 @@ function searchableFor(place: ExplorePlace): SearchableFields {
       neighborhoodLabel: place.neighborhoodLabel,
       neighborhood: place.neighborhood,
       district: place.district,
-      summary: place.summary,
+      summary: place.dishes ? `${place.summary} ${place.dishes.join(' ')}` : place.summary,
       tags: place.tags,
       tagLabels: place.tags.map((t) => MOOD_LABELS[t] ?? t),
       address: place.address,

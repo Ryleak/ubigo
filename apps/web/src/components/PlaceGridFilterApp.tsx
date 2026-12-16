@@ -364,9 +364,19 @@ export default function PlaceGridFilterApp({
                     </a>
                   </h2>
                   <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-[var(--color-muted)]">
-                    {place.summary}
+                    {place.why ?? place.summary}
                   </p>
-                  <div class="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1.5 pt-4 text-sm">
+                  {place.dishes && (
+                    <p class="mt-auto truncate pt-3 text-sm text-[var(--color-ink)]">
+                      <span class="sr-only">Öne çıkan: </span>
+                      {place.dishes.join(', ')}
+                    </p>
+                  )}
+                  <div
+                    class={`flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm ${
+                      place.dishes ? 'pt-2' : 'mt-auto pt-4'
+                    }`}
+                  >
                     <span class="font-medium text-[var(--color-ink)]">
                       {place.fixMenuFrom === undefined
                         ? formatPriceLevel(place.priceLevel)

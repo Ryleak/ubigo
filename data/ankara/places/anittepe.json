@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -59,6 +59,15 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87iftlik%20Kokore%C3%A7%20Gazi%2C%20Silahtar%20Cad.%20No%3A117%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kokoreç"
+      ],
+      "why": "Gazi tarafında kokoreç için; Oggusto’nun 2026 Ankara seçkisinde.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -82,7 +91,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -114,6 +123,15 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Unique%20Burgers%20An%C4%B1ttepe%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Burger"
+      ],
+      "why": "Menüsü zengin; reklamsız burger sıralamasında Ankara’nın ilk onunda.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DguxQe4sd6y/",
+      "date": "2026-12-09"
     }
   },
   {
@@ -131,7 +149,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -190,7 +208,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -216,12 +234,22 @@
     "priceLevel": 1,
     "score": 82,
     "badges": [
-      "topluluk-onerisi"
+      "topluluk-onerisi",
+      "yeni"
     ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pikolet%20Piknik%20Gen%C3%A7lik%20Caddesi%20No%3A101%2FC%2C%20An%C4%B1ttepe%2C%20%C3%87ankaya%2FAnkara",
       "instagram": "https://www.instagram.com/pikolet_piknik/"
+    },
+    "highlights": {
+      "dishes": [
+        "Kokoreç"
+      ],
+      "why": "Yıllardır aynı yerde; hafta sonu 04.30’a kadar açık, İncili 2027 rehberinde de var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -251,7 +279,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -322,7 +350,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -356,6 +384,202 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gabo%20Kitchen%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Soya kıymalı makarna"
+      ],
+      "why": "Etsiz beslenenler için tamamen bitkisel bir ev yemeği adresi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+      "date": "2026-10-27"
+    }
+  },
+  {
+    "id": "genclik-midyecisi-anittepe",
+    "city": "ankara",
+    "name": "Gençlik Midyecisi",
+    "slug": "genclik-midyecisi-anittepe",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:genclik-midyecisi-anittepe",
+        "url": "https://www.openstreetmap.org/?mlat=39.92491&mlon=32.84189",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "mid:genclik-midyecisi-anittepe",
+        "url": "https://yemek.com/ankarada-midye-dolma-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Midye",
+      "Islak Burger",
+      "Sokak Lezzeti"
+    ],
+    "summary": "Midye ve ıslak burger. Öne çıkanlar: midye dolma, çiğ köfte, ıslak hamburger.",
+    "district": "Çankaya",
+    "neighborhood": "anittepe",
+    "neighborhoodLabel": "Anıttepe",
+    "address": "Gençlik Caddesi No:97, Anıttepe, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92491,
+      "lng": 32.84189
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gen%C3%A7lik%20Midyecisi%20Gen%C3%A7lik%20Caddesi%20No%3A97%2C%20An%C4%B1ttepe%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Midye dolma",
+        "Çiğ köfte",
+        "Islak hamburger"
+      ],
+      "why": "Küçük dükkân, iri midye; gece sokağının kısa durağı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-midye-dolma-nerede-yenir/",
+      "date": "2026-10-22"
+    }
+  },
+  {
+    "id": "new-york-pizza-delivery-anittepe",
+    "city": "ankara",
+    "name": "New York Pizza Delivery Anıttepe",
+    "slug": "new-york-pizza-delivery-anittepe",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:new-york-pizza-delivery-anittepe",
+        "url": "https://www.openstreetmap.org/?mlat=39.92831&mlon=32.83967",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "piz:new-york-pizza-delivery-anittepe",
+        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza"
+    ],
+    "summary": "Pizza. Öne çıkanlar: dilim pizza, kalın hamurlu pizza.",
+    "district": "Çankaya",
+    "neighborhood": "anittepe",
+    "neighborhoodLabel": "Anıttepe",
+    "address": "Gençlik Caddesi No:125/A, Anıttepe, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92831,
+      "lng": 32.83967
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=New%20York%20Pizza%20Delivery%20An%C4%B1ttepe%20Gen%C3%A7lik%20Caddesi%20No%3A125%2FA%2C%20An%C4%B1ttepe%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Dilim pizza",
+        "Kalın hamurlu pizza"
+      ],
+      "why": "Anıttepe’de bir dilimle geçiştirmek ya da büyük boy paylaşmak için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "profesor-kokorec-anittepe",
+    "city": "ankara",
+    "name": "Profesör Kokoreç",
+    "slug": "profesor-kokorec-anittepe",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:profesor-kokorec-anittepe",
+        "url": "https://www.openstreetmap.org/?mlat=39.92831&mlon=32.83967",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kok:profesor-kokorec-anittepe",
+        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kokoreç",
+      "Sokak Lezzeti",
+      "Gece Açık"
+    ],
+    "summary": "Kokoreç ve sokak lezzeti. Öne çıkanlar: ince kıyım kokoreç.",
+    "district": "Çankaya",
+    "neighborhood": "anittepe",
+    "neighborhoodLabel": "Anıttepe",
+    "address": "Gençlik Caddesi, Anıttepe Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92831,
+      "lng": 32.83967
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Profes%C3%B6r%20Kokore%C3%A7%20Gen%C3%A7lik%20Caddesi%2C%20An%C4%B1ttepe%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "İnce kıyım kokoreç"
+      ],
+      "why": "Sabaha karşı 05.00’e kadar açık; gece çıkışı için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -373,7 +597,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -398,14 +622,23 @@
     "priceLevel": 2,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Versando%20Bah%C3%A7elievler%20An%C4%B1ttepe%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Doyumluk Versando",
+        "Ayers"
+      ],
+      "why": "Porsiyonlar büyük; iki kişi bir tatlıyı rahat paylaşır.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
     }
   }
 ]

@@ -1,6 +1,7 @@
 import citiesRaw from '../../../../data/cities.json';
 import { haversineKm, type Geo } from './geo';
 import type { EventItem } from './events';
+import { freshHighlights, type PlaceHighlights } from './highlights';
 import { FIX_MENU_TAG, lowestFixMenuPrice, type PlaceOffer } from './offers';
 import {
   getCinemaHallInfo,
@@ -134,6 +135,7 @@ export interface PlaceItem {
     menu?: string;
   };
   offers?: PlaceOffer[];
+  highlights?: PlaceHighlights;
 }
 
 export interface ExplorePlace {
@@ -165,6 +167,10 @@ export interface ExplorePlace {
   osmId?: string;
   /** En düşük fix menü fiyatı (kişi başı, TL). */
   fixMenuFrom?: number;
+  /** Öne çıkan lezzetler; kartta ve aramada kullanılır. */
+  dishes?: string[];
+  /** Neden gitmeli; varsa kartta özetin yerine yazılır. */
+  why?: string;
 }
 
 export interface RouteStopItem {
@@ -534,6 +540,7 @@ export interface PlanPlace extends ExplorePlace {
 /** Converts a full PlaceItem into a lightweight payload for interactive discovery. */
 export function toExplorePlace(place: PlaceItem): ExplorePlace {
   const fixMenuFrom = lowestFixMenuPrice(place.offers);
+  const highlights = freshHighlights(place.highlights);
   return {
     id: place.id,
     slug: place.slug,
@@ -552,6 +559,8 @@ export function toExplorePlace(place: PlaceItem): ExplorePlace {
     badges: place.badges,
     tags: fixMenuFrom === undefined ? place.tags : [...place.tags, FIX_MENU_TAG],
     ...(fixMenuFrom === undefined ? {} : { fixMenuFrom }),
+    ...(highlights ? { why: highlights.why } : {}),
+    ...(highlights?.dishes.length ? { dishes: highlights.dishes } : {}),
     firstSeen: place.firstSeen,
     googleMaps: place.links.googleMaps,
   };

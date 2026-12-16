@@ -26,7 +26,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -67,6 +67,18 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%C3%BCvero%C4%9Flu%20An%C4%B1ttepe%2C%20Gen%C3%A7lik%20Caddesi%20No%3A28%2FB%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Beyti",
+        "Kuzu şiş",
+        "Lahmacun",
+        "Baklava"
+      ],
+      "why": "1963’ten beri; Michelin 2027 seçkisinde Bib Gourmand aldı.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -90,7 +102,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -150,7 +162,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -186,6 +198,15 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ci%C4%9Ferci%20Ayd%C4%B1n%20Eti%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Ciğer şiş"
+      ],
+      "why": "Otuz yıldır Maltepe’de aynı işi yapan ciğerci.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgsHQuxOHeu/",
+      "date": "2026-12-08"
     }
   },
   {
@@ -203,7 +224,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -230,8 +251,7 @@
     "priceLevel": 3,
     "score": 80,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "outdoor": true,
@@ -239,6 +259,131 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hill%20151%20(Alt%C4%B1nel%20Ankara)%20Maltepe%20Ankara"
+    }
+  },
+  {
+    "id": "yazar-aspava-maltepe",
+    "city": "ankara",
+    "name": "Yazar Aspava",
+    "slug": "yazar-aspava-maltepe",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:yazar-aspava-maltepe",
+        "url": "https://www.openstreetmap.org/?mlat=39.93041&mlon=32.8425",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DVB4h2yAqca:yazar-aspava-maltepe",
+        "url": "https://www.instagram.com/p/DVB4h2yAqca/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Aspava",
+      "Döner"
+    ],
+    "summary": "Aspava ve döner. Öne çıkanlar: döner dürüm, aspava ikramları.",
+    "district": "Çankaya",
+    "neighborhood": "maltepe",
+    "neighborhoodLabel": "Maltepe",
+    "address": "Gazi Mustafa Kemal Bulvarı No:73, Maltepe, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.93041,
+      "lng": 32.8425
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yazar%20Aspava%20Gazi%20Mustafa%20Kemal%20Bulvar%C4%B1%20No%3A73%2C%20Maltepe%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Döner dürüm",
+        "Aspava ikramları"
+      ],
+      "why": "Maltepe’de ikramlı aspava dürümü.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DVB4h2yAqca/",
+      "date": "2026-02-21"
+    }
+  },
+  {
+    "id": "ta-pi-pilav-maltepe",
+    "city": "ankara",
+    "name": "Ta & Pi Pilav",
+    "slug": "ta-pi-pilav-maltepe",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:ta-pi-pilav-maltepe",
+        "url": "https://www.openstreetmap.org/?mlat=39.92405&mlon=32.84893",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "mak:ta-pi-pilav-maltepe",
+        "url": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Makarna",
+      "Tavuk Pilav"
+    ],
+    "summary": "Makarna ve tavuk pilav. Öne çıkanlar: makarna, pilav.",
+    "district": "Çankaya",
+    "neighborhood": "maltepe",
+    "neighborhoodLabel": "Maltepe",
+    "address": "Gazi Mustafa Kemal Bulvarı No:31/C, Maltepe, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92405,
+      "lng": 32.84893
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ta%20%26%20Pi%20Pilav%20Gazi%20Mustafa%20Kemal%20Bulvar%C4%B1%20No%3A31%2FC%2C%20Maltepe%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Makarna",
+        "Pilav"
+      ],
+      "why": "Öğle arasında hızlı ve hesaplı bir tabak için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+      "date": "2026-10-27"
     }
   },
   {
@@ -256,7 +401,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -282,8 +427,7 @@
     "priceLevel": 1,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false,
@@ -291,6 +435,17 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayaza%C4%9Fa%20%C3%87orbac%C4%B1s%C4%B1%20Maltepe%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "İşkembe",
+        "Kelle paça",
+        "Yayla çorbası"
+      ],
+      "why": "24 saat açık ve çeşidi bol; sakatat yemeyene de çorba var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -308,7 +463,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -333,8 +488,7 @@
     "priceLevel": 1,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false,
@@ -342,6 +496,16 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kokore%C3%A7%C3%A7i%20Hac%C4%B1%20An%C4%B1ttepe%20Maltepe%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "İri kıyım fırın kokoreç",
+        "İnce kıyım ızgara kokoreç"
+      ],
+      "why": "Aynı tezgâhta iki farklı usulü karşılaştırabiliyorsunuz.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
     }
   }
 ]

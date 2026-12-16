@@ -93,7 +93,14 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%C3%BCvero%C4%9Flu%20An%C4%B1ttepe%2C%20Gen%C3%A7lik%20Caddesi%20No%3A28%2FB%2C%20%C3%87ankaya%2FAnkara"
     },
-    "openingHours": "Mo-Su 11:30-21:00"
+    "openingHours": "Mo-Su 11:30-21:00",
+    "highlights": {
+      "dishes": ["Beyti", "Kuzu şiş", "Lahmacun", "Baklava"],
+      "why": "1963’ten beri; Michelin 2027 seçkisinde Bib Gourmand aldı.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
   },
   {
     "id": "masabasi-kebapcisi-balgat",
@@ -110,7 +117,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
     "status": "active",
     "tags": ["grup-uygun", "aile-dostu", "misafir-icin", "otopark"],
     "verified": true,
@@ -121,7 +128,7 @@
     "district": "Çankaya",
     "neighborhood": "kizilay",
     "neighborhoodLabel": "Kızılay",
-    "address": "Kocatepe, Mithatpaşa Cad. No:62, Çankaya/Ankara",
+    "address": "Mithatpaşa Caddesi No:62/A, Kocatepe Mahallesi, Çankaya/Ankara",
     "geo": {
       "lat": 39.91918,
       "lng": 32.85928
@@ -134,7 +141,14 @@
       "kids": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Masaba%C5%9F%C4%B1%20Kebap%C3%A7%C4%B1s%C4%B1%20Kocatepe%2C%20Mithatpa%C5%9Fa%20Cad.%20No%3A62%2C%20%C3%87ankaya%2FAnkara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Masaba%C5%9F%C4%B1%20Kebap%C3%A7%C4%B1s%C4%B1%20Mithatpa%C5%9Fa%20Caddesi%20No%3A62%2FA%2C%20Kocatepe%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Adana", "Urfa"],
+      "why": "Adana ve Urfa kebabıyla yemek.com’un 2026 kebap seçkisinde.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
     }
   },
   {
@@ -158,7 +172,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
     "status": "active",
     "tags": ["aile-dostu", "tek-basina", "alkolsuz"],
     "verified": true,
@@ -166,20 +180,20 @@
     "category": "yemek",
     "subcategories": ["Döner", "İskender"],
     "summary": "Sıhhiye’de köklü yaprak dönerci.",
-    "district": "Çankaya",
-    "neighborhood": "sihhiye",
-    "neighborhoodLabel": "Sıhhiye",
-    "address": "Sıhhiye, Çankaya/Ankara",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Şehit Keskin Sokak No:3, Hacı Bayram Mahallesi, Altındağ/Ankara",
     "geo": {
-      "lat": 39.928559,
-      "lng": 32.853458
+      "lat": 39.94433,
+      "lng": 32.85725
     },
     "priceLevel": 2,
     "score": 90,
     "badges": ["mahalle-favorisi"],
     "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zler%20D%C3%B6ner%20S%C4%B1hhiye%2C%20%C3%87ankaya%2FAnkara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zler%20D%C3%B6ner%20%C5%9Eehit%20Keskin%20Sokak%20No%3A3%2C%20Hac%C4%B1%20Bayram%20Mahallesi%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
     }
   },
   {
@@ -225,6 +239,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pe%C3%A7enek%20D%C3%B6ner%20Ulus%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["İncecik pideye döner"],
+      "why": "Altındağ’da, pidesi incecik açılan döner için gidilir.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/en-iyi-donerciler/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -242,7 +263,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
     "status": "active",
     "tags": ["ekonomik", "tek-basina", "misafir-icin", "alkolsuz"],
     "verified": true,
@@ -253,10 +274,10 @@
     "district": "Çankaya",
     "neighborhood": "kizilay",
     "neighborhoodLabel": "Kızılay",
-    "address": "Kumrular Cad. Kızılay, Çankaya/Ankara",
+    "address": "Kumrular Caddesi No:8, Kızılay, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9191,
-      "lng": 32.8511
+      "lat": 39.92043,
+      "lng": 32.84973
     },
     "priceLevel": 1,
     "openingHours": "Mo-Sa 10:30-20:00",
@@ -264,7 +285,14 @@
     "badges": ["mahalle-favorisi", "gizli-cevher"],
     "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cici%20Piknik%20K%C4%B1z%C4%B1lay%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cici%20Piknik%20Kumrular%20Caddesi%20No%3A8%2C%20K%C4%B1z%C4%B1lay%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Ekmek arası kömür döner", "Lavaşta döner"],
+      "why": "1984’ten beri kalın kesim kömür döneri; İncili 2027 rehberinde de var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-kizilayda-en-iyi-doner-nerede-yenir/",
+      "date": "2026-10-16"
     }
   },
   {
@@ -310,6 +338,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutlu%20Lokantas%C4%B1%20G%C3%BCvenlik%20Caddesi%20No%3A69%2FD%2C%20Ayranc%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Kömürde dana döner", "Köz biber"],
+      "why": "1978’den beri; yanında köz biberle sade ve iyi döner.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/en-iyi-donerciler/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -398,6 +433,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Y%C4%B1ld%C4%B1z%20Aspava%20Ceyhun%20Atuf%20Kansu%20Caddesi%2C%20Balgat%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Aspava dürüm"],
+      "why": "İkramlı Aspava geleneği için; İncili 2027 rehberinde.",
+      "sourceName": "Ankara Gibisi Yok",
+      "sourceUrl": "https://www.ankaragibisiyok.com/incili-gastronomi-rehberi-2027-ankara/",
+      "date": "2026-11-29"
     }
   },
   {
@@ -577,6 +619,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Trilye%20Restoran%20Kuleli%20Cad.%20No%3A32%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Balık kokoreç", "Kalamarlı keşkek", "Deniz ürünleri böreği"],
+      "why": "2002’den beri özel akşamların balıkçısı; Michelin 2027 seçkisinde. Fiyatı yüksek.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-balik-restoranlari/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -624,6 +673,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kalbur%20Bal%C4%B1k%20Oran%20%C3%87ar%C5%9F%C4%B1%20Merkezi%2C%20Rafet%20Can%C4%B1tez%20Cad.%20No%3A23%2F24%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Balık tandır", "Balık pastırma", "Mezeler"],
+      "why": "1990’dan beri balığı alışılmadık tariflerle işliyor; yer ayırtmak gerekiyor.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-balik-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -681,7 +737,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
     "status": "active",
     "tags": ["date-uygun", "romantik", "alkollu", "bahce-teras"],
     "verified": true,
@@ -692,10 +748,10 @@
     "district": "Çankaya",
     "neighborhood": "tunali-kavaklidere",
     "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Tunalı Hilmi Cad. Kavaklıdere, Çankaya/Ankara",
+    "address": "Tunalı Hilmi Caddesi No:83/A, Kavaklıdere, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9054,
-      "lng": 32.8609
+      "lat": 39.90678,
+      "lng": 32.86126
     },
     "priceLevel": 3,
     "openingHours": "Mo-Su 09:00-00:00",
@@ -706,7 +762,14 @@
       "alcohol": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20des%20Cafes%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20des%20Cafes%20Tunal%C4%B1%20Hilmi%20Caddesi%20No%3A83%2FA%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Otlu omlet", "Menemen", "Tortellini"],
+      "why": "1995’ten beri Tunalı’da; ekmeğini kendi yapıyor, arka bahçesi sakin.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/tunali-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-12-04"
     }
   },
   {
@@ -755,6 +818,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=MOZZ.%20Be%C5%9Ftepe%2C%20Ya%C5%9Fam%20Cad.%20No%3A7%2FH%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["MOZZ. baklavası", "Kadayıflı muhallebi"],
+      "why": "Pizzanın yanında Türk tatlılarını yeniden yorumluyor.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -772,7 +842,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
     "status": "active",
     "tags": ["date-uygun", "grup-uygun", "aile-dostu"],
     "verified": true,
@@ -781,12 +851,12 @@
     "subcategories": ["Pizza", "İtalyan"],
     "summary": "Ankara’nın yerel el yapımı pizza zinciri; çıtır hamur, dengeli sos ve hızlı servis.",
     "district": "Çankaya",
-    "neighborhood": "tunali-kavaklidere",
-    "neighborhoodLabel": "Tunalı / Kavaklıdere",
-    "address": "Bestekar / Kavaklıdere, Çankaya/Ankara",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "720. Sokak No:2/B, Yıldızevler Mahallesi, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9068,
-      "lng": 32.8594
+      "lat": 39.87644,
+      "lng": 32.85927
     },
     "priceLevel": 2,
     "openingHours": "Mo-Su 11:30-23:00",
@@ -794,7 +864,14 @@
     "badges": ["mahalle-favorisi"],
     "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizza%20Il%20Forno%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizza%20Il%20Forno%20720.%20Sokak%20No%3A2%2FB%2C%20Y%C4%B1ld%C4%B1zevler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Pizza"],
+      "why": "yemek.com’un 2026 Ankara pizza seçkisinde yer alıyor.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -835,6 +912,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=HMBRGR%20Bah%C3%A7elievler%20Bah%C3%A7elievler%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Burger"],
+      "why": "Yeni Ankara’nın 2026 listesinde Bahçelievler’in en bilinen burgercilerinden.",
+      "sourceName": "Yeni Ankara",
+      "sourceUrl": "https://www.yeniankara.com.tr/ankara/ankaranin-en-iyi-hamburgercileri-nerede-iste-en-cok-tercih-edilen-mekanlar-181395",
+      "date": "2026-09-01"
     }
   },
   {
@@ -882,6 +966,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Unique%20Burgers%20An%C4%B1ttepe%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Burger"],
+      "why": "Menüsü zengin; reklamsız burger sıralamasında Ankara’nın ilk onunda.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DguxQe4sd6y/",
+      "date": "2026-12-09"
     }
   },
   {
@@ -937,6 +1028,13 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Quick%20China%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%2C%20%C3%87ankaya%2FAnkara",
       "website": "https://www.quickchina.com.tr/"
+    },
+    "highlights": {
+      "dishes": ["Sushi", "Çin yemekleri"],
+      "why": "Suşi ile Çin yemeğini tek masada isteyenlere; yemek.com’un 2026 seçkisinde.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-sushi-restoranlari/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -1257,6 +1355,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87iftlik%20Kokore%C3%A7%20Gazi%2C%20Silahtar%20Cad.%20No%3A117%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Kokoreç"],
+      "why": "Gazi tarafında kokoreç için; Oggusto’nun 2026 Ankara seçkisinde.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -1898,6 +2003,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Paper%20Roasting%20Coffee%20%26%20Chocolate%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["V60 ve Chemex filtre kahve", "Sıcak çikolata"],
+      "why": "Hem kahvesini kendi kavuruyor hem çikolatasını kendi yapıyor.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvecileri",
+      "date": "2026-10-15"
     }
   },
   {
@@ -2078,6 +2190,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rispetto%20Coffee%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Brownie", "Brezilya limonatası", "Kahve"],
+      "why": "Reklamsız listelerde hem kahvesi hem brownie’siyle geçiyor.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/Da7xBJmqKym/",
+      "date": "2026-07-18"
     }
   },
   {

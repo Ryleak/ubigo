@@ -32,7 +32,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -68,6 +68,15 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=K%C4%B1r%C4%B1k%20Oklava%20Fak%C3%BClteler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Gözleme"
+      ],
+      "why": "Cebeci’de el açması gözlemeyle hızlı ve doyurucu bir öğün için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -97,7 +106,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -162,7 +171,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -198,6 +207,270 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Helvac%C4%B1%20Yakub%20Efendi%20Fak%C3%BClteler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Dondurmalı irmik helvası",
+        "Cennet çamuru",
+        "Süt helvası"
+      ],
+      "why": "Başka yerde kolay bulunmayan helvaları bir arada denemek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
+    }
+  },
+  {
+    "id": "ankara-simitcisi-da330a",
+    "city": "ankara",
+    "name": "Ankara Simitçisi Samur",
+    "slug": "ankara-simitcisi-da330a",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12804013037",
+        "url": "https://www.openstreetmap.org/node/12804013037",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "res:ankara-simitcisi-da330a",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Simit",
+      "Fırın"
+    ],
+    "summary": "Simit ve fırın. Öne çıkanlar: odun ateşinde Ankara simidi.",
+    "district": "Çankaya",
+    "neighborhood": "cebeci",
+    "neighborhoodLabel": "Cebeci",
+    "address": "Samur Sokak No:17/A, Kurtuluş, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.923513,
+      "lng": 32.866774
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ankara%20Simit%C3%A7isi%20Samur%20Samur%20Sokak%20No%3A17%2FA%2C%20Kurtulu%C5%9F%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Odun ateşinde Ankara simidi"
+      ],
+      "why": "Koyu, çıtır Ankara simidini fırından sıcak almak için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "beylerbeyi-pide-9-cebeci",
+    "city": "ankara",
+    "name": "Beylerbeyi Pide 9",
+    "slug": "beylerbeyi-pide-9-cebeci",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:beylerbeyi-pide-9-cebeci",
+        "url": "https://www.openstreetmap.org/?mlat=39.91627&mlon=32.86261",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "pde:beylerbeyi-pide-9-cebeci",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide",
+      "Kebap"
+    ],
+    "summary": "Pide ve kebap. Öne çıkanlar: kuşbaşılı pide, beyti.",
+    "district": "Çankaya",
+    "neighborhood": "cebeci",
+    "neighborhoodLabel": "Cebeci",
+    "address": "Libya Caddesi No:5/A, Seyranbağları Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91627,
+      "lng": 32.86261
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Beylerbeyi%20Pide%209%20Libya%20Caddesi%20No%3A5%2FA%2C%20Seyranba%C4%9Flar%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kuşbaşılı pide",
+        "Beyti"
+      ],
+      "why": "Seyranbağları’nda pide ve beyti için mahalle durağı.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+      "date": "2026-10-28"
+    }
+  },
+  {
+    "id": "boreks-cafe-cebeci",
+    "city": "ankara",
+    "name": "Börek’s Cafe",
+    "slug": "boreks-cafe-cebeci",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13171697852",
+        "url": "https://www.openstreetmap.org/node/13171697852",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:boreks-cafe-cebeci",
+        "url": "https://www.openstreetmap.org/?mlat=39.92821&mlon=32.86906",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "sub:boreks-cafe-cebeci",
+        "url": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Börek",
+      "Kafe"
+    ],
+    "summary": "Börek ve kafe. Öne çıkanlar: su böreği, kır pidesi.",
+    "district": "Çankaya",
+    "neighborhood": "cebeci",
+    "neighborhoodLabel": "Cebeci",
+    "address": "Cemal Gürsel Caddesi No:34/A, Kurtuluş, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92821,
+      "lng": 32.86906
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 05:00-22:00",
+    "score": 78,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=B%C3%B6rek%E2%80%99s%20Cafe%20Cemal%20G%C3%BCrsel%20Caddesi%20No%3A34%2FA%2C%20Kurtulu%C5%9F%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Su böreği",
+        "Kır pidesi"
+      ],
+      "why": "Kurtuluş metrosunun yanı başında mahalle börekçisi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+      "date": "2026-10-15"
+    }
+  },
+  {
+    "id": "dedem-kofte-pide-kebap-cebeci",
+    "city": "ankara",
+    "name": "Dedem Köfte Pide Kebap Cebeci",
+    "slug": "dedem-kofte-pide-kebap-cebeci",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:dedem-kofte-pide-kebap-cebeci",
+        "url": "https://www.openstreetmap.org/?mlat=39.92459&mlon=32.86428",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "pde:dedem-kofte-pide-kebap-cebeci",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide",
+      "Köfte"
+    ],
+    "summary": "Pide ve köfte. Öne çıkanlar: kuşbaşılı pide, tavuklu pide, köfte.",
+    "district": "Çankaya",
+    "neighborhood": "cebeci",
+    "neighborhoodLabel": "Cebeci",
+    "address": "Umut Sokak No:6/A, Ön Cebeci Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92459,
+      "lng": 32.86428
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Dedem%20K%C3%B6fte%20Pide%20Kebap%20Cebeci%20Umut%20Sokak%20No%3A6%2FA%2C%20%C3%96n%20Cebeci%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kuşbaşılı pide",
+        "Tavuklu pide",
+        "Köfte"
+      ],
+      "why": "Cebeci’de hafta sonu da açık küçük bir salon.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+      "date": "2026-10-28"
     }
   }
 ]

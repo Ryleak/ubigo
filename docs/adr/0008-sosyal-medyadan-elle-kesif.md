@@ -11,6 +11,8 @@
 - Otomatik ya da toplu toplama yoktur. Gönderi metni, fotoğraf, yorum ve puan kopyalanmaz; özetler kendi cümlemizdir.
 - Yalnız reklam ya da iş birliği paylaşımında geçen yer listeye girmez. Adresi ve konumu bulunamayan da girmez.
 - Kayıtta adın görüldüğü gönderi (`instagram-listesi`), işletme profili (`isletme-profili`) ve konumun nereden geldiği yazılır: kapı numarası ya da yakını `openstreetmap-bina`, yalnız cadde biliniyorsa `openstreetmap-cadde`.
+- Her yer için öne çıkan lezzetler ve "neden gitmeli" yazılır (`highlights`). Kaynak son bir yıl içinde yayımlanmış bir rehber, gönderi ya da işletme profilidir; bağlantısı ve tarihi kayıtta durur. Güncel kaynak bulunamazsa alan boş bırakılır, tahmin yazılmaz.
+- Yeme içme rehberleri (yemek.com, Oggusto, MICHELIN gibi) elle okunur: ad, adres ve yemek adı alınır, cümle bizimdir. Başka sitenin puanı ve yorum sayısı yazılmaz.
 - "En iyi" listeleri `data/ankara/listeler.json` dosyasındadır. Seçim ve sıra bizimdir, başka bir sayfanın sıralaması aktarılmaz.
 
 ## Sonuçlar

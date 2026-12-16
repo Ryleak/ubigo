@@ -11,7 +11,7 @@ export interface Cuisine {
 export const CUISINES: readonly Cuisine[] = [
   { id: 'kebap', label: 'Kebap', match: /\b(?:kebap|kebabi|ocakbasi|ciger|adana|beyti)\b/ },
   { id: 'doner', label: 'Döner', match: /\b(?:doner|doneri|iskender|durum|aspava|savurma)\b/ },
-  { id: 'pide', label: 'Pide & Lahmacun', match: /\b(?:pide|pidesi|lahmacun)\b/ },
+  { id: 'pide', label: 'Pide & Lahmacun', match: /\b(?:pide|pidesi|lahmacun|etli ekmek)\b/ },
   { id: 'burger', label: 'Burger', match: /\bburger\b/ },
   {
     id: 'pizza',
@@ -38,7 +38,8 @@ export const CUISINES: readonly Cuisine[] = [
   {
     id: 'sokak',
     label: 'Sokak lezzeti',
-    match: /\b(?:sokak|kokorec|kumpir|cig kofte|sandvic|tost|falafel|humus|tavuk|bagel)\b/,
+    match:
+      /\b(?:sokak|kokorec|midye|tantuni|kumpir|cig kofte|sandvic|tost|falafel|humus|tavuk|bagel)\b/,
   },
   {
     id: 'saglikli',

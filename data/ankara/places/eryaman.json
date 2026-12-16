@@ -1,5 +1,69 @@
 [
   {
+    "id": "42-bi-konya-etli-ekmek-eryaman",
+    "city": "ankara",
+    "name": "42 Bi Konya Etli Ekmek",
+    "slug": "42-bi-konya-etli-ekmek-eryaman",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:42-bi-konya-etli-ekmek-eryaman",
+        "url": "https://www.openstreetmap.org/?mlat=39.97728&mlon=32.65776",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DfPXivKIk-W:42-bi-konya-etli-ekmek-eryaman",
+        "url": "https://www.instagram.com/p/DfPXivKIk-W/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Etli Ekmek",
+      "Pide"
+    ],
+    "summary": "Etli Ekmek ve pide. Öne çıkanlar: recai (tulum, kaşar, bıçakarası), bıçakarası, bamya çorbası.",
+    "district": "Etimesgut",
+    "neighborhood": "eryaman",
+    "neighborhoodLabel": "Eryaman",
+    "address": "2652. Cadde, 1071 Sitesi, Şehit Osman Avcı Mahallesi, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.97728,
+      "lng": 32.65776
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=42%20Bi%20Konya%20Etli%20Ekmek%202652.%20Cadde%2C%201071%20Sitesi%2C%20%C5%9Eehit%20Osman%20Avc%C4%B1%20Mahallesi%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Recai (tulum, kaşar, bıçakarası)",
+        "Bıçakarası",
+        "Bamya çorbası"
+      ],
+      "why": "Konya’nın bıçakarasını tulum ve kaşarla birleştirdiği “Recai” için.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DfPXivKIk-W/",
+      "date": "2026-11-02"
+    }
+  },
+  {
     "id": "goksun-firin-eryaman",
     "city": "ankara",
     "name": "Göksun Fırın",
@@ -26,7 +90,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -61,6 +125,144 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%B6ksun%20F%C4%B1r%C4%B1n%20Susuz%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Express tabak (sahanda yumurta, simit)",
+        "İki kişilik serpme",
+        "Izgara hellimli sepet kahvaltı"
+      ],
+      "why": "Tek kişilikten serpmeye kahvaltı seçeneği çok; hepsinde fırının kendi ekmeği.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-19"
+    }
+  },
+  {
+    "id": "vitamin-aski-eryaman",
+    "city": "ankara",
+    "name": "Vitamin Aşkı",
+    "slug": "vitamin-aski-eryaman",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:vitamin-aski-eryaman",
+        "url": "https://www.openstreetmap.org/?mlat=39.98753&mlon=32.65652",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DgiDdULut7f:vitamin-aski-eryaman",
+        "url": "https://www.instagram.com/p/DgiDdULut7f/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Tost",
+      "Sokak Lezzeti"
+    ],
+    "summary": "Tost ve sokak lezzeti. Öne çıkanlar: ayvalık tostu, atom.",
+    "district": "Etimesgut",
+    "neighborhood": "eryaman",
+    "neighborhoodLabel": "Eryaman",
+    "address": "Fatih Sultan Mehmet Bulvarı No:54, Şehit Osman Avcı Mahallesi, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.98753,
+      "lng": 32.65652
+    },
+    "priceLevel": 1,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vitamin%20A%C5%9Fk%C4%B1%20Fatih%20Sultan%20Mehmet%20Bulvar%C4%B1%20No%3A54%2C%20%C5%9Eehit%20Osman%20Avc%C4%B1%20Mahallesi%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Ayvalık tostu",
+        "Atom"
+      ],
+      "why": "Göksu Parkı’na bakarak tost ve atom.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgiDdULut7f/",
+      "date": "2026-12-04"
+    }
+  },
+  {
+    "id": "7-24-corba-izgara-eryaman",
+    "city": "ankara",
+    "name": "7/24 Çorba & Izgara",
+    "slug": "7-24-corba-izgara-eryaman",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:7-24-corba-izgara-eryaman",
+        "url": "https://www.openstreetmap.org/?mlat=39.98166&mlon=32.63156",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "crb:7-24-corba-izgara-eryaman",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-corbaci/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çorba",
+      "Izgara",
+      "Gece Açık"
+    ],
+    "summary": "Çorba ve ızgara. Öne çıkanlar: işkembe, arabaşı.",
+    "district": "Etimesgut",
+    "neighborhood": "eryaman",
+    "neighborhoodLabel": "Eryaman",
+    "address": "Samsun 19 Mayıs Caddesi, Eryaman, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.98166,
+      "lng": 32.63156
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=7%2F24%20%C3%87orba%20%26%20Izgara%20Samsun%2019%20May%C4%B1s%20Caddesi%2C%20Eryaman%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "İşkembe",
+        "Arabaşı"
+      ],
+      "why": "Eryaman’da saat kaç olursa olsun çorba.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-corbaci/",
+      "date": "2026-10-28"
     }
   },
   {
@@ -78,7 +280,7 @@
     ],
     "firstSeen": "2026-12-09T03:00:00Z",
     "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -114,6 +316,70 @@
     }
   },
   {
+    "id": "baklavaci-hafiz-ahmet-eryaman",
+    "city": "ankara",
+    "name": "Baklavacı Hafız Ahmet",
+    "slug": "baklavaci-hafiz-ahmet-eryaman",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:baklavaci-hafiz-ahmet-eryaman",
+        "url": "https://www.openstreetmap.org/?mlat=39.98104&mlon=32.65541",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kat:baklavaci-hafiz-ahmet-eryaman",
+        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Katmer",
+      "Künefe",
+      "Baklava"
+    ],
+    "summary": "Katmer ve künefe. Öne çıkanlar: kaymaklı fıstıklı katmer, simit katmer, rulo katmer.",
+    "district": "Etimesgut",
+    "neighborhood": "eryaman",
+    "neighborhoodLabel": "Eryaman",
+    "address": "Malazgirt 1071 Caddesi No:45, Şehit Osman Avcı Mahallesi, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.98104,
+      "lng": 32.65541
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Baklavac%C4%B1%20Haf%C4%B1z%20Ahmet%20Malazgirt%201071%20Caddesi%20No%3A45%2C%20%C5%9Eehit%20Osman%20Avc%C4%B1%20Mahallesi%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kaymaklı fıstıklı katmer",
+        "Simit katmer",
+        "Rulo katmer"
+      ],
+      "why": "Tek kişilikten paylaşmalığa, Eryaman’da en çok katmer çeşidi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
+      "date": "2026-10-27"
+    }
+  },
+  {
     "id": "goksu-sinemax",
     "city": "ankara",
     "name": "Göksu Sinemax",
@@ -134,7 +400,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -169,6 +435,382 @@
     }
   },
   {
+    "id": "hanem-firin-konya-lezzetleri-eryaman",
+    "city": "ankara",
+    "name": "Hanem Fırın Konya Lezzetleri",
+    "slug": "hanem-firin-konya-lezzetleri-eryaman",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:hanem-firin-konya-lezzetleri-eryaman",
+        "url": "https://www.openstreetmap.org/?mlat=39.97204&mlon=32.64717",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "pde:hanem-firin-konya-lezzetleri-eryaman",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "bahce-teras"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Etli Ekmek",
+      "Pide",
+      "Çorba"
+    ],
+    "summary": "Etli Ekmek ve pide. Öne çıkanlar: etliekmek, bıçakarası, bamya çorbası.",
+    "district": "Etimesgut",
+    "neighborhood": "eryaman",
+    "neighborhoodLabel": "Eryaman",
+    "address": "33. Cadde No:2, Altay Mahallesi, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.97204,
+      "lng": 32.64717
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hanem%20F%C4%B1r%C4%B1n%20Konya%20Lezzetleri%2033.%20Cadde%20No%3A2%2C%20Altay%20Mahallesi%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Etliekmek",
+        "Bıçakarası",
+        "Bamya çorbası"
+      ],
+      "why": "Eryaman’da bahçede Konya sofrası.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+      "date": "2026-10-28"
+    }
+  },
+  {
+    "id": "has-doner-26dfe2",
+    "city": "ankara",
+    "name": "Has Döner Eryaman",
+    "slug": "has-doner-26dfe2",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13556121909",
+        "url": "https://www.openstreetmap.org/node/13556121909",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "ery:has-doner-26dfe2",
+        "url": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun",
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner",
+      "Kahvaltı"
+    ],
+    "summary": "Döner ve kahvaltı. Öne çıkanlar: serpme kahvaltı, döner.",
+    "district": "Etimesgut",
+    "neighborhood": "eryaman",
+    "neighborhoodLabel": "Eryaman",
+    "address": "Ayaş Ankara Yolu Bulvarı No:172/B, Altay Mahallesi, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.965507,
+      "lng": 32.64084
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Has%20D%C3%B6ner%20Eryaman%20Aya%C5%9F%20Ankara%20Yolu%20Bulvar%C4%B1%20No%3A172%2FB%2C%20Altay%20Mahallesi%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Serpme kahvaltı",
+        "Döner"
+      ],
+      "why": "Geniş salon ve oyun alanı; kalabalık aileyi bir masada toplamak için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-19"
+    }
+  },
+  {
+    "id": "kilogram-balik-pisirme-evi-eryaman",
+    "city": "ankara",
+    "name": "Kilogram Balık Pişirme Evi",
+    "slug": "kilogram-balik-pisirme-evi-eryaman",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:kilogram-balik-pisirme-evi-eryaman",
+        "url": "https://www.openstreetmap.org/?mlat=39.97477&mlon=32.6457",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "bal:kilogram-balik-pisirme-evi-eryaman",
+        "url": "https://yemek.com/ankaranin-en-iyi-balik-restoranlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık"
+    ],
+    "summary": "Balık. Öne çıkanlar: çipura, levrek, mevsim balığı.",
+    "district": "Etimesgut",
+    "neighborhood": "eryaman",
+    "neighborhoodLabel": "Eryaman",
+    "address": "26. Cadde No:16, Eryaman Mahallesi, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.97477,
+      "lng": 32.6457
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kilogram%20Bal%C4%B1k%20Pi%C5%9Firme%20Evi%2026.%20Cadde%20No%3A16%2C%20Eryaman%20Mahallesi%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Çipura",
+        "Levrek",
+        "Mevsim balığı"
+      ],
+      "why": "Balığını tezgâhtan seçip orada pişirtmek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-balik-restoranlari/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "kuyu-kokorec-recep-usta-eryaman",
+    "city": "ankara",
+    "name": "Kuyu Kokoreç Recep Usta Eryaman",
+    "slug": "kuyu-kokorec-recep-usta-eryaman",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:kuyu-kokorec-recep-usta-eryaman",
+        "url": "https://www.openstreetmap.org/?mlat=39.98422&mlon=32.65445",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kok:kuyu-kokorec-recep-usta-eryaman",
+        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kokoreç",
+      "Sokak Lezzeti"
+    ],
+    "summary": "Kokoreç ve sokak lezzeti. Öne çıkanlar: kokoreç.",
+    "district": "Etimesgut",
+    "neighborhood": "eryaman",
+    "neighborhoodLabel": "Eryaman",
+    "address": "Malazgirt 1071 Caddesi No:22/D, Şehit Osman Avcı Mahallesi, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.98422,
+      "lng": 32.65445
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kuyu%20Kokore%C3%A7%20Recep%20Usta%20Eryaman%20Malazgirt%201071%20Caddesi%20No%3A22%2FD%2C%20%C5%9Eehit%20Osman%20Avc%C4%B1%20Mahallesi%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kokoreç"
+      ],
+      "why": "Kuyu usulü kokorecin Eryaman şubesi; akşamları hareketli.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "marco-cafe-restaurant-eryaman",
+    "city": "ankara",
+    "name": "Marco Cafe & Restaurant",
+    "slug": "marco-cafe-restaurant-eryaman",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:marco-cafe-restaurant-eryaman",
+        "url": "https://www.openstreetmap.org/?mlat=39.98647&mlon=32.64649",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "ery:marco-cafe-restaurant-eryaman",
+        "url": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Gözleme"
+    ],
+    "summary": "Kahvaltı ve gözleme. Öne çıkanlar: gözleme, serpme kahvaltı.",
+    "district": "Etimesgut",
+    "neighborhood": "eryaman",
+    "neighborhoodLabel": "Eryaman",
+    "address": "1. TBMM Caddesi No:2/2, Göksu Parkı, Göksu Mahallesi, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.98647,
+      "lng": 32.64649
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Marco%20Cafe%20%26%20Restaurant%201.%20TBMM%20Caddesi%20No%3A2%2F2%2C%20G%C3%B6ksu%20Park%C4%B1%2C%20G%C3%B6ksu%20Mahallesi%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Gözleme",
+        "Serpme kahvaltı"
+      ],
+      "why": "Göksu Parkı gezisinin ortasında gözleme molası.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-19"
+    }
+  },
+  {
+    "id": "myra-cikolata-evim-eryaman",
+    "city": "ankara",
+    "name": "Myra Çikolata Evim Eryaman",
+    "slug": "myra-cikolata-evim-eryaman",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:myra-cikolata-evim-eryaman",
+        "url": "https://www.openstreetmap.org/?mlat=39.96353&mlon=32.60604",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "cik:myra-cikolata-evim-eryaman",
+        "url": "https://yemek.com/ankaranin-en-iyi-cikolatacilari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çikolatalı Tatlı",
+      "Waffle",
+      "Tatlı"
+    ],
+    "summary": "Çikolatalı Tatlı ve waffle. Öne çıkanlar: waffle, brownie, profiterol.",
+    "district": "Etimesgut",
+    "neighborhood": "eryaman",
+    "neighborhoodLabel": "Eryaman",
+    "address": "Prof. Dr. Necmettin Erbakan Caddesi No:32/C, Yeşilova Mahallesi, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.96353,
+      "lng": 32.60604
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Myra%20%C3%87ikolata%20Evim%20Eryaman%20Prof.%20Dr.%20Necmettin%20Erbakan%20Caddesi%20No%3A32%2FC%2C%20Ye%C5%9Filova%20Mahallesi%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Waffle",
+        "Brownie",
+        "Profiterol"
+      ],
+      "why": "Eryaman’da akşam çikolatalı tatlı için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-cikolatacilari/",
+      "date": "2026-10-27"
+    }
+  },
+  {
     "id": "paribu-cineverse-metromall",
     "city": "ankara",
     "name": "Paribu Cineverse Metromall",
@@ -189,7 +831,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -225,6 +867,69 @@
     }
   },
   {
+    "id": "qui-napolitan-eryaman",
+    "city": "ankara",
+    "name": "Qui Napolitan",
+    "slug": "qui-napolitan-eryaman",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:qui-napolitan-eryaman",
+        "url": "https://www.openstreetmap.org/?mlat=39.9641&mlon=32.60922",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "mak:qui-napolitan-eryaman",
+        "url": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Makarna",
+      "İtalyan"
+    ],
+    "summary": "Makarna ve İtalyan. Öne çıkanlar: bolonez spagetti, fettuccine alfredo, cheddar mac.",
+    "district": "Etimesgut",
+    "neighborhood": "eryaman",
+    "neighborhoodLabel": "Eryaman",
+    "address": "Şehit Ferhat Koç Caddesi No:8/1, Port AVM, Eryaman, Etimesgut/Ankara",
+    "geo": {
+      "lat": 39.9641,
+      "lng": 32.60922
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Qui%20Napolitan%20%C5%9Eehit%20Ferhat%20Ko%C3%A7%20Caddesi%20No%3A8%2F1%2C%20Port%20AVM%2C%20Eryaman%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Bolonez spagetti",
+        "Fettuccine Alfredo",
+        "Cheddar mac"
+      ],
+      "why": "Makarnasını elde yapan, ailece rahat oturulan bir yer.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+      "date": "2026-10-27"
+    }
+  },
+  {
     "id": "butikek-eryaman-eryaman",
     "city": "ankara",
     "name": "Butikek Eryaman",
@@ -251,7 +956,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -269,10 +974,10 @@
     "district": "Etimesgut",
     "neighborhood": "eryaman",
     "neighborhoodLabel": "Eryaman",
-    "address": "DİL DEVRİMİ CADDESİ, Eryaman, Etimesgut/Ankara",
+    "address": "Prof. Dr. Necmettin Erbakan Caddesi No:15/1A, Eryaman Port AVM, Etimesgut/Ankara",
     "geo": {
-      "lat": 39.97532,
-      "lng": 32.61746
+      "lat": 39.96499,
+      "lng": 32.60783
     },
     "priceLevel": 2,
     "score": 74,
@@ -284,7 +989,17 @@
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Butikek%20Eryaman%20Eryaman%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Butikek%20Eryaman%20Prof.%20Dr.%20Necmettin%20Erbakan%20Caddesi%20No%3A15%2F1A%2C%20Eryaman%20Port%20AVM%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Serpme kahvaltı",
+        "Fırın ve pastane ürünleri"
+      ],
+      "why": "Çocuk oyun alanı var; aile kahvaltısı uzasa da sorun olmuyor.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-19"
     }
   },
   {
@@ -302,7 +1017,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -326,14 +1041,23 @@
     "priceLevel": 1,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "lateNight": true
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fiore%20Kokore%C3%A7%20Eryaman%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kokoreç",
+        "Fırın sütlaç"
+      ],
+      "why": "Eryaman’da bol baharatlı kokoreç, üstüne sütlaç.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -351,7 +1075,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "manzarali",
@@ -377,8 +1101,7 @@
     "priceLevel": 2,
     "score": 74,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "outdoor": true,
@@ -386,6 +1109,18 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sal%C4%B1ncak%20Cafe%20Eryaman%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Serpme kahvaltı",
+        "Menemen",
+        "Sucuklu yumurta",
+        "Börek"
+      ],
+      "why": "Gölet kenarında kahvaltı edip parkı yürümek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-19"
     }
   },
   {
@@ -415,7 +1150,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -433,7 +1168,7 @@
     "district": "Etimesgut",
     "neighborhood": "eryaman",
     "neighborhoodLabel": "Eryaman",
-    "address": "Eryaman, Etimesgut/Ankara",
+    "address": "Malazgirt 1071 Caddesi No:39/BB, Eryaman, Etimesgut/Ankara",
     "geo": {
       "lat": 39.98114,
       "lng": 32.6554
@@ -447,7 +1182,17 @@
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tuna%20F%C4%B1r%C4%B1n%20%26%20Cafe%20Eryaman%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tuna%20F%C4%B1r%C4%B1n%20%26%20Cafe%20Malazgirt%201071%20Caddesi%20No%3A39%2FBB%2C%20Eryaman%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Sahanda yumurta tabağı",
+        "Simit tabağı"
+      ],
+      "why": "Sabah 06.00 gibi açılıyor; tek tabakta kahvaltı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-19"
     }
   }
 ]

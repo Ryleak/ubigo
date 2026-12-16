@@ -14,7 +14,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -45,6 +45,15 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yaylaba%C5%9F%C4%B1%20S%C4%B1r%C4%B1k%20Kebab%C4%B1%2019%20May%C4%B1s%20Bulvar%C4%B1%20No%3A224%2FE%2C%20Ortak%C3%B6y%2C%20Mamak%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Çam odununda sırık kebabı"
+      ],
+      "why": "Kuzuyu sırıkta, çam odununda pişiriyor; Michelin 2027’de Bib Gourmand aldı.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
     }
   },
   {
@@ -74,7 +83,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -112,6 +121,189 @@
     }
   },
   {
+    "id": "38-develi-pide-salonu-mamak",
+    "city": "ankara",
+    "name": "38 Develi Pide Salonu",
+    "slug": "38-develi-pide-salonu-mamak",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:38-develi-pide-salonu-mamak",
+        "url": "https://www.openstreetmap.org/?mlat=39.92566&mlon=32.89751",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "pde:38-develi-pide-salonu-mamak",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide"
+    ],
+    "summary": "Pide. Öne çıkanlar: develi pidesi.",
+    "district": "Mamak",
+    "neighborhood": "mamak",
+    "neighborhoodLabel": "Mamak",
+    "address": "Tıp Fakültesi Caddesi No:1/B, Aşık Veysel Mahallesi, Abidinpaşa, Mamak/Ankara",
+    "geo": {
+      "lat": 39.92566,
+      "lng": 32.89751
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=38%20Develi%20Pide%20Salonu%20T%C4%B1p%20Fak%C3%BCltesi%20Caddesi%20No%3A1%2FB%2C%20A%C5%9F%C4%B1k%20Veysel%20Mahallesi%2C%20Abidinpa%C5%9Fa%2C%20Mamak%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Develi pidesi"
+      ],
+      "why": "Abidinpaşa’da ailece gidilen Develi pidecisi.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+      "date": "2026-10-28"
+    }
+  },
+  {
+    "id": "cemali-pasta-cafe-bistro-mamak",
+    "city": "ankara",
+    "name": "Cemali Pasta Cafe Bistro",
+    "slug": "cemali-pasta-cafe-bistro-mamak",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:cemali-pasta-cafe-bistro-mamak",
+        "url": "https://www.openstreetmap.org/?mlat=39.93882&mlon=32.88521",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "mak:cemali-pasta-cafe-bistro-mamak",
+        "url": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Makarna",
+      "Glutensiz"
+    ],
+    "summary": "Makarna ve glutensiz. Öne çıkanlar: glutensiz mantarlı makarna, glutensiz bolonez.",
+    "district": "Mamak",
+    "neighborhood": "mamak",
+    "neighborhoodLabel": "Mamak",
+    "address": "Uzgörenler Sokak No:1, Demirlibahçe Mahallesi, Mamak/Ankara",
+    "geo": {
+      "lat": 39.93882,
+      "lng": 32.88521
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cemali%20Pasta%20Cafe%20Bistro%20Uzg%C3%B6renler%20Sokak%20No%3A1%2C%20Demirlibah%C3%A7e%20Mahallesi%2C%20Mamak%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Glutensiz mantarlı makarna",
+        "Glutensiz bolonez"
+      ],
+      "why": "Çölyak hastalarının rahatça makarna yiyebileceği yer.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+      "date": "2026-10-27"
+    }
+  },
+  {
+    "id": "develi-pide-1977-mamak",
+    "city": "ankara",
+    "name": "Develi Pide 1977",
+    "slug": "develi-pide-1977-mamak",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:develi-pide-1977-mamak",
+        "url": "https://www.openstreetmap.org/?mlat=39.93206&mlon=32.89215",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "pde:develi-pide-1977-mamak",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide"
+    ],
+    "summary": "Pide. Öne çıkanlar: cıvıklı pide.",
+    "district": "Mamak",
+    "neighborhood": "mamak",
+    "neighborhoodLabel": "Mamak",
+    "address": "Bucak Sokak No:4/C, Saimekadın Mahallesi, Mamak/Ankara",
+    "geo": {
+      "lat": 39.93206,
+      "lng": 32.89215
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Develi%20Pide%201977%20Bucak%20Sokak%20No%3A4%2FC%2C%20Saimekad%C4%B1n%20Mahallesi%2C%20Mamak%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Cıvıklı pide"
+      ],
+      "why": "Mamak’ta ara sokakta Develi cıvıklısı.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+      "date": "2026-10-28"
+    }
+  },
+  {
     "id": "prestige-nata-vega",
     "city": "ankara",
     "name": "Prestige Nata Vega (Anatolium AVM)",
@@ -126,7 +318,7 @@
     ],
     "firstSeen": "2026-12-09T03:00:00Z",
     "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -160,6 +352,67 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.888070,32.934150",
       "website": "https://www.beyazperde.com/sinemalar/sinema-T0414/"
+    }
+  },
+  {
+    "id": "roma-dondurma-mamak",
+    "city": "ankara",
+    "name": "Roma Dondurma",
+    "slug": "roma-dondurma-mamak",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:roma-dondurma-mamak",
+        "url": "https://www.openstreetmap.org/?mlat=39.92879&mlon=32.8909",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "lez:roma-dondurma-mamak",
+        "url": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Dondurma",
+      "Tatlı"
+    ],
+    "summary": "Dondurma ve tatlı. Öne çıkanlar: dondurma.",
+    "district": "Mamak",
+    "neighborhood": "mamak",
+    "neighborhoodLabel": "Mamak",
+    "address": "Tıp Fakültesi Caddesi No:113, Saimekadın Mahallesi, Mamak/Ankara",
+    "geo": {
+      "lat": 39.92879,
+      "lng": 32.8909
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Roma%20Dondurma%20T%C4%B1p%20Fak%C3%BCltesi%20Caddesi%20No%3A113%2C%20Saimekad%C4%B1n%20Mahallesi%2C%20Mamak%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Dondurma"
+      ],
+      "why": "Abidinpaşa’nın dondurmacısı; 60 Lezzet Noktası’na giren az sayıda Mamak adresinden.",
+      "sourceName": "Türkiye Gazetesi",
+      "sourceUrl": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+      "date": "2026-09-27"
     }
   }
 ]

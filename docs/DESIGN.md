@@ -60,6 +60,7 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 ### Kartlar
 - Kartın **tamamı** tıklanır (başlıktaki bağlantı `after:absolute after:inset-0` ile kartı kaplar). Kart başına 3 buton yok; ikincil eylemler detay sayfasındadır.
 - Yapı sabit: üstte meta satırı (`text-sm muted`), başlık (`text-lg font-semibold`, en fazla 2 satır), özet (`line-clamp-2`), altta `mt-auto` ile meta/rozet satırı.
+- Mekan kartında "neden gitmeli" cümlesi varsa özetin yerine yazılır; öne çıkan lezzetler bilgi satırının hemen üstünde tek satırdır (`truncate`). Kaynak ve tarih detay sayfasındadır.
 - Köşe `rounded-2xl`, iç boşluk `p-4`, çerçeve `border-[var(--color-border)]`, gölge yok.
 - **En/boy:** kartlar içerikle büyür, `aspect-*` ile kare zorlanmaz. Izgara kartları aynı satırda eşit yükseklikte durur (`flex h-full flex-col`). Kutucuk tipi kısayollar sabit yüksekliktedir (mobil `h-[5.5rem]` dikey, `sm:` üstü `h-14` yatay).
 - Rozet kart başına en fazla 2.

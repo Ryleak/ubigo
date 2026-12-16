@@ -26,7 +26,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -53,12 +53,85 @@
     "score": 82,
     "badges": [
       "topluluk-onerisi",
-      "gizli-cevher"
+      "gizli-cevher",
+      "yeni"
     ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tiryakio%C4%9Flu%20D%C3%B6ner%20Kop%C3%A7a%20Sokak%20No%3A37%2C%20Siteler%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
       "instagram": "https://www.instagram.com/tiryakiogludoner/"
+    },
+    "highlights": {
+      "dishes": [
+        "Döner"
+      ],
+      "why": "Siteler’in içinde, esnafın arasında öğle döneri için.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/tiryakiogludoner/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "site-2-lokantasi-siteler",
+    "city": "ankara",
+    "name": "Site 2 Lokantası",
+    "slug": "site-2-lokantasi-siteler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:site-2-lokantasi-siteler",
+        "url": "https://www.openstreetmap.org/?mlat=39.95497&mlon=32.90934",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "res:site-2-lokantasi-siteler",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Esnaf Lokantası",
+      "Döner"
+    ],
+    "summary": "Esnaf Lokantası ve döner. Öne çıkanlar: kömürde et döner, elbasan tava, çoban kavurma.",
+    "district": "Altındağ",
+    "neighborhood": "siteler",
+    "neighborhoodLabel": "Siteler",
+    "address": "Karacakaya Caddesi No:161/C, Önder Mahallesi, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.95497,
+      "lng": 32.90934
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Site%202%20Lokantas%C4%B1%20Karacakaya%20Caddesi%20No%3A161%2FC%2C%20%C3%96nder%20Mahallesi%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kömürde et döner",
+        "Elbasan tava",
+        "Çoban kavurma"
+      ],
+      "why": "Siteler’de mobilya gezerken esnafla aynı masada yemek için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   }
 ]

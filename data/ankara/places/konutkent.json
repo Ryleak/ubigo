@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -114,7 +114,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T06:02:28.125Z",
+    "updatedAt": "2026-12-16T15:37:40.970Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -141,14 +141,209 @@
     "score": 80,
     "badges": [
       "gizli-cevher",
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sipse%20Mant%C4%B1%20Evi%20Konutkent%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kayseri mantısı",
+        "Sinop mantısı",
+        "Hingel",
+        "Çibörek"
+      ],
+      "why": "Hamur elde, incecik açılıyor; Yaşamkent’te ev mantısı arayanlara.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+      "date": "2026-11-26"
+    }
+  },
+  {
+    "id": "gozlemet-konutkent",
+    "city": "ankara",
+    "name": "Gözlemet",
+    "slug": "gozlemet-konutkent",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:gozlemet-konutkent",
+        "url": "https://www.openstreetmap.org/?mlat=39.87571&mlon=32.65405",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "cib:gozlemet-konutkent",
+        "url": "https://yemek.com/ankarada-en-iyi-ciborek-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Gözleme",
+      "Çibörek"
+    ],
+    "summary": "Gözleme ve çibörek. Öne çıkanlar: kıymalı çibörek, peynirli çibörek, patatesli çibörek.",
+    "district": "Çankaya",
+    "neighborhood": "konutkent",
+    "neighborhoodLabel": "Konutkent",
+    "address": "3028. Cadde No:8/E, Elmar Towers, Konutkent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87571,
+      "lng": 32.65405
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%B6zlemet%203028.%20Cadde%20No%3A8%2FE%2C%20Elmar%20Towers%2C%20Konutkent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kıymalı çibörek",
+        "Peynirli çibörek",
+        "Patatesli çibörek"
+      ],
+      "why": "Kalabalıkta herkesin farklı içli çibörek söylemesi için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-ciborek-nerede-yenir/",
+      "date": "2026-10-13"
+    }
+  },
+  {
+    "id": "kaptanin-yeri-konutkent",
+    "city": "ankara",
+    "name": "Kaptanın Yeri Konutkent",
+    "slug": "kaptanin-yeri-konutkent",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:kaptanin-yeri-konutkent",
+        "url": "https://www.openstreetmap.org/?mlat=39.87552&mlon=32.67466",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "mid:kaptanin-yeri-konutkent",
+        "url": "https://yemek.com/ankarada-midye-dolma-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık",
+      "Midye",
+      "Meze"
+    ],
+    "summary": "Balık ve midye. Öne çıkanlar: soğuk midye dolma, fava, levrek marin.",
+    "district": "Çankaya",
+    "neighborhood": "konutkent",
+    "neighborhoodLabel": "Konutkent",
+    "address": "Konutkent 2 Çarşısı No:21, Konutkent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87552,
+      "lng": 32.67466
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kaptan%C4%B1n%20Yeri%20Konutkent%20Konutkent%202%20%C3%87ar%C5%9F%C4%B1s%C4%B1%20No%3A21%2C%20Konutkent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Soğuk midye dolma",
+        "Fava",
+        "Levrek marin"
+      ],
+      "why": "Mahalle balıkçısında iki meze, biraz midye.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-midye-dolma-nerede-yenir/",
+      "date": "2026-10-22"
+    }
+  },
+  {
+    "id": "meydan-lokantasi-konutkent",
+    "city": "ankara",
+    "name": "Meydan Lokantası",
+    "slug": "meydan-lokantasi-konutkent",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:meydan-lokantasi-konutkent",
+        "url": "https://www.openstreetmap.org/?mlat=39.87571&mlon=32.65405",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "lez:meydan-lokantasi-konutkent",
+        "url": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Esnaf Lokantası",
+      "Türk Mutfağı"
+    ],
+    "summary": "Esnaf Lokantası ve Türk mutfağı; Konutkent.",
+    "district": "Çankaya",
+    "neighborhood": "konutkent",
+    "neighborhoodLabel": "Konutkent",
+    "address": "3028. Cadde No:327, Elmar Towers E Blok, Konutkent, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87571,
+      "lng": 32.65405
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Meydan%20Lokantas%C4%B1%203028.%20Cadde%20No%3A327%2C%20Elmar%20Towers%20E%20Blok%2C%20Konutkent%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [],
+      "why": "60 Lezzet Noktası listesindeki Konutkent lokantası.",
+      "sourceName": "Türkiye Gazetesi",
+      "sourceUrl": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+      "date": "2026-09-27"
     }
   }
 ]
