@@ -6,25 +6,26 @@
     "slug": "mutlu-doner-guvenlik",
     "sources": [
       {
-        "source": "michelin",
-        "externalId": "mutlu-doner",
-        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/mutlu-doner",
-        "fetchedAt": "2026-12-15T20:28:38Z"
-      },
-      {
         "source": "osm-overpass",
         "externalId": "node/11203817930",
         "url": "https://www.openstreetmap.org/node/11203817930",
         "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "mutlu-doner",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/mutlu-doner",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "ekonomik",
-      "tek-basina"
+      "tek-basina",
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "place",
@@ -80,7 +81,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -124,25 +125,26 @@
     "slug": "divan-brasserie-cankaya",
     "sources": [
       {
-        "source": "michelin",
-        "externalId": "divan-brasserie-cankaya",
-        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/divan-brasserie-cankaya",
-        "fetchedAt": "2026-12-15T20:28:38Z"
-      },
-      {
         "source": "osm-overpass",
         "externalId": "node/12402630104",
         "url": "https://www.openstreetmap.org/node/12402630104",
         "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "divan-brasserie-cankaya",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/divan-brasserie-cankaya",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "misafir-icin",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "place",
@@ -203,7 +205,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "dans",
@@ -258,7 +260,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -315,7 +317,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -341,8 +343,12 @@
       "lng": 32.852972
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Sa 11:00-18:00",
     "score": 91,
-    "badges": [],
+    "badges": [
+      "editor-secimi",
+      "gizli-cevher"
+    ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutlu%20Lokantas%C4%B1%20G%C3%BCvenlik%20Caddesi%20No%3A69%2FD%2C%20Ayranc%C4%B1%2C%20%C3%87ankaya%2FAnkara"
@@ -373,7 +379,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "closed",
     "tags": [
       "sessiz-calisma",
@@ -400,7 +406,10 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 08:30-22:00",
     "score": 90,
-    "badges": [],
+    "badges": [
+      "gizli-cevher",
+      "mahalle-favorisi"
+    ],
     "features": {
       "outdoor": true,
       "pets": true,
@@ -426,7 +435,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "closed",
     "tags": [
       "date-uygun",
@@ -453,7 +462,10 @@
     "priceLevel": 3,
     "openingHours": "Tu-Su 16:00-00:30",
     "score": 89,
-    "badges": [],
+    "badges": [
+      "gizli-cevher",
+      "mahalle-favorisi"
+    ],
     "features": {
       "outdoor": true,
       "alcohol": true
@@ -477,7 +489,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "closed",
     "tags": [
       "grup-uygun",
@@ -504,7 +516,9 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 11:00-22:30",
     "score": 89,
-    "badges": [],
+    "badges": [
+      "mahalle-favorisi"
+    ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Ta%C5%9F%20F%C4%B1r%C4%B1n%20Pide%20%26%20Lahmacun%20Ayranc%C4%B1%20Ankara"
@@ -525,7 +539,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -596,7 +610,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "closed",
     "tags": [
       "aile-dostu",
@@ -623,7 +637,10 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 11:00-21:00",
     "score": 87,
-    "badges": [],
+    "badges": [
+      "gizli-cevher",
+      "mahalle-favorisi"
+    ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20Ev%20Mant%C4%B1s%C4%B1%20%26%20%C3%87ib%C3%B6rek%20Ayranc%C4%B1%20Ankara"
@@ -644,7 +661,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "closed",
     "tags": [
       "ekonomik",
@@ -670,7 +687,10 @@
     "priceLevel": 1,
     "openingHours": "Mo-Sa 11:00-17:30",
     "score": 87,
-    "badges": [],
+    "badges": [
+      "gizli-cevher",
+      "mahalle-favorisi"
+    ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayranc%C4%B1%20G%C3%BCven%20Ev%20Yemekleri%20Ayranc%C4%B1%20Ankara"
@@ -715,7 +735,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -794,7 +814,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -871,7 +891,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -951,7 +971,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1018,7 +1038,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -1098,7 +1118,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1176,7 +1196,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1229,21 +1249,21 @@
     "slug": "ratu-burger-house-hosdere",
     "sources": [
       {
-        "source": "yeni-ankara",
-        "externalId": "ratu-burger",
-        "url": "https://www.yeniankara.com.tr/ankara/ankaranin-en-iyi-hamburgercileri-nerede-iste-en-cok-tercih-edilen-mekanlar-181395",
-        "fetchedAt": "2026-12-15T20:28:38Z"
-      },
-      {
         "source": "osm-overpass",
         "externalId": "node/9572998617",
         "url": "https://www.openstreetmap.org/node/9572998617",
         "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yeni-ankara",
+        "externalId": "ratu-burger",
+        "url": "https://www.yeniankara.com.tr/ankara/ankaranin-en-iyi-hamburgercileri-nerede-iste-en-cok-tercih-edilen-mekanlar-181395",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "grup-uygun"
@@ -1266,7 +1286,9 @@
     "priceLevel": 2,
     "score": 84,
     "badges": [],
-    "features": {},
+    "features": {
+      "wifi": true
+    },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ratu%20Burger%20House%20Ho%C5%9Fdere%20Caddesi%2C%20Ayranc%C4%B1%2C%20%C3%87ankaya%2FAnkara"
     },
@@ -1313,7 +1335,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1385,7 +1407,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1462,7 +1484,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1542,7 +1564,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1602,7 +1624,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1658,7 +1680,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1727,7 +1749,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1799,7 +1821,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1869,7 +1891,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "grup-uygun"
@@ -1927,7 +1949,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1995,7 +2017,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -2062,7 +2084,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -2133,7 +2155,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -2206,7 +2228,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -2282,7 +2304,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2415,7 +2437,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -2538,7 +2560,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -2594,7 +2616,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "grup-uygun"
@@ -2845,7 +2867,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -2984,7 +3006,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -3243,7 +3265,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -3317,7 +3339,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -3391,7 +3413,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -3460,7 +3482,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -3523,7 +3545,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -3590,7 +3612,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "ekonomik",

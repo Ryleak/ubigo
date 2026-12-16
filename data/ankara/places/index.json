@@ -162,6 +162,7 @@
       "lng": 32.85912
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 07:00-21:00",
     "score": 96,
     "badges": [
       "michelin",
@@ -350,7 +351,8 @@
     ],
     "tags": [
       "aile-dostu",
-      "misafir-icin"
+      "misafir-icin",
+      "grup-uygun"
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "status": "active",
@@ -450,7 +452,8 @@
     ],
     "tags": [
       "ekonomik",
-      "tek-basina"
+      "tek-basina",
+      "grup-uygun"
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "status": "active",
@@ -911,7 +914,8 @@
     ],
     "tags": [
       "gece-acik",
-      "aile-dostu"
+      "aile-dostu",
+      "grup-uygun"
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "status": "active",
@@ -980,7 +984,8 @@
     ],
     "tags": [
       "misafir-icin",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun"
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "status": "active",
@@ -1078,6 +1083,7 @@
       "lng": 32.844782
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 11:00-21:00",
     "score": 93,
     "badges": [
       "editor-secimi"
@@ -1287,6 +1293,7 @@
       "lng": 32.8618
     },
     "priceLevel": 3,
+    "openingHours": "Mo-Su 11:30-23:00",
     "score": 92,
     "badges": [
       "editor-secimi"
@@ -1356,6 +1363,7 @@
       "lng": 32.817083
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 08:30-23:00",
     "score": 92,
     "badges": [
       "editor-secimi"
@@ -1464,6 +1472,7 @@
       "lng": 32.858383
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 19:00-04:00",
     "score": 91,
     "badges": [
       "editor-secimi"
@@ -1646,6 +1655,7 @@
       "lng": 32.865783
     },
     "priceLevel": 3,
+    "openingHours": "Mo-Su 09:00-23:30",
     "score": 91,
     "badges": [
       "editor-secimi"
@@ -1681,6 +1691,7 @@
       "lng": 32.80236
     },
     "priceLevel": 1,
+    "openingHours": "Mo-Su 12:00-04:00",
     "score": 91,
     "badges": [
       "editor-secimi",
@@ -1718,6 +1729,7 @@
       "lng": 32.85928
     },
     "priceLevel": 3,
+    "openingHours": "Mo-Su 11:30-23:00",
     "score": 91,
     "badges": [
       "editor-secimi"
@@ -1752,6 +1764,7 @@
       "lng": 32.8056
     },
     "priceLevel": 3,
+    "openingHours": "Mo-Su 12:00-23:00",
     "score": 91,
     "badges": [
       "editor-secimi"
@@ -1787,8 +1800,12 @@
       "lng": 32.852972
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Sa 11:00-18:00",
     "score": 91,
-    "badges": [],
+    "badges": [
+      "editor-secimi",
+      "gizli-cevher"
+    ],
     "tags": [
       "misafir-icin",
       "tek-basina",
@@ -2027,6 +2044,7 @@
       "lng": 32.859846
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 14:00-02:00",
     "score": 90,
     "badges": [
       "mahalle-favorisi"
@@ -2061,6 +2079,7 @@
       "lng": 32.85725
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 11:00-21:30",
     "score": 90,
     "badges": [
       "mahalle-favorisi"
@@ -2094,6 +2113,7 @@
       "lng": 32.825035
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 08:30-23:00",
     "score": 90,
     "badges": [
       "editor-secimi"
@@ -2198,6 +2218,7 @@
       "lng": 32.817543
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 00:00-24:00",
     "score": 90,
     "badges": [
       "editor-secimi",
@@ -2335,6 +2356,7 @@
       "lng": 32.86658
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 00:00-24:00",
     "score": 89,
     "badges": [
       "mahalle-favorisi"
@@ -2369,6 +2391,7 @@
       "lng": 32.87803
     },
     "priceLevel": 3,
+    "openingHours": "Mo-Su 12:00-23:00",
     "score": 89,
     "badges": [
       "editor-secimi"
@@ -2438,6 +2461,7 @@
       "lng": 32.826636
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 12:00-23:00",
     "score": 89,
     "badges": [
       "mahalle-favorisi"
@@ -2472,6 +2496,7 @@
       "lng": 32.85841
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 11:30-21:30",
     "score": 89,
     "badges": [
       "gizli-cevher",
@@ -2645,8 +2670,11 @@
       "lng": 32.82261
     },
     "priceLevel": 3,
+    "openingHours": "Tu-Su 12:00-23:30",
     "score": 88,
-    "badges": [],
+    "badges": [
+      "gizli-cevher"
+    ],
     "tags": [
       "date-uygun",
       "grup-uygun",
@@ -3283,6 +3311,7 @@
       "lng": 32.702308
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 07:30-23:30",
     "score": 86,
     "badges": [
       "mahalle-favorisi"

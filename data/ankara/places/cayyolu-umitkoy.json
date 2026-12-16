@@ -6,25 +6,26 @@
     "slug": "beykoz-umitkoy",
     "sources": [
       {
-        "source": "michelin",
-        "externalId": "beykoz-umitkoy",
-        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/beykoz-umitkoy",
-        "fetchedAt": "2026-12-15T20:28:38Z"
-      },
-      {
         "source": "osm-overpass",
         "externalId": "way/1097804247",
         "url": "https://www.openstreetmap.org/way/1097804247",
         "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "beykoz-umitkoy",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/beykoz-umitkoy",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "gece-acik",
-      "aile-dostu"
+      "aile-dostu",
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "place",
@@ -79,7 +80,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -130,7 +131,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "closed",
     "tags": [
       "sessiz-calisma",
@@ -158,7 +159,9 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 08:30-23:30",
     "score": 89,
-    "badges": [],
+    "badges": [
+      "mahalle-favorisi"
+    ],
     "features": {
       "outdoor": true,
       "parking": true,
@@ -185,7 +188,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "closed",
     "tags": [
       "grup-uygun",
@@ -212,7 +215,9 @@
     "priceLevel": 3,
     "openingHours": "Mo-Su 15:00-02:00",
     "score": 88,
-    "badges": [],
+    "badges": [
+      "mahalle-favorisi"
+    ],
     "features": {
       "parking": true,
       "alcohol": true,
@@ -243,7 +248,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -268,6 +273,7 @@
       "lng": 32.702308
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 07:30-23:30",
     "score": 86,
     "badges": [
       "mahalle-favorisi"
@@ -295,7 +301,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -357,7 +363,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -406,7 +412,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -482,7 +488,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -539,7 +545,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -603,7 +609,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -662,7 +668,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -912,7 +918,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1475,7 +1481,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1991,7 +1997,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -2114,7 +2120,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -2239,7 +2245,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -2312,7 +2318,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -2375,7 +2381,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -2443,7 +2449,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -2492,7 +2498,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -2549,7 +2555,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "tek-basina",

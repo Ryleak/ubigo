@@ -20,7 +20,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -76,7 +76,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -144,6 +144,12 @@
         "fetchedAt": "2026-12-09T09:00:00Z"
       },
       {
+        "source": "osm-overpass",
+        "externalId": "node/12057076369",
+        "url": "https://www.openstreetmap.org/node/12057076369",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
         "source": "michelin",
         "externalId": "bogazici-lokantas%C4%B1",
         "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/bogazici-lokantas%C4%B1",
@@ -152,7 +158,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -177,6 +183,7 @@
       "lng": 32.85912
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 07:00-21:00",
     "score": 96,
     "badges": [
       "michelin",
@@ -222,7 +229,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -280,7 +287,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -339,7 +346,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -391,7 +398,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -442,7 +449,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -498,7 +505,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -522,6 +529,7 @@
       "lng": 32.844782
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 11:00-21:00",
     "score": 93,
     "badges": [
       "editor-secimi"
@@ -555,7 +563,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "closed",
     "tags": [
       "romantik",
@@ -584,7 +592,9 @@
     "priceLevel": 4,
     "openingHours": "Mo-Su 12:00-23:30",
     "score": 92,
-    "badges": [],
+    "badges": [
+      "editor-secimi"
+    ],
     "features": {
       "alcohol": true
     },
@@ -613,7 +623,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -663,7 +673,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -716,7 +726,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "closed",
     "tags": [
       "manzarali",
@@ -743,7 +753,10 @@
     "priceLevel": 2,
     "openingHours": "Mo-Su 10:00-22:00",
     "score": 90,
-    "badges": [],
+    "badges": [
+      "editor-secimi",
+      "gizli-cevher"
+    ],
     "features": {
       "outdoor": true
     },
@@ -772,7 +785,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -796,6 +809,7 @@
       "lng": 32.85725
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 11:00-21:30",
     "score": 90,
     "badges": [
       "mahalle-favorisi"
@@ -820,7 +834,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "closed",
     "tags": [
       "ekonomik",
@@ -846,7 +860,9 @@
     "priceLevel": 2,
     "openingHours": "Mo-Sa 11:00-20:30",
     "score": 87,
-    "badges": [],
+    "badges": [
+      "gizli-cevher"
+    ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bozo%C4%9Flu%20Pide%20Ulus%20Ankara"
@@ -873,7 +889,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -945,7 +961,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1016,7 +1032,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -1084,7 +1100,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T09:00:00Z",
     "status": "active",
     "tags": [
       "manzarali",
@@ -1270,7 +1286,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -1329,7 +1345,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -2031,7 +2047,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-16T15:37:40.970Z",
+    "updatedAt": "2026-12-16T15:42:08.318Z",
     "status": "active",
     "tags": [
       "aile-dostu",
