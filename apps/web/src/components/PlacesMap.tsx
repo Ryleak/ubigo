@@ -57,6 +57,7 @@ export interface MapPicker {
 /** Kalabalık listede tüm il değil, merkeze en yakın bu kadar yer kadraja alınır. */
 const FIT_NEAR_REF = 15;
 const FIT_NEAR_CENTER = 80;
+const FIT_SHARE = 0.85;
 
 const STYLE_BASE = 'https://tiles.openfreemap.org/styles';
 const LINES_ID = 'ubigo-cizgiler';
@@ -499,13 +500,15 @@ export default function PlacesMap({
   useEffect(() => {
     const map = mapRef.current;
     if (!map) return;
-    const crowded = items.length > FIT_NEAR_CENTER;
-    const framed =
-      crowded || hasRef
-        ? [...items]
-            .sort((a, b) => haversineKm(center, a.geo) - haversineKm(center, b.geo))
-            .slice(0, hasRef ? FIT_NEAR_REF : FIT_NEAR_CENTER)
-        : items;
+    // Uzaktaki birkaç yer bütün haritayı küçültmesin; rotada her durak kadrajdadır.
+    const limit = hasRef
+      ? FIT_NEAR_REF
+      : Math.min(FIT_NEAR_CENTER, Math.ceil(items.length * FIT_SHARE));
+    const framed = connect
+      ? items
+      : [...items]
+          .sort((a, b) => haversineKm(center, a.geo) - haversineKm(center, b.geo))
+          .slice(0, limit);
     const bounds = new LngLatBounds();
     for (const { geo } of framed) bounds.extend([geo.lng, geo.lat]);
     if (hasRef) bounds.extend([center.lng, center.lat]);
