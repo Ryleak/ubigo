@@ -63,7 +63,8 @@ test('yemek sayfası: tür, konum ve haritadan seçim', async ({ page, context }
   await expect(page.getByRole('status')).toContainText('en yakından uzağa');
   expect(page.url()).not.toContain('39.9');
 
-  // Haritadan seçme
+  // Haritadan seçme; boş noktaya dokunabilmek için iğnesi az olan liste açılır
+  await page.getByRole('button', { name: 'Önerilenler', exact: true }).click();
   await page.getByRole('button', { name: 'Harita', exact: true }).click();
   const map = page.getByRole('region', { name: 'Etkileşimli Ankara mekan haritası' });
   await expect(map.locator('[data-map-pin]').first()).toBeVisible();
@@ -78,7 +79,7 @@ test('yemek sayfası: tür, konum ve haritadan seçim', async ({ page, context }
   await page.mouse.click(box.x + 12, box.y + box.height / 2);
   await expect(page.getByRole('status')).toContainText('Haritadaki nokta');
 
-  await page.getByRole('button', { name: /tema/i }).click();
+  await page.getByRole('button', { name: /^(Açık|Koyu) tema$/ }).click();
   await assertAccessible(page);
 
   expect(errors).toEqual([]);
@@ -88,13 +89,23 @@ test('yemek sayfası: tür, konum ve haritadan seçim', async ({ page, context }
   );
 });
 
-test('tüm yerler geniş kataloğu getirir, semt süzülür', async ({ page }) => {
+test('sayfa tüm yerlerle açılır, Önerilenler elle seçilenleri gösterir', async ({ page }) => {
   await page.goto('/ankara/yemek/?semt=kizilay', { waitUntil: 'networkidle' });
   const count = page.getByRole('status').locator('strong');
-  const picks = Number(await count.textContent());
-  await page.getByRole('button', { name: 'Tüm yerler' }).click();
-  await expect.poll(async () => Number(await count.textContent())).toBeGreaterThan(picks);
-  await expect(page).toHaveURL(/semt=kizilay.*hepsi=1/);
+  const all = page.getByRole('button', { name: 'Tüm yerler' });
+  await expect(all).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('status')).not.toContainText('yükleniyor');
+  const total = Number(await count.textContent());
+  const first = page.locator('main ul h3, main ul h2').first();
+  const firstName = await first.textContent();
+  await page.getByRole('button', { name: 'Önerilenler', exact: true }).click();
+  await expect.poll(async () => Number(await count.textContent())).toBeLessThan(total);
+  // Tüm yerlerde de önerilenler üstte durur
+  await expect(first).toHaveText(firstName ?? '');
+  await expect(page.getByText('Elle seçtiğimiz, adı ve adresi')).toBeVisible();
+  await expect(page).toHaveURL(/semt=kizilay.*liste=onerilen/);
+  await page.reload({ waitUntil: 'networkidle' });
+  await expect(all).toHaveAttribute('aria-pressed', 'false');
 });
 
 test('etkinlikte birden çok tür birlikte seçilir', async ({ page }) => {

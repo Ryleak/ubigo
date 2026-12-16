@@ -88,7 +88,7 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 ### Yemek sayfası
 - `/ankara/yemek/` (`components/FoodApp.tsx`) yalnız yemek yerleri içindir: arama, semt ve "Yakınımdakiler" (tek ana eylem), yemek türü çipleri, hızlı seçimler.
 - Başlığın altında "Ankara’nın en iyileri" şeridi durur: `data/ankara/listeler.json` içindeki her liste bir bağlantıdır ve rehber sayfasını açar. Filtre değildir; filtre çipleriyle karışmasın diye çip değil düz bağlantıdır.
-- Açılışta yalnız "Seçmeler" (kaynağı ve konumu doğrulanmış kayıtlar) görünür; "Tüm yerler" açık haritadaki geniş kataloğu yükler.
+- Açılışta "Tüm yerler" seçilidir; arama ya da konum yoksa önerilenler yine üstte durur. "Önerilenler" yalnız elle seçilmiş, adı ve adresi kaynaktan doğrulanmış yerleri gösterir. Altındaki satır hangi listeye bakıldığını söyler.
 - Başlangıç noktası tektir: semt, cihaz konumu ya da haritada dokunulan yer. Biri seçilince öteki kalkar. Konum adres satırına yazılmaz.
 - Harita görünümünde liste haritada görünen alanı izler; seçili yer haritanın üstünde küçük kartla açılır.
 

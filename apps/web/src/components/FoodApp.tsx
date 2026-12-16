@@ -47,6 +47,7 @@ const TEXT = {
     placeholder: 'Ne yemek istersin?',
     types: 'Yemek türü',
     noun: 'yemek yeri',
+    nounPlural: 'yemek yerleri',
     all: 'yemek yerlerini',
     allOf: 'yemek yerlerine',
   },
@@ -54,12 +55,13 @@ const TEXT = {
     placeholder: 'Kahveci ya da kafe ara',
     types: 'Kahve türü',
     noun: 'kahveci ve kafe',
+    nounPlural: 'kahveciler ve kafeler',
     all: 'kahvecileri',
     allOf: 'kahvecilere',
   },
 } as const;
 
-/** Seçme listede bundan az sonuç kalınca bütün yerlere geçiş önerilir. */
+/** Önerilenlerde bundan az sonuç kalınca bütün yerlere geçiş önerilir. */
 const FEW_RESULTS = 6;
 
 export default function FoodApp({
@@ -79,7 +81,7 @@ export default function FoodApp({
   const [openNow, setOpenNow] = useState(false);
   const [cheap, setCheap] = useState(false);
   const [michelin, setMichelin] = useState(false);
-  const [showAll, setShowAll] = useState(false);
+  const [showAll, setShowAll] = useState(true);
   const [view, setView] = useState<'liste' | 'harita'>('liste');
 
   const [gpsGeo, setGpsGeo] = useState<Geo | null>(null);
@@ -106,7 +108,7 @@ export default function FoodApp({
     setOpenNow(params.get('acik') === '1');
     setCheap(params.get('ekonomik') === '1');
     setMichelin(urlKind === 'yemek' && params.get('michelin') === '1');
-    setShowAll(params.get('hepsi') === '1');
+    setShowAll(params.get('liste') !== 'onerilen');
     if (params.get('gorunum') === 'harita') setView('harita');
     setNow(new Date());
     setFavorites(readFavorites());
@@ -135,25 +137,44 @@ export default function FoodApp({
   );
   const nearMode = mapPoint !== null || gpsGeo !== null;
 
-  const beforeCuisine = useMemo(
-    () =>
-      filterAndSortPlaces(
-        places,
-        {
-          ...DEFAULT_FILTERS,
-          category: kind,
-          query,
-          neighborhood,
-          openNow,
-          tags: cheap ? ['ekonomik'] : [],
-          badge: michelin ? 'michelin' : '',
-          sort: nearMode ? 'mesafe' : 'akilli',
-        },
-        refLocation,
-        now,
-      ),
-    [places, kind, query, neighborhood, openNow, cheap, michelin, nearMode, refLocation, now],
-  );
+  const pickSlugs = useMemo(() => new Set(picks.map((p) => p.slug)), [picks]);
+
+  const beforeCuisine = useMemo(() => {
+    const sorted = filterAndSortPlaces(
+      places,
+      {
+        ...DEFAULT_FILTERS,
+        category: kind,
+        query,
+        neighborhood,
+        openNow,
+        tags: cheap ? ['ekonomik'] : [],
+        badge: michelin ? 'michelin' : '',
+        sort: nearMode ? 'mesafe' : 'akilli',
+      },
+      refLocation,
+      now,
+    );
+    // Arama ya da konum sırayı belirlemiyorsa önerilenler, hiç bakılmamış kayıtların önünde durur.
+    if (!showAll || nearMode || query.trim() !== '') return sorted;
+    return [
+      ...sorted.filter((r) => pickSlugs.has(r.place.slug)),
+      ...sorted.filter((r) => !pickSlugs.has(r.place.slug)),
+    ];
+  }, [
+    showAll,
+    pickSlugs,
+    places,
+    kind,
+    query,
+    neighborhood,
+    openNow,
+    cheap,
+    michelin,
+    nearMode,
+    refLocation,
+    now,
+  ]);
 
   const cuisineCounts = useMemo(() => {
     const counts = new Map<string, number>();
@@ -219,7 +240,7 @@ export default function FoodApp({
     if (openNow) params.set('acik', '1');
     if (cheap) params.set('ekonomik', '1');
     if (michelin) params.set('michelin', '1');
-    if (showAll) params.set('hepsi', '1');
+    if (!showAll) params.set('liste', 'onerilen');
     if (view === 'harita') params.set('gorunum', 'harita');
     if (rawPage > 1) params.set('s', String(rawPage));
     const qs = params.toString();
@@ -484,7 +505,7 @@ export default function FoodApp({
                 onClick={() => setShowAll(false)}
                 class={segment(!showAll)}
               >
-                Seçmeler
+                Önerilenler
               </button>
               <button
                 type="button"
@@ -519,6 +540,11 @@ export default function FoodApp({
             </div>
           </div>
         </div>
+        <p class="text-sm text-[var(--color-muted)] lg:text-right">
+          {showAll
+            ? `Kayıtlı bütün ${text.nounPlural}. Elle seçtiklerimiz için Önerilenler’e geç.`
+            : 'Elle seçtiğimiz, adı ve adresi bir kaynaktan doğrulanmış yerler.'}
+        </p>
       </section>
 
       {view === 'harita' &&
@@ -571,7 +597,7 @@ export default function FoodApp({
             <p class="mt-1 text-sm text-[var(--color-muted)]">
               {showAll
                 ? 'Filtreleri azalt ya da haritada alanı genişlet.'
-                : `Seçmeler bu kadar. Kayıtlı bütün ${text.allOf} de bakabilirsin.`}
+                : `Önerilenler bu kadar. Kayıtlı bütün ${text.allOf} de bakabilirsin.`}
             </p>
             {!showAll && (
               <button
