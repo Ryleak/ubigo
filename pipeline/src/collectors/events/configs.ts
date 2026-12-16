@@ -420,6 +420,44 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     expectedPeriodHours: 24,
   },
   {
+    name: 'uniteankara',
+    tier: 1,
+    cities: ['ankara'],
+    // Ay takvimi: her gün kutusunda o günün etkinlikleri ve saatleri; sonraki aylar `bx-ay` ile.
+    sourceUrl: 'https://uniteankara.com/program/',
+    morePages: {
+      urls: (now) =>
+        nextMonths(now, 3).map(
+          ({ year, month }) =>
+            `https://uniteankara.com/program/?bx-ay=${year}-${String(month).padStart(2, '0')}`,
+        ),
+    },
+    htmlLayout: 'unite-program',
+    allowedHosts: ['uniteankara.com'],
+    disallowedPathPrefixes: ['/wp-admin/', '/sepet/', '/hesabim/'],
+    ticketProviderLabel: 'UNITE Ortak Mekan',
+    license: 'Mekânın kendi program takvimi (robots açık) — olgusal özet + bağlantı',
+    rateLimitPerDay: 16,
+    minDelayMs: 2000,
+    defaultEventType: 'atolye',
+    expectedPeriodHours: 24,
+  },
+  {
+    name: 'ankarakisfestivali',
+    tier: 1,
+    cities: ['ankara'],
+    // Yılda bir festival; bittiğinde kaynak boş döner, bu hata sayılmaz.
+    sourceUrl: 'https://ankarakisfestivali.com/',
+    htmlLayout: 'festival-ld',
+    allowedHosts: ['ankarakisfestivali.com'],
+    ticketProviderLabel: 'Ankara Kış Festivali',
+    license: 'Festivalin kendi sitesi (robots Allow /) — yalnız ad, tarih, yer + bağlantı',
+    rateLimitPerDay: 4,
+    minDelayMs: 2000,
+    defaultEventType: 'festival',
+    expectedPeriodHours: 24,
+  },
+  {
     name: 'bugece',
     tier: 2,
     cities: ['ankara', 'istanbul', 'izmir'],

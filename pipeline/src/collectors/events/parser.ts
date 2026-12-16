@@ -19,9 +19,11 @@ import {
 } from './layouts.js';
 import {
   extractErimtanCandidates,
+  extractFestivalLdCandidates,
   extractIfturquieCandidates,
   extractIfPerformanceCandidates,
   extractJollyJokerCandidates,
+  extractUniteProgramCandidates,
 } from './layouts-venues.js';
 import { extractJsonListCandidates } from './json-api.js';
 import {
@@ -98,7 +100,9 @@ export type EventHtmlLayout =
   | 'jollyjoker-cards'
   | 'ifperformance-json'
   | 'erimtan'
-  | 'ifturquie';
+  | 'ifturquie'
+  | 'unite-program'
+  | 'festival-ld';
 
 function extractLayoutCandidates(
   html: string,
@@ -127,6 +131,10 @@ function extractLayoutCandidates(
       return extractErimtanCandidates(html, pageUrl);
     case 'ifturquie':
       return extractIfturquieCandidates(html);
+    case 'unite-program':
+      return extractUniteProgramCandidates(html);
+    case 'festival-ld':
+      return extractFestivalLdCandidates(html);
     default:
       return [];
   }
@@ -173,6 +181,14 @@ interface KnownStage {
 }
 
 const KNOWN_ANKARA_STAGES: KnownStage[] = [
+  {
+    // Alışveriş merkezinin kendisi; ad benzerliğiyle içindeki sinemaya eşlenmesin.
+    aliases: ['bilkent center'],
+    name: 'Bilkent Center',
+    district: 'Çankaya',
+    neighborhood: 'bilkent',
+    geo: { lat: 39.884, lng: 32.75853 },
+  },
   {
     aliases: ['erimtan'],
     name: 'Erimtan Arkeoloji ve Sanat Müzesi',

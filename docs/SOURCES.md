@@ -32,6 +32,8 @@ En düşük riskli, en istikrarlı ve ücretsiz ana veri omurgası.
 | **Başka Sinema** (`baskasinema.com`) | Bağımsız/sanat filmleri (Büyülü Fener vb.) | `robots: Allow /`, `sitemap.xml`, **JSON-LD var** (200) | JSON-LD + HTML | Günlük |
 | **Institut français** (`ifturquie.org`) | Ankara Fransız Kültür sinema, sergi, söyleşi | `robots` yalnız WooCommerce/`wp-admin` yollarını yasaklar. Eski `/tr/etkinlikler/` başka sayfaya yönleniyor; `/ankara/` güncel etkinliklere bağlantı verir, tarih ve mekân `/etkinlik/{slug}/` sayfasında (2026-12-09) | HTML (`htmlLayout: 'ifturquie'`) | Günde 2 |
 | **Erimtan Arkeoloji ve Sanat Müzesi** (`erimtanmuseum.org`) | Atölye, Salı konserleri, konferans, süreli sergi | `robots.txt` yok (404). `/tr/takvim` `<time datetime>` + başlık listesi; `/tr/sureli-sergiler` tarih aralığı (2026-12-09) | HTML (`erimtan`, `erimtan-sergi`) | Günlük |
+| **UNITE Ortak Mekan** (`uniteankara.com`) | Atölye, söyleşi, sergi, market | `robots` yalnız yönetim/sepet yollarını kapatıyor, ayrı kullanım koşulu sayfası bulunamadı. `/program/?bx-ay=YYYY-MM` ay takvimi: gün, ad, saat; fiyat ve tür `ItemList` JSON-LD'den (2026-12-16) | HTML (`uniteankara`): bu ay + sonraki 3 ay; açıklama ve görsel alınmaz, saati yazılmayan güne seans üretilmez | Günlük |
+| **Ankara Kış Festivali** (`ankarakisfestivali.com`) | Yılda bir, aralık | `robots: Allow /`; kullanıcı sözleşmesi metin/görsel kopyalamayı yasaklıyor, otomatik okuma yasağı yazmıyor (2026-12-16) | `Festival` JSON-LD (`ankarakisfestivali`): yalnız ad, tarih, yer + bağlantı | Günlük |
 | **Goethe-Institut Ankara** (`goethe.de/ins/tr/tr/sta/ank`) | Film, konser, söyleşi | Etkinlik ve şube sayfaları collector UA'sına **403** dönüyor (2026-12-09) | Collector yok | — |
 | **Instituto Cervantes Ankara** | Kurs ağırlıklı; ara sıra kültür etkinliği | Ankara, İstanbul merkezine bağlı bir uzantı (Başkent Üni.); `cervantes.org/tr/ankara` 404, `ankara.cervantes.es` DNS'te yok, Ankara'ya özel herkese açık ajanda yok (2026-12-09) | Collector yok | — |
 | **İtalyan Kültür Merkezi (IIC Ankara)** | Film haftası, konser, söyleşi | `iicankara.esteri.it` DNS'te çözülmüyor; Büyükelçilik etkinlikleri yalnız PDF broşürde (2026-12-09) | Collector yok | — |
@@ -78,6 +80,7 @@ Bu sitelerden **asla** otomatik kazıma yapılmaz. Kullanıcıya fayda sağlayan
 
 | Kaynak | Neden Kazıma Yok? | Ubigo'da Nasıl Kullanılır? |
 |---|---|---|
+| **Event312** (`event312.com`) | Kullanım şartları madde 5 bot ve kazıyıcıyı yasaklıyor (2026-12-16); robots.txt açık olsa da collector yazılmaz | Otomatik çekim yok, elle bakılır |
 | **Biletix** (`biletix.com`) | Ticketmaster/Biletix ToS otomatik kazımayı kısıtlar (JSON-LD olsa da hukuki risk yüksek) | Affiliate/resmi feed onayı yoksa **direkt Ankara etkinlik sayfasına link** |
 | **Passo** (`passo.com.tr`) | Sıkı ToS (spor/konser biletleme) | Resmi iş birliği yoksa **direkt link** |
 | **Google Maps / Google Travel** | ToS: veri/puan/yorum kalıcı saklama & kazıma kesin yasak | Her mekan/rota kartında **"Google'da Gör"** ve **"Yol Tarifi"** linki |

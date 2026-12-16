@@ -231,3 +231,237 @@ export function extractIfturquieCandidates(html: string): RawEventCandidate[] {
     },
   ];
 }
+
+// ---------------------------------------------------------------- UNITE Ortak Mekan
+
+const TR_WEEKDAY_WORDS = [
+  'pazar',
+  'pazartesi',
+  'salı',
+  'çarşamba',
+  'perşembe',
+  'cuma',
+  'cumartesi',
+] as const;
+const TR_MONTH_WORDS = [
+  'ocak',
+  'şubat',
+  'mart',
+  'nisan',
+  'mayıs',
+  'haziran',
+  'temmuz',
+  'ağustos',
+  'eylül',
+  'ekim',
+  'kasım',
+  'aralık',
+] as const;
+
+interface DayHours {
+  start: string;
+  end?: string;
+}
+
+/**
+ * "Cumartesi 16.00 – 19.00 · Salı 18.30 – 21.30" metninden verilen günün saatini seçer. Gün adı
+ * yazılmamış saat her güne uyar; yalnız başka günlerin saati yazılıysa saat uydurulmaz.
+ */
+function uniteHoursFor(parts: readonly string[], weekday: number): DayHours | null {
+  let general: DayHours | null = null;
+  for (const part of parts) {
+    const m = /^(.{0,40}?)\s*(\d{1,2})\.(\d{2})(?:\s*[–-]\s*(\d{1,2})\.(\d{2}))?$/u.exec(part);
+    if (!m) continue;
+    const [, rawLabel = '', h1 = '', m1 = '', h2, m2] = m;
+    const hours: DayHours = {
+      start: `${pad2(h1)}:${m1}`,
+      ...(h2 && m2 ? { end: `${pad2(h2)}:${m2}` } : {}),
+    };
+    const label = rawLabel.trim().toLocaleLowerCase('tr');
+    if (!label) general ??= hours;
+    else if (label === TR_WEEKDAY_WORDS[weekday]) return hours;
+    else if (label === 'hafta içi' && weekday >= 1 && weekday <= 5) return hours;
+    else if (label === 'hafta sonu' && (weekday === 0 || weekday === 6)) return hours;
+  }
+  return general;
+}
+
+interface UniteLdInfo {
+  type: string;
+  startDay: string;
+  endDay: string;
+  price?: number;
+}
+
+/** Program sayfasındaki `ItemList` JSON-LD'sinden tür, tarih aralığı ve bilet fiyatı. */
+function uniteLdInfo(html: string): Map<string, UniteLdInfo> {
+  const out = new Map<string, UniteLdInfo>();
+  const visit = (node: unknown, depth: number): void => {
+    if (depth > 8 || typeof node !== 'object' || node === null) return;
+    if (Array.isArray(node)) {
+      for (const n of node) visit(n, depth + 1);
+      return;
+    }
+    const rec = node as Record<string, unknown>;
+    const { url, startDate, endDate } = rec;
+    if (typeof url === 'string' && typeof startDate === 'string') {
+      const startDay = startDate.slice(0, 10);
+      const offer = rec['offers'] as { price?: unknown } | undefined;
+      const price = Number(offer?.price ?? Number.NaN);
+      out.set(url, {
+        type: typeof rec['@type'] === 'string' ? rec['@type'] : '',
+        startDay,
+        endDay: typeof endDate === 'string' ? endDate.slice(0, 10) : startDay,
+        ...(Number.isFinite(price) && price >= 0 ? { price } : {}),
+      });
+      return;
+    }
+    for (const key of ['@graph', 'itemListElement', 'item']) visit(rec[key], depth + 1);
+  };
+  for (const m of html.matchAll(
+    /<script\b[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi,
+  )) {
+    try {
+      visit(JSON.parse(m[1] ?? ''), 0);
+    } catch {
+      // Bozuk JSON-LD: takvim ızgarası tek başına yeter.
+    }
+  }
+  return out;
+}
+
+/**
+ * UNITE `/program/?bx-ay=YYYY-MM` ay ızgarası. Her gün kutusunda o günün etkinlikleri
+ * `<a class="afis-program-olay|serit" href data-ad="Ad · 18.00 – 20.00">` olarak durur; her gün ayrı
+ * seans olur. Saati hiç yazmayan kayıt (sergi) gün boyu aralıktır. Açıklama metni alınmaz.
+ */
+export function extractUniteProgramCandidates(html: string): RawEventCandidate[] {
+  if (html.length > MAX_HTML_BYTES) return [];
+  const head = /afis-program-ay-ad["'][^>]*>\s*([^\s<]{3,10})\s+(\d{4})\s*</.exec(html);
+  const month =
+    TR_MONTH_WORDS.indexOf(
+      (head?.[1] ?? '').toLocaleLowerCase('tr') as (typeof TR_MONTH_WORDS)[number],
+    ) + 1;
+  if (!head || month === 0) return [];
+  const year = head[2] ?? '';
+
+  const ld = uniteLdInfo(html);
+  const byUrl = new Map<string, RawEventCandidate>();
+  let day = 0;
+  const re =
+    /afis-program-gun-no["'][^>]*>(\d{1,2})<|<a class="afis-program-(?:olay|serit)(?: [a-z- ]{1,40})?" href="(https:\/\/uniteankara\.com\/etkinlik\/([a-z0-9-]{1,160})\/)" data-ad="([^"]{1,400})"/g;
+  for (const m of html.matchAll(re)) {
+    if (m[1]) {
+      day = Number(m[1]);
+      continue;
+    }
+    const [, , url = '', slug = '', rawLabel = ''] = m;
+    if (day < 1 || day > 31) continue;
+    const parts = stripTags(decodeHtmlEntities(rawLabel)).split(' · ');
+    const isHours = (s: string): boolean => /\d{1,2}\.\d{2}$/.test(s);
+    const name = parts.filter((s, i) => i === 0 || !isHours(s)).join(' · ');
+    const hourParts = parts.slice(1).filter(isHours);
+    if (!name) continue;
+
+    const dayKey = `${year}-${pad2(month)}-${pad2(day)}`;
+    const info = ld.get(url);
+    const prev = byUrl.get(url);
+    if (hourParts.length === 0) {
+      if (prev) continue;
+      byUrl.set(url, {
+        externalId: `unite-${slug}`,
+        name,
+        eventTypeHint: `${info?.type ?? ''} ${name}`,
+        startsAtRaw: `${info?.startDay ?? dayKey}T00:00:00+03:00`,
+        endsAtRaw: `${info?.endDay ?? dayKey}T23:59:00+03:00`,
+        allDay: true,
+        venueName: 'UNITE Ortak Mekan',
+        venueAddress: 'Cinnah Caddesi No:7/A, Çankaya',
+        venueCity: 'Ankara',
+        url,
+      });
+      continue;
+    }
+
+    const hours = uniteHoursFor(hourParts, new Date(`${dayKey}T12:00:00Z`).getUTCDay());
+    if (!hours) continue;
+    const session = {
+      startsAtRaw: `${dayKey}T${hours.start}:00+03:00`,
+      ...(hours.end ? { endsAtRaw: `${dayKey}T${hours.end}:00+03:00` } : {}),
+    };
+    if (prev) {
+      if (!prev.sessionsRaw?.some((s) => s.startsAtRaw === session.startsAtRaw)) {
+        prev.sessionsRaw = [...(prev.sessionsRaw ?? []), session];
+      }
+      continue;
+    }
+    if (byUrl.size >= MAX_ITEMS) break;
+    byUrl.set(url, {
+      externalId: `unite-${slug}`,
+      name,
+      eventTypeHint: info?.type === 'SaleEvent' ? 'festival' : `${info?.type ?? ''} ${name}`,
+      startsAtRaw: session.startsAtRaw,
+      sessionsRaw: [session],
+      venueName: 'UNITE Ortak Mekan',
+      venueAddress: 'Cinnah Caddesi No:7/A, Çankaya',
+      venueCity: 'Ankara',
+      url,
+      ...(info?.price !== undefined ? { priceMin: info.price, priceMax: info.price } : {}),
+    });
+  }
+  return [...byUrl.values()];
+}
+
+// ---------------------------------------------------------------- Tek sayfalık festival sitesi
+
+/**
+ * Yalnız kendi festivalini tanıtan sitelerin `@type: Festival` JSON-LD'si (ör. Ankara Kış Festivali).
+ * Kaynak yalnız gün verdiği için kayıt gün boyu aralıktır; tanıtım metni alınmaz.
+ */
+export function extractFestivalLdCandidates(html: string): RawEventCandidate[] {
+  if (html.length > MAX_HTML_BYTES) return [];
+  const out: RawEventCandidate[] = [];
+  for (const m of html.matchAll(
+    /<script\b[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi,
+  )) {
+    let node: Record<string, unknown>;
+    try {
+      node = JSON.parse(m[1] ?? '') as Record<string, unknown>;
+    } catch {
+      continue;
+    }
+    const day = (v: unknown): string =>
+      typeof v === 'string' && /^\d{4}-\d{2}-\d{2}/.test(v) ? v.slice(0, 10) : '';
+    const start = day(node['startDate']);
+    const end = day(node['endDate']) || start;
+    const { name, url } = node;
+    if (node['@type'] !== 'Festival' || typeof name !== 'string' || !start || end < start) continue;
+    const loc = node['location'] as
+      | { name?: unknown; address?: { streetAddress?: unknown; addressRegion?: unknown } }
+      | undefined;
+    if (typeof loc?.name !== 'string') continue;
+    const status = node['eventStatus'];
+    out.push({
+      externalId: `${stripTags(name)
+        .toLocaleLowerCase('tr')
+        .replace(/ı/g, 'i')
+        .replace(/ş/g, 's')
+        .replace(/[^a-z0-9]+/g, '-')}-${start.slice(0, 4)}`,
+      name: stripTags(name),
+      eventTypeHint: 'festival',
+      startsAtRaw: `${start}T00:00:00+03:00`,
+      endsAtRaw: `${end}T23:59:00+03:00`,
+      allDay: true,
+      venueName: stripTags(loc.name),
+      ...(typeof loc.address?.streetAddress === 'string'
+        ? { venueAddress: stripTags(loc.address.streetAddress) }
+        : {}),
+      ...(typeof loc.address?.addressRegion === 'string'
+        ? { venueCity: stripTags(loc.address.addressRegion) }
+        : {}),
+      ...(typeof url === 'string' ? { url } : {}),
+      ...(typeof status === 'string' && /cancelled/i.test(status) ? { cancelled: true } : {}),
+    });
+  }
+  return out;
+}
