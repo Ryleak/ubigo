@@ -76,7 +76,7 @@ interface MovieRecord {
 
 const movies = (
   JSON.parse(readFileSync('data/ankara/movies/current.json', 'utf8')) as MovieRecord[]
-).filter((m) => m.status !== 'archived');
+).filter((m) => m.status === 'active');
 
 function firstMovieAt(cinemaId: string): MovieRecord {
   const found = movies.find((m) => m.showtimes.some((s) => s.cinemaId === cinemaId));
