@@ -78,6 +78,547 @@
     ]
   },
   {
+    "id": "sena-gul-yatili-matine-ankara-album-lansman-konseri-soldout-performance-hall-ank-7e7c25",
+    "city": "ankara",
+    "name": "Sena Gül “Yatılı Matine” Ankara Albüm Lansman Konseri",
+    "slug": "sena-gul-yatili-matine-ankara-album-lansman-konseri-soldout-performance-hall-ank-7e7c25",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-24546",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yatili-matine-ankara-album-lansman-konseri",
+        "fetchedAt": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-09T21:35:10.485Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-17T19:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-17T19:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "venue": {
+      "name": "SoldOut Performance Hall Ankara",
+      "placeId": "soldout-performance-hall-ankara",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9066,
+        "lng": 32.8591
+      }
+    },
+    "isFree": false,
+    "priceMin": 750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yatili-matine-ankara-album-lansman-konseri",
+        "priceMin": 750,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yeni-turku-if-performance-hall-tunus-f35f3f",
+    "city": "ankara",
+    "name": "Yeni Türkü",
+    "slug": "yeni-turku-if-performance-hall-tunus-f35f3f",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-3998",
+        "url": "https://www.ifperformance.com/etkinlik/23/yeni-turku/3998",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:31:02.540Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-17T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-17T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/23/yeni-turku/3998"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/23/yeni-turku/3998",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ayna-if-performance-tepe-prime-0418cf",
+    "city": "ankara",
+    "name": "Ayna",
+    "slug": "ayna-if-performance-tepe-prime-0418cf",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4193",
+        "url": "https://www.ifperformance.com/etkinlik/47/ayna/4193",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-17T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-17T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/47/ayna/4193"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Tepe Prime",
+      "placeId": "if-performance-hall-tepe-prime",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9086,
+        "lng": 32.7552
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/47/ayna/4193",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "komsu-koyun-delisi-ataturk-sanat-merkezi-73e63a",
+    "city": "ankara",
+    "name": "KOMŞU KÖYÜN DELİSİ",
+    "slug": "komsu-koyun-delisi-ataturk-sanat-merkezi-73e63a",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-3b278010",
+        "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+        "fetchedAt": "2026-12-14T23:30:04.455Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-5e015140",
+        "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+        "fetchedAt": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-ee32de54",
+        "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-17T07:46:43.525Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Yukarı Çavuldur köyünde muhtarlık seçimi yaklaşırken Halis ağa oy toplamak için “icraat” arayışına girer. Her köyde deli olduğunu ama kendi köylerinde eksik olduğunu fark eder ve icraat olarak şart olduğunu düşünür. Oyun, “deli” kavramını sorgularken, asıl del",
+    "startsAt": "2026-12-17T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi"
+        ],
+        "lastSeen": "2026-12-14T23:30:04.455Z"
+      },
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi"
+        ],
+        "lastSeen": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "startsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi"
+        ],
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      }
+    ],
+    "venue": {
+      "name": "Atatürk Sanat Merkezi",
+      "placeId": "ataturk-sanat-merkezi-7c9d51",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.908664,
+        "lng": 32.766953
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "hisseli-harikalar-kumpanyasi-cermodern-9c77b1",
+    "city": "ankara",
+    "name": "Hisseli Harikalar Kumpanyası",
+    "slug": "hisseli-harikalar-kumpanyasi-cermodern-9c77b1",
+    "sources": [
+      {
+        "source": "cermodern",
+        "externalId": "cermodern-etkinlikler-hisseli-harikalar-kumpanyasi",
+        "url": "https://www.cermodern.org/etkinlikler-hisseli-harikalar-kumpanyasi",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-17T07:46:43.525Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2026-12-17T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.cermodern.org/etkinlikler-hisseli-harikalar-kumpanyasi"
+        ],
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      }
+    ],
+    "venue": {
+      "name": "CerModern",
+      "placeId": "cermodern-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9329,
+        "lng": 32.8492
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CerModern",
+        "url": "https://www.cermodern.org/etkinlikler-hisseli-harikalar-kumpanyasi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cephede-piknik-cso-ada-ankara-mavi-salon-532ea4",
+    "city": "ankara",
+    "name": "CEPHEDE PİKNİK",
+    "slug": "cephede-piknik-cso-ada-ankara-mavi-salon-532ea4",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-9b19d205",
+        "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "source": "csoada",
+        "externalId": "csoada-16055-2026-12-17",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16040/16055/cephede-piknik-ankara-dt",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-17T07:46:43.525Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Cephede belirsiz bir savaşın ortasında olan Zapo’yu, tam da yalnızlığından yakındığı sırada ailesi ziyarete gelir. Bir pazar günü hep birlikte piknik yapmaya başlarlar. Bu sırada oradan geçen düşman askerleri, Zepo’yu farkedip aralarına alırlar. Onlar savaşı s",
+    "startsAt": "2026-12-17T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+          "https://csoadaankara.gov.tr/tr/event/detail/16040/16055/cephede-piknik-ankara-dt"
+        ],
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO ADA ANKARA MAVİ SALON",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
+        "soldOut": false
+      },
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16040/16055/cephede-piknik-ankara-dt",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "rumeli-den-balkanlar-a-ortak-mirasin-ezgileri-cso-ada-ankara-4c706b",
+    "city": "ankara",
+    "name": "Rumeli’den Balkanlar’a \"Ortak Mirasın Ezgileri\"",
+    "slug": "rumeli-den-balkanlar-a-ortak-mirasin-ezgileri-cso-ada-ankara-4c706b",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16072-2026-12-17",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16057/16072/rumeli-den-balkanlar-a-ortak-mirasin-ezgileri",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-17T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16057/16072/rumeli-den-balkanlar-a-ortak-mirasin-ezgileri"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16057/16072/rumeli-den-balkanlar-a-ortak-mirasin-ezgileri",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sedat-yuce-ile-buyuk-yeni-yil-konseri-her-telden-en-sevdigimiz-sarkilar-cso-ada-8f211e",
+    "city": "ankara",
+    "name": "Sedat Yüce ile Büyük Yeni Yıl Konseri - Her Telden En Sevdiğimiz Şarkılar",
+    "slug": "sedat-yuce-ile-buyuk-yeni-yil-konseri-her-telden-en-sevdigimiz-sarkilar-cso-ada-8f211e",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16116-2026-12-17",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16101/16116/sedat-yuce-ile-buyuk-yeni-yil-konseri-her-telden-en-sevdigimiz-sarkilar",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-17T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16101/16116/sedat-yuce-ile-buyuk-yeni-yil-konseri-her-telden-en-sevdigimiz-sarkilar"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16101/16116/sedat-yuce-ile-buyuk-yeni-yil-konseri-her-telden-en-sevdigimiz-sarkilar",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "velet-konseri-holly-stone-performance-hall-ankara-2ccf37",
+    "city": "ankara",
+    "name": "Velet Konseri",
+    "slug": "velet-konseri-holly-stone-performance-hall-ankara-2ccf37",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-12655",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/velet-konseri-",
+        "fetchedAt": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-09T21:35:10.485Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-17T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-17T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "venue": {
+      "name": "Holly Stone Performance Hall Ankara",
+      "placeId": "holly-stone-performance-hall",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9076,
+        "lng": 32.8626
+      }
+    },
+    "isFree": false,
+    "priceMin": 600,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/velet-konseri-",
+        "priceMin": 600,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "pera-konseri-soldout-performance-hall-ankara-bcf27c",
     "city": "ankara",
     "name": "Pera Konseri",
@@ -445,7 +986,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-17T07:46:43.525Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -1904,7 +2445,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-17T07:46:43.525Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -1964,7 +2505,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-17T07:46:43.525Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -2837,7 +3378,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-17T07:46:43.525Z",
+    "updatedAt": "2026-12-17T19:21:20.386Z",
     "status": "past",
     "tags": [
       "gece-acik",
