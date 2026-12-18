@@ -78,6 +78,339 @@
     ]
   },
   {
+    "id": "cem-adrian-jolly-joker-ankara-5ed4d3",
+    "city": "ankara",
+    "name": "Cem Adrian",
+    "slug": "cem-adrian-jolly-joker-ankara-5ed4d3",
+    "sources": [
+      {
+        "source": "jollyjoker",
+        "externalId": "jollyjoker-PU91B-2026-12-18",
+        "url": "https://ankara.jollyjoker.com.tr/etkinlik/PU91B/cem-adrian/2026-12-18",
+        "fetchedAt": "2026-12-18T08:51:36.076Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-18T08:51:36.076Z",
+    "updatedAt": "2026-12-18T20:49:47.292Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-18T22:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T22:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://ankara.jollyjoker.com.tr/etkinlik/PU91B/cem-adrian/2026-12-18"
+        ],
+        "lastSeen": "2026-12-18T08:51:36.076Z"
+      }
+    ],
+    "venue": {
+      "name": "Jolly Joker Ankara",
+      "placeId": "jolly-joker-ankara",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.9146,
+        "lng": 32.8562
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Jolly Joker",
+        "url": "https://ankara.jollyjoker.com.tr/etkinlik/PU91B/cem-adrian/2026-12-18",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "pre-christmas-party-if-performance-hall-tunus-cdb8cf",
+    "city": "ankara",
+    "name": "Pre-Christmas Party",
+    "slug": "pre-christmas-party-if-performance-hall-tunus-cdb8cf",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4260",
+        "url": "https://www.ifperformance.com/etkinlik/1615/pre-christmas-party/4260",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-18T20:49:47.292Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-18T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1615/pre-christmas-party/4260"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1615/pre-christmas-party/4260",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "great-ankara-dance-night-tunus-cd-20-145dec",
+    "city": "ankara",
+    "name": "Great Ankara Dance Night",
+    "slug": "great-ankara-dance-night-tunus-cd-20-145dec",
+    "sources": [
+      {
+        "source": "mambo-dance",
+        "externalId": "https://mambo.dance/ankara/#ev3",
+        "url": "https://mambo.dance/ankara/",
+        "fetchedAt": "2026-12-15T17:04:19.146Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T17:04:19.146Z",
+    "lastSeen": "2026-12-15T17:04:19.146Z",
+    "updatedAt": "2026-12-18T20:49:47.292Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Tunus Cd 20 · Kavaklıdere · Friday Latin dance night with salsa from 21:00, themed editions some weeks · 400 TL · Great Ankara Dance Night",
+    "startsAt": "2026-12-18T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://mambo.dance/ankara/"
+        ],
+        "lastSeen": "2026-12-15T17:04:19.146Z"
+      }
+    ],
+    "venue": {
+      "name": "Tunus Cd 20",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "MAMBO Dance",
+        "url": "https://mambo.dance/ankara/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "selva-erdener-turkuvaz-beslisi-konseri-cso-ada-ankara-215b3d",
+    "city": "ankara",
+    "name": "Selva Erdener & Turkuvaz Beşlisi Konseri",
+    "slug": "selva-erdener-turkuvaz-beslisi-konseri-cso-ada-ankara-215b3d",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16106-2026-12-18",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16091/16106/selva-erdener-turkuvaz-beslisi-konseri-ankara-dob",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "source": "operabale",
+        "externalId": "dob-selva-erdener-turkuvaz-beslisi-1123-2026-12-18",
+        "url": "https://biletinial.com/opera-bale/18-aralik-konseri-ankara-dob",
+        "fetchedAt": "2026-12-18T08:51:36.076Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-18T08:51:36.076Z",
+    "updatedAt": "2026-12-18T20:49:47.292Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "startsAt": "2026-12-18T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16091/16106/selva-erdener-turkuvaz-beslisi-konseri-ankara-dob"
+        ],
+        "lastSeen": "2026-12-18T08:51:36.076Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16091/16106/selva-erdener-turkuvaz-beslisi-konseri-ankara-dob",
+        "soldOut": false
+      },
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/18-aralik-konseri-ankara-dob",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kalben-konseri-meb-sura-salonu-406178",
+    "city": "ankara",
+    "name": "Kalben Konseri",
+    "slug": "kalben-konseri-meb-sura-salonu-406178",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-84",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/kalben-konseri",
+        "fetchedAt": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-09T21:35:10.485Z",
+    "updatedAt": "2026-12-18T20:49:47.292Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-18T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "venue": {
+      "name": "MEB Şura Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9311,
+        "lng": 32.8258
+      }
+    },
+    "isFree": false,
+    "priceMin": 1100,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/kalben-konseri",
+        "priceMin": 1100,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "alaturka-bir-gece-kultur-ve-sanat-merkezi-cfea03",
+    "city": "ankara",
+    "name": "Alaturka Bir Gece",
+    "slug": "alaturka-bir-gece-kultur-ve-sanat-merkezi-cfea03",
+    "sources": [
+      {
+        "source": "abb-kultur",
+        "externalId": "abb-alaturka-bir-gece",
+        "url": "https://kultursanat.ankara.bel.tr/event/alaturka-bir-gece",
+        "fetchedAt": "2026-12-16T08:10:31.922Z"
+      }
+    ],
+    "firstSeen": "2026-12-14T23:30:04.455Z",
+    "lastSeen": "2026-12-16T08:10:31.922Z",
+    "updatedAt": "2026-12-18T20:49:47.292Z",
+    "status": "past",
+    "tags": [
+      "ekonomik",
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-18T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://kultursanat.ankara.bel.tr/event/alaturka-bir-gece"
+        ],
+        "lastSeen": "2026-12-16T08:10:31.922Z"
+      }
+    ],
+    "venue": {
+      "name": "Kültür ve Sanat Merkezi",
+      "district": "Ankara"
+    },
+    "isFree": true,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "ABB Kültür Sanat",
+        "url": "https://kultursanat.ankara.bel.tr/event/alaturka-bir-gece",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "sena-gul-yatili-matine-ankara-album-lansman-konseri-soldout-performance-hall-ank-7e7c25",
     "city": "ankara",
     "name": "Sena Gül “Yatılı Matine” Ankara Albüm Lansman Konseri",
@@ -986,7 +1319,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-18T08:51:36.076Z",
+    "updatedAt": "2026-12-18T20:49:47.292Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -2445,7 +2778,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-18T08:51:36.076Z",
+    "updatedAt": "2026-12-18T20:49:47.292Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -2505,7 +2838,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-18T08:51:36.076Z",
+    "updatedAt": "2026-12-18T20:49:47.292Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3378,7 +3711,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-18T08:51:36.076Z",
+    "updatedAt": "2026-12-18T20:49:47.292Z",
     "status": "past",
     "tags": [
       "gece-acik",
