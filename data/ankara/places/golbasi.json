@@ -1,76 +1,5 @@
 [
   {
-    "id": "hamlakit-karadeniz-yemekleri-golbasi",
-    "city": "ankara",
-    "name": "Hamlakit Karadeniz Yemekleri",
-    "slug": "hamlakit-karadeniz-yemekleri-golbasi",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-golbasi-k#hamlakit-karadeniz-yemekleri-golbasi",
-        "url": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kahv16#hamlakit-karadeniz-yemekleri-golbasi",
-        "url": "https://yemek.com/ankara-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/12212011204",
-        "url": "https://www.openstreetmap.org/node/12212011204",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/12212011204",
-        "url": "https://www.openstreetmap.org/node/12212011204",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "gizli-cevher",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Karadeniz Mutfağı",
-      "Kahvaltı",
-      "Mıhlama"
-    ],
-    "summary": "Gölbaşı’nda mıhlama ve Karadeniz kahvaltısıyla öne çıkan lokanta.",
-    "district": "Gölbaşı",
-    "neighborhood": "golbasi",
-    "neighborhoodLabel": "Gölbaşı",
-    "address": "İnönü Caddesi, Gaziosmanpaşa Mahallesi, Gölbaşı/Ankara",
-    "geo": {
-      "lat": 39.79899,
-      "lng": 32.80516
-    },
-    "priceLevel": 2,
-    "score": 97,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hamlakit%20Karadeniz%20Yemekleri%20Gaziosmanpa%C5%9Fa%20Mahallesi%20Ankara"
-    }
-  },
-  {
     "id": "eymir-bisiklet-kano-kiralama",
     "city": "ankara",
     "name": "Eymir Gölü Bisiklet & Kano Turu",
@@ -85,7 +14,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -125,61 +54,6 @@
     }
   },
   {
-    "id": "my-mandolin-cafe-golbasi",
-    "city": "ankara",
-    "name": "My Mandolin Cafe",
-    "slug": "my-mandolin-cafe-golbasi",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/13746066701",
-        "url": "https://www.openstreetmap.org/node/13746066701",
-        "fetchedAt": "2026-12-09T12:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/13746066701",
-        "url": "https://www.openstreetmap.org/node/13746066701",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "bahce-teras",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kafe",
-      "Kahvaltı"
-    ],
-    "summary": "Gölbaşı’nda göl yakınında hafta sonu kahvaltısı ve kahve molası için uğranan kafe.",
-    "district": "Gölbaşı",
-    "neighborhood": "golbasi",
-    "neighborhoodLabel": "Gölbaşı",
-    "address": "Gölbaşı/Ankara",
-    "geo": {
-      "lat": 39.78581,
-      "lng": 32.8039
-    },
-    "priceLevel": 2,
-    "score": 92,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=My%20Mandolin%20Cafe%20G%C3%B6lba%C5%9F%C4%B1%20Ankara"
-    }
-  },
-  {
     "id": "golbasi-mogan-balik-evi",
     "city": "ankara",
     "name": "Mogan Kıyısı Balık & Kahvaltı",
@@ -194,8 +68,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "closed",
     "tags": [
       "aile-dostu",
       "manzarali",
@@ -234,6 +108,596 @@
     }
   },
   {
+    "id": "hamlakit-karadeniz-yemekleri-golbasi",
+    "city": "ankara",
+    "name": "Hamlakit Karadeniz Yemekleri",
+    "slug": "hamlakit-karadeniz-yemekleri-golbasi",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-golbasi-k#hamlakit-karadeniz-yemekleri-golbasi",
+        "url": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kahv16#hamlakit-karadeniz-yemekleri-golbasi",
+        "url": "https://yemek.com/ankara-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12212011204",
+        "url": "https://www.openstreetmap.org/node/12212011204",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12212011204",
+        "url": "https://www.openstreetmap.org/node/12212011204",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "gizli-cevher",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Karadeniz Mutfağı",
+      "Kahvaltı",
+      "Mıhlama"
+    ],
+    "summary": "Gölbaşı’nda mıhlama ve Karadeniz kahvaltısıyla öne çıkan lokanta.",
+    "district": "Gölbaşı",
+    "neighborhood": "golbasi",
+    "neighborhoodLabel": "Gölbaşı",
+    "address": "İnönü Caddesi, Gaziosmanpaşa Mahallesi, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.79899,
+      "lng": 32.80516
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hamlakit%20Karadeniz%20Yemekleri%20Gaziosmanpa%C5%9Fa%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Muhlama",
+        "Kavurmalı yumurta",
+        "Sahanda sucuk"
+      ],
+      "why": "Mogan Gölü’ne yakın; göl yürüyüşünden önce Karadeniz kahvaltısı için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
+    }
+  },
+  {
+    "id": "profesorun-konagi-golbasi",
+    "city": "ankara",
+    "name": "Profesörün Konağı",
+    "slug": "profesorun-konagi-golbasi",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "profesorunkonagi",
+        "url": "https://www.instagram.com/profesorunkonagi/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Db8iSlvMkES:profesorun-konagi-golbasi",
+        "url": "https://www.instagram.com/p/Db8iSlvMkES/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DM22-tyo4lq:profesorun-konagi-golbasi",
+        "url": "https://www.instagram.com/p/DM22-tyo4lq/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:profesorun-konagi-golbasi",
+        "url": "https://www.openstreetmap.org/?mlat=39.77431&mlon=32.80902",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "misafir-icin",
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap"
+    ],
+    "summary": "Gölbaşı’nda kalabalık masalar için kebap konağı.",
+    "district": "Gölbaşı",
+    "neighborhood": "golbasi",
+    "neighborhoodLabel": "Gölbaşı",
+    "address": "11. Cadde 26. Sokak No:54, Bahçelievler, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.77431,
+      "lng": 32.80902
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Profes%C3%B6r%C3%BCn%20Kona%C4%9F%C4%B1%2011.%20Cadde%2026.%20Sokak%20No%3A54%2C%20Bah%C3%A7elievler%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara",
+      "instagram": "https://www.instagram.com/profesorunkonagi/"
+    },
+    "highlights": {
+      "dishes": [
+        "Kebap"
+      ],
+      "why": "Gölbaşı’nda gitmeye değer kebap; iki ayrı reklamsız listede.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgxfXwOtjvs/",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "id": "my-mandolin-cafe-golbasi",
+    "city": "ankara",
+    "name": "My Mandolin Cafe",
+    "slug": "my-mandolin-cafe-golbasi",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13746066701",
+        "url": "https://www.openstreetmap.org/node/13746066701",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13746066701",
+        "url": "https://www.openstreetmap.org/node/13746066701",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "bahce-teras",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kafe",
+      "Kahvaltı"
+    ],
+    "summary": "Gölbaşı’nda göl yakınında hafta sonu kahvaltısı ve kahve molası için uğranan kafe.",
+    "district": "Gölbaşı",
+    "neighborhood": "golbasi",
+    "neighborhoodLabel": "Gölbaşı",
+    "address": "Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.78581,
+      "lng": 32.8039
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=My%20Mandolin%20Cafe%20G%C3%B6lba%C5%9F%C4%B1%20Ankara"
+    }
+  },
+  {
+    "id": "ataman-bufe-gozleme-evi-golbasi",
+    "city": "ankara",
+    "name": "Ataman Büfe Gözleme Evi",
+    "slug": "ataman-bufe-gozleme-evi-golbasi",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:ataman-bufe-gozleme-evi-golbasi",
+        "url": "https://www.openstreetmap.org/?mlat=39.76905&mlon=32.77758",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "gol:ataman-bufe-gozleme-evi-golbasi",
+        "url": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Gözleme",
+      "Kahvaltı"
+    ],
+    "summary": "Gözleme ve kahvaltı. Öne çıkanlar: gözleme.",
+    "district": "Gölbaşı",
+    "neighborhood": "golbasi",
+    "neighborhoodLabel": "Gölbaşı",
+    "address": "632. Cadde, Karşıyaka Mahallesi, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.76905,
+      "lng": 32.77758
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ataman%20B%C3%BCfe%20G%C3%B6zleme%20Evi%20632.%20Cadde%2C%20Kar%C5%9F%C4%B1yaka%20Mahallesi%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Gözleme"
+      ],
+      "why": "Göle karşı sıcak gözleme ve çay; gösterişsiz, hesaplı bir sabah.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
+    }
+  },
+  {
+    "id": "beykoz-55cd85",
+    "city": "ankara",
+    "name": "Beykoz Gölbaşı",
+    "slug": "beykoz-55cd85",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/75291610",
+        "url": "https://www.openstreetmap.org/node/75291610",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "bal:beykoz-55cd85",
+        "url": "https://yemek.com/ankaranin-en-iyi-balik-restoranlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "manzarali",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık",
+      "Türk Mutfağı",
+      "Manzaralı Restoran"
+    ],
+    "summary": "Balık ve Türk mutfağı. Öne çıkanlar: günün balığı, mezeler.",
+    "district": "Gölbaşı",
+    "neighborhood": "golbasi",
+    "neighborhoodLabel": "Gölbaşı",
+    "address": "Haymana Yolu Bulvarı No:105, Karşıyaka Mahallesi, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.791595,
+      "lng": 32.794369
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Beykoz%20G%C3%B6lba%C5%9F%C4%B1%20Haymana%20Yolu%20Bulvar%C4%B1%20No%3A105%2C%20Kar%C5%9F%C4%B1yaka%20Mahallesi%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Günün balığı",
+        "Mezeler"
+      ],
+      "why": "Mogan kıyısında, göle karşı uzun bir sofra için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-balik-restoranlari/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "helegor-golbasi",
+    "city": "ankara",
+    "name": "Helegör",
+    "slug": "helegor-golbasi",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:helegor-golbasi",
+        "url": "https://www.openstreetmap.org/?mlat=39.80556&mlon=32.80299",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "pde:helegor-golbasi",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide",
+      "Karadeniz Mutfağı"
+    ],
+    "summary": "Pide ve Karadeniz mutfağı. Öne çıkanlar: bayburt pidesi, kavurmalı pide.",
+    "district": "Gölbaşı",
+    "neighborhood": "golbasi",
+    "neighborhoodLabel": "Gölbaşı",
+    "address": "Haymana Yolu Bulvarı No:142/B, Karşıyaka Mahallesi, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.80556,
+      "lng": 32.80299
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Heleg%C3%B6r%20Haymana%20Yolu%20Bulvar%C4%B1%20No%3A142%2FB%2C%20Kar%C5%9F%C4%B1yaka%20Mahallesi%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Bayburt pidesi",
+        "Kavurmalı pide"
+      ],
+      "why": "İnce ve çıtır Bayburt pidesi başka yerde kolay bulunmuyor.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+      "date": "2026-10-28"
+    }
+  },
+  {
+    "id": "lucera-restoran-golbasi",
+    "city": "ankara",
+    "name": "Lucera Restoran",
+    "slug": "lucera-restoran-golbasi",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:lucera-restoran-golbasi",
+        "url": "https://www.openstreetmap.org/?mlat=39.77361&mlon=32.80259",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "gol:lucera-restoran-golbasi",
+        "url": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "manzarali",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Serpme Kahvaltı",
+      "Manzaralı Restoran"
+    ],
+    "summary": "Kahvaltı ve serpme kahvaltı. Öne çıkanlar: serpme kahvaltı, pişi, sebzeli paçanga böreği.",
+    "district": "Gölbaşı",
+    "neighborhood": "golbasi",
+    "neighborhoodLabel": "Gölbaşı",
+    "address": "363. Sokak No:2, Sahilyolu Caddesi, Gaziosmanpaşa Mahallesi, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.77361,
+      "lng": 32.80259
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Lucera%20Restoran%20363.%20Sokak%20No%3A2%2C%20Sahilyolu%20Caddesi%2C%20Gaziosmanpa%C5%9Fa%20Mahallesi%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Serpme kahvaltı",
+        "Pişi",
+        "Sebzeli paçanga böreği"
+      ],
+      "why": "Göle bakan salonda, çayı sınırsız uzun bir kahvaltı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
+    }
+  },
+  {
+    "id": "tarihi-polatli-corbacisi-golbasi",
+    "city": "ankara",
+    "name": "Tarihi Polatlı Çorbacısı Gölbaşı",
+    "slug": "tarihi-polatli-corbacisi-golbasi",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:tarihi-polatli-corbacisi-golbasi",
+        "url": "https://www.openstreetmap.org/?mlat=39.78854&mlon=32.80549",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "crb:tarihi-polatli-corbacisi-golbasi",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-corbaci/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çorba",
+      "Gece Açık"
+    ],
+    "summary": "Çorba. Öne çıkanlar: deva çorbası, damar tuzlama, kelle paça.",
+    "district": "Gölbaşı",
+    "neighborhood": "golbasi",
+    "neighborhoodLabel": "Gölbaşı",
+    "address": "Ankara Caddesi No:10/D, Gaziosmanpaşa Mahallesi, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.78854,
+      "lng": 32.80549
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Polatl%C4%B1%20%C3%87orbac%C4%B1s%C4%B1%20G%C3%B6lba%C5%9F%C4%B1%20Ankara%20Caddesi%20No%3A10%2FD%2C%20Gaziosmanpa%C5%9Fa%20Mahallesi%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Deva çorbası",
+        "Damar tuzlama",
+        "Kelle paça"
+      ],
+      "why": "Konya yoluna çıkarken günün her saati büyük kâse çorba.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-corbaci/",
+      "date": "2026-10-28"
+    }
+  },
+  {
+    "id": "vercenik-lokantasi-golbasi",
+    "city": "ankara",
+    "name": "Verçenik Lokantası",
+    "slug": "vercenik-lokantasi-golbasi",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:vercenik-lokantasi-golbasi",
+        "url": "https://www.openstreetmap.org/?mlat=39.80556&mlon=32.80299",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "gol:vercenik-lokantasi-golbasi",
+        "url": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Karadeniz Mutfağı",
+      "Kahvaltı",
+      "Mıhlama"
+    ],
+    "summary": "Karadeniz Mutfağı ve kahvaltı. Öne çıkanlar: muhlama, kavurmalı yumurta, mısır ekmeği.",
+    "district": "Gölbaşı",
+    "neighborhood": "golbasi",
+    "neighborhoodLabel": "Gölbaşı",
+    "address": "Haymana Yolu Bulvarı No:144/B, Karşıyaka Mahallesi, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.80556,
+      "lng": 32.80299
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ver%C3%A7enik%20Lokantas%C4%B1%20Haymana%20Yolu%20Bulvar%C4%B1%20No%3A144%2FB%2C%20Kar%C5%9F%C4%B1yaka%20Mahallesi%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Muhlama",
+        "Kavurmalı yumurta",
+        "Mısır ekmeği"
+      ],
+      "why": "Mogan gezisinden önce Karadeniz usulü muhlama için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
+    }
+  },
+  {
     "id": "sogutalti-cafe-kahvalti-golbasi",
     "city": "ankara",
     "name": "Söğütaltı Cafe & Kahvaltı",
@@ -250,11 +714,17 @@
         "externalId": "node/13746046301",
         "url": "https://www.openstreetmap.org/node/13746046301",
         "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13746046301",
+        "url": "https://www.openstreetmap.org/node/13746046301",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -279,7 +749,7 @@
       "lng": 32.80442
     },
     "priceLevel": 2,
-    "score": 86,
+    "score": 74,
     "badges": [
       "topluluk-onerisi"
     ],

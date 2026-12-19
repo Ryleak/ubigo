@@ -11,6 +11,8 @@ import {
   formatSessionTimesTr,
   groupDaysByMonth,
   isEventNewlyAnnounced,
+  parseEventTypeParam,
+  toggleEventType,
   type EventItem,
   type TimeWindowFilter,
 } from './events';
@@ -250,5 +252,19 @@ describe('gün boyu aralıklı etkinlik', () => {
   it('bitiş gününü "Son gün" olarak yazar', () => {
     expect(formatEventUntilTr('2026-12-20T23:59:00+03:00')).toBe('Son gün 20 Ara');
     expect(formatEventUntilTr()).toBe('Gün boyu');
+  });
+});
+
+describe('çoklu tür seçimi', () => {
+  it('adresteki türleri süzer, eski tek değeri de tanır', () => {
+    expect(parseEventTypeParam('parti,gece,yok,parti')).toBe('parti,gece');
+    expect(parseEventTypeParam('konser')).toBe('konser');
+    expect(parseEventTypeParam('toString')).toBe('tumu');
+  });
+
+  it('türü ekler ve çıkarır; son tür çıkınca hepsine döner', () => {
+    expect(toggleEventType('tumu', 'parti')).toBe('parti');
+    expect(toggleEventType('parti', 'konser')).toBe('parti,konser');
+    expect(toggleEventType('parti', 'parti')).toBe('tumu');
   });
 });

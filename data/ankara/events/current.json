@@ -325,56 +325,123 @@
     ]
   },
   {
-    "id": "kuzey-masali-kis-festivali-2026",
+    "id": "wonderluma-yilbasi-koyu-2026",
     "city": "ankara",
-    "name": "Kuzey Masalı Kış Festivali",
-    "slug": "kuzey-masali-kis-festivali-2026",
+    "name": "Wonderluma Yılbaşı Köyü",
+    "slug": "wonderluma-yilbasi-koyu-2026",
     "sources": [
       {
-        "source": "kuzeymasaliankara",
-        "externalId": "bilet",
-        "url": "https://kuzeymasaliankara.com/bilet",
-        "fetchedAt": "2026-12-09T12:00:00Z"
+        "source": "sonsoz-gazetesi",
+        "externalId": "wonderluma-yilbasi-koyu-2026",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "wonderluma-yilbasi-koyu-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T12:00:00Z",
-    "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-19T06:59:13.015Z",
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:28:25.199Z",
     "status": "active",
     "tags": [
       "aile-dostu",
-      "grup-uygun",
-      "yagmurlu-gun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
     "eventType": "festival",
-    "summary": "Congresium’da on gün süren kış festivali: buz pateni pisti, ahşap evlerden kış çarşısı, çocuk alanları ve sahne gösterileri.",
-    "startsAt": "2026-12-18T11:00:00+03:00",
-    "endsAt": "2026-12-27T22:00:00+03:00",
+    "summary": "Cepa AVM’de yılbaşı köyü; 3 Ocak’a kadar sürüyor. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-05T00:00:00+03:00",
+    "endsAt": "2027-01-03T23:59:00+03:00",
+    "allDay": true,
     "sessions": [
       {
-        "startsAt": "2026-12-18T11:00:00+03:00",
-        "endsAt": "2026-12-27T22:00:00+03:00",
+        "startsAt": "2026-12-05T00:00:00+03:00",
+        "endsAt": "2027-01-03T23:59:00+03:00",
         "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "lastSeen": "2026-12-16T18:00:00Z"
       }
     ],
     "venue": {
-      "name": "ATO Congresium",
+      "name": "Cepa AVM",
       "district": "Çankaya",
       "neighborhood": "sogutozu",
       "geo": {
-        "lat": 39.9095,
-        "lng": 32.7865
+        "lat": 39.910838,
+        "lng": 32.778469
       }
     },
     "isFree": false,
     "currency": "TRY",
     "tickets": [
       {
-        "provider": "Kuzey Masalı",
-        "url": "https://kuzeymasaliankara.com/bilet",
+        "provider": "Duyuru",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "gordion-yilbasi-pazari-2026",
+    "city": "ankara",
+    "name": "Gordion Yılbaşı Pazarı",
+    "slug": "gordion-yilbasi-pazari-2026",
+    "sources": [
+      {
+        "source": "sonsoz-gazetesi",
+        "externalId": "gordion-yilbasi-pazari-2026",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "gordion-yilbasi-pazari-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:28:25.199Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "yagmurlu-gun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Ümitköy’de alışveriş merkezinde yılbaşı pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-15T00:00:00+03:00",
+    "endsAt": "2026-12-31T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T00:00:00+03:00",
+        "endsAt": "2026-12-31T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "Forum Gordion AVM",
+      "district": "Çankaya",
+      "neighborhood": "cayyolu-umitkoy",
+      "geo": {
+        "lat": 39.900306,
+        "lng": 32.691115
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
         "soldOut": false
       }
     ]
@@ -438,213 +505,723 @@
     ]
   },
   {
-    "id": "suslu-camlar-yeni-yila-hazir-erimtan-arkeoloji-ve-sanat-muzesi-512361",
+    "id": "esat-hal-yilbasi-pazari-2026",
     "city": "ankara",
-    "name": "Süslü Çamlar, Yeni Yıla Hazır",
-    "slug": "suslu-camlar-yeni-yila-hazir-erimtan-arkeoloji-ve-sanat-muzesi-512361",
+    "name": "Esat HÂL Kendi Hâl’inde Yılbaşı Pazarı",
+    "slug": "esat-hal-yilbasi-pazari-2026",
     "sources": [
       {
-        "source": "erimtan",
-        "externalId": "erimtan-suslu-camlar-yeni-yila-hazir-2026-12-19",
-        "url": "https://erimtanmuseum.org/tr/suslu-camlar-yeni-yila-hazir",
-        "fetchedAt": "2026-12-19T06:59:13.015Z"
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "esat-hal-yilbasi-pazari-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-19T06:59:13.015Z",
-    "updatedAt": "2026-12-19T06:59:13.015Z",
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:28:25.199Z",
     "status": "active",
     "tags": [
-      "tek-basina",
-      "yagmurlu-gun"
+      "grup-uygun"
     ],
-    "verified": false,
+    "verified": true,
     "kind": "event",
-    "eventType": "atolye",
-    "startsAt": "2026-12-19T11:00:00+03:00",
+    "eventType": "festival",
+    "summary": "Yenilenen Esat Semt Hali’nde dokuz günlük yılbaşı pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-19T00:00:00+03:00",
+    "endsAt": "2026-12-27T23:59:00+03:00",
+    "allDay": true,
     "sessions": [
       {
-        "startsAt": "2026-12-19T11:00:00+03:00",
+        "startsAt": "2026-12-19T00:00:00+03:00",
+        "endsAt": "2026-12-27T23:59:00+03:00",
         "soldOut": false,
-        "ticketUrls": [
-          "https://erimtanmuseum.org/tr/suslu-camlar-yeni-yila-hazir"
-        ],
-        "lastSeen": "2026-12-19T06:59:13.015Z"
+        "lastSeen": "2026-12-16T18:00:00Z"
       }
     ],
     "venue": {
-      "name": "Erimtan Arkeoloji ve Sanat Müzesi",
-      "district": "Altındağ",
-      "neighborhood": "ulus"
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Erimtan Müzesi",
-        "url": "https://erimtanmuseum.org/tr/suslu-camlar-yeni-yila-hazir",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "findikkiran-ataturk-sanat-merkezi-d7b862",
-    "city": "ankara",
-    "name": "FINDIKKIRAN",
-    "slug": "findikkiran-ataturk-sanat-merkezi-d7b862",
-    "sources": [
-      {
-        "source": "operabale",
-        "externalId": "dob-findikkiran-114-2026-12-17",
-        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
-        "fetchedAt": "2026-12-17T07:46:43.525Z"
-      },
-      {
-        "source": "operabale",
-        "externalId": "dob-findikkiran-114-2026-12-19",
-        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
-        "fetchedAt": "2026-12-19T06:59:13.015Z"
-      },
-      {
-        "source": "operabale",
-        "externalId": "dob-findikkiran-114-2026-12-21",
-        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
-        "fetchedAt": "2026-12-19T06:59:13.015Z"
-      },
-      {
-        "source": "operabale",
-        "externalId": "dob-findikkiran-114-2026-12-24",
-        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
-        "fetchedAt": "2026-12-19T06:59:13.015Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-19T06:59:13.015Z",
-    "updatedAt": "2026-12-19T06:59:13.015Z",
-    "status": "active",
-    "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "opera-bale",
-    "startsAt": "2026-12-19T13:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-17T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-17T07:46:43.525Z"
-      },
-      {
-        "startsAt": "2026-12-19T13:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-19T06:59:13.015Z"
-      },
-      {
-        "startsAt": "2026-12-21T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-19T06:59:13.015Z"
-      },
-      {
-        "startsAt": "2026-12-24T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-19T06:59:13.015Z"
-      }
-    ],
-    "venue": {
-      "name": "Atatürk Sanat Merkezi",
-      "placeId": "ataturk-sanat-merkezi-7c9d51",
+      "name": "Esat HÂL",
       "district": "Çankaya",
-      "neighborhood": "sogutozu",
+      "neighborhood": "tunali-kavaklidere",
       "geo": {
-        "lat": 39.908664,
-        "lng": 32.766953
+        "lat": 39.90678,
+        "lng": 32.86805
       }
     },
     "isFree": false,
     "currency": "TRY",
     "tickets": [
       {
-        "provider": "Devlet Opera ve Balesi",
-        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
+        "provider": "Duyuru",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
         "soldOut": false
       }
     ]
   },
   {
-    "id": "bremen-mizikacilari-sarkilar-ulkesinde-cso-ada-ankara-3f49dc",
+    "id": "one-tower-yilbasi-pazari-2026",
     "city": "ankara",
-    "name": "Bremen Mızıkacıları Şarkılar Ülkesinde",
-    "slug": "bremen-mizikacilari-sarkilar-ulkesinde-cso-ada-ankara-3f49dc",
+    "name": "One Tower Yılbaşı Pazarı",
+    "slug": "one-tower-yilbasi-pazari-2026",
     "sources": [
       {
-        "source": "csoada",
-        "externalId": "csoada-16045-2026-12-19",
-        "url": "https://csoadaankara.gov.tr/tr/event/detail/16030/16045/bremen-mizikacilari-sarkilar-ulkesinde",
-        "fetchedAt": "2026-12-10T01:09:03.275Z"
+        "source": "sonsoz-gazetesi",
+        "externalId": "one-tower-yilbasi-pazari-2026",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "one-tower-yilbasi-pazari-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-10T01:09:03.275Z",
-    "updatedAt": "2026-12-10T01:09:03.275Z",
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:28:25.199Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "grup-uygun"
     ],
-    "verified": false,
+    "verified": true,
     "kind": "event",
-    "eventType": "klasik-muzik",
-    "startsAt": "2026-12-19T14:00:00+03:00",
+    "eventType": "festival",
+    "summary": "Oran’da hafta sonu süren yılbaşı pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-19T00:00:00+03:00",
+    "endsAt": "2026-12-20T23:59:00+03:00",
+    "allDay": true,
     "sessions": [
       {
-        "startsAt": "2026-12-19T14:00:00+03:00",
+        "startsAt": "2026-12-19T00:00:00+03:00",
+        "endsAt": "2026-12-19T23:59:00+03:00",
         "soldOut": false,
-        "ticketUrls": [
-          "https://csoadaankara.gov.tr/tr/event/detail/16030/16045/bremen-mizikacilari-sarkilar-ulkesinde"
-        ],
-        "lastSeen": "2026-12-10T01:09:03.275Z"
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-20T00:00:00+03:00",
+        "endsAt": "2026-12-20T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
       }
     ],
     "venue": {
-      "name": "CSO Ada Ankara",
-      "placeId": "cso-ada-ankara",
+      "name": "One Tower AVM",
+      "district": "Çankaya",
+      "neighborhood": "oran",
+      "geo": {
+        "lat": 39.849569,
+        "lng": 32.835194
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yaratan-kadinlar-christmas-market-2026",
+    "city": "ankara",
+    "name": "Yaratan Kadınlar Christmas Market",
+    "slug": "yaratan-kadinlar-christmas-market-2026",
+    "sources": [
+      {
+        "source": "sonsoz-gazetesi",
+        "externalId": "yaratan-kadinlar-christmas-market-2026",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "yaratan-kadinlar-christmas-market-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:28:25.199Z",
+    "status": "active",
+    "tags": [
+      "yagmurlu-gun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Kadın üreticilerin otelde kurduğu iki günlük yılbaşı pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-19T00:00:00+03:00",
+    "endsAt": "2026-12-20T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T00:00:00+03:00",
+        "endsAt": "2026-12-19T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-20T00:00:00+03:00",
+        "endsAt": "2026-12-20T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "InterContinental Ankara",
+      "district": "Çankaya"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "eskiydi-yilbasi-pazari-2026",
+    "city": "ankara",
+    "name": "Eskiydi Yılbaşı Pazarı",
+    "slug": "eskiydi-yilbasi-pazari-2026",
+    "sources": [
+      {
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "eskiydi-yilbasi-pazari-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "event312",
+        "externalId": "eskiydi-yilbasi-pazari-2026",
+        "url": "https://event312.com/blog/ankara-noel-pazarlari-2026",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:28:25.199Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Ankara Kalesi’nde aralık hafta sonlarında kurulan yılbaşı pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-19T00:00:00+03:00",
+    "endsAt": "2026-12-27T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T00:00:00+03:00",
+        "endsAt": "2026-12-19T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-20T00:00:00+03:00",
+        "endsAt": "2026-12-20T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-26T00:00:00+03:00",
+        "endsAt": "2026-12-26T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-27T00:00:00+03:00",
+        "endsAt": "2026-12-27T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "Ankara Kalesi",
       "district": "Altındağ",
       "neighborhood": "ulus",
       "geo": {
-        "lat": 39.9355,
-        "lng": 32.8498
+        "lat": 39.9408,
+        "lng": 32.8644
       }
     },
     "isFree": false,
     "currency": "TRY",
     "tickets": [
       {
-        "provider": "CSO Ada Ankara",
-        "url": "https://csoadaankara.gov.tr/tr/event/detail/16030/16045/bremen-mizikacilari-sarkilar-ulkesinde",
+        "provider": "Duyuru",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
         "soldOut": false
       }
     ]
   },
   {
-    "id": "yeni-yil-temali-antik-comlekler-erimtan-arkeoloji-ve-sanat-muzesi-2708a0",
+    "id": "atakule-winter-garden-2026",
     "city": "ankara",
-    "name": "Yeni Yıl Temalı Antik Çömlekler",
-    "slug": "yeni-yil-temali-antik-comlekler-erimtan-arkeoloji-ve-sanat-muzesi-2708a0",
+    "name": "Atakule Winter Garden",
+    "slug": "atakule-winter-garden-2026",
     "sources": [
       {
-        "source": "erimtan",
-        "externalId": "erimtan-yeni-yil-temali-antik-comlekler-2026-12-19",
-        "url": "https://erimtanmuseum.org/tr/yeni-yil-temali-antik-comlekler",
-        "fetchedAt": "2026-12-19T06:59:13.015Z"
+        "source": "biletix",
+        "externalId": "atakule-winter-garden-2026",
+        "url": "https://www.biletix.com/etkinlik-grup/5686592903/TURKIYE/tr/atakule-winter-garden",
+        "fetchedAt": "2026-12-16T18:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-19T06:59:13.015Z",
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:28:25.199Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Atakule Çim Teras’ta iki günlük kış şenliği: 19 Aralık’ta Meriç Çalışan Jazz Quartet ve Watchout, 20 Aralık’ta Pandami sahnede. 12 yaş ve altı ücretsiz.",
+    "startsAt": "2026-12-19T10:00:00+03:00",
+    "endsAt": "2026-12-20T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T10:00:00+03:00",
+        "endsAt": "2026-12-19T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-20T10:00:00+03:00",
+        "endsAt": "2026-12-20T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "Atakule Çim Teras",
+      "district": "Çankaya",
+      "neighborhood": "cankaya-yildiz",
+      "geo": {
+        "lat": 39.88618,
+        "lng": 32.8561
+      }
+    },
+    "isFree": false,
+    "priceMin": 850,
+    "priceMax": 850,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Biletix",
+        "url": "https://www.biletix.com/etkinlik-grup/5686592903/TURKIYE/tr/atakule-winter-garden",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kuzey-masali-kis-festivali-2026",
+    "city": "ankara",
+    "name": "Kuzey Masalı Kış Festivali",
+    "slug": "kuzey-masali-kis-festivali-2026",
+    "sources": [
+      {
+        "source": "kuzeymasaliankara",
+        "externalId": "bilet",
+        "url": "https://kuzeymasaliankara.com/bilet",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-09T12:00:00Z",
     "updatedAt": "2026-12-19T06:59:13.015Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Congresium’da on gün süren kış festivali: buz pateni pisti, ahşap evlerden kış çarşısı, çocuk alanları ve sahne gösterileri.",
+    "startsAt": "2026-12-19T11:00:00+03:00",
+    "endsAt": "2026-12-19T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T11:00:00+03:00",
+        "endsAt": "2026-12-18T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-19T11:00:00+03:00",
+        "endsAt": "2026-12-19T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-20T11:00:00+03:00",
+        "endsAt": "2026-12-20T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-21T11:00:00+03:00",
+        "endsAt": "2026-12-21T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-22T11:00:00+03:00",
+        "endsAt": "2026-12-22T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-23T11:00:00+03:00",
+        "endsAt": "2026-12-23T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-24T11:00:00+03:00",
+        "endsAt": "2026-12-24T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-25T11:00:00+03:00",
+        "endsAt": "2026-12-25T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-26T11:00:00+03:00",
+        "endsAt": "2026-12-26T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-27T11:00:00+03:00",
+        "endsAt": "2026-12-27T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "ATO Congresium",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9095,
+        "lng": 32.7865
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Kuzey Masalı",
+        "url": "https://kuzeymasaliankara.com/bilet",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ankara-kis-festivali-2026",
+    "city": "ankara",
+    "name": "Ankara Kış Festivali",
+    "slug": "ankara-kis-festivali-2026",
+    "sources": [
+      {
+        "source": "ankarakisfestivali",
+        "externalId": "ankara-kis-festivali-2026",
+        "url": "https://ankarakisfestivali.com/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:28:25.199Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Bilkent Center’da on gün kış festivali; her akşam 20.00’de konser var (Hey Douglas, Ozan Doğulu, Kadebostany ve diğerleri). 5 yaş ve altı ücretsiz.",
+    "startsAt": "2026-12-19T11:00:00+03:00",
+    "endsAt": "2026-12-19T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T11:00:00+03:00",
+        "endsAt": "2026-12-18T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-19T11:00:00+03:00",
+        "endsAt": "2026-12-19T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-20T11:00:00+03:00",
+        "endsAt": "2026-12-20T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-21T11:00:00+03:00",
+        "endsAt": "2026-12-21T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-22T11:00:00+03:00",
+        "endsAt": "2026-12-22T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-23T11:00:00+03:00",
+        "endsAt": "2026-12-23T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-24T11:00:00+03:00",
+        "endsAt": "2026-12-24T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-25T11:00:00+03:00",
+        "endsAt": "2026-12-25T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-26T11:00:00+03:00",
+        "endsAt": "2026-12-26T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-27T11:00:00+03:00",
+        "endsAt": "2026-12-27T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "Bilkent Center",
+      "district": "Çankaya",
+      "neighborhood": "bilkent",
+      "geo": {
+        "lat": 39.883997,
+        "lng": 32.758533
+      }
+    },
+    "isFree": false,
+    "priceMin": 750,
+    "priceMax": 750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Ankara Kış Festivali",
+        "url": "https://bilet.ankarakisfestivali.com/",
+        "soldOut": false
+      },
+      {
+        "provider": "Ankara Kış Festivali",
+        "url": "https://ankarakisfestivali.com/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "unite-aralik-market-2026",
+    "city": "ankara",
+    "name": "UNITE Aralık Market",
+    "slug": "unite-aralik-market-2026",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-aralik-market-2026",
+        "url": "https://uniteankara.com/program/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "uniteankara",
+        "externalId": "unite-aralik-market",
+        "url": "https://uniteankara.com/program/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:28:25.199Z",
+    "status": "active",
+    "tags": [
+      "yagmurlu-gun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Cinnah Caddesi’ndeki UNITE Ortak Mekan’da tasarım ve el işi pazarı. Giriş ücretsiz, pazartesi günleri kapalı.",
+    "startsAt": "2026-12-19T12:00:00+03:00",
+    "endsAt": "2026-12-19T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T12:00:00+03:00",
+        "endsAt": "2026-12-12T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-13T12:00:00+03:00",
+        "endsAt": "2026-12-13T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-15T12:00:00+03:00",
+        "endsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-16T12:00:00+03:00",
+        "endsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-17T12:00:00+03:00",
+        "endsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-18T12:00:00+03:00",
+        "endsAt": "2026-12-18T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-19T12:00:00+03:00",
+        "endsAt": "2026-12-19T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-20T12:00:00+03:00",
+        "endsAt": "2026-12-20T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-22T12:00:00+03:00",
+        "endsAt": "2026-12-22T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-23T12:00:00+03:00",
+        "endsAt": "2026-12-23T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-24T12:00:00+03:00",
+        "endsAt": "2026-12-24T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-25T12:00:00+03:00",
+        "endsAt": "2026-12-25T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-26T12:00:00+03:00",
+        "endsAt": "2026-12-26T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-27T12:00:00+03:00",
+        "endsAt": "2026-12-27T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-29T12:00:00+03:00",
+        "endsAt": "2026-12-29T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-30T12:00:00+03:00",
+        "endsAt": "2026-12-30T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": true,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://uniteankara.com/program/",
+        "soldOut": false
+      },
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/aralik-market/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "temel-fotograf-egitimi-unite-ortak-mekan-9e4a6f",
+    "city": "ankara",
+    "name": "Temel Fotoğraf Eğitimi",
+    "slug": "temel-fotograf-egitimi-unite-ortak-mekan-9e4a6f",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-temel-fotograf-egitimi-aralik-2026",
+        "url": "https://uniteankara.com/etkinlik/temel-fotograf-egitimi-aralik-2026/",
+        "fetchedAt": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T16:28:16.531Z",
+    "updatedAt": "2026-12-16T16:28:16.531Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -653,28 +1230,60 @@
     "verified": false,
     "kind": "event",
     "eventType": "atolye",
-    "startsAt": "2026-12-19T14:00:00+03:00",
+    "startsAt": "2026-12-19T13:00:00+03:00",
+    "endsAt": "2026-12-19T15:00:00+03:00",
     "sessions": [
       {
-        "startsAt": "2026-12-19T14:00:00+03:00",
+        "startsAt": "2026-12-14T19:00:00+03:00",
+        "endsAt": "2026-12-14T21:00:00+03:00",
         "soldOut": false,
-        "ticketUrls": [
-          "https://erimtanmuseum.org/tr/yeni-yil-temali-antik-comlekler"
-        ],
-        "lastSeen": "2026-12-19T06:59:13.015Z"
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-16T19:00:00+03:00",
+        "endsAt": "2026-12-16T21:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-19T13:00:00+03:00",
+        "endsAt": "2026-12-19T15:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-23T19:00:00+03:00",
+        "endsAt": "2026-12-23T21:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2027-01-09T13:00:00+03:00",
+        "endsAt": "2027-01-09T15:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
       }
     ],
     "venue": {
-      "name": "Erimtan Arkeoloji ve Sanat Müzesi",
-      "district": "Altındağ",
-      "neighborhood": "ulus"
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
     },
     "isFree": false,
+    "priceMin": 3300,
+    "priceMax": 3300,
     "currency": "TRY",
     "tickets": [
       {
-        "provider": "Erimtan Müzesi",
-        "url": "https://erimtanmuseum.org/tr/yeni-yil-temali-antik-comlekler",
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/temel-fotograf-egitimi-aralik-2026/",
+        "priceMin": 3300,
+        "priceMax": 3300,
         "soldOut": false
       }
     ]
@@ -1240,13 +1849,12 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "tek-basina",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "atolye",
     "startsAt": "2026-12-19T15:00:00+03:00",
     "sessions": [
       {
@@ -1329,6 +1937,170 @@
     ]
   },
   {
+    "id": "temel-karanlik-oda-egitimi-aralik-2026-unite-ortak-mekan-c99c0d",
+    "city": "ankara",
+    "name": "Temel Karanlık Oda Eğitimi — Aralık 2026",
+    "slug": "temel-karanlik-oda-egitimi-aralik-2026-unite-ortak-mekan-c99c0d",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-temel-karanlik-oda-egitimi-aralik-2026",
+        "url": "https://uniteankara.com/etkinlik/temel-karanlik-oda-egitimi-aralik-2026/",
+        "fetchedAt": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T16:28:16.531Z",
+    "updatedAt": "2026-12-16T16:28:16.531Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-19T16:00:00+03:00",
+    "endsAt": "2026-12-29T21:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-05T16:00:00+03:00",
+        "endsAt": "2026-12-05T19:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-08T18:30:00+03:00",
+        "endsAt": "2026-12-08T21:30:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-12T16:00:00+03:00",
+        "endsAt": "2026-12-12T19:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-15T18:30:00+03:00",
+        "endsAt": "2026-12-15T21:30:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-19T16:00:00+03:00",
+        "endsAt": "2026-12-19T19:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-22T18:30:00+03:00",
+        "endsAt": "2026-12-22T21:30:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-29T18:30:00+03:00",
+        "endsAt": "2026-12-29T21:30:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 4400,
+    "priceMax": 4400,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/temel-karanlik-oda-egitimi-aralik-2026/",
+        "priceMin": 4400,
+        "priceMax": 4400,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "fotograf-baski-uygulamasi-unite-ortak-mekan-22e67b",
+    "city": "ankara",
+    "name": "Fotoğraf Baskı Uygulaması",
+    "slug": "fotograf-baski-uygulamasi-unite-ortak-mekan-22e67b",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-fotograf-baski-uygulamasi",
+        "url": "https://uniteankara.com/etkinlik/fotograf-baski-uygulamasi/",
+        "fetchedAt": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T16:28:16.531Z",
+    "updatedAt": "2026-12-16T16:28:16.531Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-19T16:00:00+03:00",
+    "endsAt": "2026-12-26T18:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T16:00:00+03:00",
+        "endsAt": "2026-12-12T18:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-19T16:00:00+03:00",
+        "endsAt": "2026-12-19T18:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-26T16:00:00+03:00",
+        "endsAt": "2026-12-26T18:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 1100,
+    "priceMax": 1100,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/fotograf-baski-uygulamasi/",
+        "priceMin": 1100,
+        "priceMax": 1100,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "kucuk-kurbaga-cso-ada-ankara-949875",
     "city": "ankara",
     "name": "Küçük Kurbağa",
@@ -1346,13 +2118,11 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "aile-dostu"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "cocuk",
     "startsAt": "2026-12-19T17:00:00+03:00",
     "sessions": [
       {
@@ -1430,6 +2200,70 @@
       {
         "provider": "Institut français",
         "url": "https://www.ifturquie.org/etkinlik/sinema-soylesi-cache-sakli-michael-haneke/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "grinch-heykel-atolyesi-unite-ortak-mekan-850302",
+    "city": "ankara",
+    "name": "Grinch Heykel Atölyesi",
+    "slug": "grinch-heykel-atolyesi-unite-ortak-mekan-850302",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-grinch-heykel-atolyesi",
+        "url": "https://uniteankara.com/etkinlik/grinch-heykel-atolyesi/",
+        "fetchedAt": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T16:28:16.531Z",
+    "updatedAt": "2026-12-16T16:28:16.531Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-19T18:00:00+03:00",
+    "endsAt": "2026-12-19T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T18:00:00+03:00",
+        "endsAt": "2026-12-12T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-19T18:00:00+03:00",
+        "endsAt": "2026-12-19T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 850,
+    "priceMax": 850,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/grinch-heykel-atolyesi/",
+        "priceMin": 850,
+        "priceMax": 850,
         "soldOut": false
       }
     ]
@@ -1734,12 +2568,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2026-12-19T20:00:00+03:00",
     "sessions": [
       {
@@ -1886,13 +2719,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-19T21:00:00+03:00",
     "sessions": [
       {
@@ -2075,13 +2908,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-19T21:00:00+03:00",
     "sessions": [
       {
@@ -2449,13 +3282,11 @@
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "summary": "Hard techno sahnesinin tanınan isimlerinden birinin solo setiyle cumartesi gecesi.",
     "startsAt": "2026-12-19T23:00:00+03:00",
     "endsAt": "2026-12-20T02:00:00.000Z",
@@ -2687,13 +3518,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
       "date-uygun",
-      "misafir-icin"
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "tiyatro",
     "startsAt": "2026-12-20T13:00:00+03:00",
     "sessions": [
       {
@@ -2721,6 +3552,76 @@
       {
         "provider": "CSO Ada Ankara",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16054/16069/findikkiran-muzikali",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cyanotype-photogram-baski-unite-ortak-mekan-f5e6b9",
+    "city": "ankara",
+    "name": "Cyanotype Photogram Baskı",
+    "slug": "cyanotype-photogram-baski-unite-ortak-mekan-f5e6b9",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-cyanotype-photogram-baski",
+        "url": "https://uniteankara.com/etkinlik/cyanotype-photogram-baski/",
+        "fetchedAt": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T16:28:16.531Z",
+    "updatedAt": "2026-12-16T16:28:16.531Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-20T13:00:00+03:00",
+    "endsAt": "2026-12-27T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T13:00:00+03:00",
+        "endsAt": "2026-12-13T15:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-20T13:00:00+03:00",
+        "endsAt": "2026-12-20T15:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-27T13:00:00+03:00",
+        "endsAt": "2026-12-27T15:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 1650,
+    "priceMax": 1650,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/cyanotype-photogram-baski/",
+        "priceMin": 1650,
+        "priceMax": 1650,
         "soldOut": false
       }
     ]
@@ -2826,6 +3727,76 @@
       {
         "provider": "Erimtan Müzesi",
         "url": "https://erimtanmuseum.org/tr/kitap-lansmani-ve-soylesi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "linol-baski-atolyesi-unite-ortak-mekan-3efac1",
+    "city": "ankara",
+    "name": "Linol Baskı Atölyesi",
+    "slug": "linol-baski-atolyesi-unite-ortak-mekan-3efac1",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-linol-baski-atolyesi-aralik-2026",
+        "url": "https://uniteankara.com/etkinlik/linol-baski-atolyesi-aralik-2026/",
+        "fetchedAt": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T16:28:16.531Z",
+    "updatedAt": "2026-12-16T16:28:16.531Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-20T16:00:00+03:00",
+    "endsAt": "2026-12-27T18:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T16:00:00+03:00",
+        "endsAt": "2026-12-13T18:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-20T16:00:00+03:00",
+        "endsAt": "2026-12-20T18:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-27T16:00:00+03:00",
+        "endsAt": "2026-12-27T18:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 750,
+    "priceMax": 750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/linol-baski-atolyesi-aralik-2026/",
+        "priceMin": 750,
+        "priceMax": 750,
         "soldOut": false
       }
     ]
@@ -3405,6 +4376,92 @@
       {
         "provider": "Devlet Tiyatroları",
         "url": "https://devtiyatro.gov.tr/oyunlar/parla",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "findikkiran-ataturk-sanat-merkezi-d7b862",
+    "city": "ankara",
+    "name": "FINDIKKIRAN",
+    "slug": "findikkiran-ataturk-sanat-merkezi-d7b862",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-findikkiran-114-2026-12-17",
+        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "source": "operabale",
+        "externalId": "dob-findikkiran-114-2026-12-19",
+        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
+        "fetchedAt": "2026-12-19T06:59:13.015Z"
+      },
+      {
+        "source": "operabale",
+        "externalId": "dob-findikkiran-114-2026-12-21",
+        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
+        "fetchedAt": "2026-12-19T06:59:13.015Z"
+      },
+      {
+        "source": "operabale",
+        "externalId": "dob-findikkiran-114-2026-12-24",
+        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
+        "fetchedAt": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-19T06:59:13.015Z",
+    "updatedAt": "2026-12-19T06:59:13.015Z",
+    "status": "active",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "startsAt": "2026-12-21T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "startsAt": "2026-12-19T13:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-19T06:59:13.015Z"
+      },
+      {
+        "startsAt": "2026-12-21T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-19T06:59:13.015Z"
+      },
+      {
+        "startsAt": "2026-12-24T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "venue": {
+      "name": "Atatürk Sanat Merkezi",
+      "placeId": "ataturk-sanat-merkezi-7c9d51",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.908664,
+        "lng": 32.766953
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
         "soldOut": false
       }
     ]
@@ -4630,13 +5687,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-22T21:00:00+03:00",
     "sessions": [
       {
@@ -4693,11 +5750,12 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "misafir-icin"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "klasik-muzik",
     "startsAt": "2026-12-23T20:00:00+03:00",
     "sessions": [
       {
@@ -4939,12 +5997,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2026-12-23T17:30:00+00:00",
     "sessions": [
       {
@@ -5157,13 +6216,10 @@
     "lastSeen": "2026-12-19T06:59:13.015Z",
     "updatedAt": "2026-12-19T06:59:13.015Z",
     "status": "active",
-    "tags": [
-      "tek-basina",
-      "yagmurlu-gun"
-    ],
+    "tags": [],
     "verified": false,
     "kind": "event",
-    "eventType": "atolye",
+    "eventType": "festival",
     "startsAt": "2026-12-24T00:00:00+03:00",
     "endsAt": "2026-12-29T23:59:00+03:00",
     "allDay": true,
@@ -5215,13 +6271,10 @@
     "lastSeen": "2026-12-19T06:59:13.015Z",
     "updatedAt": "2026-12-19T06:59:13.015Z",
     "status": "active",
-    "tags": [
-      "tek-basina",
-      "yagmurlu-gun"
-    ],
+    "tags": [],
     "verified": false,
     "kind": "event",
-    "eventType": "atolye",
+    "eventType": "festival",
     "startsAt": "2026-12-24T00:00:00+03:00",
     "endsAt": "2026-12-29T23:59:00+03:00",
     "allDay": true,
@@ -5558,11 +6611,12 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "misafir-icin"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "klasik-muzik",
     "startsAt": "2026-12-24T20:00:00+03:00",
     "sessions": [
       {
@@ -5612,12 +6666,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2026-12-24T17:30:00+00:00",
     "sessions": [
       {
@@ -5775,13 +6830,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-24T21:00:00+03:00",
     "sessions": [
       {
@@ -5873,6 +6928,73 @@
     ]
   },
   {
+    "id": "capo-house-yilbasi-pazari-2026",
+    "city": "ankara",
+    "name": "Capo House Garden Yılbaşı Pazarı",
+    "slug": "capo-house-yilbasi-pazari-2026",
+    "sources": [
+      {
+        "source": "sonsoz-gazetesi",
+        "externalId": "capo-house-yilbasi-pazari-2026",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "capo-house-yilbasi-pazari-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:28:25.199Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Üç günlük bahçe pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-25T00:00:00+03:00",
+    "endsAt": "2026-12-27T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T00:00:00+03:00",
+        "endsAt": "2026-12-25T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-26T00:00:00+03:00",
+        "endsAt": "2026-12-26T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-27T00:00:00+03:00",
+        "endsAt": "2026-12-27T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "Capo House",
+      "district": "Çankaya"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "ozgur-turhan-yepyenisi-cankaya-sahne-ed77f7",
     "city": "ankara",
     "name": "Özgür Turhan - Yepyenisi",
@@ -5890,12 +7012,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2026-12-25T17:00:00+00:00",
     "sessions": [
       {
@@ -6368,12 +7491,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "tiyatro",
     "startsAt": "2026-12-25T18:00:00+00:00",
     "sessions": [
       {
@@ -6437,13 +7561,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-25T21:00:00+03:00",
     "sessions": [
       {
@@ -6599,13 +7723,10 @@
     "lastSeen": "2026-12-19T06:59:13.015Z",
     "updatedAt": "2026-12-19T06:59:13.015Z",
     "status": "active",
-    "tags": [
-      "canli-muzik",
-      "date-uygun"
-    ],
+    "tags": [],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "festival",
     "startsAt": "2026-12-25T20:00:00.000Z",
     "endsAt": "2026-12-26T02:00:00.000Z",
     "sessions": [
@@ -6643,6 +7764,69 @@
     ]
   },
   {
+    "id": "sheraton-yilbasi-pazari-2026",
+    "city": "ankara",
+    "name": "Sheraton Ankara Yılbaşı Pazarı",
+    "slug": "sheraton-yilbasi-pazari-2026",
+    "sources": [
+      {
+        "source": "sonsoz-gazetesi",
+        "externalId": "sheraton-yilbasi-pazari-2026",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "sheraton-yilbasi-pazari-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:28:25.199Z",
+    "status": "active",
+    "tags": [
+      "yagmurlu-gun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Otelde hafta sonu süren yılbaşı pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-26T00:00:00+03:00",
+    "endsAt": "2026-12-27T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T00:00:00+03:00",
+        "endsAt": "2026-12-26T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-27T00:00:00+03:00",
+        "endsAt": "2026-12-27T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "Sheraton Ankara",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "visnelik-christmas-market-odtu-md-visnelik-e92ccb",
     "city": "ankara",
     "name": "Vişnelik Christmas Market",
@@ -6660,13 +7844,11 @@
     "updatedAt": "2026-12-09T21:35:10.485Z",
     "status": "active",
     "tags": [
-      "ekonomik",
-      "canli-muzik",
-      "date-uygun"
+      "ekonomik"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "festival",
     "startsAt": "2026-12-26T06:00:00+00:00",
     "sessions": [
       {
@@ -6695,6 +7877,60 @@
     ]
   },
   {
+    "id": "moda-uzerine-yeniden-dusunmek-elif-ece-simer-unite-ortak-mekan-08abb8",
+    "city": "ankara",
+    "name": "Moda Üzerine Yeniden Düşünmek — Elif Ece Simer",
+    "slug": "moda-uzerine-yeniden-dusunmek-elif-ece-simer-unite-ortak-mekan-08abb8",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-moda-uzerine-yeniden-dusunmek-elif-ece-simer",
+        "url": "https://uniteankara.com/etkinlik/moda-uzerine-yeniden-dusunmek-elif-ece-simer/",
+        "fetchedAt": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T16:28:16.531Z",
+    "updatedAt": "2026-12-16T16:28:16.531Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-26T12:45:00+03:00",
+    "endsAt": "2026-12-26T14:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T12:45:00+03:00",
+        "endsAt": "2026-12-26T14:30:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/moda-uzerine-yeniden-dusunmek-elif-ece-simer/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "cocuklar-icin-muzik-ve-opera-cso-ada-ankara-mavi-salon-407048",
     "city": "ankara",
     "name": "ÇOCUKLAR İÇİN MÜZİK VE OPERA",
@@ -6718,14 +7954,11 @@
     "updatedAt": "2026-12-12T08:28:34.422Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin",
       "aile-dostu"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "opera-bale",
+    "eventType": "cocuk",
     "startsAt": "2026-12-26T13:00:00+03:00",
     "sessions": [
       {
@@ -6936,6 +8169,64 @@
     ]
   },
   {
+    "id": "gunce-kulubu-no-5-2027-vizyon-takvimi-unite-ortak-mekan-f3c9dc",
+    "city": "ankara",
+    "name": "Günce Kulübü No:5 / 2027 Vizyon Takvimi",
+    "slug": "gunce-kulubu-no-5-2027-vizyon-takvimi-unite-ortak-mekan-f3c9dc",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-gunce-kulubu-5-2027-vizyon-takvimi",
+        "url": "https://uniteankara.com/etkinlik/gunce-kulubu-5-2027-vizyon-takvimi/",
+        "fetchedAt": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T16:28:16.531Z",
+    "updatedAt": "2026-12-16T16:28:16.531Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-26T15:00:00+03:00",
+    "endsAt": "2026-12-26T17:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T15:00:00+03:00",
+        "endsAt": "2026-12-26T17:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 800,
+    "priceMax": 800,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/gunce-kulubu-5-2027-vizyon-takvimi/",
+        "priceMin": 800,
+        "priceMax": 800,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "interaktif-bilim-show-cso-ada-ankara-abfa41",
     "city": "ankara",
     "name": "İnteraktif Bilim Show",
@@ -6953,13 +8244,11 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "aile-dostu"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "cocuk",
     "startsAt": "2026-12-26T17:00:00+03:00",
     "sessions": [
       {
@@ -6987,6 +8276,64 @@
       {
         "provider": "CSO Ada Ankara",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16073/16088/interaktif-bilim-show",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "junk-journal-workshop-unite-ortak-mekan-50d943",
+    "city": "ankara",
+    "name": "Junk Journal Workshop",
+    "slug": "junk-journal-workshop-unite-ortak-mekan-50d943",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-junk-journal-workshop",
+        "url": "https://uniteankara.com/etkinlik/junk-journal-workshop/",
+        "fetchedAt": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T16:28:16.531Z",
+    "updatedAt": "2026-12-16T16:28:16.531Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-26T18:00:00+03:00",
+    "endsAt": "2026-12-26T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T18:00:00+03:00",
+        "endsAt": "2026-12-26T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 600,
+    "priceMax": 600,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/junk-journal-workshop/",
+        "priceMin": 600,
+        "priceMax": 600,
         "soldOut": false
       }
     ]
@@ -7235,13 +8582,11 @@
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "summary": "Konuk DJ ve yerel destek setleriyle yılın son cumartesisine denk gelen techno gecesi.",
     "startsAt": "2026-12-26T23:00:00+03:00",
     "endsAt": "2026-12-27T01:00:00.000Z",
@@ -7346,6 +8691,62 @@
     ]
   },
   {
+    "id": "crowne-plaza-winter-fest-2026",
+    "city": "ankara",
+    "name": "Crowne Plaza Ankara Winter Fest",
+    "slug": "crowne-plaza-winter-fest-2026",
+    "sources": [
+      {
+        "source": "sonsoz-gazetesi",
+        "externalId": "crowne-plaza-winter-fest-2026",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "crowne-plaza-winter-fest-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-16T16:28:25.199Z",
+    "status": "active",
+    "tags": [
+      "yagmurlu-gun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Otelde tek günlük kış şenliği. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-27T00:00:00+03:00",
+    "endsAt": "2026-12-27T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-12-27T00:00:00+03:00",
+        "endsAt": "2026-12-27T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "Crowne Plaza Ankara",
+      "district": "Yenimahalle"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "yeni-yil-karti-tasarimi-erimtan-arkeoloji-ve-sanat-muzesi-fca97a",
     "city": "ankara",
     "name": "Yeni Yıl Kartı Tasarımı",
@@ -7396,6 +8797,64 @@
     ]
   },
   {
+    "id": "evcil-hayvan-portresi-atolyesi-unite-ortak-mekan-8ba318",
+    "city": "ankara",
+    "name": "Evcil Hayvan Portresi Atölyesi",
+    "slug": "evcil-hayvan-portresi-atolyesi-unite-ortak-mekan-8ba318",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-evcil-hayvan-portresi-atolyesi",
+        "url": "https://uniteankara.com/etkinlik/evcil-hayvan-portresi-atolyesi/",
+        "fetchedAt": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T16:28:16.531Z",
+    "updatedAt": "2026-12-16T16:28:16.531Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-27T14:15:00+03:00",
+    "endsAt": "2026-12-27T15:45:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-27T14:15:00+03:00",
+        "endsAt": "2026-12-27T15:45:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 935,
+    "priceMax": 935,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/evcil-hayvan-portresi-atolyesi/",
+        "priceMin": 935,
+        "priceMax": 935,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "kiz-kiza-erken-yilbasi-if-performance-hall-tunus-acf03e",
     "city": "ankara",
     "name": "Kız Kıza: Erken Yılbaşı",
@@ -7413,13 +8872,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-27T21:00:00+03:00",
     "sessions": [
       {
@@ -7469,13 +8928,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-27T21:00:00+03:00",
     "sessions": [
       {
@@ -7723,13 +9182,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-28T21:00:00+03:00",
     "sessions": [
       {
@@ -8325,13 +9784,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-29T21:00:00+03:00",
     "sessions": [
       {
@@ -8554,12 +10013,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "dans",
+      "grup-uygun",
+      "gece-acik"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-31T20:00:00+03:00",
     "sessions": [
       {
@@ -8609,12 +10069,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "dans",
+      "grup-uygun",
+      "gece-acik"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2026-12-31T20:00:00+03:00",
     "sessions": [
       {
@@ -8667,13 +10128,11 @@
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "summary": "Melodik house ve indie elektronik setleriyle Kavaklıdere’de yeni yıla girilen kutlama gecesi.",
     "startsAt": "2026-12-31T21:00:00+03:00",
     "endsAt": "2027-01-01T02:00:00.000Z",
@@ -8828,13 +10287,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2027-01-01T21:00:00+03:00",
     "sessions": [
       {
@@ -8923,13 +10382,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2027-01-01T21:00:00+03:00",
     "sessions": [
       {
@@ -8980,12 +10439,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2027-01-02T19:00:00+03:00",
     "sessions": [
       {
@@ -9041,13 +10499,13 @@
     "updatedAt": "2026-12-19T06:59:13.015Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2027-01-02T18:00:00+00:00",
     "sessions": [
       {
@@ -9167,12 +10625,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2027-01-03T20:00:00+03:00",
     "sessions": [
       {
@@ -10438,13 +11895,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2027-01-08T21:00:00+03:00",
     "sessions": [
       {
@@ -10629,13 +12086,13 @@
     "updatedAt": "2026-12-19T06:59:13.015Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2027-01-08T22:30:00+03:00",
     "sessions": [
       {
@@ -10686,11 +12143,12 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "misafir-icin"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "klasik-muzik",
     "startsAt": "2027-01-09T20:00:00+03:00",
     "sessions": [
       {
@@ -11073,12 +12531,13 @@
     "updatedAt": "2026-12-09T20:39:40.417Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2027-01-10T17:30:00+00:00",
     "sessions": [
       {
@@ -11585,12 +13044,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "tiyatro",
     "startsAt": "2027-01-14T17:00:00+00:00",
     "sessions": [
       {
@@ -11639,12 +13099,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2027-01-14T17:30:00+00:00",
     "sessions": [
       {
@@ -11919,12 +13380,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "tiyatro",
     "startsAt": "2027-01-15T17:00:00+00:00",
     "sessions": [
       {
@@ -11993,13 +13455,11 @@
       "gece-acik",
       "dans",
       "alkollu",
-      "grup-uygun",
-      "canli-muzik",
-      "date-uygun"
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "summary": "Hard techno çizgisindeki konuk DJ ile ocak ayının ilk büyük kulüp gecelerinden biri.",
     "startsAt": "2027-01-15T22:00:00+03:00",
     "endsAt": "2027-01-16T02:00:00.000Z",
@@ -12350,12 +13810,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2027-01-17T20:00:00+03:00",
     "sessions": [
       {
@@ -12406,12 +13865,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2027-01-17T20:00:00+03:00",
     "sessions": [
       {
@@ -12573,12 +14031,13 @@
     "updatedAt": "2026-12-09T21:35:10.485Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "stand-up",
     "startsAt": "2027-01-19T17:30:00+00:00",
     "sessions": [
       {
@@ -13143,12 +14602,11 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
+      "date-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "klasik-muzik",
+    "eventType": "konser",
     "startsAt": "2027-01-24T20:00:00+03:00",
     "sessions": [
       {
@@ -13322,12 +14780,13 @@
     "updatedAt": "2026-12-09T20:39:40.417Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "tiyatro",
     "startsAt": "2027-01-25T18:00:00+00:00",
     "sessions": [
       {
@@ -13670,12 +15129,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "tiyatro",
     "startsAt": "2027-01-27T18:00:00+00:00",
     "sessions": [
       {
@@ -14000,12 +15460,13 @@
     "updatedAt": "2026-12-19T06:59:13.015Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "dans",
+      "grup-uygun",
+      "gece-acik"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2027-01-29T20:00:00.000Z",
     "endsAt": "2027-01-30T01:00:00.000Z",
     "sessions": [
@@ -14516,11 +15977,12 @@
     "status": "active",
     "tags": [
       "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "misafir-icin"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "opera-bale",
     "startsAt": "2027-02-04T17:30:00+00:00",
     "sessions": [
       {
@@ -15011,13 +16473,13 @@
     "updatedAt": "2026-12-10T01:09:03.275Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
+      "gece-acik",
+      "dans",
+      "grup-uygun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "parti",
     "startsAt": "2027-02-07T21:00:00+03:00",
     "sessions": [
       {
@@ -16013,12 +17475,13 @@
     "updatedAt": "2026-12-09T20:39:40.417Z",
     "status": "active",
     "tags": [
-      "canli-muzik",
-      "date-uygun"
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
     ],
     "verified": false,
     "kind": "event",
-    "eventType": "konser",
+    "eventType": "tiyatro",
     "startsAt": "2027-03-28T16:30:00+00:00",
     "sessions": [
       {

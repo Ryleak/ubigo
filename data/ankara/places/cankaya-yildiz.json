@@ -1,5 +1,329 @@
 [
   {
+    "id": "pizza-il-forno-yildiz",
+    "city": "ankara",
+    "name": "Pizza Il Forno",
+    "slug": "pizza-il-forno-yildiz",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "pizza-il-forno-yildiz",
+        "url": "https://www.google.com/maps/search/?api=1&query=Pizza%20Il%20Forno%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13112065755",
+        "url": "https://www.openstreetmap.org/node/13112065755",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "İtalyan"
+    ],
+    "summary": "Ankara’nın yerel el yapımı pizza zinciri; çıtır hamur, dengeli sos ve hızlı servis.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "720. Sokak No:2/B, Yıldızevler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87644,
+      "lng": 32.85927
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 11:30-23:00",
+    "score": 88,
+    "badges": [
+      "mahalle-favorisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizza%20Il%20Forno%20720.%20Sokak%20No%3A2%2FB%2C%20Y%C4%B1ld%C4%B1zevler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Pizza"
+      ],
+      "why": "yemek.com’un 2026 Ankara pizza seçkisinde yer alıyor.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "maromi-divan-yildiz",
+    "city": "ankara",
+    "name": "Maromi by Divan",
+    "slug": "maromi-divan-yildiz",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "maromi",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Sushi",
+      "Japon"
+    ],
+    "summary": "Divan otelinde modern Japon mutfağı ve sushi.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Yıldızevler, Jose Marti Cad. No:2, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87772,
+      "lng": 32.85872
+    },
+    "priceLevel": 4,
+    "score": 86,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Maromi%20by%20Divan%20Y%C4%B1ld%C4%B1zevler%2C%20Jose%20Marti%20Cad.%20No%3A2%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Spicy miso",
+        "Spicy tuna roll"
+      ],
+      "why": "Divan’ın Japon restoranı; suşiyi özel bir akşama yakıştıranlara.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "scallop-seafood-atakule",
+    "city": "ankara",
+    "name": "Scallop Seafood & Drinks",
+    "slug": "scallop-seafood-atakule",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "scallop",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "alkollu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık",
+      "Deniz Ürünleri",
+      "Meze"
+    ],
+    "summary": "Ege mezeleri ve kömürde balık.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Atakule Kule Vale Katı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88612,
+      "lng": 32.85618
+    },
+    "priceLevel": 3,
+    "score": 86,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Scallop%20Seafood%20%26%20Drinks%20Atakule%20Kule%20Vale%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Ceviche",
+        "Paella",
+        "İstiridye",
+        "Izgara balık"
+      ],
+      "why": "Atakule’de deniz ürünü; hafta içi öğle menüsü de var.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-balik-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "cumcuk-makarna-birlik",
+    "city": "ankara",
+    "name": "Cümcük Makarna & Restoran",
+    "slug": "cumcuk-makarna-birlik",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "cumcukmakarna",
+        "url": "https://www.instagram.com/cumcukmakarna/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DE2bC7wu36E:cumcuk-makarna-birlik",
+        "url": "https://www.instagram.com/p/DE2bC7wu36E/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DKxBbcYIt3k:cumcuk-makarna-birlik",
+        "url": "https://www.instagram.com/p/DKxBbcYIt3k/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:cumcuk-makarna-birlik",
+        "url": "https://www.openstreetmap.org/?mlat=39.87548&mlon=32.87525",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Mantı",
+      "Makarna",
+      "Kayseri Yağlaması"
+    ],
+    "summary": "Kadın işletmesi; kendi ürettiği taze makarna, mantı ve yağlama.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "435. Cadde No:49/A, Birlik Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87548,
+      "lng": 32.87525
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=C%C3%BCmc%C3%BCk%20Makarna%20%26%20Restoran%20435.%20Cadde%20No%3A49%2FA%2C%20Birlik%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/cumcukmakarna/"
+    },
+    "highlights": {
+      "dishes": [
+        "İskender mantı",
+        "İçli köfte",
+        "Taze makarna"
+      ],
+      "why": "Makarnasını kendi üreten kadın işletmesi; İskender usulü mantıyı deneyin.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/cumcukmakarna/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "lithops-botanic-coffee",
+    "city": "ankara",
+    "name": "Lithops Botanic Coffee",
+    "slug": "lithops-botanic-coffee",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:lithops-botanic-coffee",
+        "url": "https://www.openstreetmap.org/?mlat=39.8879&mlon=32.8568",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kahve:lithops-botanic-coffee",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvecileri",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Bitki Temalı Kafe",
+      "Tatlı"
+    ],
+    "summary": "Botanik Parkı’nın serasında, bitkilerin arasında kahve içmek için.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Botanik Parkı, Çankaya, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8879,
+      "lng": 32.8568
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Lithops%20Botanic%20Coffee%20Botanik%20Park%C4%B1%2C%20%C3%87ankaya%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kahve",
+        "Tatlılar"
+      ],
+      "why": "Botanik Parkı’nın serasında, bitkilerin arasında kahve içmek için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvecileri",
+      "date": "2026-10-15"
+    }
+  },
+  {
     "id": "nefis-bahce-cankaya-yildiz",
     "city": "ankara",
     "name": "Nefis Bahçe",
@@ -20,7 +344,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "bahce-teras",
@@ -45,7 +369,7 @@
       "lng": 32.87187
     },
     "priceLevel": 2,
-    "score": 96,
+    "score": 84,
     "badges": [
       "gizli-cevher",
       "topluluk-onerisi"
@@ -56,6 +380,370 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nefis%20Bah%C3%A7e%20Y%C4%B1ld%C4%B1z%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Serpme kahvaltı",
+        "Ev yapımı reçel",
+        "Sucuklu yumurta"
+      ],
+      "why": "Ağaçların altında semaver çayı; Eymir yürüyüşüyle birleştirmeye uygun.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
+    }
+  },
+  {
+    "id": "yorguns-cafe-yildiz",
+    "city": "ankara",
+    "name": "Yorgun’s Cafe",
+    "slug": "yorguns-cafe-yildiz",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "yorgunscafe",
+        "url": "https://www.instagram.com/yorgunscafe/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DGXuZT4OKoJ:yorguns-cafe-yildiz",
+        "url": "https://www.instagram.com/p/DGXuZT4OKoJ/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Db8iSlvMkES:yorguns-cafe-yildiz",
+        "url": "https://www.instagram.com/p/Db8iSlvMkES/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:yorguns-cafe-yildiz",
+        "url": "https://www.openstreetmap.org/?mlat=39.87098&mlon=32.86252",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Serpme Kahvaltı",
+      "Kumru"
+    ],
+    "summary": "Rezervasyonla çalışan kahvaltıcı; İzmir kumrusu ve salebi de var. Pazartesi günleri kapalı.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Tiflis Caddesi No:20/B, Sancak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87098,
+      "lng": 32.86252
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yorgun%E2%80%99s%20Cafe%20Tiflis%20Caddesi%20No%3A20%2FB%2C%20Sancak%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/yorgunscafe/"
+    },
+    "highlights": {
+      "dishes": [
+        "Kumru",
+        "Yöresel serpme kahvaltı",
+        "Sucuklu yumurta"
+      ],
+      "why": "Çay ve limonata sınırsız; kalabalık gidilecekse yer ayırtın.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "pecan-bakery-cankaya",
+    "city": "ankara",
+    "name": "Pecán Bakery",
+    "slug": "pecan-bakery-cankaya",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "pecanbakes",
+        "url": "https://www.instagram.com/pecanbakes/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Dbx9iVnMa1q:pecan-bakery-cankaya",
+        "url": "https://www.instagram.com/p/Dbx9iVnMa1q/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:pecan-bakery-cankaya",
+        "url": "https://www.openstreetmap.org/?mlat=39.89572&mlon=32.85983",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Fırın",
+      "Kahvaltı",
+      "Tatlı"
+    ],
+    "summary": "Günlük pişiren küçük fırın; French toast ve pişi kahvaltısı. Pazartesi günleri kapalı.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Galip Dede Sokak No:9/A, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89572,
+      "lng": 32.85983
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pec%C3%A1n%20Bakery%20Galip%20Dede%20Sokak%20No%3A9%2FA%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/pecanbakes/"
+    },
+    "highlights": {
+      "dishes": [
+        "French toast",
+        "Pişili kahvaltı",
+        "Sandviç"
+      ],
+      "why": "Her gün taze çıkan hamur işleri; pazartesi dışında 18.30’a kadar.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/Dbx9iVnMa1q/",
+      "date": "2026-08-08"
+    }
+  },
+  {
+    "id": "the-juicy-lucy-burger-yildiz",
+    "city": "ankara",
+    "name": "The Juicy Lucy Burger",
+    "slug": "the-juicy-lucy-burger-yildiz",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "thejuicylucyburger",
+        "url": "https://www.instagram.com/thejuicylucyburger/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DguxQe4sd6y:the-juicy-lucy-burger-yildiz",
+        "url": "https://www.instagram.com/p/DguxQe4sd6y/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:the-juicy-lucy-burger-yildiz",
+        "url": "https://www.openstreetmap.org/?mlat=39.87596&mlon=32.86069",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Burger"
+    ],
+    "summary": "Yıldız’da burgerci; Çukurambar 1424. Cadde’de de şubesi var.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Rabindranath Tagore Caddesi No:16/C, Yıldızevler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87596,
+      "lng": 32.86069
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=The%20Juicy%20Lucy%20Burger%20Rabindranath%20Tagore%20Caddesi%20No%3A16%2FC%2C%20Y%C4%B1ld%C4%B1zevler%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/thejuicylucyburger/"
+    },
+    "highlights": {
+      "dishes": [
+        "Juicy Lucy burger"
+      ],
+      "why": "Reklamsız bir burger sıralamasında Ankara’nın ilk onuna girdi.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DguxQe4sd6y/",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "fabien-bistronomy-atakule",
+    "city": "ankara",
+    "name": "Fabien Bistronomy",
+    "slug": "fabien-bistronomy-atakule",
+    "sources": [
+      {
+        "source": "yemek.com",
+        "externalId": "atakule-fabien",
+        "url": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "way/72079962#fabien-bistronomy-atakule",
+        "url": "https://www.openstreetmap.org/way/72079962",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "manzarali",
+      "romantik",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Bistro",
+      "Manzaralı Restoran"
+    ],
+    "summary": "Atakule’nin restoran katında şehir manzarasına bakan, bistronomi çizgisinde makarna ve et tabakları sunan şık bistro.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Atakule, Çankaya Cad. No:1, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88614,
+      "lng": 32.85614
+    },
+    "priceLevel": 4,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fabien%20Bistronomy%20Y%C4%B1ld%C4%B1z%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Tulum peynirli ravioli",
+        "Fesleğenli tortellini",
+        "Rokfor soslu bonfile",
+        "Köz patlıcan"
+      ],
+      "why": "Atakule’nin kulesinde, Ankara’ya bakarak uzun bir akşam yemeği.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "hound-coffee-eatery",
+    "city": "ankara",
+    "name": "Hound Coffee & Eatery",
+    "slug": "hound-coffee-eatery",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:hound-coffee-eatery",
+        "url": "https://www.openstreetmap.org/?mlat=39.87002&mlon=32.85776",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "isletme-profili",
+        "externalId": "kahve:hound-coffee-eatery",
+        "url": "https://www.instagram.com/hound_coffee/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve",
+      "Kahvaltı"
+    ],
+    "summary": "Kendi kavurduğu kahve, kahvaltı ve tatlı aynı yerde, gece yarısına kadar.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "702. Sokak No:5/B, Hilal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87002,
+      "lng": 32.85776
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 08:00-24:00",
+    "score": 80,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hound%20Coffee%20%26%20Eatery%20702.%20Sokak%20No%3A5%2FB%2C%20Hilal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/hound_coffee/"
+    },
+    "highlights": {
+      "dishes": [
+        "Taze kavrulmuş kahve",
+        "Kahvaltı",
+        "Tatlılar"
+      ],
+      "why": "Kendi kavurduğu kahve, kahvaltı ve tatlı aynı yerde, gece yarısına kadar.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/hound_coffee/",
+      "date": "2026-12-16"
     }
   },
   {
@@ -85,7 +773,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -111,7 +799,7 @@
       "lng": 32.87534
     },
     "priceLevel": 1,
-    "score": 93,
+    "score": 80,
     "badges": [
       "gizli-cevher",
       "topluluk-onerisi"
@@ -121,6 +809,71 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kayseri%20Tepsi%20Mant%C4%B1c%C4%B1s%C4%B1%20Birlik%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "kulealti-cankaya-yildiz",
+    "city": "ankara",
+    "name": "Kulealtı",
+    "slug": "kulealti-cankaya-yildiz",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:kulealti-cankaya-yildiz",
+        "url": "https://www.openstreetmap.org/?mlat=39.88618&mlon=32.8561",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DguIzGkDFAR:kulealti-cankaya-yildiz",
+        "url": "https://www.instagram.com/p/DguIzGkDFAR/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "manzarali",
+      "alkollu",
+      "grup-uygun",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Manzaralı Restoran"
+    ],
+    "summary": "Meyhane ve manzaralı restoran. Öne çıkanlar: mezeler.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Çankaya Caddesi No:1/B, Atakule Ankara Katı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88618,
+      "lng": 32.8561
+    },
+    "priceLevel": 3,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kulealt%C4%B1%20%C3%87ankaya%20Caddesi%20No%3A1%2FB%2C%20Atakule%20Ankara%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Mezeler"
+      ],
+      "why": "Atakule’de Ankara manzarasına karşı meze sofrası.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DguIzGkDFAR/",
+      "date": "2026-12-09"
     }
   },
   {
@@ -150,7 +903,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -175,7 +928,7 @@
       "lng": 32.85619
     },
     "priceLevel": 2,
-    "score": 93,
+    "score": 80,
     "badges": [
       "gizli-cevher",
       "topluluk-onerisi"
@@ -189,118 +942,243 @@
     }
   },
   {
-    "id": "fabien-bistronomy-atakule",
+    "id": "artsy-cankaya-yildiz",
     "city": "ankara",
-    "name": "Fabien Bistronomy",
-    "slug": "fabien-bistronomy-atakule",
+    "name": "Artsy",
+    "slug": "artsy-cankaya-yildiz",
     "sources": [
       {
-        "source": "yemek.com",
-        "externalId": "atakule-fabien",
-        "url": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
+        "source": "openstreetmap-bina",
+        "externalId": "konum:artsy-cankaya-yildiz",
+        "url": "https://www.openstreetmap.org/?mlat=39.88618&mlon=32.8561",
+        "fetchedAt": "2026-12-16T15:00:00Z"
       },
       {
-        "source": "openstreetmap-bina",
-        "externalId": "way/72079962#fabien-bistronomy-atakule",
-        "url": "https://www.openstreetmap.org/way/72079962",
-        "fetchedAt": "2026-12-09T15:00:00Z"
+        "source": "yemek-rehberi",
+        "externalId": "oka:artsy-cankaya-yildiz",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+        "fetchedAt": "2026-12-16T15:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "manzarali",
-      "romantik",
       "date-uygun"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Bistro",
-      "Manzaralı Restoran"
+      "Brasserie",
+      "Kahvaltı",
+      "Brunch"
     ],
-    "summary": "Atakule’nin restoran katında şehir manzarasına bakan, bistronomi çizgisinde makarna ve et tabakları sunan şık bistro.",
+    "summary": "Brasserie ve kahvaltı. Öne çıkanlar: eggs benedict, füme somonlu bagel, narenciyeli pavlova.",
     "district": "Çankaya",
     "neighborhood": "cankaya-yildiz",
     "neighborhoodLabel": "Yıldız",
-    "address": "Atakule, Çankaya Cad. No:1, Çankaya/Ankara",
+    "address": "Çankaya Caddesi No:1, Atakule Gastronom Katı, Çankaya Mahallesi, Çankaya/Ankara",
     "geo": {
-      "lat": 39.88614,
-      "lng": 32.85614
+      "lat": 39.88618,
+      "lng": 32.8561
     },
     "priceLevel": 4,
-    "score": 92,
+    "score": 78,
     "badges": [
-      "topluluk-onerisi"
+      "yeni"
     ],
-    "features": {
-      "alcohol": true
-    },
+    "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fabien%20Bistronomy%20Y%C4%B1ld%C4%B1z%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Artsy%20%C3%87ankaya%20Caddesi%20No%3A1%2C%20Atakule%20Gastronom%20Kat%C4%B1%2C%20%C3%87ankaya%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Eggs Benedict",
+        "Füme somonlu bagel",
+        "Narenciyeli pavlova"
+      ],
+      "why": "Ankara manzarasına karşı brunch; pazar günleri açık büfe.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+      "date": "2026-11-18"
     }
   },
   {
-    "id": "nakia-restaurant-atakule",
+    "id": "avsaroglu-pide-ve-kebap-cankaya-yildiz",
     "city": "ankara",
-    "name": "Nakia Restaurant",
-    "slug": "nakia-restaurant-atakule",
+    "name": "Avşaroğlu Pide ve Kebap",
+    "slug": "avsaroglu-pide-ve-kebap-cankaya-yildiz",
     "sources": [
       {
-        "source": "nakia.com.tr",
-        "externalId": "nakia-atakule",
-        "url": "https://nakia.com.tr/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:avsaroglu-pide-ve-kebap-cankaya-yildiz",
+        "url": "https://www.openstreetmap.org/?mlat=39.88023&mlon=32.88145",
+        "fetchedAt": "2026-12-16T15:00:00Z"
       },
       {
-        "source": "openstreetmap-bina",
-        "externalId": "way/72079962#nakia-restaurant-atakule",
-        "url": "https://www.openstreetmap.org/way/72079962",
-        "fetchedAt": "2026-12-09T15:00:00Z"
+        "source": "yemek-rehberi",
+        "externalId": "pde:avsaroglu-pide-ve-kebap-cankaya-yildiz",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T12:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
-      "manzarali",
-      "romantik",
-      "date-uygun",
-      "misafir-icin"
+      "ekonomik"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Manzaralı Restoran",
-      "Türk Mutfağı",
-      "Suşi"
+      "Pide",
+      "Döner"
     ],
-    "summary": "Atakule’nin tepesinde dönen platformda şehir manzarası eşliğinde Türk mutfağı ve suşi sunan özel gün restoranı.",
+    "summary": "Pide ve döner. Öne çıkanlar: pide, döner.",
     "district": "Çankaya",
     "neighborhood": "cankaya-yildiz",
     "neighborhoodLabel": "Yıldız",
-    "address": "Atakule, Çankaya Cad. No:1, Çankaya/Ankara",
+    "address": "Şehit Sadık Erişen Sokak No:5/12, Birlik Mahallesi, Çankaya/Ankara",
     "geo": {
-      "lat": 39.88614,
-      "lng": 32.85614
+      "lat": 39.88023,
+      "lng": 32.88145
     },
-    "priceLevel": 4,
-    "score": 92,
+    "priceLevel": 1,
+    "score": 78,
     "badges": [
-      "topluluk-onerisi"
+      "yeni"
     ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Av%C5%9Faro%C4%9Flu%20Pide%20ve%20Kebap%20%C5%9Eehit%20Sad%C4%B1k%20Eri%C5%9Fen%20Sokak%20No%3A5%2F12%2C%20Birlik%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Pide",
+        "Döner"
+      ],
+      "why": "Birlik’te öğlenleri dolan, hesaplı mahalle pidecisi.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+      "date": "2026-10-28"
+    }
+  },
+  {
+    "id": "cinemapink-365",
+    "city": "ankara",
+    "name": "Cinemapink 365 AVM",
+    "slug": "cinemapink-365",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "cinemapink-365",
+        "url": "https://www.cinemapinkbymaximum.com.tr/",
+        "fetchedAt": "2026-12-09T03:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T03:00:00Z",
+    "lastSeen": "2026-12-09T03:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "yagmurlu-gun",
+      "grup-uygun",
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "sight",
+    "category": "sinema",
+    "subcategories": [
+      "Sinema Salonu",
+      "9 Salon"
+    ],
+    "summary": "365 AVM içinde vizyon filmlerinin gösterildiği Cinemapink salonu.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "365 AVM, Birlik, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87562,
+      "lng": 32.86988
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [],
     "features": {
-      "alcohol": true
+      "parking": true,
+      "kids": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nakia%20Restaurant%20Y%C4%B1ld%C4%B1z%20Ankara",
-      "website": "https://nakia.com.tr/"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.875620,32.869880",
+      "website": "https://www.cinemapinkbymaximum.com.tr/"
+    }
+  },
+  {
+    "id": "hmbrgr-atakule-cankaya-yildiz",
+    "city": "ankara",
+    "name": "HMBRGR Atakule",
+    "slug": "hmbrgr-atakule-cankaya-yildiz",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:hmbrgr-atakule-cankaya-yildiz",
+        "url": "https://www.openstreetmap.org/?mlat=39.88618&mlon=32.8561",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "ata:hmbrgr-atakule-cankaya-yildiz",
+        "url": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Burger"
+    ],
+    "summary": "Burger. Öne çıkanlar: dana köfteli cheeseburger, kaburgalı cheddarlı burger, çıtır tavuk.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Çankaya Caddesi No:1, Atakule Gastronom Katı, Çankaya Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88618,
+      "lng": 32.8561
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=HMBRGR%20Atakule%20%C3%87ankaya%20Caddesi%20No%3A1%2C%20Atakule%20Gastronom%20Kat%C4%B1%2C%20%C3%87ankaya%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Dana köfteli cheeseburger",
+        "Kaburgalı cheddarlı burger",
+        "Çıtır tavuk"
+      ],
+      "why": "Çocuk menüsü de olan hızlı burger molası.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -336,7 +1214,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -363,7 +1241,7 @@
     },
     "priceLevel": 2,
     "openingHours": "Mo-Su 08:00-00:00",
-    "score": 91,
+    "score": 78,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -377,6 +1255,393 @@
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Jolt%20Coffee%20Y%C4%B1ld%C4%B1zevler%20Mahallesi%20Ankara",
       "website": "https://joltcoffee.com.tr/",
       "instagram": "https://www.instagram.com/joltyildizevler"
+    },
+    "highlights": {
+      "dishes": [
+        "Pişili kahvaltı",
+        "Avokadolu hellimli ekmek",
+        "Meyveli pankek"
+      ],
+      "why": "Kahveci ama kahvaltı menüsü geniş; arkadaş buluşmasına uygun.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-05"
+    }
+  },
+  {
+    "id": "melograno-handmade-chocolate-cankaya-yildiz",
+    "city": "ankara",
+    "name": "Melograno Handmade Chocolate",
+    "slug": "melograno-handmade-chocolate-cankaya-yildiz",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:melograno-handmade-chocolate-cankaya-yildiz",
+        "url": "https://www.openstreetmap.org/?mlat=39.87782&mlon=32.8562",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "cik:melograno-handmade-chocolate-cankaya-yildiz",
+        "url": "https://yemek.com/ankaranin-en-iyi-cikolatacilari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çikolatalı Tatlı"
+    ],
+    "summary": "Çikolatalı Tatlı. Öne çıkanlar: narenciye dolgulu çikolata, makaron.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Kişinev Caddesi No:5/A, Yıldızevler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87782,
+      "lng": 32.8562
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Melograno%20Handmade%20Chocolate%20Ki%C5%9Finev%20Caddesi%20No%3A5%2FA%2C%20Y%C4%B1ld%C4%B1zevler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Narenciye dolgulu çikolata",
+        "Makaron"
+      ],
+      "why": "Elde yapılmış küçük bir hediye kutusu almak için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-cikolatacilari/",
+      "date": "2026-10-27"
+    }
+  },
+  {
+    "id": "muse-2a7bf3",
+    "city": "ankara",
+    "name": "Muse Local Artisan",
+    "slug": "muse-2a7bf3",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4886017500",
+        "url": "https://www.openstreetmap.org/node/4886017500",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "oka:muse-2a7bf3",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Kruvasan"
+    ],
+    "summary": "Kahvaltı ve kruvasan. Öne çıkanlar: scrambled egg ve füme cheddar, muse special kahvaltı, lotus kremalı kruvasan.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "592. Sokak No:8/B, İlkbahar Mahallesi, Yıldız, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.865056,
+      "lng": 32.859497
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [],
+    "features": {
+      "outdoor": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Muse%20Local%20Artisan%20592.%20Sokak%20No%3A8%2FB%2C%20%C4%B0lkbahar%20Mahallesi%2C%20Y%C4%B1ld%C4%B1z%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Scrambled egg ve füme cheddar",
+        "Muse Special kahvaltı",
+        "Lotus kremalı kruvasan"
+      ],
+      "why": "Cumartesi sabahları canlı caz eşliğinde kahvaltı.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "sarnii-cankaya-yildiz",
+    "city": "ankara",
+    "name": "Sarnii",
+    "slug": "sarnii-cankaya-yildiz",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:sarnii-cankaya-yildiz",
+        "url": "https://www.openstreetmap.org/?mlat=39.88516&mlon=32.88064",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "opa:sarnii-cankaya-yildiz",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-pastaneleri",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Fırın",
+      "Kruvasan",
+      "Pastane"
+    ],
+    "summary": "Fırın ve kruvasan. Öne çıkanlar: fıstıklı roll, kruvasan.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "467. Sokak No:13/C, Birlik Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88516,
+      "lng": 32.88064
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sarnii%20467.%20Sokak%20No%3A13%2FC%2C%20Birlik%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Fıstıklı roll",
+        "Kruvasan"
+      ],
+      "why": "Yeni nesil fırın; hafta sonu alıp çıkmak için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-pastaneleri",
+      "date": "2026-11-17"
+    }
+  },
+  {
+    "id": "timboo-cafe-atakule-cankaya-yildiz",
+    "city": "ankara",
+    "name": "Timboo Cafe Atakule",
+    "slug": "timboo-cafe-atakule-cankaya-yildiz",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:timboo-cafe-atakule-cankaya-yildiz",
+        "url": "https://www.openstreetmap.org/?mlat=39.88618&mlon=32.8561",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "ata:timboo-cafe-atakule-cankaya-yildiz",
+        "url": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "manzarali",
+      "bahce-teras"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Dünya Mutfağı",
+      "Burger",
+      "Kafe"
+    ],
+    "summary": "Dünya Mutfağı ve burger. Öne çıkanlar: lunapark tabağı, Meksika usulü burger, taze makarna.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Çankaya Caddesi No:1/29, Atakule AVM, Çankaya Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88618,
+      "lng": 32.8561
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Timboo%20Cafe%20Atakule%20%C3%87ankaya%20Caddesi%20No%3A1%2F29%2C%20Atakule%20AVM%2C%20%C3%87ankaya%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Lunapark tabağı",
+        "Meksika usulü burger",
+        "Taze makarna"
+      ],
+      "why": "Herkesin farklı şey istediği kalabalık gruplar için, terası manzaralı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "vakko-latelier-atakule-cankaya-yildiz",
+    "city": "ankara",
+    "name": "Vakko L’Atelier Atakule",
+    "slug": "vakko-latelier-atakule-cankaya-yildiz",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:vakko-latelier-atakule-cankaya-yildiz",
+        "url": "https://www.openstreetmap.org/?mlat=39.88618&mlon=32.8561",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "ata:vakko-latelier-atakule-cankaya-yildiz",
+        "url": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pastane",
+      "Çikolatalı Tatlı",
+      "Kahve"
+    ],
+    "summary": "Pastane ve çikolatalı tatlı. Öne çıkanlar: makaron, çikolatalı pasta, dondurma.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Çankaya Caddesi No:1, Atakule AVM, Çankaya Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88618,
+      "lng": 32.8561
+    },
+    "priceLevel": 4,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vakko%20L%E2%80%99Atelier%20Atakule%20%C3%87ankaya%20Caddesi%20No%3A1%2C%20Atakule%20AVM%2C%20%C3%87ankaya%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Makaron",
+        "Çikolatalı pasta",
+        "Dondurma"
+      ],
+      "why": "Özenli bir kahve ve tatlı buluşması için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "yuzu-gelato-atakule-cankaya-yildiz",
+    "city": "ankara",
+    "name": "Yuzu Gelato Atakule",
+    "slug": "yuzu-gelato-atakule-cankaya-yildiz",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:yuzu-gelato-atakule-cankaya-yildiz",
+        "url": "https://www.openstreetmap.org/?mlat=39.88618&mlon=32.8561",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "ata:yuzu-gelato-atakule-cankaya-yildiz",
+        "url": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Dondurma",
+      "Tatlı"
+    ],
+    "summary": "Dondurma ve tatlı. Öne çıkanlar: vişneli çikolatalı dondurma, portakallı mascarponeli dondurma, tuzlu karamelli dondurma.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Çankaya Caddesi No:1, Atakule Botanik Katı, Çankaya Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88618,
+      "lng": 32.8561
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yuzu%20Gelato%20Atakule%20%C3%87ankaya%20Caddesi%20No%3A1%2C%20Atakule%20Botanik%20Kat%C4%B1%2C%20%C3%87ankaya%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Vişneli çikolatalı dondurma",
+        "Portakallı mascarponeli dondurma",
+        "Tuzlu karamelli dondurma"
+      ],
+      "why": "Alışılmadık eşleşmeler; alıp Botanik Parkı’na inmek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/atakulenin-en-iyi-mekanlari/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -406,7 +1671,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -429,7 +1694,7 @@
       "lng": 32.86211
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -467,7 +1732,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -494,7 +1759,7 @@
       "lng": 32.85701
     },
     "priceLevel": 3,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -503,6 +1768,15 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fige%20%C3%87ankaya%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Restoran mutfağı"
+      ],
+      "why": "İncili Gastronomi Rehberi 2027’de yer alıyor.",
+      "sourceName": "Ankara Gibisi Yok",
+      "sourceUrl": "https://www.ankaragibisiyok.com/incili-gastronomi-rehberi-2027-ankara/",
+      "date": "2026-11-29"
     }
   },
   {
@@ -532,7 +1806,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -557,7 +1831,7 @@
       "lng": 32.85627
     },
     "priceLevel": 3,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -567,57 +1841,6 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gelidonya%20Feneri%20%C3%87ankaya%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "cinemapink-365",
-    "city": "ankara",
-    "name": "Cinemapink 365 AVM",
-    "slug": "cinemapink-365",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "cinemapink-365",
-        "url": "https://www.cinemapinkbymaximum.com.tr/",
-        "fetchedAt": "2026-12-09T03:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T03:00:00Z",
-    "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "yagmurlu-gun",
-      "grup-uygun",
-      "aile-dostu"
-    ],
-    "verified": true,
-    "kind": "sight",
-    "category": "sinema",
-    "subcategories": [
-      "Sinema Salonu",
-      "9 Salon"
-    ],
-    "summary": "365 AVM içinde vizyon filmlerinin gösterildiği Cinemapink salonu.",
-    "district": "Çankaya",
-    "neighborhood": "cankaya-yildiz",
-    "neighborhoodLabel": "Yıldız",
-    "address": "365 AVM, Birlik, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.87562,
-      "lng": 32.86988
-    },
-    "priceLevel": 2,
-    "score": 78,
-    "badges": [],
-    "features": {
-      "parking": true,
-      "kids": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.875620,32.869880",
-      "website": "https://www.cinemapinkbymaximum.com.tr/"
     }
   }
 ]

@@ -1,59 +1,76 @@
 [
   {
-    "id": "f451-brew-kennedy",
+    "id": "afitap-meyhane-tunus-tunus-bestekar",
     "city": "ankara",
-    "name": "F451 Brew",
-    "slug": "f451-brew-kennedy",
+    "name": "Afitap Meyhane Tunus",
+    "slug": "afitap-meyhane-tunus-tunus-bestekar",
     "sources": [
       {
-        "source": "openstreetmap",
-        "externalId": "node/6320313885",
-        "url": "https://www.openstreetmap.org/node/6320313885",
-        "fetchedAt": "2026-12-09T09:00:00Z"
+        "source": "forum-eksisozluk",
+        "externalId": "e-mey",
+        "url": "https://eksisozluk.com/ankaranin-en-iyi-meyhaneleri--5321467",
+        "fetchedAt": "2026-12-09T15:00:00Z"
       },
       {
-        "source": "osm-overpass",
-        "externalId": "node/6320313885",
-        "url": "https://www.openstreetmap.org/node/6320313885",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "source": "blog-listesi",
+        "externalId": "o-mey",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "afitap-meyhane-tunus",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/afitap-meyhane-tunus",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
-      "tek-basina",
-      "alkolsuz",
+      "alkollu",
+      "date-uygun",
       "grup-uygun"
     ],
     "verified": true,
     "kind": "place",
-    "category": "kahve",
+    "category": "gece-hayati",
     "subcategories": [
-      "3. Dalga Kahve",
-      "Demleme Bar"
+      "Meyhane",
+      "Meze"
     ],
-    "summary": "AeroPress, Chemex ve sifon gibi demleme yöntemlerine odaklanan, al-götür de yapan küçük bir kahve barı.",
+    "summary": "Tunus Caddesi’nde yaratıcı mezeleriyle, rezervasyonsuz yer bulmanın zor olduğu çok konuşulan meyhane.",
     "district": "Çankaya",
     "neighborhood": "tunus-bestekar",
     "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Kennedy Cad. No:31/C, Kavaklıdere, Çankaya/Ankara",
+    "address": "Tunus Caddesi No:63/B, Çankaya/Ankara",
     "geo": {
-      "lat": 39.90928,
-      "lng": 32.86082
+      "lat": 39.9076,
+      "lng": 32.85897
     },
-    "priceLevel": 2,
-    "score": 94,
+    "priceLevel": 3,
+    "score": 96,
     "badges": [
+      "michelin",
       "topluluk-onerisi"
     ],
     "features": {
-      "wifi": true,
-      "workFriendly": true
+      "alcohol": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=F451%20Brew%20Tunus%20%2F%20Bestekar%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Afitap%20Meyhane%20Tunus%20Tunus%20Caddesi%20No%3A63%2FB%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Soğan dolması",
+        "Kuzu pirzola",
+        "Marine balık"
+      ],
+      "why": "Michelin’in Bib Gourmand verdiği modern meyhane.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
     }
   },
   {
@@ -77,7 +94,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -117,312 +134,6 @@
     }
   },
   {
-    "id": "junk-vegan-tunus",
-    "city": "ankara",
-    "name": "Junk Vegan",
-    "slug": "junk-vegan-tunus",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/11203817921",
-        "url": "https://www.openstreetmap.org/node/11203817921",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/11203817921",
-        "url": "https://www.openstreetmap.org/node/11203817921",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "alkolsuz",
-      "tek-basina",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Vegan",
-      "Burger",
-      "Kahvaltı"
-    ],
-    "summary": "Tamamen bitkisel menüsünde vegan burger, börek ve kahvaltı tabakları sunan Tunus Caddesi restoranı.",
-    "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Tunus Cad. No:49, Remzi Oğuz Arık, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90864,
-      "lng": 32.85845
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:45-22:30",
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Junk%20Vegan%20Tunus%20%2F%20Bestekar%20Ankara"
-    }
-  },
-  {
-    "id": "kakule-kahve-kizilirmak",
-    "city": "ankara",
-    "name": "Kakule Kahve",
-    "slug": "kakule-kahve-kizilirmak",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/5606738321",
-        "url": "https://www.openstreetmap.org/node/5606738321",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/5606738321",
-        "url": "https://www.openstreetmap.org/node/5606738321",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "sessiz-calisma",
-      "tek-basina",
-      "alkolsuz",
-      "bahce-teras",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "3. Dalga Kahve",
-      "Ev Yapımı Tatlı"
-    ],
-    "summary": "Nitelikli kahve ve ev yapımı tatlılar; kitap ya da dergi eşliğinde oyalanmaya uygun rahat bir köşe.",
-    "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Kızılırmak Cad. No:17, Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91489,
-      "lng": 32.85798
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 09:00-22:30",
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "outdoor": true,
-      "wifi": true,
-      "workFriendly": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kakule%20Kahve%20Tunus%20%2F%20Bestekar%20Ankara"
-    }
-  },
-  {
-    "id": "ara-sokak-pub-vegan-tas-firin-tunus-bestekar",
-    "city": "ankara",
-    "name": "Ara Sokak Pub & Vegan Taş Fırın",
-    "slug": "ara-sokak-pub-vegan-tas-firin-tunus-bestekar",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-yilbasi#ara-sokak-pub-vegan-tas-firin-tunus-bestekar",
-        "url": "https://yemek.com/ankara-yilbasi-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/13238834901",
-        "url": "https://www.openstreetmap.org/node/13238834901",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/13238834901",
-        "url": "https://www.openstreetmap.org/node/13238834901",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "gizli-cevher"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Pub",
-      "Vegan"
-    ],
-    "summary": "Esat’ta pub atmosferini vegan taş fırın lezzetleriyle birleştiren mekan.",
-    "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Esat Caddesi No:52, Kavaklıdere Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91071,
-      "lng": 32.86057
-    },
-    "priceLevel": 2,
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ara%20Sokak%20Pub%20%26%20Vegan%20Ta%C5%9F%20F%C4%B1r%C4%B1n%20Kavakl%C4%B1dere%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "retrox-pub-tunus-bestekar",
-    "city": "ankara",
-    "name": "Retrox Pub",
-    "slug": "retrox-pub-tunus-bestekar",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-bar#retrox-pub-tunus-bestekar",
-        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/6821713268",
-        "url": "https://www.openstreetmap.org/node/6821713268",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/6821713268",
-        "url": "https://www.openstreetmap.org/node/6821713268",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "gizli-cevher",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Bar",
-      "Rock"
-    ],
-    "summary": "Tunus Caddesi’nin başında bazı müdavimlerin efsane saydığı bar.",
-    "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Tunus Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90825,
-      "lng": 32.85864
-    },
-    "priceLevel": 2,
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Retrox%20Pub%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "mujgan-bestekar",
-    "city": "ankara",
-    "name": "Müjgan Bestekar",
-    "slug": "mujgan-bestekar",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/10882105305",
-        "url": "https://www.openstreetmap.org/node/10882105305",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/10882105305",
-        "url": "https://www.openstreetmap.org/node/10882105305",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "gece-acik",
-      "grup-uygun",
-      "alkollu",
-      "canli-muzik",
-      "dans"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Pub",
-      "Gece Kulübü",
-      "Canlı Müzik",
-      "Karaoke"
-    ],
-    "summary": "Bestekar’da gündüz pub; akşam konser, karaoke ve DJ gecelerinin kulübü (Kulüp Müjgan).",
-    "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Bestekar Cad. No:38/A, Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90964,
-      "lng": 32.8586
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 11:00-04:00",
-    "score": 92,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=M%C3%BCjgan%20Bestekar%20Tunus%20%2F%20Bestekar%20Ankara",
-      "instagram": "https://www.instagram.com/kulupmujgan"
-    }
-  },
-  {
     "id": "pixel-ankara-teras-club",
     "city": "ankara",
     "name": "Pixel Ankara & Teras",
@@ -437,7 +148,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "dans",
@@ -481,60 +192,6 @@
     }
   },
   {
-    "id": "6-45-kk-ankara",
-    "city": "ankara",
-    "name": "6:45 Kaybedenler Kulübü",
-    "slug": "6-45-kk-ankara",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "6-45-kk-ankara",
-        "url": "https://www.google.com/maps/search/?api=1&query=6%3A45%20Kaybedenler%20Kul%C3%BCb%C3%BC%20Tunus%20%2F%20Bestekar%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "canli-muzik",
-      "grup-uygun",
-      "gece-acik",
-      "alkollu"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Canlı Müzik",
-      "Bar",
-      "Alternatif"
-    ],
-    "summary": "Tunus’ta canlı gruplar, DJ performansları ve sabaha yakın süren Ankara gece enerjisi.",
-    "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Tunus Cad. Kavaklıdere, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9096,
-      "lng": 32.8591
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 19:00-04:00",
-    "score": 91,
-    "badges": [
-      "editor-secimi"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=6%3A45%20Kaybedenler%20Kul%C3%BCb%C3%BC%20Tunus%20%2F%20Bestekar%20Ankara"
-    }
-  },
-  {
     "id": "alamut-cocktail-bar-latin-sali",
     "city": "ankara",
     "name": "Alamut Cocktail Bar (Salı Latin Dans)",
@@ -549,7 +206,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "dans",
@@ -591,182 +248,63 @@
     }
   },
   {
-    "id": "kebap-49-tunus-bestekar",
+    "id": "last-penny-pub-tunali",
     "city": "ankara",
-    "name": "Kebap 49",
-    "slug": "kebap-49-tunus-bestekar",
+    "name": "Last Penny Büklüm",
+    "slug": "last-penny-pub-tunali",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "y-lezzet#kebap-49-tunus-bestekar",
-        "url": "https://yemek.com/ankara-lezzetleri/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "o-rest#kebap-49-tunus-bestekar",
-        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/1706183095",
-        "url": "https://www.openstreetmap.org/node/1706183095",
-        "fetchedAt": "2026-12-09T09:00:00Z"
+        "source": "ubigo-curated",
+        "externalId": "last-penny-pub-tunali",
+        "url": "https://www.google.com/maps/search/?api=1&query=Last%20Penny%20Pub%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
       },
       {
         "source": "osm-overpass",
-        "externalId": "node/1706183095",
-        "url": "https://www.openstreetmap.org/node/1706183095",
+        "externalId": "node/7212639285",
+        "url": "https://www.openstreetmap.org/node/7212639285",
         "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "grup-uygun",
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Pide",
-      "Kebap"
-    ],
-    "summary": "Bestekar ile Bülten’in köşesinde, kuşaklardır pidesiyle anılan Tunalı klasiği.",
-    "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Bülten Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9074,
-      "lng": 32.86007
-    },
-    "priceLevel": 2,
-    "score": 91,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kebap%2049%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "afitap-meyhane-tunus-tunus-bestekar",
-    "city": "ankara",
-    "name": "Afitap Meyhane Tunus",
-    "slug": "afitap-meyhane-tunus-tunus-bestekar",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-mey",
-        "url": "https://eksisozluk.com/ankaranin-en-iyi-meyhaneleri--5321467",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "o-mey",
-        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
       "date-uygun",
-      "grup-uygun"
+      "alkollu",
+      "gece-acik"
     ],
     "verified": true,
     "kind": "place",
     "category": "gece-hayati",
     "subcategories": [
-      "Meyhane",
-      "Meze"
+      "Pub & Bira",
+      "Bistro"
     ],
-    "summary": "Tunus Caddesi’nde yaratıcı mezeleriyle, rezervasyonsuz yer bulmanın zor olduğu çok konuşulan meyhane.",
+    "summary": "Geniş fıçı ve craft bira seçkisi, rahat ahşap atmosfer ve arkadaş grubu buluşma klasiği.",
     "district": "Çankaya",
     "neighborhood": "tunus-bestekar",
     "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Tunus Caddesi No:63, Çankaya/Ankara",
+    "address": "Tunus / Bestekar, Çankaya/Ankara",
     "geo": {
-      "lat": 39.90789,
-      "lng": 32.85802
-    },
-    "priceLevel": 3,
-    "score": 90,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Afitap%20Meyhane%20Tunus%20Tunus%20%2F%20Bestekar%20Ankara"
-    }
-  },
-  {
-    "id": "meshur-aspava-esat",
-    "city": "ankara",
-    "name": "Meşhur Yıldız Aspava",
-    "slug": "meshur-aspava-esat",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "meshur-aspava-esat",
-        "url": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20Y%C4%B1ld%C4%B1z%20Aspava%20Tunus%20%2F%20Bestekar%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "gece-acik",
-      "misafir-icin",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Aspava",
-      "Döner",
-      "Gece Açık"
-    ],
-    "summary": "SSK dürüm, sınırsız ikram mezeleri, irmik helvası ve semaver çayıyla Ankara ritüeli.",
-    "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Küçükesat Cad. Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9125,
-      "lng": 32.8632
+      "lat": 39.909491,
+      "lng": 32.859846
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 00:00-24:00",
+    "openingHours": "Mo-Su 14:00-02:00",
     "score": 90,
     "badges": [
-      "editor-secimi",
       "mahalle-favorisi"
     ],
     "features": {
-      "alcohol": false,
+      "outdoor": true,
+      "alcohol": true,
       "lateNight": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20Y%C4%B1ld%C4%B1z%20Aspava%20Tunus%20%2F%20Bestekar%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Last%20Penny%20B%C3%BCkl%C3%BCm%20Tunus%20%2F%20Bestekar%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -784,8 +322,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "closed",
     "tags": [
       "date-uygun",
       "romantik",
@@ -822,56 +360,64 @@
     }
   },
   {
-    "id": "gulcimen-aspava-esat",
+    "id": "vegan-dukkan-kizilay",
     "city": "ankara",
-    "name": "Gülçimen Aspava",
-    "slug": "gulcimen-aspava-esat",
+    "name": "Veganka",
+    "slug": "vegan-dukkan-kizilay",
     "sources": [
       {
         "source": "ubigo-curated",
-        "externalId": "gulcimen-aspava-esat",
-        "url": "https://www.google.com/maps/search/?api=1&query=G%C3%BCl%C3%A7imen%20Aspava%20Tunus%20%2F%20Bestekar%20Ankara",
+        "externalId": "vegan-dukkan-kizilay",
+        "url": "https://www.google.com/maps/search/?api=1&query=Veganka%20Mutfak%20K%C4%B1z%C4%B1lay%20Ankara",
         "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/6821713284",
+        "url": "https://www.openstreetmap.org/node/6821713284",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
-      "grup-uygun",
-      "gece-acik",
-      "alkolsuz"
+      "ekonomik",
+      "tek-basina",
+      "alkolsuz",
+      "evcil-hayvan"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Aspava",
-      "Kebap",
-      "Gece Açık"
+      "Vegan",
+      "Vejetaryen",
+      "Ev Yemeği"
     ],
-    "summary": "Gece yarısı sonrası bile sıcak soslu dürüm, patates ve salata şöleni.",
+    "summary": "Tamamen bitkisel yemekler yapan vegan mutfak.",
     "district": "Çankaya",
     "neighborhood": "tunus-bestekar",
     "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Esat Cad. Küçükesat, Çankaya/Ankara",
+    "address": "Tunus / Bestekar, Çankaya/Ankara",
     "geo": {
-      "lat": 39.9121,
-      "lng": 32.8639
+      "lat": 39.910768,
+      "lng": 32.85841
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 00:00-24:00",
+    "openingHours": "Mo-Su 11:30-21:30",
     "score": 89,
     "badges": [
-      "mahalle-favorisi"
+      "gizli-cevher",
+      "editor-secimi"
     ],
     "features": {
-      "alcohol": false,
-      "lateNight": true
+      "pets": true,
+      "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%BCl%C3%A7imen%20Aspava%20Tunus%20%2F%20Bestekar%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Veganka%20Tunus%20%2F%20Bestekar%2C%20%C3%87ankaya%2FAnkara"
     }
   },
   {
@@ -889,7 +435,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -942,180 +488,398 @@
     ]
   },
   {
-    "id": "nico-la-pizza-tunus-bestekar",
+    "id": "bonapple-bestekar",
     "city": "ankara",
-    "name": "Nico La Pizza",
-    "slug": "nico-la-pizza-tunus-bestekar",
+    "name": "Bonapple Bakery",
+    "slug": "bonapple-bestekar",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "y-pizza#nico-la-pizza-tunus-bestekar",
-        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
+        "source": "isletme-profili",
+        "externalId": "bonapplebakery",
+        "url": "https://www.instagram.com/bonapplebakery/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
       },
       {
-        "source": "openstreetmap",
-        "externalId": "node/12759651880",
-        "url": "https://www.openstreetmap.org/node/12759651880",
-        "fetchedAt": "2026-12-09T09:00:00Z"
+        "source": "instagram-listesi",
+        "externalId": "DYy-93Rs-5K:bonapple-bestekar",
+        "url": "https://www.instagram.com/p/DYy-93Rs-5K/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
       },
       {
-        "source": "osm-overpass",
-        "externalId": "node/12759651880",
-        "url": "https://www.openstreetmap.org/node/12759651880",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:bonapple-bestekar",
+        "url": "https://www.openstreetmap.org/?mlat=39.9093&mlon=32.859",
+        "fetchedAt": "2026-12-16T09:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "tek-basina",
-      "ekonomik",
-      "grup-uygun"
+      "alkolsuz"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Pizza"
+      "Fırın",
+      "Tatlı"
     ],
-    "summary": "Tunalı’da ince hamur pizzalarıyla küçük pizzacı.",
+    "summary": "Bestekar’da strudel, donut, tart ve turta.",
     "district": "Çankaya",
     "neighborhood": "tunus-bestekar",
     "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Büklüm Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "address": "Bestekar Caddesi No:39/A, Kavaklıdere, Çankaya/Ankara",
     "geo": {
-      "lat": 39.90789,
-      "lng": 32.86122
+      "lat": 39.9093,
+      "lng": 32.859
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 82,
     "badges": [
-      "topluluk-onerisi"
+      "topluluk-onerisi",
+      "yeni"
     ],
     "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nico%20La%20Pizza%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bonapple%20Bakery%20Bestekar%20Caddesi%20No%3A39%2FA%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/bonapplebakery/"
+    },
+    "highlights": {
+      "dishes": [
+        "Limonlu mereng",
+        "Muzlu karamelli tart"
+      ],
+      "why": "Tatlı paylaşmalık buluşmalara; limonlu merengi imzası.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-pastaneleri/",
+      "date": "2026-11-19"
     }
   },
   {
-    "id": "pizzaci-altan-tunus-bestekar",
+    "id": "f451-brew-kennedy",
     "city": "ankara",
-    "name": "Pizzacı Altan",
-    "slug": "pizzaci-altan-tunus-bestekar",
+    "name": "F451 Brew",
+    "slug": "f451-brew-kennedy",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "y-pizza#pizzaci-altan-tunus-bestekar",
-        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
         "source": "openstreetmap",
-        "externalId": "node/1706185652",
-        "url": "https://www.openstreetmap.org/node/1706185652",
+        "externalId": "node/6320313885",
+        "url": "https://www.openstreetmap.org/node/6320313885",
         "fetchedAt": "2026-12-09T09:00:00Z"
       },
       {
         "source": "osm-overpass",
-        "externalId": "node/1706185652",
-        "url": "https://www.openstreetmap.org/node/1706185652",
+        "externalId": "node/6320313885",
+        "url": "https://www.openstreetmap.org/node/6320313885",
         "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
-      "grup-uygun",
-      "tek-basina"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Pizza"
-    ],
-    "summary": "Kavaklıdere’de taş fırında ince hamur pizzasıyla eski Ankara pizzacısı.",
-    "district": "Çankaya",
-    "neighborhood": "tunus-bestekar",
-    "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "John F. Kennedy Caddesi, Kavaklıdere Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90923,
-      "lng": 32.86126
-    },
-    "priceLevel": 2,
-    "score": 87,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizzac%C4%B1%20Altan%20Kavakl%C4%B1dere%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "sakal-pub-tunus-bestekar",
-    "city": "ankara",
-    "name": "Sakal Pub",
-    "slug": "sakal-pub-tunus-bestekar",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "onedio#sakal-pub-tunus-bestekar",
-        "url": "https://onedio.com/haber/ankara-gri-bir-memur-sehri-diye-hayiflananlara-ozel-17-mekan-onerisi-572286",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4524023989",
-        "url": "https://www.openstreetmap.org/node/4524023989",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4524023989",
-        "url": "https://www.openstreetmap.org/node/4524023989",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
+      "tek-basina",
+      "alkolsuz",
       "grup-uygun"
     ],
     "verified": true,
     "kind": "place",
-    "category": "gece-hayati",
+    "category": "kahve",
     "subcategories": [
-      "Pub"
+      "3. Dalga Kahve",
+      "Demleme Bar"
     ],
-    "summary": "Kennedy Caddesi’nde sohbet ağırlıklı, uygun fiyatlı bir pub.",
+    "summary": "AeroPress, Chemex ve sifon gibi demleme yöntemlerine odaklanan, al-götür de yapan küçük bir kahve barı.",
     "district": "Çankaya",
     "neighborhood": "tunus-bestekar",
     "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "John F. Kennedy Caddesi, Kavaklıdere Mahallesi, Çankaya/Ankara",
+    "address": "Kennedy Cad. No:31/C, Kavaklıdere, Çankaya/Ankara",
     "geo": {
-      "lat": 39.90918,
-      "lng": 32.85848
+      "lat": 39.90928,
+      "lng": 32.86082
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 82,
     "badges": [
       "topluluk-onerisi"
     ],
     "features": {
-      "alcohol": true
+      "wifi": true,
+      "workFriendly": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sakal%20Pub%20Kavakl%C4%B1dere%20Mahallesi%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=F451%20Brew%20Tunus%20%2F%20Bestekar%20Ankara"
+    }
+  },
+  {
+    "id": "junk-vegan-tunus",
+    "city": "ankara",
+    "name": "Junk Vegan",
+    "slug": "junk-vegan-tunus",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/11203817921",
+        "url": "https://www.openstreetmap.org/node/11203817921",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11203817921",
+        "url": "https://www.openstreetmap.org/node/11203817921",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "alkolsuz",
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Vegan",
+      "Burger",
+      "Kahvaltı"
+    ],
+    "summary": "Tamamen bitkisel menüsünde vegan burger, börek ve kahvaltı tabakları sunan Tunus Caddesi restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus Cad. No:49, Remzi Oğuz Arık, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90864,
+      "lng": 32.85845
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 11:45-22:30",
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Junk%20Vegan%20Tunus%20%2F%20Bestekar%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Vegan ıslak hamburger",
+        "Soya kıymalı gül böreği",
+        "Junk Scramble"
+      ],
+      "why": "Kahvaltıdan burgere menünün tamamı bitkisel.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/tunali-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-12-04"
+    }
+  },
+  {
+    "id": "kakule-kahve-kizilirmak",
+    "city": "ankara",
+    "name": "Kakule Kahve",
+    "slug": "kakule-kahve-kizilirmak",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/5606738321",
+        "url": "https://www.openstreetmap.org/node/5606738321",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/5606738321",
+        "url": "https://www.openstreetmap.org/node/5606738321",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma",
+      "tek-basina",
+      "alkolsuz",
+      "bahce-teras",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "3. Dalga Kahve",
+      "Ev Yapımı Tatlı"
+    ],
+    "summary": "Nitelikli kahve ve ev yapımı tatlılar; kitap ya da dergi eşliğinde oyalanmaya uygun rahat bir köşe.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Kızılırmak Cad. No:17, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91489,
+      "lng": 32.85798
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 09:00-22:30",
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "outdoor": true,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kakule%20Kahve%20Tunus%20%2F%20Bestekar%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kruvasan",
+        "Fransız usulü pastalar",
+        "Filtre kahve"
+      ],
+      "why": "Kahvenin yanına iyi bir kruvasan ya da pasta arayanlara.",
+      "sourceName": "Saatolog",
+      "sourceUrl": "https://saatolog.com.tr/ankaranin-en-iyi-kahvecileri.html",
+      "date": "2026-02-17"
+    }
+  },
+  {
+    "id": "pilavci-bekir-usta-bestekar",
+    "city": "ankara",
+    "name": "Pilavcı Bekir Usta",
+    "slug": "pilavci-bekir-usta-bestekar",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "pilavcibekirusta",
+        "url": "https://www.instagram.com/pilavcibekirusta/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DYy-93Rs-5K:pilavci-bekir-usta-bestekar",
+        "url": "https://www.instagram.com/p/DYy-93Rs-5K/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:pilavci-bekir-usta-bestekar",
+        "url": "https://www.openstreetmap.org/?mlat=39.907&mlon=32.8599",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "ekonomik",
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Tavuk Pilav",
+      "Sokak Lezzeti"
+    ],
+    "summary": "2006’dan beri Bestekar’da gece de açık tavuk pilavcı.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Bestekar Caddesi No:70/A, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.907,
+      "lng": 32.8599
+    },
+    "priceLevel": 1,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pilavc%C4%B1%20Bekir%20Usta%20Bestekar%20Caddesi%20No%3A70%2FA%2C%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/pilavcibekirusta/"
+    },
+    "highlights": {
+      "dishes": [
+        "Tavuklu pilav"
+      ],
+      "why": "2006’dan beri pilavcı; Tunalı’da gece yarısına kadar ucuz ve sıcak öğün.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DYy-93Rs-5K/",
+      "date": "2026-05-26"
+    }
+  },
+  {
+    "id": "rosso-da-sofra-tunali",
+    "city": "ankara",
+    "name": "Rosso da Sofra",
+    "slug": "rosso-da-sofra-tunali",
+    "sources": [
+      {
+        "source": "yemek-com",
+        "externalId": "rosso-da-sofra",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Restoran"
+    ],
+    "summary": "Tunalı’da otel içinde kahvaltı.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Ramada Ankara, Tunalı Hilmi Cad. No:66, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90817,
+      "lng": 32.86143
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rosso%20da%20Sofra%20Ramada%20Ankara%2C%20Tunal%C4%B1%20Hilmi%20Cad.%20No%3A66%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Açık büfe kahvaltı"
+      ],
+      "why": "06.30’da başlıyor; Tunalı’da erken kahvaltı için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/tunali-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-12-04"
     }
   },
   {
@@ -1133,7 +897,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1181,7 +945,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1216,6 +980,975 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=SoldOut%20Performance%20Hall%20Ankara%20Tunus%20Caddesi%20No%3A66%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "ara-sokak-pub-vegan-tas-firin-tunus-bestekar",
+    "city": "ankara",
+    "name": "Ara Sokak Pub & Vegan Taş Fırın",
+    "slug": "ara-sokak-pub-vegan-tas-firin-tunus-bestekar",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-yilbasi#ara-sokak-pub-vegan-tas-firin-tunus-bestekar",
+        "url": "https://yemek.com/ankara-yilbasi-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13238834901",
+        "url": "https://www.openstreetmap.org/node/13238834901",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13238834901",
+        "url": "https://www.openstreetmap.org/node/13238834901",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "gizli-cevher"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Pub",
+      "Vegan"
+    ],
+    "summary": "Esat’ta pub atmosferini vegan taş fırın lezzetleriyle birleştiren mekan.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Esat Caddesi No:52, Kavaklıdere Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91071,
+      "lng": 32.86057
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ara%20Sokak%20Pub%20%26%20Vegan%20Ta%C5%9F%20F%C4%B1r%C4%B1n%20Kavakl%C4%B1dere%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "mujgan-bestekar",
+    "city": "ankara",
+    "name": "Müjgan Bestekar",
+    "slug": "mujgan-bestekar",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/10882105305",
+        "url": "https://www.openstreetmap.org/node/10882105305",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/10882105305",
+        "url": "https://www.openstreetmap.org/node/10882105305",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "grup-uygun",
+      "alkollu",
+      "canli-muzik",
+      "dans"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Pub",
+      "Gece Kulübü",
+      "Canlı Müzik",
+      "Karaoke"
+    ],
+    "summary": "Bestekar’da gündüz pub; akşam konser, karaoke ve DJ gecelerinin kulübü (Kulüp Müjgan).",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Bestekar Cad. No:38/A, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90964,
+      "lng": 32.8586
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 11:00-04:00",
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=M%C3%BCjgan%20Bestekar%20Tunus%20%2F%20Bestekar%20Ankara",
+      "instagram": "https://www.instagram.com/kulupmujgan"
+    }
+  },
+  {
+    "id": "retrox-pub-tunus-bestekar",
+    "city": "ankara",
+    "name": "Retrox Pub",
+    "slug": "retrox-pub-tunus-bestekar",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-bar#retrox-pub-tunus-bestekar",
+        "url": "https://eksisozluk.com/ankaranin-en-guzel-bari--6176527",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/6821713268",
+        "url": "https://www.openstreetmap.org/node/6821713268",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/6821713268",
+        "url": "https://www.openstreetmap.org/node/6821713268",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "gizli-cevher",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Bar",
+      "Rock"
+    ],
+    "summary": "Tunus Caddesi’nin başında bazı müdavimlerin efsane saydığı bar.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90825,
+      "lng": 32.85864
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Retrox%20Pub%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "bigoli-tunus-bestekar",
+    "city": "ankara",
+    "name": "Bigoli",
+    "slug": "bigoli-tunus-bestekar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:bigoli-tunus-bestekar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90662&mlon=32.86213",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "mak:bigoli-tunus-bestekar",
+        "url": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Makarna",
+      "İtalyan"
+    ],
+    "summary": "Makarna ve İtalyan. Öne çıkanlar: makarna çeşitleri.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Bülten Sokak No:18/C, Barbaros Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90662,
+      "lng": 32.86213
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bigoli%20B%C3%BClten%20Sokak%20No%3A18%2FC%2C%20Barbaros%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Makarna çeşitleri"
+      ],
+      "why": "Küçük ve samimi bir dükkânda sadece makarnaya odaklanmak için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+      "date": "2026-10-27"
+    }
+  },
+  {
+    "id": "gaziantepli-apikoglu-bestekar-tunus-bestekar",
+    "city": "ankara",
+    "name": "Gaziantepli Apikoğlu Bestekar",
+    "slug": "gaziantepli-apikoglu-bestekar-tunus-bestekar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:gaziantepli-apikoglu-bestekar-tunus-bestekar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90705&mlon=32.85963",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "cig:gaziantepli-apikoglu-bestekar-tunus-bestekar",
+        "url": "https://yemek.com/ankarada-cig-kofte-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çiğ Köfte",
+      "Lahmacun",
+      "Kebap"
+    ],
+    "summary": "Çiğ Köfte ve lahmacun. Öne çıkanlar: ev yapımı çiğ köfte, lahmacun, kebap.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Bestekar Sokak No:92/1, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90705,
+      "lng": 32.85963
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziantepli%20Apiko%C4%9Flu%20Bestekar%20Bestekar%20Sokak%20No%3A92%2F1%2C%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Ev yapımı çiğ köfte",
+        "Lahmacun",
+        "Kebap"
+      ],
+      "why": "Zincir dükkânların tadından farklı, kısıra yakın ev yapımı çiğ köfte.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-cig-kofte-nerede-yenir/",
+      "date": "2026-11-02"
+    }
+  },
+  {
+    "id": "kaliruha-ocakbasi-bestekar-tunus-bestekar",
+    "city": "ankara",
+    "name": "Kaliruha Ocakbaşı Bestekar",
+    "slug": "kaliruha-ocakbasi-bestekar-tunus-bestekar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:kaliruha-ocakbasi-bestekar-tunus-bestekar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90705&mlon=32.85963",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "mey:kaliruha-ocakbasi-bestekar-tunus-bestekar",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "grup-uygun",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Ocakbaşı",
+      "Kebap"
+    ],
+    "summary": "Meyhane ve ocakbaşı. Öne çıkanlar: kallavi adana, vişneli yaprak sarma, imam bayıldı.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Bestekar Sokak No:86/A, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90705,
+      "lng": 32.85963
+    },
+    "priceLevel": 4,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kaliruha%20Ocakba%C5%9F%C4%B1%20Bestekar%20Bestekar%20Sokak%20No%3A86%2FA%2C%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kallavi Adana",
+        "Vişneli yaprak sarma",
+        "İmam bayıldı"
+      ],
+      "why": "Ocakbaşını modern bir salonda isteyenlere.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
+      "date": "2026-10-15"
+    }
+  },
+  {
+    "id": "kebap-49-tunus-bestekar",
+    "city": "ankara",
+    "name": "Kebap 49",
+    "slug": "kebap-49-tunus-bestekar",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-lezzet#kebap-49-tunus-bestekar",
+        "url": "https://yemek.com/ankara-lezzetleri/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#kebap-49-tunus-bestekar",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/1706183095",
+        "url": "https://www.openstreetmap.org/node/1706183095",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/1706183095",
+        "url": "https://www.openstreetmap.org/node/1706183095",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide",
+      "Kebap"
+    ],
+    "summary": "Bestekar ile Bülten’in köşesinde, kuşaklardır pidesiyle anılan Tunalı klasiği.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Bülten Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9074,
+      "lng": 32.86007
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kebap%2049%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Adana kebap",
+        "İskender",
+        "Kaymaklı ekmek kadayıfı"
+      ],
+      "why": "Tunalı tarafında kebabın üstüne kaymaklı ekmek kadayıfıyla klasik bir sofra kurmak için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "midyeci-ose-bulten-tunus-bestekar",
+    "city": "ankara",
+    "name": "Midyeci Ose Bülten",
+    "slug": "midyeci-ose-bulten-tunus-bestekar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:midyeci-ose-bulten-tunus-bestekar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90678&mlon=32.86187",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "mid:midyeci-ose-bulten-tunus-bestekar",
+        "url": "https://yemek.com/ankarada-midye-dolma-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Midye",
+      "Islak Burger",
+      "Sokak Lezzeti"
+    ],
+    "summary": "Midye ve ıslak burger. Öne çıkanlar: midye dolma (soğuk, ılık, sıcak), ıslak hamburger.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Bülten Sokak No:12/A, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90678,
+      "lng": 32.86187
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Midyeci%20Ose%20B%C3%BClten%20B%C3%BClten%20Sokak%20No%3A12%2FA%2C%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Midye dolma (soğuk, ılık, sıcak)",
+        "Islak hamburger"
+      ],
+      "why": "Midyeyi soğuk, ılık ya da sıcak seçebiliyorsun.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-midye-dolma-nerede-yenir/",
+      "date": "2026-10-22"
+    }
+  },
+  {
+    "id": "napo-street-pizzeria-tunus-bestekar",
+    "city": "ankara",
+    "name": "Napo Street Pizzeria",
+    "slug": "napo-street-pizzeria-tunus-bestekar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:napo-street-pizzeria-tunus-bestekar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90678&mlon=32.86187",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "piz:napo-street-pizzeria-tunus-bestekar",
+        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "Napoli Pizzası"
+    ],
+    "summary": "Pizza ve Napoli pizzası. Öne çıkanlar: margherita, diavola, beş peynirli pizza.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Bülten Sokak No:15/B, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90678,
+      "lng": 32.86187
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Napo%20Street%20Pizzeria%20B%C3%BClten%20Sokak%20No%3A15%2FB%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Margherita",
+        "Diavola",
+        "Beş peynirli pizza"
+      ],
+      "why": "Tunalı’da ince tabanlı, kabarık kenarlı Napoli tarzı pizza.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "salas-meyhane-tunus-bestekar",
+    "city": "ankara",
+    "name": "Salaş Meyhane",
+    "slug": "salas-meyhane-tunus-bestekar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:salas-meyhane-tunus-bestekar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90982&mlon=32.85886",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "mey:salas-meyhane-tunus-bestekar",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "grup-uygun",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Meze"
+    ],
+    "summary": "Meyhane ve meze. Öne çıkanlar: arnavut ciğeri, tereyağında işkembe, ızgara dil.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Bestekar Sokak No:22/B, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90982,
+      "lng": 32.85886
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sala%C5%9F%20Meyhane%20Bestekar%20Sokak%20No%3A22%2FB%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Arnavut ciğeri",
+        "Tereyağında işkembe",
+        "Izgara dil"
+      ],
+      "why": "Sakatat sevenler için eski usul meyhane.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
+      "date": "2026-10-15"
+    }
+  },
+  {
+    "id": "tunus-islak-hamburger-tunali",
+    "city": "ankara",
+    "name": "Tunus Islak Hamburger Tunalı",
+    "slug": "tunus-islak-hamburger-tunali",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:tunus-islak-hamburger-tunali",
+        "url": "https://www.openstreetmap.org/?mlat=39.90864&mlon=32.85845",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "isl:tunus-islak-hamburger-tunali",
+        "url": "https://yemek.com/ankarada-en-iyi-islak-hamburger-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Islak Burger",
+      "Sokak Lezzeti"
+    ],
+    "summary": "Islak Burger ve sokak lezzeti. Öne çıkanlar: bol soslu ıslak hamburger.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Tunus Caddesi No:49/A, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90864,
+      "lng": 32.85845
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tunus%20Islak%20Hamburger%20Tunal%C4%B1%20Tunus%20Caddesi%20No%3A49%2FA%2C%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Bol soslu ıslak hamburger"
+      ],
+      "why": "Tunalı’da gece uzayınca uğranan ilk duraklardan.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-islak-hamburger-nerede-yenir/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "viya-coffee-more-tunus-bestekar",
+    "city": "ankara",
+    "name": "Viya Coffee & More",
+    "slug": "viya-coffee-more-tunus-bestekar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:viya-coffee-more-tunus-bestekar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90678&mlon=32.86187",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "tat:viya-coffee-more-tunus-bestekar",
+        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Tatlı",
+      "Pastane"
+    ],
+    "summary": "Kahve ve tatlı. Öne çıkanlar: ekler, san sebastian cheesecake.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Bülten Sokak No:20/A, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90678,
+      "lng": 32.86187
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Viya%20Coffee%20%26%20More%20B%C3%BClten%20Sokak%20No%3A20%2FA%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Ekler",
+        "San Sebastian cheesecake"
+      ],
+      "why": "Tunalı’nın arkasında sakin bir köşede taze ekler.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
+    }
+  },
+  {
+    "id": "nico-la-pizza-tunus-bestekar",
+    "city": "ankara",
+    "name": "Nico La Pizza",
+    "slug": "nico-la-pizza-tunus-bestekar",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-pizza#nico-la-pizza-tunus-bestekar",
+        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12759651880",
+        "url": "https://www.openstreetmap.org/node/12759651880",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12759651880",
+        "url": "https://www.openstreetmap.org/node/12759651880",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "ekonomik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza"
+    ],
+    "summary": "Tunalı’da ince hamur pizzalarıyla küçük pizzacı.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Büklüm Caddesi, Remzi Oğuz Arık Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90789,
+      "lng": 32.86122
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nico%20La%20Pizza%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Pizza"
+      ],
+      "why": "Tunalı’da yürürken uğranacak pizzacı; yemek.com’un 2026 seçkisinde.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "pizzaci-altan-tunus-bestekar",
+    "city": "ankara",
+    "name": "Pizzacı Altan",
+    "slug": "pizzaci-altan-tunus-bestekar",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-pizza#pizzaci-altan-tunus-bestekar",
+        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/1706185652",
+        "url": "https://www.openstreetmap.org/node/1706185652",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/1706185652",
+        "url": "https://www.openstreetmap.org/node/1706185652",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza"
+    ],
+    "summary": "Kavaklıdere’de taş fırında ince hamur pizzasıyla eski Ankara pizzacısı.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "John F. Kennedy Caddesi, Kavaklıdere Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90923,
+      "lng": 32.86126
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizzac%C4%B1%20Altan%20Kavakl%C4%B1dere%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Pizza"
+      ],
+      "why": "yemek.com’un 2026 Ankara pizza seçkisindeki Tunalı adreslerinden.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "sakal-pub-tunus-bestekar",
+    "city": "ankara",
+    "name": "Sakal Pub",
+    "slug": "sakal-pub-tunus-bestekar",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "onedio#sakal-pub-tunus-bestekar",
+        "url": "https://onedio.com/haber/ankara-gri-bir-memur-sehri-diye-hayiflananlara-ozel-17-mekan-onerisi-572286",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4524023989",
+        "url": "https://www.openstreetmap.org/node/4524023989",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4524023989",
+        "url": "https://www.openstreetmap.org/node/4524023989",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Pub"
+    ],
+    "summary": "Kennedy Caddesi’nde sohbet ağırlıklı, uygun fiyatlı bir pub.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "John F. Kennedy Caddesi, Kavaklıdere Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90918,
+      "lng": 32.85848
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sakal%20Pub%20Kavakl%C4%B1dere%20Mahallesi%20Ankara"
     }
   }
 ]

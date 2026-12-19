@@ -11,6 +11,8 @@ export const EXACT_NAME_MERGE_METERS = 400;
 /** Neredeyse aynı noktadaki (≤ 20 m), aynı kategorideki benzer adlı kayıtlar birleştirilir. */
 export const SAME_SPOT_METERS = 20;
 export const SAME_SPOT_SIMILARITY = 0.8;
+/** Aynı işletme kaynağa göre lokanta, kafe ya da bar sayılabilir. */
+const EATERY = new Set(['yemek', 'kahve', 'gece-hayati']);
 
 /** Uzamsal ızgara hücre boyu (derece). ~0.0025° ≈ 280 m; 3×3 komşuluk 250 m sapma eşiğini kapsar. */
 const GRID_CELL_DEG = 0.0025;
@@ -490,10 +492,43 @@ export function dedupePlaces(
   }
 
   return {
-    places: working,
+    places: absorbAutomatedTwins(working, nowIso),
     conflicts,
     matchedIncomingKeys,
     mergedCount,
     addedCount,
   };
+}
+
+/** Biri ötekinin başlangıcı olan adlar aynı yeri anlatır: "Kocatepe Coffee 1919 (7. Cadde)". */
+function isNamePrefix(a: string, b: string): boolean {
+  const [short, long] = a.length <= b.length ? [a, b] : [b, a];
+  return long === short || long.startsWith(`${short} `);
+}
+
+/**
+ * Elle doğrulanmış kayıtla aynı noktada duran eski otomatik kayıt ikinci kart olarak kalmasın:
+ * kaynakları doğrulanmış kayda geçer, sonraki toplamada yeniden açılmaz.
+ */
+function absorbAutomatedTwins(places: readonly Place[], nowIso: string): Place[] {
+  const automated = places.filter((p) => p.status === 'active' && !isCuratedPlace(p));
+  const absorbed = new Set<string>();
+  const out = places.map((p) => {
+    if (p.status !== 'active' || !isCuratedPlace(p)) return p;
+    const name = normalizeTurkish(p.name);
+    let merged = p;
+    for (const a of automated) {
+      if (Math.abs(a.geo.lat - p.geo.lat) > 0.001 || absorbed.has(a.id)) continue;
+      const other = normalizeTurkish(a.name);
+      if (!isNamePrefix(name, other)) continue;
+      const limit = Math.min(name.length, other.length) >= 12 ? 100 : SAME_SPOT_METERS;
+      if (haversineMeters(p.geo, a.geo) > limit) continue;
+      if (a.category !== p.category && !(EATERY.has(a.category) && EATERY.has(p.category)))
+        continue;
+      absorbed.add(a.id);
+      merged = { ...merged, sources: mergeSources(merged.sources, a.sources), updatedAt: nowIso };
+    }
+    return merged;
+  });
+  return absorbed.size === 0 ? out : out.filter((p) => !absorbed.has(p.id));
 }

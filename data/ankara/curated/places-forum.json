@@ -28,11 +28,17 @@
         "externalId": "node/12057076369",
         "url": "https://www.openstreetmap.org/node/12057076369",
         "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "bogazici-lokantas%C4%B1",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/bogazici-lokantas%C4%B1",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["aile-dostu", "misafir-icin", "alkolsuz"],
     "verified": true,
@@ -45,18 +51,25 @@
     "neighborhoodLabel": "Ulus",
     "address": "Denizciler Caddesi No:1/A, Hacı Bayram Mahallesi, Altındağ/Ankara",
     "geo": {
-      "lat": 39.93791,
-      "lng": 32.85915
+      "lat": 39.93783,
+      "lng": 32.85912
     },
     "priceLevel": 2,
-    "score": 82,
-    "badges": ["topluluk-onerisi"],
+    "score": 96,
+    "badges": ["michelin", "topluluk-onerisi"],
     "features": {
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bo%C4%9Fazi%C3%A7i%20Lokantas%C4%B1%20Hac%C4%B1%20Bayram%20Mahallesi%20Ankara",
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bo%C4%9Fazi%C3%A7i%20Lokantas%C4%B1%20Denizciler%20Caddesi%20No%3A1%2FA%2C%20Hac%C4%B1%20Bayram%20Mahallesi%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
       "website": "https://bogazicilokantasi.com.tr/"
+    },
+    "highlights": {
+      "dishes": ["Ankara tava", "Kuzu incik", "Kâğıt kebabı"],
+      "why": "1956’dan beri aynı aile işletiyor; Ankara tavayı ilk kez yiyecekler için şehrin en bilinen adresi.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -110,6 +123,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kebap%2049%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Adana kebap", "İskender", "Kaymaklı ekmek kadayıfı"],
+      "why": "Tunalı tarafında kebabın üstüne kaymaklı ekmek kadayıfıyla klasik bir sofra kurmak için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -210,6 +230,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=K%C4%B1r%C4%B1k%20Oklava%20Fak%C3%BClteler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Gözleme"],
+      "why": "Cebeci’de el açması gözlemeyle hızlı ve doyurucu bir öğün için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -271,6 +298,13 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20%C3%96z%C3%A7elik%20Aspava%20Muhsin%20Ertu%C4%9Frul%20Mahallesi%20Ankara",
       "website": "https://ozcelikaspava.com/"
+    },
+    "highlights": {
+      "dishes": ["Aspava dürüm", "SSK dürüm"],
+      "why": "Esat’ın ikramlı dürüm geleneğini yerinde görmek için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -510,6 +544,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Konakbay%20%C3%87ib%C3%B6rek%20%26%20Mant%C4%B1%20Nasuh%20Akar%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Çibörek", "Mantı"],
+      "why": "Tatar mutfağı; mantıyla çiböreği aynı sofrada paylaşmak isteyenlere.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+      "date": "2026-11-26"
     }
   },
   {
@@ -557,6 +598,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0clal%20Cafe%20%26%20Ev%20Yemekleri%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Ev yemekleri", "Zeytinyağlılar"],
+      "why": "Ayrancı’nın reklamsız “10 mekân” listesinde yer alan ev yemekçisi.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/Dar_LHZMgzM/",
+      "date": "2026-07-12"
     }
   },
   {
@@ -610,6 +658,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gabo%20Kitchen%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Soya kıymalı makarna"],
+      "why": "Etsiz beslenenler için tamamen bitkisel bir ev yemeği adresi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+      "date": "2026-10-27"
     }
   },
   {
@@ -655,6 +710,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%B6ksu%20Lokantas%C4%B1%20Cumhuriyet%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Esnaf yemekleri"],
+      "why": "Kızılay’ın köklü lokantası; Michelin 2027’de Bib Gourmand aldı.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
     }
   },
   {
@@ -708,6 +770,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87ukura%C4%9Fa%20Sofras%C4%B1%20Emek%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kebap", "Meze"],
+      "why": "Bahçelievler’de kebabı mezeyle uzun uzun yemek isteyenler için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
     }
   },
   {
@@ -743,7 +812,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
     "status": "active",
     "tags": ["grup-uygun", "misafir-icin"],
     "verified": true,
@@ -754,17 +823,24 @@
     "district": "Çankaya",
     "neighborhood": "balgat",
     "neighborhoodLabel": "Balgat",
-    "address": "Muhsin Yazıcıoğlu Caddesi, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "address": "1436. Sokak No:3/A, Kızılırmak Mahallesi, Çankaya/Ankara",
     "geo": {
-      "lat": 39.90421,
-      "lng": 32.80977
+      "lat": 39.90377,
+      "lng": 32.8091
     },
     "priceLevel": 3,
     "score": 82,
     "badges": ["topluluk-onerisi"],
     "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=M%C3%BCsl%C3%BCm%20Kebap%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=M%C3%BCsl%C3%BCm%20Kebap%201436.%20Sokak%20No%3A3%2FA%2C%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Adana", "Urfa", "Şiş"],
+      "why": "Adana, Urfa ve şişi bir arada bulmak için; yemek.com’un 2026 seçkisinde.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
     }
   },
   {
@@ -1056,6 +1132,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ci%C4%9Ferci%20Ayd%C4%B1n%20Eti%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Ciğer şiş"],
+      "why": "Otuz yıldır Maltepe’de aynı işi yapan ciğerci.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgsHQuxOHeu/",
+      "date": "2026-12-08"
     }
   },
   {
@@ -1109,6 +1192,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Uluda%C4%9F%20Kebap%C3%A7%C4%B1s%C4%B1%20Hac%C4%B1%20Bayram%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["İskender", "Kebap"],
+      "why": "1956’dan beri aynı caddede; eski Ankara’nın kebapçısını görmek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
     }
   },
   {
@@ -1138,7 +1228,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
     "status": "active",
     "tags": ["misafir-icin", "aile-dostu", "alkolsuz"],
     "verified": true,
@@ -1149,7 +1239,7 @@
     "district": "Çankaya",
     "neighborhood": "yuzuncuyil",
     "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
-    "address": "Şehit Fehmi Alemdar Yaya Üst Geçidi, İşçi Blokları Mahallesi, Çankaya/Ankara",
+    "address": "Mevlana Bulvarı No:176/A, İşçi Blokları Mahallesi, Çankaya/Ankara",
     "geo": {
       "lat": 39.89252,
       "lng": 32.8123
@@ -1161,7 +1251,14 @@
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Baklavac%C4%B1%20Hac%C4%B1baba%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%20Mahallesi%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Baklavac%C4%B1%20Hac%C4%B1baba%20Mevlana%20Bulvar%C4%B1%20No%3A176%2FA%2C%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Fıstıklı baklava"],
+      "why": "İncili 2027 lezzet noktaları arasında; Ankara’da fıstıklı baklavanın en bilinen adresi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/en-iyi-baklavacilar/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -1210,6 +1307,13 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fevzi%20Hoca%20Bal%C4%B1k%20Lokantas%C4%B1%20Be%C5%9Ftepe%20Mahallesi%20Ankara",
       "website": "https://www.fevzihoca.com.tr/"
+    },
+    "highlights": {
+      "dishes": ["Balık", "Balık köfte"],
+      "why": "Köfteyle balığı aynı yerde isteyen ailelere; İncili 2027’de.",
+      "sourceName": "Ankara Gibisi Yok",
+      "sourceUrl": "https://www.ankaragibisiyok.com/incili-gastronomi-rehberi-2027-ankara/",
+      "date": "2026-11-29"
     }
   },
   {
@@ -1257,6 +1361,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bal%C4%B1k%C3%A7%C4%B1k%C3%B6y%20Fahri%20Mutlukent%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Balık", "Meze"],
+      "why": "Çayyolu’nda balık sofrası; İncili Gastronomi Rehberi 2027’de.",
+      "sourceName": "Ankara Gibisi Yok",
+      "sourceUrl": "https://www.ankaragibisiyok.com/incili-gastronomi-rehberi-2027-ankara/",
+      "date": "2026-11-29"
     }
   },
   {
@@ -1352,6 +1463,13 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yelken%20Bal%C4%B1k%20Kaz%C4%B1m%20%C3%96zalp%20Mahallesi%20Ankara",
       "website": "https://yelkenbalik.com.tr/"
+    },
+    "highlights": {
+      "dishes": ["Izgara balık", "Karides", "Kalamar"],
+      "why": "Sakin servisi ve sade salonuyla özel akşamlara uygun bir balıkçı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-balik-restoranlari/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -1593,6 +1711,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hosta%20Cumhuriyet%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Et döner", "Tavuk döner", "İskender"],
+      "why": "1979’dan beri dana etiyle hızlı Ankara döneri; Kızılay’da kısa molaya uygun.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-kizilayda-en-iyi-doner-nerede-yenir/",
+      "date": "2026-10-16"
     }
   },
   {
@@ -1640,6 +1765,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bagel-i%20Manyak%20G%C3%BCvenevler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Ev yapımı bagel", "Çırpılmış yumurta", "Sosis"],
+      "why": "Bagelini kendi yapıyor; serpmeden farklı, doyurucu bir kahvaltı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-05"
     }
   },
   {
@@ -1687,6 +1819,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Karabulut%20Ay%C4%B1ntap%20K%C3%BCnefe%20Kaz%C4%B1m%20Karabekir%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Künefe", "Kaymaklı burma", "Katmer"],
+      "why": "Sipariş üzerine pişen çıtır künefe için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
     }
   },
   {
@@ -1734,6 +1873,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Helvac%C4%B1%20Yakub%20Efendi%20Fak%C3%BClteler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Dondurmalı irmik helvası", "Cennet çamuru", "Süt helvası"],
+      "why": "Başka yerde kolay bulunmayan helvaları bir arada denemek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
     }
   },
   {
@@ -1782,6 +1928,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zahire%20Pastanesi%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Çıtır fıstıklı baklava", "Kazandibi", "Gofret baklava"],
+      "why": "Çayyolu tarafında hem baklava hem sütlü tatlıyı tek yerde bulmak için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
     }
   },
   {
@@ -1835,6 +1988,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vinni%20the%20Vegan%20Witch%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Vegan pasta", "Sıcak çikolata"],
+      "why": "Tamamı bitkisel; süt ve yumurta tüketmeyenler vitrinin hepsinden seçebiliyor.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-cikolatacilari/",
+      "date": "2026-10-27"
     }
   },
   {
@@ -1883,6 +2043,13 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Maharet%20Mant%C4%B1%20B%C3%BCy%C3%BCkesat%20Ankara",
       "website": "https://www.maharetmanti.com/"
+    },
+    "highlights": {
+      "dishes": ["Kayseri mantısı", "Sinop mantısı", "Hingel", "Tepsi mantısı"],
+      "why": "Farklı yörelerin mantısını tek sofrada karşılaştırmak için; etsiz seçenek de var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+      "date": "2026-11-26"
     }
   },
   {
@@ -1930,6 +2097,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Karde%C5%9Fler%20Uygur%20Mutfa%C4%9F%C4%B1%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Çüçüre çorbası", "Buharda iri mantı", "El açması hamur işleri"],
+      "why": "Ankara’da Uygur mutfağını deneyebileceğiniz az sayıda yerden biri.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+      "date": "2026-11-26"
     }
   },
   {
@@ -1978,6 +2152,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bolulu%20Hasan%20Usta%20Tunal%C4%B1%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Künefe", "Sütlü tatlılar"],
+      "why": "Tunalı’da gece 01.00’e kadar tatlı bulabileceğiniz bir adres.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kunefe-nerede-yenir/",
+      "date": "2026-10-27"
     }
   },
   {
@@ -2025,6 +2206,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Dr.%20Falafel%20Me%C5%9Frutiyet%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Vegan ıslak hamburger", "Falafel"],
+      "why": "Bezelye proteinli ıslak hamburgerinin tadı klasiğine yakın; etsiz sokak yemeği için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-islak-hamburger-nerede-yenir/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -2120,6 +2308,13 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Elizinn%20Barbaros%20Mahallesi%20Ankara",
       "website": "https://www.elizinn.com.tr/"
+    },
+    "highlights": {
+      "dishes": ["Kaşık çikolata", "Mini pasta", "Lokum"],
+      "why": "Pasta, çikolata ve hediyelik kutuyu tek durakta almak için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-cikolatacilari/",
+      "date": "2026-10-27"
     }
   },
   {
@@ -2282,6 +2477,13 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Jolt%20Coffee%20Y%C4%B1ld%C4%B1zevler%20Mahallesi%20Ankara",
       "website": "https://joltcoffee.com.tr/"
+    },
+    "highlights": {
+      "dishes": ["Pişili kahvaltı", "Avokadolu hellimli ekmek", "Meyveli pankek"],
+      "why": "Kahveci ama kahvaltı menüsü geniş; arkadaş buluşmasına uygun.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-05"
     }
   },
   {
@@ -2329,6 +2531,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Harper%E2%80%99s%20Coffee%20%C4%B0ncek%20K%C4%B1z%C4%B1lca%C5%9Far%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Dana jambonlu kruvasan", "Hindi fümeli kruvasan", "Sade kruvasan"],
+      "why": "Kahvenin yanına doyurucu bir kruvasan isteyenlere.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/incekin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
     }
   },
   {
@@ -2382,6 +2591,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hamlakit%20Karadeniz%20Yemekleri%20Gaziosmanpa%C5%9Fa%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Muhlama", "Kavurmalı yumurta", "Sahanda sucuk"],
+      "why": "Mogan Gölü’ne yakın; göl yürüyüşünden önce Karadeniz kahvaltısı için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
     }
   },
   {
@@ -2428,6 +2644,13 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Buta%20Bak%C3%BC%20U%C4%9Fur%20Mumcu%20Mahallesi%20Ankara",
       "website": "https://butaankara.com/"
+    },
+    "highlights": {
+      "dishes": ["Azerbaycan yemekleri"],
+      "why": "Azerbaycan mutfağı için; reklamsız “son dönem” listesinde.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DeWXORCKkNi/",
+      "date": "2026-10-11"
     }
   },
   {
@@ -2451,7 +2674,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
     "status": "active",
     "tags": ["ekonomik", "tek-basina", "gizli-cevher", "alkolsuz"],
     "verified": true,
@@ -2462,7 +2685,7 @@
     "district": "Yenimahalle",
     "neighborhood": "ostim",
     "neighborhoodLabel": "Ostim / İvedik",
-    "address": "100. Yıl Bulvarı, Ostim OSB Mahallesi, Yenimahalle/Ankara",
+    "address": "100. Yıl Bulvarı No:18/A, Ostim OSB Mahallesi, Yenimahalle/Ankara",
     "geo": {
       "lat": 39.96591,
       "lng": 32.74748
@@ -2474,7 +2697,14 @@
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Han%20B%C3%B6rek%C3%A7isi%20Ostim%20OSB%20Mahallesi%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Han%20B%C3%B6rek%C3%A7isi%20100.%20Y%C4%B1l%20Bulvar%C4%B1%20No%3A18%2FA%2C%20Ostim%20OSB%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Su böreği", "Kıymalı Karaköy böreği", "Küt böreği"],
+      "why": "Sabah 04.00’te açılıyor; Ostim’de işe erken başlayanlara sıcak börek.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+      "date": "2026-10-15"
     }
   },
   {
@@ -2570,6 +2800,17 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%B6ksun%20F%C4%B1r%C4%B1n%20Susuz%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Express tabak (sahanda yumurta, simit)",
+        "İki kişilik serpme",
+        "Izgara hellimli sepet kahvaltı"
+      ],
+      "why": "Tek kişilikten serpmeye kahvaltı seçeneği çok; hepsinde fırının kendi ekmeği.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-19"
     }
   },
   {
@@ -2619,6 +2860,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kitap%C3%A7a%20Kocatepe%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kahvaltı tabağı", "Gözleme"],
+      "why": "Kızılay’ın içinde kitaplar ve kedili arka bahçeyle sakin bir köşe.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/kizilay-kahvalti-mekanlari/",
+      "date": "2026-10-30"
     }
   },
   {
@@ -2997,6 +3245,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=St%C3%BCdyo%20Pizza%20G%C3%BCvenevler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Ekşi mayalı pizza"],
+      "why": "Hamuru atalık buğday ve ekşi mayayla yapılıyor; İncili 2027 rehberinde de yer alıyor.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -3050,6 +3305,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mezzaluna%20Gaziosmanpa%C5%9Fa%20Gaziosmanpa%C5%9Fa%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Carbonara", "Deniz ürünlü linguine", "Arancini", "Panna cotta"],
+      "why": "İtalyan mutfağını başlangıçtan tatlıya eksiksiz denemek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+      "date": "2026-10-27"
     }
   },
   {
@@ -3095,6 +3357,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cezzar%20Steakhouse%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Lokum burger", "Küşleme", "Katmer"],
+      "why": "Steakhouse ile Güneydoğu tatlısını aynı sofrada buluşturuyor.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -3140,6 +3409,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Butcha%20Steakhouse%20%C3%9Cniversiteler%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Steak"],
+      "why": "Tepe Prime’da et için; Oggusto’nun 2026 seçkisinde.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -3185,6 +3461,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Franco%20Burger%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kendi burgerini oluştur"],
+      "why": "Ekmeğinden sosuna burgeri kendiniz kuruyorsunuz; dört ayrı semtte şubesi var.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -3230,6 +3513,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=That's%20Burger%20Emniyet%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Burger", "Profiterol"],
+      "why": "Burgerin ardından profiterolüyle de bilinen, Yenimahalle’nin burgercisi.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -3275,6 +3565,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=FeSS%20Burger%20O%C4%9Fuzlar%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Hünkâr burger", "Relish burger"],
+      "why": "Balgat’ta Hünkâr gibi kendine özgü burgerler için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -3373,6 +3670,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87ankaya%20Lokantas%C4%B1%20G%C3%BCzeltepe%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kuzu döner"],
+      "why": "1974’ten beri kuzu döner; İncili 2027 rehberinde de var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/en-iyi-donerciler/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -3418,6 +3722,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87in%20Seddi%20Restaurant%20G%C3%BCzeltepe%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Çin yemekleri"],
+      "why": "Hoşdere’de Çin mutfağı için; Oggusto’nun 2026 seçkisinde.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -3463,6 +3774,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=City%20Wok%20Aziziye%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Acılı tavuk topları", "Kanton usulü ördek"],
+      "why": "Ansera çevresinde doyurucu Çin yemeği arayanlar için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -3514,6 +3832,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=SushiCo%20%C3%87ayyolu%20%C3%87ayyolu%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Sushi"],
+      "why": "Suşiye yeni başlayanlar için rahat bir zincir; yemek.com’un 2026 seçkisinde.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-sushi-restoranlari/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -3655,6 +3980,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Volkan%20Piknik%20%C3%87ayyolu%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [],
+      "why": "Çayyolu’nda Kültür Yolu Festivali’nin 60 Lezzet Noktası’ndan biri.",
+      "sourceName": "Türkiye Gazetesi",
+      "sourceUrl": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+      "date": "2026-09-27"
     }
   },
   {
@@ -3747,6 +4079,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fige%20%C3%87ankaya%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Restoran mutfağı"],
+      "why": "İncili Gastronomi Rehberi 2027’de yer alıyor.",
+      "sourceName": "Ankara Gibisi Yok",
+      "sourceUrl": "https://www.ankaragibisiyok.com/incili-gastronomi-rehberi-2027-ankara/",
+      "date": "2026-11-29"
     }
   },
   {
@@ -3886,6 +4225,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizzac%C4%B1%20Altan%20Kavakl%C4%B1dere%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Pizza"],
+      "why": "yemek.com’un 2026 Ankara pizza seçkisindeki Tunalı adreslerinden.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -3931,6 +4277,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=The%20Italian%20Cut%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Pizza"],
+      "why": "Bahçelievler’de pizza arayanlara; yemek.com’un 2026 seçkisinde.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -3976,6 +4329,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nico%20La%20Pizza%20Remzi%20O%C4%9Fuz%20Ar%C4%B1k%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Pizza"],
+      "why": "Tunalı’da yürürken uğranacak pizzacı; yemek.com’un 2026 seçkisinde.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -4021,6 +4381,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Eathica%20Eatery%20G%C3%BCvenevler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Vegan feta rigatoni"],
+      "why": "Makarnayı tamamen bitkisel malzemeyle denemek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+      "date": "2026-10-27"
     }
   },
   {
@@ -4116,6 +4483,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zigana%20Pide%20Emek%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Karadeniz pidesi", "Güveçte kuru fasulye", "Sütlaç"],
+      "why": "Kuru fasulye odun ateşinde saatlerce pişiyor; pidenin yanına söylemeye değer.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DXt4viBi-wG/",
+      "date": "2026-04-29"
     }
   },
   {
@@ -4163,6 +4537,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=YE-AN%20O%C4%9Fuzlar%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kayseri usulü pide"],
+      "why": "Kayseri pidesi için; markanın Altındağ şubesi İncili 2027’de.",
+      "sourceName": "Ankara Gibisi Yok",
+      "sourceUrl": "https://www.ankaragibisiyok.com/incili-gastronomi-rehberi-2027-ankara/",
+      "date": "2026-11-29"
     }
   },
   {
@@ -4454,6 +4835,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=F%C4%B1r%C4%B1nc%C4%B1%20Orhan%20Oran%20Or-An%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kendin yaptığın açık büfe sandviç", "Elmalı kurabiye"],
+      "why": "Ekmeği de içini de sen seçiyorsun; sabah saatlerinde açık.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/Dak_eIxs6RY/",
+      "date": "2026-07-09"
     }
   },
   {
@@ -5198,11 +5586,17 @@
         "externalId": "o-mey",
         "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
         "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "afitap-meyhane-tunus",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/afitap-meyhane-tunus",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
     "status": "active",
     "tags": ["alkollu", "date-uygun", "grup-uygun"],
     "verified": true,
@@ -5213,19 +5607,26 @@
     "district": "Çankaya",
     "neighborhood": "tunus-bestekar",
     "neighborhoodLabel": "Tunus / Bestekar",
-    "address": "Tunus Caddesi No:63, Çankaya/Ankara",
+    "address": "Tunus Caddesi No:63/B, Çankaya/Ankara",
     "geo": {
-      "lat": 39.90789,
-      "lng": 32.85802
+      "lat": 39.9076,
+      "lng": 32.85897
     },
     "priceLevel": 3,
-    "score": 78,
-    "badges": ["topluluk-onerisi"],
+    "score": 96,
+    "badges": ["michelin", "topluluk-onerisi"],
     "features": {
       "alcohol": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Afitap%20Meyhane%20Tunus%20Tunus%20%2F%20Bestekar%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Afitap%20Meyhane%20Tunus%20Tunus%20Caddesi%20No%3A63%2FB%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Soğan dolması", "Kuzu pirzola", "Marine balık"],
+      "why": "Michelin’in Bib Gourmand verdiği modern meyhane.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
     }
   },
   {
@@ -5315,6 +5716,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ko%C3%A7%20Ca%C4%9F%20Kebap%20Ulus%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Cağ kebabı"],
+      "why": "Ulus’ta cağ kebabı denince rehberlere giren adres.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
     }
   },
   {
@@ -5356,6 +5764,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Metin%20Usta%20Ca%C4%9F%20Kebap%20Bah%C3%A7elievler%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Cağ kebabı"],
+      "why": "Emek tarafında Erzurum usulü cağ kebabı için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
     }
   },
   {
@@ -5397,6 +5812,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Urfal%C4%B1%20Hayra%C4%9F%E2%80%99%C4%B1n%20Yeri%20K%C4%B1z%C4%B1lay%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Urfa kebabı", "Ciğer"],
+      "why": "Kızılay’ın göbeğinde Urfa usulü kebap için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
     }
   },
   {
@@ -5442,6 +5864,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C5%9Eehir%20Kebap%C3%A7%C4%B1s%C4%B1%20Beysukent%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kebap"],
+      "why": "Beysukent çevresinde şehir içine inmeden kebap yemek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
     }
   },
   {
@@ -5483,6 +5912,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bayram%20Usta%20Yaprak%20Kebap%20Balgat%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Yaprak kebap"],
+      "why": "Adını verdiği yaprak kebabı için; yemek.com’un 2026 seçkisinde.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
     }
   },
   {
@@ -5524,6 +5960,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20Kebap%C3%A7%C4%B1%20Cahit%20Usta%20Balgat%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kebap"],
+      "why": "Balgat’ta kebap arayanlara; yemek.com’un 2026 seçkisinde.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
     }
   },
   {
@@ -5571,6 +6014,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sobal%C4%B1%20K%C3%B6%C5%9Fk%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Menemen", "Pişi", "Yumurtalı sıcaklar"],
+      "why": "Soba yanan eski bir evde kış kahvaltısı; çay bitmiyor.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/tunali-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-12-04"
     }
   },
   {
@@ -5618,6 +6068,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Leni%20Artisan%20Cafe%20Ayranc%C4%B1%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kahvaltı tabağı", "Kâğıtta sucuk", "Kahve reçeli"],
+      "why": "Kahve reçeli gibi alışılmadık tatlar ve küçük bahçe; hafta sonu yer ayırtın.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/tunali-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-12-04"
     }
   },
   {
@@ -5666,6 +6123,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=K%C3%B6y%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Sac gözlemesi", "Menemen", "Peynirli pişi"],
+      "why": "Şehirden çıkmadan köy kahvaltısı; açık alanı ve şöminesi var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-05"
     }
   },
   {
@@ -5707,6 +6171,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Noah%E2%80%99s%20Coffee%20Factory%20Dikmen%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Bi’tabak Kahvaltı", "Tatlı tost"],
+      "why": "Tek kişilik ama doyurucu tabak; serpmeye gerek kalmıyor.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-05"
     }
   },
   {
@@ -5755,6 +6226,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nefis%20Bah%C3%A7e%20Y%C4%B1ld%C4%B1z%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Serpme kahvaltı", "Ev yapımı reçel", "Sucuklu yumurta"],
+      "why": "Ağaçların altında semaver çayı; Eymir yürüyüşüyle birleştirmeye uygun.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
     }
   },
   {
@@ -5802,6 +6280,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziantepli%20Erol%20Usta%20Dikmen%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Künefe", "Katmer"],
+      "why": "Dikmen’de Antep usulü tatlı; iki reklamsız “20 mekân” listesinde.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgxfXwOtjvs/",
+      "date": "2026-12-10"
     }
   },
   {
@@ -5849,6 +6334,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziantepli%20Durdu%20Usta%20Katmer%20K%C3%BCnefe%20Bah%C3%A7elievler%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Klasik katmer", "Simit katmer", "Çikolatalı katmer"],
+      "why": "Asıl işi katmer: ince hamur, bol fıstık.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
+      "date": "2026-10-27"
     }
   },
   {
@@ -5890,6 +6382,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zikizler%20K%C3%BCnefe%20%C3%87ukurambar%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Künefe", "Katmer", "Baklava"],
+      "why": "Künefeyi dondurmayla kapatmak için; reklamsız “son dönem” listesinde.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DeWXORCKkNi/",
+      "date": "2026-10-11"
     }
   },
   {
@@ -5937,6 +6436,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Day%C4%B1%20K%C3%BCnefe%20ve%20Katmer%20Balgat%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Künefe", "Katmer"],
+      "why": "Balgat’ta 01.30’a kadar açık; gece tatlısı için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kunefe-nerede-yenir/",
+      "date": "2026-10-27"
     }
   },
   {
@@ -5979,6 +6485,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bah%C3%A7e%20Miss%20Eymir%20Oran%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Semaverli serpme", "Kıymalı gözleme", "Pişi"],
+      "why": "Eymir yolunda ağaç altında, çocuklu ailelere rahat bir kahvaltı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
     }
   },
   {
@@ -6026,6 +6539,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Beymet%20Beyhan%20Abla%E2%80%99n%C4%B1n%20Yeri%20%C4%B0ncek%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Bazlama", "Çemenli yumurta", "Pişi", "Gözleme"],
+      "why": "İncek’te kiraz ağaçlarının altında ev usulü köy kahvaltısı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
     }
   },
   {
@@ -6074,6 +6594,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rumeli%20%C4%B0%C5%9Fkembecisi%20K%C4%B1z%C4%B1lay%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["İşkembe", "Ayak paça", "Kelle paça"],
+      "why": "24 saat açık; gece Kızılay’da çorbanın ilk akla gelen adresi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -6116,6 +6643,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayaza%C4%9Fa%20%C3%87orbac%C4%B1s%C4%B1%20Maltepe%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["İşkembe", "Kelle paça", "Yayla çorbası"],
+      "why": "24 saat açık ve çeşidi bol; sakatat yemeyene de çorba var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -6169,6 +6703,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20%C3%87i%C3%A7ek%20Lokantas%C4%B1%20S%C4%B1hhiye%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Ev yapımı tarhana", "Düğün çorbası", "Sebzeli et"],
+      "why": "1949’dan beri esnaf lokantası; 21.00 gibi kapanıyor, pazar kapalı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -6210,6 +6751,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mant%C4%B1hor%20K%C4%B1z%C4%B1lay%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kayseri mantısı"],
+      "why": "Kızılay’da bölge bölge hamur işlerini denemek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+      "date": "2026-11-26"
     }
   },
   {
@@ -6257,6 +6805,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96z%20Kafeterya%20Kayseri%20Mant%C4%B1c%C4%B1s%C4%B1%20K%C4%B1z%C4%B1lay%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kayseri mantısı", "Bazlama", "Gözleme"],
+      "why": "Sakarya’da öğle arasına sığan ev usulü tabak; İncili 2027 rehberinde de var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+      "date": "2026-11-26"
     }
   },
   {
@@ -6298,6 +6853,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sipse%20Mant%C4%B1%20Evi%20Konutkent%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kayseri mantısı", "Sinop mantısı", "Hingel", "Çibörek"],
+      "why": "Hamur elde, incecik açılıyor; Yaşamkent’te ev mantısı arayanlara.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+      "date": "2026-11-26"
     }
   },
   {
@@ -6339,6 +6901,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cerito%C4%9Flu%20Kona%C4%9F%C4%B1%20Hamam%C3%B6n%C3%BC%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Mantı", "Gözleme"],
+      "why": "Kale gezisinin arasında tarihî bir Ankara evinde oturup yemek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+      "date": "2026-11-26"
     }
   },
   {
@@ -6380,6 +6949,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%9Cnvermi%C5%9F%20Baklava%20Ulus%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kaymaklı fıstıklı baklava", "Cevizli baklava"],
+      "why": "Ulus çarşısında geleneksel baklava; kutuyla eve almak için de uygun.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
     }
   },
   {
@@ -6427,6 +7003,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Farro%20Artisan%20Bakery%20Ya%C5%9Famkent%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Banoffee kruvasan", "Vişneli çikolatalı tart", "Pastel de nata"],
+      "why": "Kahvesi de tatlısı kadar özenli bir mahalle fırını.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
     }
   },
   {
@@ -6474,6 +7057,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hatun%20Pastanesi%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Alman pastası", "Ankara sarması", "Sütlaç"],
+      "why": "Çocukluğunuzun pastane tatlarını özlediyseniz.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-pastaneleri/",
+      "date": "2026-11-19"
     }
   },
   {
@@ -6516,6 +7106,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kokore%C3%A7%C3%A7i%20Hac%C4%B1%20An%C4%B1ttepe%20Maltepe%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["İri kıyım fırın kokoreç", "İnce kıyım ızgara kokoreç"],
+      "why": "Aynı tezgâhta iki farklı usulü karşılaştırabiliyorsunuz.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -6557,6 +7154,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kokore%C3%A7%20Piro%20Bah%C3%A7elievler%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kokoreç"],
+      "why": "Emek’te 04.00’e kadar açık; porsiyonu bol.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -6598,6 +7202,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kokore%C3%A7%C3%A7i%20Atilla%20Ulus%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kokoreç"],
+      "why": "Ulus’ta 24 saat açık, eski usul kokoreç.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -6639,6 +7250,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kuyu%20Kokore%C3%A7%20Recep%20Usta%20%C3%9Cmitk%C3%B6y%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Yarım ekmek kokoreç"],
+      "why": "Yalnız kokoreç yapan küçük dükkân; 04.00’e kadar açık.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -6680,6 +7298,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fiore%20Kokore%C3%A7%20Eryaman%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kokoreç", "Fırın sütlaç"],
+      "why": "Eryaman’da bol baharatlı kokoreç, üstüne sütlaç.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -6721,6 +7346,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Retro%20Cafe%20Bat%C4%B1kent%20Bat%C4%B1kent%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Serpme kahvaltı", "Pişi", "Ballı kaymaklı gözleme"],
+      "why": "Eski eşyalarla dolu nostaljik bir salonda uzun kahvaltı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-18"
     }
   },
   {
@@ -6762,6 +7394,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Veyona%20Coffee%20House%20Bat%C4%B1kent%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Haşhaşlı peynirli bagel", "Latte"],
+      "why": "Bahçesinde bagel ve kahveyle kısa bir mola.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-18"
     }
   },
   {
@@ -6803,6 +7442,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Maziden%20Cafe%20Bat%C4%B1kent%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Serpme kahvaltı"],
+      "why": "Parkın içinde, eski Türk filmi havasında kahvaltı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-18"
     }
   },
   {
@@ -6845,6 +7491,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sal%C4%B1ncak%20Cafe%20Eryaman%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Serpme kahvaltı", "Menemen", "Sucuklu yumurta", "Börek"],
+      "why": "Gölet kenarında kahvaltı edip parkı yürümek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-19"
     }
   },
   {
@@ -6886,6 +7539,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87orbac%C4%B1%20Nira%20Polatl%C4%B1%20Usul%C3%BC%20Elvankent%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Mercimek çorbası", "İşkembe", "Kelle paça"],
+      "why": "Soğuk sabahta kahvaltı yerine Polatlı usulü çorba.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-19"
     }
   },
   {
@@ -7009,6 +7669,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Neo%20Foods%20K%C4%B1z%C4%B1lay%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Pastel de nata", "Stroopwafel"],
+      "why": "Farklı ülkelerin tatlılarını Kızılay’da tek vitrinde denemek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
     }
   },
   {
@@ -7056,6 +7723,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=M%C3%BCsl%C3%BCm%20Waffle%20K%C4%B1z%C4%B1lay%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Waffle", "Pankek fondü", "Akışkan çikolatalı waffle"],
+      "why": "Malzemesini kendiniz seçiyorsunuz, porsiyonu paylaşmalık.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
     }
   },
   {
@@ -7097,6 +7771,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Versando%20Bah%C3%A7elievler%20An%C4%B1ttepe%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Doyumluk Versando", "Ayers"],
+      "why": "Porsiyonlar büyük; iki kişi bir tatlıyı rahat paylaşır.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
     }
   },
   {
@@ -7244,6 +7925,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Meydan%201957%20D%C3%B6ner%20Hamam%C3%B6n%C3%BC%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Kuzu Ankara döneri"],
+      "why": "Eti 24 saat dinlendirilen kuzu döner; Ankara dönerini tanımak için.",
+      "sourceName": "NTV",
+      "sourceUrl": "https://www.ntv.com.tr/yasam/galeri-unlu-sefler-baskentin-lezzet-haritasini-cikardi-1743683",
+      "date": "2026-09-27"
     }
   },
   {
@@ -7390,6 +8078,13 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Double%20Zero%20Pizzeria%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    },
+    "highlights": {
+      "dishes": ["Margherita", "Cafe de Paris", "Quattro formaggi"],
+      "why": "Napoli usulü hamur sevenlere; şehirde birkaç şubesi var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -7413,7 +8108,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
     "status": "active",
     "tags": ["aile-dostu", "alkolsuz"],
     "verified": true,
@@ -7424,10 +8119,10 @@
     "district": "Etimesgut",
     "neighborhood": "eryaman",
     "neighborhoodLabel": "Eryaman",
-    "address": "DİL DEVRİMİ CADDESİ, Eryaman, Etimesgut/Ankara",
+    "address": "Prof. Dr. Necmettin Erbakan Caddesi No:15/1A, Eryaman Port AVM, Etimesgut/Ankara",
     "geo": {
-      "lat": 39.97532,
-      "lng": 32.61746
+      "lat": 39.96499,
+      "lng": 32.60783
     },
     "priceLevel": 2,
     "score": 74,
@@ -7437,7 +8132,14 @@
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Butikek%20Eryaman%20Eryaman%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Butikek%20Eryaman%20Prof.%20Dr.%20Necmettin%20Erbakan%20Caddesi%20No%3A15%2F1A%2C%20Eryaman%20Port%20AVM%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Serpme kahvaltı", "Fırın ve pastane ürünleri"],
+      "why": "Çocuk oyun alanı var; aile kahvaltısı uzasa da sorun olmuyor.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-19"
     }
   },
   {
@@ -7461,7 +8163,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-16T15:00:00Z",
     "status": "active",
     "tags": ["ekonomik", "alkolsuz"],
     "verified": true,
@@ -7472,7 +8174,7 @@
     "district": "Etimesgut",
     "neighborhood": "eryaman",
     "neighborhoodLabel": "Eryaman",
-    "address": "Eryaman, Etimesgut/Ankara",
+    "address": "Malazgirt 1071 Caddesi No:39/BB, Eryaman, Etimesgut/Ankara",
     "geo": {
       "lat": 39.98114,
       "lng": 32.6554
@@ -7484,7 +8186,14 @@
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tuna%20F%C4%B1r%C4%B1n%20%26%20Cafe%20Eryaman%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tuna%20F%C4%B1r%C4%B1n%20%26%20Cafe%20Malazgirt%201071%20Caddesi%20No%3A39%2FBB%2C%20Eryaman%2C%20Etimesgut%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Sahanda yumurta tabağı", "Simit tabağı"],
+      "why": "Sabah 06.00 gibi açılıyor; tek tabakta kahvaltı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-19"
     }
   }
 ]

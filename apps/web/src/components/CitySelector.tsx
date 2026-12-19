@@ -18,6 +18,7 @@ export interface CitySelectorProps {
 
 const SHARED_HUB_PATHS = new Set([
   'kesfet',
+  'yemek',
   'etkinlik',
   'etkinlik/arsiv',
   'aktivite',

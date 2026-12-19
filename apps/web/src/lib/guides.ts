@@ -1,3 +1,4 @@
+import rankings from '../../../../data/ankara/listeler.json';
 import { ankaraEvents, ankaraNeighborhoods, ankaraPlaces, type PlaceItem } from './data';
 import {
   getIstanbulDateKey,
@@ -11,6 +12,7 @@ import { liveEvents } from './live';
 import { lowestFixMenuPrice } from './offers';
 
 export const GUIDE_TOPICS = [
+  { key: 'en-iyi', label: 'En iyiler' },
   { key: 'gece', label: 'Gece hayatı' },
   { key: 'etkinlik', label: 'Etkinlik' },
   { key: 'yemek', label: 'Yeme içme' },
@@ -19,6 +21,18 @@ export const GUIDE_TOPICS = [
   { key: 'semt', label: 'Semtler' },
 ] as const;
 export type GuideTopic = (typeof GUIDE_TOPICS)[number]['key'];
+
+/** `data/ankara/listeler.json` kaydı; şeması `pipeline/src/schemas/list.ts`. */
+interface PlaceRanking {
+  slug: string;
+  label: string;
+  title: string;
+  seoTitle: string;
+  lede: string;
+  category?: string;
+  cuisine?: string;
+  places: string[];
+}
 
 /** Arama motorundan gelen aramaya karşılık gelen rehber sayfası (`/ankara/rehber/[slug]/`). */
 export interface GuideDef {
@@ -129,7 +143,7 @@ const THEME_GUIDES: GuideDef[] = [
     group: 'mekan',
     topics: ['yemek', 'kahve'],
     popular: true,
-    more: explore,
+    more: { path: 'yemek/?mutfak=kahvalti', label: 'Yemek sayfasında filtrele' },
     places: (p) => p.subcategories.some((s) => /kahvaltı/i.test(s)),
   },
   {
@@ -140,7 +154,7 @@ const THEME_GUIDES: GuideDef[] = [
     group: 'mekan',
     topics: ['yemek'],
     popular: true,
-    more: explore,
+    more: { path: 'yemek/?ekonomik=1', label: 'Yemek sayfasında filtrele' },
     places: (p) => p.category === 'yemek' && tagged('ekonomik')(p),
   },
   {
@@ -150,7 +164,7 @@ const THEME_GUIDES: GuideDef[] = [
     lede: 'Üçüncü dalga kahvecilerden bahçeli ve kitaplı kafelere.',
     group: 'mekan',
     topics: ['kahve'],
-    more: explore,
+    more: { path: 'yemek/?tur=kahve', label: 'Kahve sayfasında filtrele' },
     places: (p) => p.category === 'kahve',
   },
   {
@@ -161,7 +175,7 @@ const THEME_GUIDES: GuideDef[] = [
     group: 'mekan',
     topics: ['kahve'],
     popular: true,
-    more: explore,
+    more: { path: 'yemek/?tur=kahve&mutfak=calisma', label: 'Kahve sayfasında filtrele' },
     places: tagged('sessiz-calisma'),
   },
   {
@@ -277,7 +291,41 @@ function buildNeighborhoodGuides(): GuideDef[] {
     });
 }
 
-export const GUIDES: GuideDef[] = [...THEME_GUIDES, ...buildNeighborhoodGuides()];
+/** Elle sıralanmış "en iyi" listeleri; sıra `listeler.json` içindeki sıradır. */
+const RANKING_GUIDES: GuideDef[] = rankings.map((r: PlaceRanking) => {
+  const rank = new Map(r.places.map((id, i) => [id, i]));
+  const coffee = r.category === 'kahve';
+  const params = [coffee ? 'tur=kahve' : '', r.cuisine ? `mutfak=${r.cuisine}` : ''].filter(
+    Boolean,
+  );
+  return {
+    slug: r.slug,
+    title: r.title,
+    seoTitle: r.seoTitle,
+    lede: r.lede,
+    group: 'mekan',
+    topics: ['en-iyi', coffee ? 'kahve' : 'yemek'],
+    more: {
+      path: params.length > 0 ? `yemek/?${params.join('&')}` : 'yemek/',
+      label: r.cuisine ? 'Bu türdeki bütün yerler' : 'Bütün yemek yerleri',
+    },
+    places: (p) => rank.has(p.id),
+    sort: (a, b) => (rank.get(a.id) ?? 0) - (rank.get(b.id) ?? 0),
+  };
+});
+
+/** Yemek sayfasındaki "en iyi" kısayolları. */
+export const RANKING_LINKS = rankings.map((r: PlaceRanking) => ({
+  slug: r.slug,
+  label: r.label,
+  kind: r.category === 'kahve' ? ('kahve' as const) : ('yemek' as const),
+}));
+
+export const GUIDES: GuideDef[] = [
+  ...THEME_GUIDES,
+  ...RANKING_GUIDES,
+  ...buildNeighborhoodGuides(),
+];
 export const POPULAR_GUIDES = GUIDES.filter((g) => g.popular);
 /** Ana sayfada öne çıkanlar; sıra görünüm sırasıdır. */
 const FEATURED_SLUGS = [

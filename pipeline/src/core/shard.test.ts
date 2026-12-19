@@ -42,7 +42,7 @@ describe('writePlaceShards & meta.json updates', () => {
       const index = JSON.parse(
         await readFile(path.join(tmpCityDir, 'places', 'index.json'), 'utf8'),
       ) as Array<{ slug: string }>;
-      expect(index).toHaveLength(places.length);
+      expect(index).toHaveLength(places.filter((p) => p.status === 'active').length);
 
       const nextMeta = buildUpdatedMeta(
         prevMeta,
@@ -57,7 +57,7 @@ describe('writePlaceShards & meta.json updates', () => {
         ],
         '2026-12-08T10:00:00Z',
       );
-      expect(nextMeta.counts.totalVenues).toBe(places.length);
+      expect(nextMeta.counts.totalVenues).toBe(places.filter((p) => p.status === 'active').length);
       expect(nextMeta.sources.some((s) => s.name === 'osm-overpass' && s.itemCount === 42)).toBe(
         true,
       );

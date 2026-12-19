@@ -116,9 +116,9 @@ describe('Phase 10 — Community Triage, Spam/XSS Protection & Moderation Metric
       },
       {
         issueNumber: 304,
-        title: '[Öneri] Düveroğlu Kebap',
+        title: '[Öneri] Düveroğlu',
         createdAt: '2026-12-08T05:30:00Z',
-        body: '### Şehir\nAnkara\n### Kategori\nYeme & İçme\n### Mekan / Etkinlik Adı\nDüveroğlu Kebap\n### Semt / İlçe\nBalgat\n### Harita veya Resmi Sayfa Linki (HTTPS)\n_No response_\n### Neden öneriyorsun?\nBalgat şubesinde kebap ve lahmacun gerçekten çok başarılı.',
+        body: '### Şehir\nAnkara\n### Kategori\nYeme & İçme\n### Mekan / Etkinlik Adı\nDüveroğlu\n### Semt / İlçe\nMaltepe\n### Harita veya Resmi Sayfa Linki (HTTPS)\n_No response_\n### Neden öneriyorsun?\nGençlik Caddesi şubesinde kebap ve lahmacun gerçekten çok başarılı.',
       },
     ];
 

@@ -110,6 +110,12 @@ export function buildManifestObject(baseUrl: string): WebAppManifest {
         url: `${base}/ankara/kesfet/`,
       },
       {
+        name: 'Yemek ve Kahve',
+        short_name: 'Yemek',
+        description: 'Semte, konuma ya da haritaya göre yemek yeri ve kahveci',
+        url: `${base}/ankara/yemek/`,
+      },
+      {
         name: 'Etkinlik Takvimi',
         short_name: 'Etkinlik',
         description: 'Tiyatro, konser ve dans takvimi',

@@ -18,6 +18,7 @@ export interface Props {
   activeNav?:
     | 'ana'
     | 'kesfet'
+    | 'yemek'
     | 'etkinlik'
     | 'rehber'
     | 'aktivite'
@@ -74,6 +75,7 @@ const cityOptions = getCitySummaries().map((c) => ({
 
 const primaryNav = [
   { id: 'kesfet', label: 'Keşfet', href: `${base}/${city}/kesfet/` },
+  { id: 'yemek', label: 'Yemek & Kahve', href: `${base}/${city}/yemek/` },
   { id: 'etkinlik', label: 'Etkinlik', href: `${base}/${city}/etkinlik/` },
   { id: 'rehber', label: 'Rehber', href: `${base}/${city}/rehber/` },
   { id: 'plan', label: 'Plan Yap', href: `${base}/${city}/plan/` },
@@ -83,7 +85,6 @@ const moreNav = [
   { id: 'aktivite', label: 'Aktiviteler', href: `${base}/${city}/aktivite/` },
   { id: 'sinema', label: 'Sinema', href: `${base}/${city}/sinema/` },
   { id: 'gezilecek', label: 'Gezilecek', href: `${base}/${city}/gezilecek/` },
-  { id: 'gizli', label: 'Gizli Cevherler', href: `${base}/${city}/gizli-cevherler/` },
   { id: 'gunubirlik', label: 'Günübirlik', href: `${base}/${city}/gunubirlik/` },
 ] as const;
 // Mobil menü tüm sayfaları listeler; alt çubuktakiler de burada bulunur.
@@ -91,9 +92,11 @@ const mobileMenuNav = [
   { id: 'anasayfa', label: 'Ana Sayfa', href: `${base}/${city}/` },
   ...primaryNav,
   ...moreNav,
+  { id: 'gizli', label: 'Gizli Cevherler', href: `${base}/${city}/gizli-cevherler/` },
   { id: 'favoriler', label: 'Favoriler', href: `${base}/${city}/favoriler/` },
 ] as const;
-const moreActive = moreNav.some((item) => item.id === activeNav);
+const moreActive =
+  activeNav === 'rotalar' || activeNav === 'gizli' || moreNav.some((item) => item.id === activeNav);
 const suggestFormUrl = getSuggestFormUrl();
 ---
 

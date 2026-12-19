@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { ExplorePlace } from '../lib/data';
+import LazyMap from './LazyMap';
 import Pagination from './Pagination';
+import ViewToggle, { type ListView } from './ViewToggle';
 import { usePagination } from '../lib/use-pagination';
 import { CATEGORY_LABELS, formatPriceLevel } from '../lib/labels';
 import {
@@ -10,6 +12,7 @@ import {
   writeFavorites,
 } from '../lib/favorites';
 import { ANKARA_CENTER, formatDistance, haversineKm, type Geo } from '../lib/geo';
+import { placeToMapItem } from '../lib/map-items';
 import { isPlaceOpenNow } from '../lib/opening-hours';
 
 export interface FavoritesAppProps {
@@ -29,6 +32,7 @@ export default function FavoritesApp({
   const placeBySlug = useMemo(() => new Map(places.map((p) => [p.slug, p])), [places]);
 
   const [slugs, setSlugs] = useState<string[]>([]);
+  const [view, setView] = useState<ListView>('liste');
   const [hydrated, setHydrated] = useState(false);
   const [now, setNow] = useState<Date>(() => new Date('2026-12-08T12:00:00+03:00'));
   const [statusMessage, setStatusMessage] = useState('');
@@ -46,6 +50,11 @@ export default function FavoritesApp({
   const savedPlaces = useMemo(
     () => slugs.map((s) => placeBySlug.get(s)).filter((p): p is ExplorePlace => p !== undefined),
     [slugs, placeBySlug],
+  );
+
+  const mapItems = useMemo(
+    () => savedPlaces.map((p) => placeToMapItem(p, base, city)),
+    [savedPlaces, base, city],
   );
 
   const { page, pages, visible, topRef, goToPage } = usePagination(savedPlaces, '', hydrated);
@@ -194,6 +203,12 @@ export default function FavoritesApp({
         </p>
       )}
 
+      {savedPlaces.length > 0 && (
+        <div class="flex justify-end">
+          <ViewToggle view={view} onChange={setView} />
+        </div>
+      )}
+
       {/* List or Empty state */}
       {hydrated && savedPlaces.length === 0 ? (
         <div class="rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-8 text-center">
@@ -209,6 +224,8 @@ export default function FavoritesApp({
             Mekanları Keşfet
           </a>
         </div>
+      ) : view === 'harita' ? (
+        <LazyMap items={mapItems} favorites={slugs} onToggleFavorite={handleRemove} />
       ) : (
         <div ref={topRef} class="scroll-mt-24 space-y-8">
           <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">

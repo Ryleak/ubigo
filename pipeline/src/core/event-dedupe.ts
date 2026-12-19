@@ -194,9 +194,9 @@ function withinSessionMergeWindow(a: UbigoEvent, b: UbigoEvent): boolean {
 
 function compatibleEventType(a: EventType, b: EventType): boolean {
   if (a === b) return true;
-  const musicPair = new Set<EventType>(['konser', 'klasik-muzik', 'festival']);
+  const musicPair = new Set<EventType>(['konser', 'klasik-muzik', 'festival', 'parti']);
   if (musicPair.has(a) && musicPair.has(b)) return true;
-  const stagePair = new Set<EventType>(['tiyatro', 'opera-bale', 'stand-up']);
+  const stagePair = new Set<EventType>(['tiyatro', 'opera-bale', 'stand-up', 'cocuk']);
   if (stagePair.has(a) && stagePair.has(b)) return true;
   return false;
 }

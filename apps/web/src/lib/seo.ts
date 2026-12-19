@@ -356,6 +356,12 @@ function buildCitySitemapEntries(
       priority: '0.9',
     },
     {
+      loc: buildCanonicalUrl(siteOrigin, baseUrl, `/${citySlug}/yemek/`),
+      lastmod: defaultMod,
+      changefreq: 'daily',
+      priority: '0.9',
+    },
+    {
       loc: buildCanonicalUrl(siteOrigin, baseUrl, `/${citySlug}/etkinlik/`),
       lastmod: defaultMod,
       changefreq: 'daily',

@@ -1,336 +1,106 @@
 [
   {
-    "id": "cankaya-lokantasi-dikmen",
+    "id": "nakia-restaurant-atakule",
     "city": "ankara",
-    "name": "Çankaya Lokantası",
-    "slug": "cankaya-lokantasi-dikmen",
+    "name": "Nakia Restaurant",
+    "slug": "nakia-restaurant-atakule",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "o-rest#cankaya-lokantasi-dikmen",
-        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
-        "fetchedAt": "2026-12-09T09:00:00Z"
+        "source": "nakia.com.tr",
+        "externalId": "nakia-atakule",
+        "url": "https://nakia.com.tr/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
       },
       {
-        "source": "forum-eksisozluk",
-        "externalId": "e-lok#cankaya-lokantasi-dikmen",
-        "url": "https://eksisozluk.com/ankaranin-lokantalari--1505715",
-        "fetchedAt": "2026-12-09T09:00:00Z"
+        "source": "openstreetmap-bina",
+        "externalId": "way/72079962#nakia-restaurant-atakule",
+        "url": "https://www.openstreetmap.org/way/72079962",
+        "fetchedAt": "2026-12-09T15:00:00Z"
       },
       {
-        "source": "openstreetmap",
-        "externalId": "node/12851080208",
-        "url": "https://www.openstreetmap.org/node/12851080208",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/12851080208",
-        "url": "https://www.openstreetmap.org/node/12851080208",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "source": "michelin",
+        "externalId": "nakia",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/nakia",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
-      "ekonomik",
-      "tek-basina",
-      "gizli-cevher",
-      "alkolsuz",
-      "grup-uygun"
+      "manzarali",
+      "romantik",
+      "date-uygun",
+      "misafir-icin"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Esnaf Lokantası"
+      "Manzaralı Restoran",
+      "Türk Mutfağı",
+      "Suşi"
     ],
-    "summary": "Hoşdere Caddesi’nde esnaf lokantası listelerine giren mahalle lokantası.",
+    "summary": "Atakule’nin tepesinde dönen platformda şehir manzarası eşliğinde Türk mutfağı ve suşi sunan özel gün restoranı.",
     "district": "Çankaya",
     "neighborhood": "dikmen",
     "neighborhoodLabel": "Dikmen",
-    "address": "Hoşdere Caddesi, Güzeltepe Mahallesi, Çankaya/Ankara",
+    "address": "Atakule, Çankaya Cad. No:1, Çankaya/Ankara",
     "geo": {
-      "lat": 39.88492,
-      "lng": 32.85467
+      "lat": 39.88618,
+      "lng": 32.8561
     },
-    "priceLevel": 1,
-    "score": 97,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87ankaya%20Lokantas%C4%B1%20G%C3%BCzeltepe%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "gaziantepli-erol-usta-dikmen",
-    "city": "ankara",
-    "name": "Gaziantepli Erol Usta",
-    "slug": "gaziantepli-erol-usta-dikmen",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-tatli#gaziantepli-erol-usta-dikmen",
-        "url": "https://eksisozluk.com/ankaranin-en-iyi-baklavacisi--7909162",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-katmer#gaziantepli-erol-usta-dikmen",
-        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Künefe",
-      "Katmer"
-    ],
-    "summary": "Dikmen’de forumların şehrin en iyi künefecisi dediği, katmeriyle de övülen tatlıcı.",
-    "district": "Çankaya",
-    "neighborhood": "dikmen",
-    "neighborhoodLabel": "Dikmen",
-    "address": "Dikmen Caddesi No:325, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.88832,
-      "lng": 32.84053
-    },
-    "priceLevel": 2,
-    "score": 96,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziantepli%20Erol%20Usta%20Dikmen%20Ankara"
-    }
-  },
-  {
-    "id": "bakalim-nolcak-dikmen",
-    "city": "ankara",
-    "name": "Bakalım N’olcak",
-    "slug": "bakalim-nolcak-dikmen",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/11203819569",
-        "url": "https://www.openstreetmap.org/node/11203819569",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/11203819569",
-        "url": "https://www.openstreetmap.org/node/11203819569",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "aile-dostu",
-      "alkolsuz",
-      "gece-acik",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Mahalle Kafesi",
-      "Kahvaltı"
-    ],
-    "summary": "Dikmen Caddesi üzerinde menemen ve omletli kahvaltılarıyla bilinen, dış masaları olan mahalle kafesi.",
-    "district": "Çankaya",
-    "neighborhood": "dikmen",
-    "neighborhoodLabel": "Dikmen",
-    "address": "Dikmen Cad. No:300, Dikmen, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.87662,
-      "lng": 32.83576
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 08:00-24:00",
+    "priceLevel": 4,
     "score": 94,
     "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "outdoor": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bakal%C4%B1m%20N%E2%80%99olcak%20Dikmen%20Ankara"
-    }
-  },
-  {
-    "id": "le-porte-guzeltepe",
-    "city": "ankara",
-    "name": "Le Porte",
-    "slug": "le-porte-guzeltepe",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/12851080201",
-        "url": "https://www.openstreetmap.org/node/12851080201",
-        "fetchedAt": "2026-12-09T12:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/12851080201",
-        "url": "https://www.openstreetmap.org/node/12851080201",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "romantik",
-      "alkollu"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Bar",
-      "Akşam Yemeği"
-    ],
-    "summary": "Güzeltepe’nin sakin bir sokağında, kapalı salonunda sigarasız akşamlar sunan şık bar-restoran.",
-    "district": "Çankaya",
-    "neighborhood": "dikmen",
-    "neighborhoodLabel": "Dikmen",
-    "address": "Ahmet Mithat Efendi Sok., Güzeltepe, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8844,
-      "lng": 32.85477
-    },
-    "priceLevel": 3,
-    "score": 92,
-    "badges": [
+      "michelin",
       "topluluk-onerisi"
     ],
     "features": {
       "alcohol": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Le%20Porte%20Dikmen%20Ankara"
-    }
-  },
-  {
-    "id": "pazar-bakery-aziziye",
-    "city": "ankara",
-    "name": "Pazar Bakery",
-    "slug": "pazar-bakery-aziziye",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/14335895031",
-        "url": "https://www.openstreetmap.org/node/14335895031",
-        "fetchedAt": "2026-12-09T12:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/14335895031",
-        "url": "https://www.openstreetmap.org/node/14335895031",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "tek-basina",
-      "alkolsuz",
-      "grup-uygun",
-      "ekonomik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Fırın",
-      "Kahvaltı",
-      "Unlu Mamul"
-    ],
-    "summary": "Dikmen yolu üzerinde ekşi mayalı ekmek ve unlu mamullerle hafta sonu kahvaltısına uygun mahalle fırını.",
-    "district": "Çankaya",
-    "neighborhood": "dikmen",
-    "neighborhoodLabel": "Dikmen",
-    "address": "Piyade Sok., Aziziye, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8874,
-      "lng": 32.85351
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nakia%20Restaurant%20Atakule%2C%20%C3%87ankaya%20Cad.%20No%3A1%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://nakia.com.tr/"
     },
-    "priceLevel": 2,
-    "openingHours": "Mo 08:00-19:00; Tu off; We-Sa 08:00-19:00; Su 08:00-16:00",
-    "score": 92,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pazar%20Bakery%20Dikmen%20Ankara",
-      "website": "https://www.pazarbakey.com/"
+    "highlights": {
+      "dishes": [
+        "Zeytinyağlı mezeler",
+        "Sushi",
+        "Beypazarı güveci"
+      ],
+      "why": "Atakule manzarasında Ankara ürünlerini modern sunumla tatmak için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
-    "id": "cin-seddi-restaurant-dikmen",
+    "id": "tavaci-recep-usta-park-vadi",
     "city": "ankara",
-    "name": "Çin Seddi Restaurant",
-    "slug": "cin-seddi-restaurant-dikmen",
+    "name": "Tavacı Recep Usta Park Vadi",
+    "slug": "tavaci-recep-usta-park-vadi",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "o-rest#cin-seddi-restaurant-dikmen",
-        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/310402868",
-        "url": "https://www.openstreetmap.org/node/310402868",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
         "source": "osm-overpass",
-        "externalId": "node/310402868",
-        "url": "https://www.openstreetmap.org/node/310402868",
+        "externalId": "way/1087745638",
+        "url": "https://www.openstreetmap.org/way/1087745638",
         "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "tavac%C4%B1-recep-usta-park-vadi",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/tavac%C4%B1-recep-usta-park-vadi",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
+      "misafir-icin",
       "aile-dostu",
       "grup-uygun"
     ],
@@ -338,26 +108,209 @@
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Çin Mutfağı",
-      "Uzak Doğu"
+      "Türk Mutfağı",
+      "Kebap"
     ],
-    "summary": "Ayrancı’da uzun yıllardır Çin mutfağı sunan bilindik adres.",
+    "summary": "Dikmen Vadisi’nde tava ve kebap. Michelin Rehberi seçkisinde.",
     "district": "Çankaya",
     "neighborhood": "dikmen",
     "neighborhoodLabel": "Dikmen",
-    "address": "Hoşdere Caddesi, Güzeltepe Mahallesi, Çankaya/Ankara",
+    "address": "Güzeltepe, 747. Sokak No:2, Park Vadi, Çankaya/Ankara",
     "geo": {
-      "lat": 39.88643,
-      "lng": 32.84766
+      "lat": 39.884707,
+      "lng": 32.845896
     },
-    "priceLevel": 2,
-    "score": 87,
+    "priceLevel": 3,
+    "score": 93,
     "badges": [
-      "topluluk-onerisi"
+      "michelin"
     ],
     "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87in%20Seddi%20Restaurant%20G%C3%BCzeltepe%20Mahallesi%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tavac%C4%B1%20Recep%20Usta%20Park%20Vadi%20G%C3%BCzeltepe%2C%20747.%20Sokak%20No%3A2%2C%20Park%20Vadi%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://www.recepustaparkvadi.com/"
+    },
+    "highlights": {
+      "dishes": [
+        "Ağır pişmiş kuzu but",
+        "Peynirli pide",
+        "Kebap"
+      ],
+      "why": "Dikmen Vadisi’ne bakan terasta kalabalık aile sofrası; Michelin 2027 seçkisinde.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
+    }
+  },
+  {
+    "id": "luigis-ristorante-atakule",
+    "city": "ankara",
+    "name": "Luigi’s Ristorante Bar",
+    "slug": "luigis-ristorante-atakule",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "luigis",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Makarna"
+    ],
+    "summary": "Safranlı risotto ve ossobuco yapan İtalyan restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule No:54, Çankaya Cad., Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88622,
+      "lng": 32.85603
+    },
+    "priceLevel": 3,
+    "score": 89,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Luigi%E2%80%99s%20Ristorante%20Bar%20Atakule%20No%3A54%2C%20%C3%87ankaya%20Cad.%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Safranlı risotto",
+        "Osso buco"
+      ],
+      "why": "Atakule’de pizzanın ötesinde İtalyan yemeği arayanlara; İncili 2027’de.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "chinabloom-atakule",
+    "city": "ankara",
+    "name": "Chinabloom Atakule",
+    "slug": "chinabloom-atakule",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "chinabloom",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Uzak Doğu",
+      "Çin Mutfağı"
+    ],
+    "summary": "Pekin ördekli salata ve Moğol usulü tavuk gibi Asya yemekleri.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule Gastronom Katı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88626,
+      "lng": 32.85617
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Chinabloom%20Atakule%20Atakule%20Gastronom%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Pekin ördekli salata",
+        "Moğol usulü tavuk"
+      ],
+      "why": "Çin mutfağını Atakule manzarasıyla birleştirmek için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "pizzeria-alla-torre-atakule",
+    "city": "ankara",
+    "name": "Pizzeria Alla Torre",
+    "slug": "pizzeria-alla-torre-atakule",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "alla-torre",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "İtalyan"
+    ],
+    "summary": "Atakule’de İtalyan usulü pizza ve tiramisu.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule Botanik Katı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88608,
+      "lng": 32.85606
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizzeria%20Alla%20Torre%20Atakule%20Botanik%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Pizza",
+        "Minestrone",
+        "Limonlu tiramisu"
+      ],
+      "why": "Tiramisusu limonlu; Atakule’de rahat bir İtalyan sofrası.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -375,8 +328,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "closed",
     "tags": [
       "aile-dostu",
       "ekonomik",
@@ -425,8 +378,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "closed",
     "tags": [
       "manzarali",
       "ekonomik",
@@ -462,52 +415,661 @@
     }
   },
   {
-    "id": "noah-s-coffee-factory-dikmen",
+    "id": "cankaya-lokantasi-dikmen",
     "city": "ankara",
-    "name": "Noah’s Coffee Factory",
-    "slug": "noah-s-coffee-factory-dikmen",
+    "name": "Çankaya Lokantası",
+    "slug": "cankaya-lokantasi-dikmen",
     "sources": [
       {
         "source": "blog-listesi",
-        "externalId": "y-kahvalti#noah-s-coffee-factory-dikmen",
-        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
+        "externalId": "o-rest#cankaya-lokantasi-dikmen",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-lok#cankaya-lokantasi-dikmen",
+        "url": "https://eksisozluk.com/ankaranin-lokantalari--1505715",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12851080208",
+        "url": "https://www.openstreetmap.org/node/12851080208",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12851080208",
+        "url": "https://www.openstreetmap.org/node/12851080208",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
+      "ekonomik",
       "tek-basina",
-      "alkolsuz"
+      "gizli-cevher",
+      "alkolsuz",
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "place",
-    "category": "kahve",
+    "category": "yemek",
     "subcategories": [
-      "Kahve",
-      "Kahvaltı"
+      "Esnaf Lokantası"
     ],
-    "summary": "Dikmen’de tek tabak kahvaltı ve tatlı tostlarıyla mahalle kahvecisi.",
+    "summary": "Hoşdere Caddesi’nde esnaf lokantası listelerine giren mahalle lokantası.",
     "district": "Çankaya",
     "neighborhood": "dikmen",
     "neighborhoodLabel": "Dikmen",
-    "address": "Dikmen Caddesi No:437, Çankaya/Ankara",
+    "address": "Hoşdere Caddesi, Güzeltepe Mahallesi, Çankaya/Ankara",
     "geo": {
-      "lat": 39.88832,
-      "lng": 32.84053
+      "lat": 39.88492,
+      "lng": 32.85467
     },
-    "priceLevel": 2,
-    "score": 83,
+    "priceLevel": 1,
+    "score": 84,
     "badges": [
+      "gizli-cevher",
       "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Noah%E2%80%99s%20Coffee%20Factory%20Dikmen%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87ankaya%20Lokantas%C4%B1%20G%C3%BCzeltepe%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kuzu döner"
+      ],
+      "why": "1974’ten beri kuzu döner; İncili 2027 rehberinde de var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/en-iyi-donerciler/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "gaziantepli-erol-usta-dikmen",
+    "city": "ankara",
+    "name": "Gaziantepli Erol Usta",
+    "slug": "gaziantepli-erol-usta-dikmen",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-tatli#gaziantepli-erol-usta-dikmen",
+        "url": "https://eksisozluk.com/ankaranin-en-iyi-baklavacisi--7909162",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-katmer#gaziantepli-erol-usta-dikmen",
+        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Künefe",
+      "Katmer"
+    ],
+    "summary": "Dikmen’de forumların şehrin en iyi künefecisi dediği, katmeriyle de övülen tatlıcı.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Dikmen Caddesi No:325, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88832,
+      "lng": 32.84053
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziantepli%20Erol%20Usta%20Dikmen%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Künefe",
+        "Katmer"
+      ],
+      "why": "Dikmen’de Antep usulü tatlı; iki reklamsız “20 mekân” listesinde.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgxfXwOtjvs/",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "id": "tuz-801-guzeltepe",
+    "city": "ankara",
+    "name": "Tuz 801",
+    "slug": "tuz-801-guzeltepe",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "tuz.801",
+        "url": "https://www.instagram.com/tuz.801/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DHdvbKNouLv:tuz-801-guzeltepe",
+        "url": "https://www.instagram.com/p/DHdvbKNouLv/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DOYw8QljJ7b:tuz-801-guzeltepe",
+        "url": "https://www.instagram.com/p/DOYw8QljJ7b/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:tuz-801-guzeltepe",
+        "url": "https://www.openstreetmap.org/?mlat=39.88349&mlon=32.8533",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "gizli-cevher",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Fırın"
+    ],
+    "summary": "Küçük partiler halinde pişiren mahalle fırını; al götür. Pazartesi günleri kapalı.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Süleyman Nazif Sokak No:10/5, Güzeltepe Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88349,
+      "lng": 32.8533
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi",
+      "gizli-cevher",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tuz%20801%20S%C3%BCleyman%20Nazif%20Sokak%20No%3A10%2F5%2C%20G%C3%BCzeltepe%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/tuz.801/"
+    },
+    "highlights": {
+      "dishes": [
+        "Bademli crumble",
+        "Antepli crumble",
+        "Cheesecake blondie"
+      ],
+      "why": "Yalnız hafta sonu açılan küçük fırın, cheesecake blondie denemek için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-pastaneleri",
+      "date": "2026-11-17"
+    }
+  },
+  {
+    "id": "bakalim-nolcak-dikmen",
+    "city": "ankara",
+    "name": "Bakalım N’olcak",
+    "slug": "bakalim-nolcak-dikmen",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/11203819569",
+        "url": "https://www.openstreetmap.org/node/11203819569",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11203819569",
+        "url": "https://www.openstreetmap.org/node/11203819569",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "aile-dostu",
+      "alkolsuz",
+      "gece-acik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Mahalle Kafesi",
+      "Kahvaltı"
+    ],
+    "summary": "Dikmen Caddesi üzerinde menemen ve omletli kahvaltılarıyla bilinen, dış masaları olan mahalle kafesi.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Dikmen Cad. No:300, Dikmen, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87662,
+      "lng": 32.83576
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 08:00-24:00",
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "outdoor": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bakal%C4%B1m%20N%E2%80%99olcak%20Dikmen%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Menemen",
+        "Omlet"
+      ],
+      "why": "Dikmen’de ailece oturulan, dışarıda masası olan mahalle kafesi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-05"
+    }
+  },
+  {
+    "id": "adana-lezzet-atesi-dikmen",
+    "city": "ankara",
+    "name": "Adana Lezzet Ateşi",
+    "slug": "adana-lezzet-atesi-dikmen",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:adana-lezzet-atesi-dikmen",
+        "url": "https://www.openstreetmap.org/?mlat=39.89081&mlon=32.82658",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DguIzGkDFAR:adana-lezzet-atesi-dikmen",
+        "url": "https://www.instagram.com/p/DguIzGkDFAR/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Lahmacun"
+    ],
+    "summary": "Kebap ve lahmacun. Öne çıkanlar: Adana kebap.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "1314. Cadde No:21, Aşağı Öveçler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89081,
+      "lng": 32.82658
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Adana%20Lezzet%20Ate%C5%9Fi%201314.%20Cadde%20No%3A21%2C%20A%C5%9Fa%C4%9F%C4%B1%20%C3%96ve%C3%A7ler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Adana kebap"
+      ],
+      "why": "Öveçler’de ailece Adana kebap yenecek mahalle kebapçısı; lahmacunu da sevilenler arasında.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DguIzGkDFAR/",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "le-porte-guzeltepe",
+    "city": "ankara",
+    "name": "Le Porte",
+    "slug": "le-porte-guzeltepe",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12851080201",
+        "url": "https://www.openstreetmap.org/node/12851080201",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12851080201",
+        "url": "https://www.openstreetmap.org/node/12851080201",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "romantik",
+      "alkollu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Bar",
+      "Akşam Yemeği"
+    ],
+    "summary": "Güzeltepe’nin sakin bir sokağında, kapalı salonunda sigarasız akşamlar sunan şık bar-restoran.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Ahmet Mithat Efendi Sok., Güzeltepe, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8844,
+      "lng": 32.85477
+    },
+    "priceLevel": 3,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Le%20Porte%20Dikmen%20Ankara"
+    }
+  },
+  {
+    "id": "pazar-bakery-aziziye",
+    "city": "ankara",
+    "name": "Pazar Bakery",
+    "slug": "pazar-bakery-aziziye",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/14335895031",
+        "url": "https://www.openstreetmap.org/node/14335895031",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14335895031",
+        "url": "https://www.openstreetmap.org/node/14335895031",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "tek-basina",
+      "alkolsuz",
+      "grup-uygun",
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Fırın",
+      "Kahvaltı",
+      "Unlu Mamul"
+    ],
+    "summary": "Dikmen yolu üzerinde ekşi mayalı ekmek ve unlu mamullerle hafta sonu kahvaltısına uygun mahalle fırını.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Piyade Sok., Aziziye, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8874,
+      "lng": 32.85351
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo 08:00-19:00; Tu off; We-Sa 08:00-19:00; Su 08:00-16:00",
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pazar%20Bakery%20Dikmen%20Ankara",
+      "website": "https://www.pazarbakey.com/"
+    }
+  },
+  {
+    "id": "gusto-di-napoli-dikmen",
+    "city": "ankara",
+    "name": "Gusto Di Napoli",
+    "slug": "gusto-di-napoli-dikmen",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:gusto-di-napoli-dikmen",
+        "url": "https://www.openstreetmap.org/?mlat=39.8909&mlon=32.85367",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "piz:gusto-di-napoli-dikmen",
+        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "Napoli Pizzası"
+    ],
+    "summary": "Pizza ve Napoli pizzası. Öne çıkanlar: Napoli pizzası, panuozzo.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Kırkpınar Sokak No:7/C, Çankaya, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8909,
+      "lng": 32.85367
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gusto%20Di%20Napoli%20K%C4%B1rkp%C4%B1nar%20Sokak%20No%3A7%2FC%2C%20%C3%87ankaya%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Napoli pizzası",
+        "Panuozzo"
+      ],
+      "why": "Uzun mayalanan hamur; pizzanın sandviç hali panuozzo da var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "klas-pastanesi-12268f",
+    "city": "ankara",
+    "name": "Klas Pastanesi",
+    "slug": "klas-pastanesi-12268f",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/3921715771",
+        "url": "https://www.openstreetmap.org/node/3921715771",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "pas:klas-pastanesi-12268f",
+        "url": "https://yemek.com/ankaranin-en-iyi-pastaneleri/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "bahce-teras",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pastane"
+    ],
+    "summary": "Pastane. Öne çıkanlar: profiterol, ekler.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Yavuzevler Sokak No:2, Murat Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.899667,
+      "lng": 32.875828
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [],
+    "features": {
+      "outdoor": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Klas%20Pastanesi%20Yavuzevler%20Sokak%20No%3A2%2C%20Murat%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://www.klaspastaneleri.com/"
+    },
+    "highlights": {
+      "dishes": [
+        "Profiterol",
+        "Ekler"
+      ],
+      "why": "Bildik pastane tatlarını kutuyla eve götürmek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-pastaneleri/",
+      "date": "2026-11-19"
+    }
+  },
+  {
+    "id": "meshur-pideci-ilhan-usta-dikmen",
+    "city": "ankara",
+    "name": "Meşhur Pideci İlhan Usta",
+    "slug": "meshur-pideci-ilhan-usta-dikmen",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:meshur-pideci-ilhan-usta-dikmen",
+        "url": "https://www.openstreetmap.org/?mlat=39.87802&mlon=32.83561",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "pde:meshur-pideci-ilhan-usta-dikmen",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide"
+    ],
+    "summary": "Pide. Öne çıkanlar: kıymalı pide.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Hürriyet Caddesi No:140/B, Aydınlar Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87802,
+      "lng": 32.83561
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Fhur%20Pideci%20%C4%B0lhan%20Usta%20H%C3%BCrriyet%20Caddesi%20No%3A140%2FB%2C%20Ayd%C4%B1nlar%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kıymalı pide"
+      ],
+      "why": "Dikmen’de çıtır hamurlu kıymalı pide; pazar kapalı.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+      "date": "2026-10-28"
     }
   },
   {
@@ -531,7 +1093,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -564,6 +1126,133 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.886144,32.855863",
       "website": "https://www.paribucineverse.com/"
+    }
+  },
+  {
+    "id": "cin-seddi-restaurant-dikmen",
+    "city": "ankara",
+    "name": "Çin Seddi Restaurant",
+    "slug": "cin-seddi-restaurant-dikmen",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#cin-seddi-restaurant-dikmen",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/310402868",
+        "url": "https://www.openstreetmap.org/node/310402868",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/310402868",
+        "url": "https://www.openstreetmap.org/node/310402868",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çin Mutfağı",
+      "Uzak Doğu"
+    ],
+    "summary": "Ayrancı’da uzun yıllardır Çin mutfağı sunan bilindik adres.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Hoşdere Caddesi, Güzeltepe Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88643,
+      "lng": 32.84766
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87in%20Seddi%20Restaurant%20G%C3%BCzeltepe%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Çin yemekleri"
+      ],
+      "why": "Hoşdere’de Çin mutfağı için; Oggusto’nun 2026 seçkisinde.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "noah-s-coffee-factory-dikmen",
+    "city": "ankara",
+    "name": "Noah’s Coffee Factory",
+    "slug": "noah-s-coffee-factory-dikmen",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kahvalti#noah-s-coffee-factory-dikmen",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Kahvaltı"
+    ],
+    "summary": "Dikmen’de tek tabak kahvaltı ve tatlı tostlarıyla mahalle kahvecisi.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Dikmen Caddesi No:437, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88832,
+      "lng": 32.84053
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Noah%E2%80%99s%20Coffee%20Factory%20Dikmen%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Bi’tabak Kahvaltı",
+        "Tatlı tost"
+      ],
+      "why": "Tek kişilik ama doyurucu tabak; serpmeye gerek kalmıyor.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-05"
     }
   }
 ]

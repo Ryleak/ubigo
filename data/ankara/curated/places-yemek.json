@@ -1,0 +1,1195 @@
+[
+  {
+    "id": "goksu-lokantasi-nenehatun",
+    "city": "ankara",
+    "name": "Göksu Lokantası Nenehatun",
+    "slug": "goksu-lokantasi-nenehatun",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "goksu-lokantas%C4%B1",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/goksu-lokantas%C4%B1",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/601091218",
+        "url": "https://www.openstreetmap.org/node/601091218",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["aile-dostu", "misafir-icin"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Esnaf Lokantası", "Türk Mutfağı"],
+    "summary": "Köklü lokantanın Nenehatun şubesi. Michelin Bib Gourmand listesinde.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Nenehatun Caddesi No:5, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.904593,
+      "lng": 32.867682
+    },
+    "priceLevel": 2,
+    "score": 95,
+    "badges": ["michelin"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%B6ksu%20Lokantas%C4%B1%20Nenehatun%20Nenehatun%20Caddesi%20No%3A5%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Kalamar", "Sumaklı soğanlı ciğer"],
+      "why": "Manzaralı salonda klasik Türk yemekleri; Michelin 2027’de Bib Gourmand aldı.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
+    }
+  },
+  {
+    "id": "mutlu-doner-guvenlik",
+    "city": "ankara",
+    "name": "Mutlu Döner",
+    "slug": "mutlu-doner-guvenlik",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "mutlu-doner",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/mutlu-doner",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11203817930",
+        "url": "https://www.openstreetmap.org/node/11203817930",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Döner", "Türk Mutfağı"],
+    "summary": "Gündüz açık, uygun fiyatlı dönerci. Michelin Bib Gourmand listesinde.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Güvenlik Caddesi No:59/A, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.904294,
+      "lng": 32.852913
+    },
+    "priceLevel": 1,
+    "score": 95,
+    "badges": ["michelin"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutlu%20D%C3%B6ner%20G%C3%BCvenlik%20Caddesi%20No%3A59%2FA%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://mutludoner.com.tr/"
+    },
+    "openingHours": "Mo-We 09:00-17:00; Th-Fr 08:30-17:00; Sa 08:30-18:00",
+    "highlights": {
+      "dishes": ["Kuyruk yağlı dana döner", "Pilav", "Mercimek çorbası"],
+      "why": "1972’den beri dönerci; Michelin 2027’de Bib Gourmand aldı. Öğleden sonra kapanıyor, erken git.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
+    }
+  },
+  {
+    "id": "saniye-gastro-esat",
+    "city": "ankara",
+    "name": "Saniye Gastro",
+    "slug": "saniye-gastro-esat",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "saniye-gastro",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/saniye-gastro",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["date-uygun", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Modern Mutfak", "Türk Mutfağı"],
+    "summary": "Esat Hali’nde modern Türk mutfağı. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Esat Semt Hali ve Çarşısı No:126/17, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90678,
+      "lng": 32.86805
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": ["michelin"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Saniye%20Gastro%20Esat%20Semt%20Hali%20ve%20%C3%87ar%C5%9F%C4%B1s%C4%B1%20No%3A126%2F17%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Tutmaç çorbası", "Topik", "Domates köftesi", "Nuraniye"],
+      "why": "Esat Hali’nin içinde açık mutfaklı küçük lokanta; Michelin 2027 seçkisinde.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgXqcluNZ13/",
+      "date": "2026-11-30"
+    }
+  },
+  {
+    "id": "halden-bistro-esat",
+    "city": "ankara",
+    "name": "Halden Bistro",
+    "slug": "halden-bistro-esat",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "halden-bistro",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/halden-bistro",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["date-uygun", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Bistro", "Modern Mutfak"],
+    "summary": "Esat Hali içinde modern bistro. Michelin Bib Gourmand listesinde.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Esat Semt Hali, Bülbülderesi Caddesi No:126/15, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9069,
+      "lng": 32.86804
+    },
+    "priceLevel": 2,
+    "score": 95,
+    "badges": ["michelin"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Halden%20Bistro%20Esat%20Semt%20Hali%2C%20B%C3%BClb%C3%BClderesi%20Caddesi%20No%3A126%2F15%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Café de Paris soslu burger", "Domates ve kuyruk ragulu makarna"],
+      "why": "Esat Hali’nin içinde küçük bir bistro; Michelin 2027’de Bib Gourmand aldı.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
+    }
+  },
+  {
+    "id": "kebapci-emin-usta-koyunpazari",
+    "city": "ankara",
+    "name": "Kebapçı Emin Usta",
+    "slug": "kebapci-emin-usta-koyunpazari",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "kebapc%C4%B1-emin-usta",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/kebapc%C4%B1-emin-usta",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["ekonomik", "aile-dostu"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Kebap", "Türk Mutfağı"],
+    "summary": "Kale yolunda uygun fiyatlı kebapçı. Michelin Bib Gourmand listesinde.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Koyunpazarı Sokak No:48, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93686,
+      "lng": 32.86397
+    },
+    "priceLevel": 1,
+    "score": 95,
+    "badges": ["michelin"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kebap%C3%A7%C4%B1%20Emin%20Usta%20Koyunpazar%C4%B1%20Sokak%20No%3A48%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
+    },
+    "openingHours": "Mo-Su 08:30-19:00",
+    "highlights": {
+      "dishes": ["Kuzu-dana köfte", "Kuyruk kuzu (cuma)"],
+      "why": "1958’den beri Kale eteğinde; Michelin 2027’de Bib Gourmand aldı.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
+    }
+  },
+  {
+    "id": "taka-balik-sogutozu",
+    "city": "ankara",
+    "name": "Taka Balık",
+    "slug": "taka-balik-sogutozu",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "taka-bal%C4%B1k",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/taka-bal%C4%B1k",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["aile-dostu", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Balık", "Deniz Ürünleri"],
+    "summary": "Karadeniz usulü balık. Michelin Bib Gourmand listesinde.",
+    "district": "Çankaya",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Ak Plaza, Yaşam Caddesi No:7/4, Söğütözü, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.91379,
+      "lng": 32.80559
+    },
+    "priceLevel": 2,
+    "score": 95,
+    "badges": ["michelin"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Taka%20Bal%C4%B1k%20Ak%20Plaza%2C%20Ya%C5%9Fam%20Caddesi%20No%3A7%2F4%2C%20S%C3%B6%C4%9F%C3%BCt%C3%B6z%C3%BC%2C%20Yenimahalle%2FAnkara"
+    },
+    "openingHours": "Mo-Su 08:00-22:30",
+    "highlights": {
+      "dishes": ["Levrek", "Karadeniz pidesi"],
+      "why": "Balığı makul fiyata arayanlara; Michelin 2027’de Bib Gourmand aldı.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
+    }
+  },
+  {
+    "id": "beykoz-umitkoy",
+    "city": "ankara",
+    "name": "Beykoz Ümitköy",
+    "slug": "beykoz-umitkoy",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "beykoz-umitkoy",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/beykoz-umitkoy",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/1097804247",
+        "url": "https://www.openstreetmap.org/way/1097804247",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["gece-acik", "aile-dostu"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Türk Mutfağı", "Çorba"],
+    "summary": "Günün her saati açık lokanta. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "Ümitköy, 1927. Cadde No:3, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.892093,
+      "lng": 32.70267
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": ["michelin"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Beykoz%20%C3%9Cmitk%C3%B6y%20%C3%9Cmitk%C3%B6y%2C%201927.%20Cadde%20No%3A3%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "openingHours": "24/7",
+    "highlights": {
+      "dishes": ["İşkembe", "Ayak paça", "Kokoreç"],
+      "why": "24 saat açık; Michelin 2027 seçkisinde, gece çorbası için ideal.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "yaylabasi-sirik-kebabi-ortakoy",
+    "city": "ankara",
+    "name": "Yaylabaşı Sırık Kebabı",
+    "slug": "yaylabasi-sirik-kebabi-ortakoy",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "yaylabas%C4%B1-s%C4%B1r%C4%B1k-kebab%C4%B1",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/yaylabas%C4%B1-s%C4%B1r%C4%B1k-kebab%C4%B1",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["ekonomik", "aile-dostu"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Kebap", "Türk Mutfağı"],
+    "summary": "Şehir çıkışında sırık kebabı. Michelin Bib Gourmand listesinde.",
+    "district": "Mamak",
+    "neighborhood": "mamak",
+    "neighborhoodLabel": "Mamak",
+    "address": "19 Mayıs Bulvarı No:224/E, Ortaköy, Mamak/Ankara",
+    "geo": {
+      "lat": 39.93503,
+      "lng": 33.02017
+    },
+    "priceLevel": 1,
+    "score": 95,
+    "badges": ["michelin"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yaylaba%C5%9F%C4%B1%20S%C4%B1r%C4%B1k%20Kebab%C4%B1%2019%20May%C4%B1s%20Bulvar%C4%B1%20No%3A224%2FE%2C%20Ortak%C3%B6y%2C%20Mamak%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Çam odununda sırık kebabı"],
+      "why": "Kuzuyu sırıkta, çam odununda pişiriyor; Michelin 2027’de Bib Gourmand aldı.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
+    }
+  },
+  {
+    "id": "alma-table-incek",
+    "city": "ankara",
+    "name": "Alma Table",
+    "slug": "alma-table-incek",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "alma-table",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/alma-table",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "oggusto",
+        "externalId": "alma-table",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["date-uygun", "romantik", "misafir-icin"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Modern Mutfak", "Fine Dining"],
+    "summary": "Mevsim ürünleriyle modern Türk mutfağı. Michelin Rehberi seçkisinde.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "İncek, Susam Sokak No:1, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.81075,
+      "lng": 32.70609
+    },
+    "priceLevel": 3,
+    "score": 94,
+    "badges": ["michelin"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Alma%20Table%20%C4%B0ncek%2C%20Susam%20Sokak%20No%3A1%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
+    },
+    "openingHours": "Tu-Sa 18:00-00:00",
+    "highlights": {
+      "dishes": ["Nohut püreli kurutulmuş biber", "Tulum peynirli velouté"],
+      "why": "Çiftlik evi havasında modern Anadolu mutfağı; Michelin 2027 seçkisinde.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
+    }
+  },
+  {
+    "id": "peras-pera-filistin",
+    "city": "ankara",
+    "name": "Peras Pera",
+    "slug": "peras-pera-filistin",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "peras-pera",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/peras-pera",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["date-uygun", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Uzak Doğu", "Asya Mutfağı"],
+    "summary": "Asya mutfağı. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Filistin Caddesi No:28, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89688,
+      "lng": 32.87208
+    },
+    "priceLevel": 3,
+    "score": 93,
+    "badges": ["michelin"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Peras%20Pera%20Filistin%20Caddesi%20No%3A28%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "openingHours": "Tu-Su 10:00-00:00",
+    "highlights": {
+      "dishes": ["Ceviche", "Shitake gyoza", "Aburi roll"],
+      "why": "Japon-Peru mutfağını Ankara’da denemek için; Michelin 2027 seçkisinde.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgKsdwaBPNP/",
+      "date": "2026-11-25"
+    }
+  },
+  {
+    "id": "divan-brasserie-cankaya",
+    "city": "ankara",
+    "name": "Divan Brasserie Çankaya",
+    "slug": "divan-brasserie-cankaya",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "divan-brasserie-cankaya",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/divan-brasserie-cankaya",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12402630104",
+        "url": "https://www.openstreetmap.org/node/12402630104",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["misafir-icin", "date-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Brasserie", "Türk Mutfağı", "İtalyan"],
+    "summary": "Türk ve İtalyan mutfağını bir arada sunan brasserie. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "İran Caddesi No:35, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.897726,
+      "lng": 32.863613
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": ["michelin"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Divan%20Brasserie%20%C3%87ankaya%20%C4%B0ran%20Caddesi%20No%3A35%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Patlıcan püreli köfte", "Makarna", "Pizza"],
+      "why": "İş yemeği ve sakin akşamlar için; Michelin 2027 seçkisinde.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
+    }
+  },
+  {
+    "id": "tavaci-recep-usta-park-vadi",
+    "city": "ankara",
+    "name": "Tavacı Recep Usta Park Vadi",
+    "slug": "tavaci-recep-usta-park-vadi",
+    "sources": [
+      {
+        "source": "michelin",
+        "externalId": "tavac%C4%B1-recep-usta-park-vadi",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/tavac%C4%B1-recep-usta-park-vadi",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/1087745638",
+        "url": "https://www.openstreetmap.org/way/1087745638",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["misafir-icin", "aile-dostu", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Türk Mutfağı", "Kebap"],
+    "summary": "Dikmen Vadisi’nde tava ve kebap. Michelin Rehberi seçkisinde.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Güzeltepe, 747. Sokak No:2, Park Vadi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.884707,
+      "lng": 32.845896
+    },
+    "priceLevel": 3,
+    "score": 93,
+    "badges": ["michelin"],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tavac%C4%B1%20Recep%20Usta%20Park%20Vadi%20G%C3%BCzeltepe%2C%20747.%20Sokak%20No%3A2%2C%20Park%20Vadi%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://www.recepustaparkvadi.com/"
+    },
+    "highlights": {
+      "dishes": ["Ağır pişmiş kuzu but", "Peynirli pide", "Kebap"],
+      "why": "Dikmen Vadisi’ne bakan terasta kalabalık aile sofrası; Michelin 2027 seçkisinde.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
+    }
+  },
+  {
+    "id": "vicolo-italiano-cayyolu",
+    "city": "ankara",
+    "name": "Vicolo Italiano",
+    "slug": "vicolo-italiano-cayyolu",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "vicolo-italiano",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["date-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["İtalyan", "Makarna"],
+    "summary": "Çayyolu’nda İtalyan restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "Alacaatlı Cad. No:9, Çayyolu, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87142,
+      "lng": 32.68798
+    },
+    "priceLevel": 3,
+    "score": 86,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vicolo%20Italiano%20Alacaatl%C4%B1%20Cad.%20No%3A9%2C%20%C3%87ayyolu%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Makarna"],
+      "why": "Çayyolu’nda makarna rehberlerine giren İtalyan lokantası.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+      "date": "2026-10-27"
+    }
+  },
+  {
+    "id": "maromi-divan-yildiz",
+    "city": "ankara",
+    "name": "Maromi by Divan",
+    "slug": "maromi-divan-yildiz",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "maromi",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["date-uygun", "misafir-icin"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Sushi", "Japon"],
+    "summary": "Divan otelinde modern Japon mutfağı ve sushi.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Yıldızevler, Jose Marti Cad. No:2, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87772,
+      "lng": 32.85872
+    },
+    "priceLevel": 4,
+    "score": 86,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Maromi%20by%20Divan%20Y%C4%B1ld%C4%B1zevler%2C%20Jose%20Marti%20Cad.%20No%3A2%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Spicy miso", "Spicy tuna roll"],
+      "why": "Divan’ın Japon restoranı; suşiyi özel bir akşama yakıştıranlara.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "rosso-da-sofra-tunali",
+    "city": "ankara",
+    "name": "Rosso da Sofra",
+    "slug": "rosso-da-sofra-tunali",
+    "sources": [
+      {
+        "source": "yemek-com",
+        "externalId": "rosso-da-sofra",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["aile-dostu", "misafir-icin"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Kahvaltı", "Restoran"],
+    "summary": "Tunalı’da otel içinde kahvaltı.",
+    "district": "Çankaya",
+    "neighborhood": "tunus-bestekar",
+    "neighborhoodLabel": "Tunus / Bestekar",
+    "address": "Ramada Ankara, Tunalı Hilmi Cad. No:66, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90817,
+      "lng": 32.86143
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rosso%20da%20Sofra%20Ramada%20Ankara%2C%20Tunal%C4%B1%20Hilmi%20Cad.%20No%3A66%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Açık büfe kahvaltı"],
+      "why": "06.30’da başlıyor; Tunalı’da erken kahvaltı için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/tunali-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-12-04"
+    }
+  },
+  {
+    "id": "gunaydin-et-arjantin",
+    "city": "ankara",
+    "name": "Günaydın Et Arjantin",
+    "slug": "gunaydin-et-arjantin",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "gunaydin-et",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["misafir-icin", "grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Kebap", "Steakhouse"],
+    "summary": "Kebap, meze ve katmer.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Attar Sokak No:6, Gaziosmanpaşa, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89799,
+      "lng": 32.86701
+    },
+    "priceLevel": 3,
+    "score": 86,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%BCnayd%C4%B1n%20Et%20Arjantin%20Attar%20Sokak%20No%3A6%2C%20Gaziosmanpa%C5%9Fa%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "origano-pizza-pasta-rabat",
+    "city": "ankara",
+    "name": "Origano Pizza & Pasta",
+    "slug": "origano-pizza-pasta-rabat",
+    "sources": [
+      {
+        "source": "yemek-com",
+        "externalId": "origano",
+        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Pizza", "Makarna", "İtalyan"],
+    "summary": "Odun fırınında ince hamurlu pizza ve makarna.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Rabat Sokak No:13/A, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.895,
+      "lng": 32.87095
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Origano%20Pizza%20%26%20Pasta%20Rabat%20Sokak%20No%3A13%2FA%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Pizza", "Makarna"],
+      "why": "Pizza ve makarnayı bir arada arayanlara; yemek.com’un 2026 seçkisinde.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "donerci-dursun-usta-samanpazari",
+    "city": "ankara",
+    "name": "Dönerci Dursun Usta",
+    "slug": "donerci-dursun-usta-samanpazari",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "donerci-dursun-usta",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["ekonomik", "tek-basina"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Döner", "Sokak Lezzeti"],
+    "summary": "Tamamı kuzu etinden döner.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Can Sokak No:31, Samanpazarı, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93635,
+      "lng": 32.86481
+    },
+    "priceLevel": 1,
+    "score": 90,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%C3%B6nerci%20Dursun%20Usta%20Can%20Sokak%20No%3A31%2C%20Samanpazar%C4%B1%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Kuzu döner", "Kuzu köfte"],
+      "why": "Samanpazarı gezisinde dana yerine kuzu döner yemek isteyenlere.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "pizza-sapore-cigdem",
+    "city": "ankara",
+    "name": "Pizza Sapore",
+    "slug": "pizza-sapore-cigdem",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "pizza-sapore",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Pizza"],
+    "summary": "Çiğdem’de butik pizzacı.",
+    "district": "Çankaya",
+    "neighborhood": "yuzuncuyil",
+    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
+    "address": "Çiğdem, 1551. Cadde No:3/15, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88278,
+      "lng": 32.79946
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizza%20Sapore%20%C3%87i%C4%9Fdem%2C%201551.%20Cadde%20No%3A3%2F15%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Robespierre pizza"],
+      "why": "Çiğdem’de kendine özgü pizzalarıyla öne çıkıyor.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "luigis-ristorante-atakule",
+    "city": "ankara",
+    "name": "Luigi’s Ristorante Bar",
+    "slug": "luigis-ristorante-atakule",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "luigis",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["date-uygun", "misafir-icin"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["İtalyan", "Makarna"],
+    "summary": "Safranlı risotto ve ossobuco yapan İtalyan restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule No:54, Çankaya Cad., Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88622,
+      "lng": 32.85603
+    },
+    "priceLevel": 3,
+    "score": 89,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Luigi%E2%80%99s%20Ristorante%20Bar%20Atakule%20No%3A54%2C%20%C3%87ankaya%20Cad.%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Safranlı risotto", "Osso buco"],
+      "why": "Atakule’de pizzanın ötesinde İtalyan yemeği arayanlara; İncili 2027’de.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "scallop-seafood-atakule",
+    "city": "ankara",
+    "name": "Scallop Seafood & Drinks",
+    "slug": "scallop-seafood-atakule",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "scallop",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["date-uygun", "alkollu"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Balık", "Deniz Ürünleri", "Meze"],
+    "summary": "Ege mezeleri ve kömürde balık.",
+    "district": "Çankaya",
+    "neighborhood": "cankaya-yildiz",
+    "neighborhoodLabel": "Yıldız",
+    "address": "Atakule Kule Vale Katı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88612,
+      "lng": 32.85618
+    },
+    "priceLevel": 3,
+    "score": 86,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Scallop%20Seafood%20%26%20Drinks%20Atakule%20Kule%20Vale%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Ceviche", "Paella", "İstiridye", "Izgara balık"],
+      "why": "Atakule’de deniz ürünü; hafta içi öğle menüsü de var.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-balik-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "pizzeria-alla-torre-atakule",
+    "city": "ankara",
+    "name": "Pizzeria Alla Torre",
+    "slug": "pizzeria-alla-torre-atakule",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "alla-torre",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["aile-dostu", "date-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Pizza", "İtalyan"],
+    "summary": "Atakule’de İtalyan usulü pizza ve tiramisu.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule Botanik Katı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88608,
+      "lng": 32.85606
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizzeria%20Alla%20Torre%20Atakule%20Botanik%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Pizza", "Minestrone", "Limonlu tiramisu"],
+      "why": "Tiramisusu limonlu; Atakule’de rahat bir İtalyan sofrası.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "chinabloom-atakule",
+    "city": "ankara",
+    "name": "Chinabloom Atakule",
+    "slug": "chinabloom-atakule",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "chinabloom",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Uzak Doğu", "Çin Mutfağı"],
+    "summary": "Pekin ördekli salata ve Moğol usulü tavuk gibi Asya yemekleri.",
+    "district": "Çankaya",
+    "neighborhood": "dikmen",
+    "neighborhoodLabel": "Dikmen",
+    "address": "Atakule Gastronom Katı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88626,
+      "lng": 32.85617
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Chinabloom%20Atakule%20Atakule%20Gastronom%20Kat%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Pekin ördekli salata", "Moğol usulü tavuk"],
+      "why": "Çin mutfağını Atakule manzarasıyla birleştirmek için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "aruni-restaurant-kavaklidere",
+    "city": "ankara",
+    "name": "Aruni Restaurant & Bar",
+    "slug": "aruni-restaurant-kavaklidere",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "aruni",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["date-uygun", "romantik", "misafir-icin"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Modern Mutfak", "Fine Dining"],
+    "summary": "Odun ateşinde modern Türk mutfağı.",
+    "district": "Çankaya",
+    "neighborhood": "tunali-kavaklidere",
+    "neighborhoodLabel": "Tunalı / Kavaklıdere",
+    "address": "Şehit Ömer Haluk Sipahioğlu Sokak, Kavaklıdere, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89962,
+      "lng": 32.86574
+    },
+    "priceLevel": 4,
+    "score": 90,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Aruni%20Restaurant%20%26%20Bar%20%C5%9Eehit%20%C3%96mer%20Haluk%20Sipahio%C4%9Flu%20Sokak%2C%20Kavakl%C4%B1dere%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Modern mutfak"],
+      "why": "Lugal’in restoranı; Oggusto’nun 2026 Ankara seçkisinde.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ratu-burger-house-hosdere",
+    "city": "ankara",
+    "name": "Ratu Burger House",
+    "slug": "ratu-burger-house-hosdere",
+    "sources": [
+      {
+        "source": "yeni-ankara",
+        "externalId": "ratu-burger",
+        "url": "https://www.yeniankara.com.tr/ankara/ankaranin-en-iyi-hamburgercileri-nerede-iste-en-cok-tercih-edilen-mekanlar-181395",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/9572998617",
+        "url": "https://www.openstreetmap.org/node/9572998617",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-15T20:28:38Z",
+    "status": "active",
+    "tags": ["grup-uygun"],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": ["Burger"],
+    "summary": "Hoşdere Caddesi’nde burgerci.",
+    "district": "Çankaya",
+    "neighborhood": "ayranci",
+    "neighborhoodLabel": "Ayrancı",
+    "address": "Hoşdere Caddesi, Ayrancı, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.898096,
+      "lng": 32.849242
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ratu%20Burger%20House%20Ho%C5%9Fdere%20Caddesi%2C%20Ayranc%C4%B1%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": ["Burger"],
+      "why": "Yeni Ankara’nın 2026 burger listesinde Hoşdere’den giren adres.",
+      "sourceName": "Yeni Ankara",
+      "sourceUrl": "https://www.yeniankara.com.tr/ankara/ankaranin-en-iyi-hamburgercileri-nerede-iste-en-cok-tercih-edilen-mekanlar-181395",
+      "date": "2026-09-01"
+    }
+  }
+]

@@ -1,126 +1,68 @@
 [
   {
-    "id": "beymet-beyhan-abla-nin-yeri-incek",
+    "id": "alma-table-incek",
     "city": "ankara",
-    "name": "Beymet Beyhan Abla’nın Yeri",
-    "slug": "beymet-beyhan-abla-nin-yeri-incek",
+    "name": "Alma Table",
+    "slug": "alma-table-incek",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "y-incek-k#beymet-beyhan-abla-nin-yeri-incek",
-        "url": "https://yemek.com/incekin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
+        "source": "michelin",
+        "externalId": "alma-table",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/alma-table",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       },
       {
-        "source": "blog-listesi",
-        "externalId": "y-golbasi-k#beymet-beyhan-abla-nin-yeri-incek",
-        "url": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
+        "source": "oggusto",
+        "externalId": "alma-table",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
-      "gizli-cevher",
-      "aile-dostu",
-      "alkolsuz"
+      "date-uygun",
+      "romantik",
+      "misafir-icin"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Gözleme",
-      "Köy Kahvaltısı"
+      "Modern Mutfak",
+      "Fine Dining"
     ],
-    "summary": "İncek’te el açması gözleme ve bazlamayla ev sıcaklığında kahvaltı.",
+    "summary": "Mevsim ürünleriyle modern Türk mutfağı. Michelin Rehberi seçkisinde.",
     "district": "Gölbaşı",
     "neighborhood": "incek",
     "neighborhoodLabel": "İncek",
-    "address": "Gazi Sokak No:8, Gölbaşı/Ankara",
+    "address": "İncek, Susam Sokak No:1, Gölbaşı/Ankara",
     "geo": {
-      "lat": 39.80598,
-      "lng": 32.69428
+      "lat": 39.81075,
+      "lng": 32.70609
     },
-    "priceLevel": 1,
-    "score": 96,
+    "priceLevel": 3,
+    "openingHours": "Tu-Sa 18:00-00:00",
+    "score": 94,
     "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
+      "michelin",
+      "yeni"
     ],
-    "features": {
-      "alcohol": false
-    },
+    "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Beymet%20Beyhan%20Abla%E2%80%99n%C4%B1n%20Yeri%20%C4%B0ncek%20Ankara"
-    }
-  },
-  {
-    "id": "harper-s-coffee-incek-incek",
-    "city": "ankara",
-    "name": "Harper’s Coffee (İncek)",
-    "slug": "harper-s-coffee-incek-incek",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-incek-k#harper-s-coffee-incek-incek",
-        "url": "https://yemek.com/incekin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/11556875583",
-        "url": "https://www.openstreetmap.org/node/11556875583",
-        "fetchedAt": "2026-12-09T12:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/11556875583",
-        "url": "https://www.openstreetmap.org/node/11556875583",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "sessiz-calisma",
-      "grup-uygun",
-      "alkolsuz",
-      "tek-basina",
-      "bahce-teras"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahve",
-      "Pizza & Makarna"
-    ],
-    "summary": "İncek tarafında kahvenin yanında pizza, makarna ve sandviç de sunan, ders çalışmaya da uygun kafe.",
-    "district": "Gölbaşı",
-    "neighborhood": "incek",
-    "neighborhoodLabel": "İncek",
-    "address": "İncek, Gölbaşı/Ankara",
-    "geo": {
-      "lat": 39.82456,
-      "lng": 32.72254
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Alma%20Table%20%C4%B0ncek%2C%20Susam%20Sokak%20No%3A1%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
     },
-    "priceLevel": 2,
-    "score": 93,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "outdoor": true,
-      "alcohol": false,
-      "wifi": true,
-      "workFriendly": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Harper%E2%80%99s%20Coffee%20(%C4%B0ncek)%20%C4%B0ncek%20Ankara"
+    "highlights": {
+      "dishes": [
+        "Nohut püreli kurutulmuş biber",
+        "Tulum peynirli velouté"
+      ],
+      "why": "Çiftlik evi havasında modern Anadolu mutfağı; Michelin 2027 seçkisinde.",
+      "sourceName": "MICHELIN Rehberi",
+      "sourceUrl": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurants",
+      "date": "2026-12-03"
     }
   },
   {
@@ -138,8 +80,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "closed",
     "tags": [
       "aile-dostu",
       "grup-uygun",
@@ -192,7 +134,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -226,6 +168,722 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0ncek%20Orman%20Paintball%20Sahas%C4%B1%20%C4%B0ncek%20Ankara"
+    }
+  },
+  {
+    "id": "beymet-beyhan-abla-nin-yeri-incek",
+    "city": "ankara",
+    "name": "Beymet Beyhan Abla’nın Yeri",
+    "slug": "beymet-beyhan-abla-nin-yeri-incek",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-incek-k#beymet-beyhan-abla-nin-yeri-incek",
+        "url": "https://yemek.com/incekin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-golbasi-k#beymet-beyhan-abla-nin-yeri-incek",
+        "url": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Gözleme",
+      "Köy Kahvaltısı"
+    ],
+    "summary": "İncek’te el açması gözleme ve bazlamayla ev sıcaklığında kahvaltı.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "Gazi Sokak No:8, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.80598,
+      "lng": 32.69428
+    },
+    "priceLevel": 1,
+    "score": 84,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Beymet%20Beyhan%20Abla%E2%80%99n%C4%B1n%20Yeri%20%C4%B0ncek%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Bazlama",
+        "Çemenli yumurta",
+        "Pişi",
+        "Gözleme"
+      ],
+      "why": "İncek’te kiraz ağaçlarının altında ev usulü köy kahvaltısı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
+    }
+  },
+  {
+    "id": "bunbro-burger-incek",
+    "city": "ankara",
+    "name": "Bunbro Burger Co.",
+    "slug": "bunbro-burger-incek",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "bunbroankara",
+        "url": "https://www.instagram.com/bunbroankara/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Db8iSlvMkES:bunbro-burger-incek",
+        "url": "https://www.instagram.com/p/Db8iSlvMkES/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Dgz7kZESNUB:bunbro-burger-incek",
+        "url": "https://www.instagram.com/p/Dgz7kZESNUB/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:bunbro-burger-incek",
+        "url": "https://www.openstreetmap.org/?mlat=39.82828&mlon=32.72873",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Burger"
+    ],
+    "summary": "İncek Avlu’da burgerci; şehir listelerinde adı en sık geçenlerden. Salı günleri kapalı.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "1209. Cadde No:3/AA, İncek Avlu Sitesi, Kızılcaşar, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.82828,
+      "lng": 32.72873
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bunbro%20Burger%20Co.%201209.%20Cadde%20No%3A3%2FAA%2C%20%C4%B0ncek%20Avlu%20Sitesi%2C%20K%C4%B1z%C4%B1lca%C5%9Far%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara",
+      "instagram": "https://www.instagram.com/bunbroankara/"
+    },
+    "highlights": {
+      "dishes": [
+        "Burger"
+      ],
+      "why": "Reklamsız listelerde adı en sık geçen burgercilerden; salı kapalı, mutfak 20.30’da duruyor.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgxfXwOtjvs/",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "id": "no-hitto-burrito-incek",
+    "city": "ankara",
+    "name": "No Hitto Burrito",
+    "slug": "no-hitto-burrito-incek",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "nohitto_buritto",
+        "url": "https://www.instagram.com/nohitto_buritto/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DeWXORCKkNi:no-hitto-burrito-incek",
+        "url": "https://www.instagram.com/p/DeWXORCKkNi/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:no-hitto-burrito-incek",
+        "url": "https://www.openstreetmap.org/?mlat=39.82828&mlon=32.72873",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Meksika Mutfağı"
+    ],
+    "summary": "İncek Avlu’da burrito ve Meksika yemekleri.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "1209. Cadde, İncek Avlu Sitesi, Kızılcaşar, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.82828,
+      "lng": 32.72873
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=No%20Hitto%20Burrito%201209.%20Cadde%2C%20%C4%B0ncek%20Avlu%20Sitesi%2C%20K%C4%B1z%C4%B1lca%C5%9Far%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara",
+      "instagram": "https://www.instagram.com/nohitto_buritto/"
+    },
+    "highlights": {
+      "dishes": [
+        "Burrito"
+      ],
+      "why": "Ankara’da az bulunan Meksika burritosu; İncek Avlu’da 21.00’e kadar.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DaTAnEmKQtm/",
+      "date": "2026-07-02"
+    }
+  },
+  {
+    "id": "harper-s-coffee-incek-incek",
+    "city": "ankara",
+    "name": "Harper’s Coffee (İncek)",
+    "slug": "harper-s-coffee-incek-incek",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-incek-k#harper-s-coffee-incek-incek",
+        "url": "https://yemek.com/incekin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/11556875583",
+        "url": "https://www.openstreetmap.org/node/11556875583",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11556875583",
+        "url": "https://www.openstreetmap.org/node/11556875583",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma",
+      "grup-uygun",
+      "alkolsuz",
+      "tek-basina",
+      "bahce-teras"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Pizza & Makarna"
+    ],
+    "summary": "İncek tarafında kahvenin yanında pizza, makarna ve sandviç de sunan, ders çalışmaya da uygun kafe.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "İncek, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.82456,
+      "lng": 32.72254
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "outdoor": true,
+      "alcohol": false,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Harper%E2%80%99s%20Coffee%20(%C4%B0ncek)%20%C4%B0ncek%20Ankara"
+    }
+  },
+  {
+    "id": "attendo-vino-incek",
+    "city": "ankara",
+    "name": "Attendo Vino",
+    "slug": "attendo-vino-incek",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:attendo-vino-incek",
+        "url": "https://www.openstreetmap.org/?mlat=39.83367&mlon=32.75602",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "isletme-profili",
+        "externalId": "attendovino:attendo-vino-incek",
+        "url": "https://www.instagram.com/attendovino/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Şarap Evi"
+    ],
+    "summary": "Şarap Evi. Öne çıkanlar: tapas, şarap tadımı.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "İncek Şehit Savcı Mehmet Selim Kiraz Bulvarı, Kızılcaşar, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.83367,
+      "lng": 32.75602
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Attendo%20Vino%20%C4%B0ncek%20%C5%9Eehit%20Savc%C4%B1%20Mehmet%20Selim%20Kiraz%20Bulvar%C4%B1%2C%20K%C4%B1z%C4%B1lca%C5%9Far%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara",
+      "instagram": "https://www.instagram.com/attendovino/"
+    },
+    "highlights": {
+      "dishes": [
+        "Tapas",
+        "Şarap tadımı"
+      ],
+      "why": "İncek’te geniş şarap seçkisi ve tadım için gidilen şarap evi.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/attendovino/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "gola-pide-incek",
+    "city": "ankara",
+    "name": "Gola Pide İncek",
+    "slug": "gola-pide-incek",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:gola-pide-incek",
+        "url": "https://www.openstreetmap.org/?mlat=39.83643&mlon=32.74924",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "baf:gola-pide-incek",
+        "url": "https://yemek.com/bafra-pidesi-en-iyi-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide",
+      "Karadeniz Mutfağı"
+    ],
+    "summary": "Pide ve Karadeniz mutfağı. Öne çıkanlar: kapalı kıymalı bafra pidesi, kavurmalı kaşarlı pide, mercimek çorbası.",
+    "district": "Çankaya",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "1835. Cadde No:19/2, Ahlatlıbel Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.83643,
+      "lng": 32.74924
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gola%20Pide%20%C4%B0ncek%201835.%20Cadde%20No%3A19%2F2%2C%20Ahlatl%C4%B1bel%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kapalı kıymalı Bafra pidesi",
+        "Kavurmalı kaşarlı pide",
+        "Mercimek çorbası"
+      ],
+      "why": "İncek’te bahçede Bafra usulü kapalı pide; pazar kapalı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/bafra-pidesi-en-iyi-nerede-yenir/",
+      "date": "2026-11-26"
+    }
+  },
+  {
+    "id": "incek-tatar-mutfagi",
+    "city": "ankara",
+    "name": "İncek Tatar Mutfağı",
+    "slug": "incek-tatar-mutfagi",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:incek-tatar-mutfagi",
+        "url": "https://www.openstreetmap.org/?mlat=39.81483&mlon=32.7007",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "ink:incek-tatar-mutfagi",
+        "url": "https://yemek.com/incekin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Tatar Mutfağı",
+      "Çibörek",
+      "Mantı"
+    ],
+    "summary": "Tatar Mutfağı ve çibörek. Öne çıkanlar: çibörek, el açması Tatar mantısı, serpme kahvaltı.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "Esertepe Caddesi, İncek Mahallesi, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.81483,
+      "lng": 32.7007
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0ncek%20Tatar%20Mutfa%C4%9F%C4%B1%20Esertepe%20Caddesi%2C%20%C4%B0ncek%20Mahallesi%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Çibörek",
+        "El açması Tatar mantısı",
+        "Serpme kahvaltı"
+      ],
+      "why": "Ağaç altında Kırım Tatar usulü çibörek.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/incekin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
+    }
+  },
+  {
+    "id": "likapa-restaurant-incek",
+    "city": "ankara",
+    "name": "Likapa Restaurant",
+    "slug": "likapa-restaurant-incek",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:likapa-restaurant-incek",
+        "url": "https://www.openstreetmap.org/?mlat=39.81302&mlon=32.71081",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "ink:likapa-restaurant-incek",
+        "url": "https://yemek.com/incekin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras",
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Karadeniz Mutfağı",
+      "Mıhlama"
+    ],
+    "summary": "Kahvaltı ve Karadeniz mutfağı. Öne çıkanlar: mıhlama, yöresel peynirli serpme.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "Turgut Özal Bulvarı No:45, İncek, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.81302,
+      "lng": 32.71081
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Likapa%20Restaurant%20Turgut%20%C3%96zal%20Bulvar%C4%B1%20No%3A45%2C%20%C4%B0ncek%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Mıhlama",
+        "Yöresel peynirli serpme"
+      ],
+      "why": "Semaver çayı, bahçede atlar ve oyun alanı; çocuklar sıkılmıyor.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/incekin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
+    }
+  },
+  {
+    "id": "murat-uzer-keyfim-et-balik-incek",
+    "city": "ankara",
+    "name": "Murat Üzer Keyfim Et Balık",
+    "slug": "murat-uzer-keyfim-et-balik-incek",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:murat-uzer-keyfim-et-balik-incek",
+        "url": "https://www.openstreetmap.org/?mlat=39.81302&mlon=32.71081",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "lez:murat-uzer-keyfim-et-balik-incek",
+        "url": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Et",
+      "Balık"
+    ],
+    "summary": "Et ve balık; İncek.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "Turgut Özal Bulvarı No:25, İncek, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.81302,
+      "lng": 32.71081
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Murat%20%C3%9Czer%20Keyfim%20Et%20Bal%C4%B1k%20Turgut%20%C3%96zal%20Bulvar%C4%B1%20No%3A25%2C%20%C4%B0ncek%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [],
+      "why": "Et ile balığı aynı masada isteyenlere; 60 Lezzet Noktası listesinde.",
+      "sourceName": "Türkiye Gazetesi",
+      "sourceUrl": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+      "date": "2026-09-27"
+    }
+  },
+  {
+    "id": "nefes-incek",
+    "city": "ankara",
+    "name": "Nefes İncek",
+    "slug": "nefes-incek",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:nefes-incek",
+        "url": "https://www.openstreetmap.org/?mlat=39.81302&mlon=32.71081",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "oka:nefes-incek",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras",
+      "grup-uygun",
+      "canli-muzik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Serpme Kahvaltı",
+      "Canlı Müzik"
+    ],
+    "summary": "Kahvaltı ve serpme kahvaltı. Öne çıkanlar: serpme kahvaltı, taze portakal suyu.",
+    "district": "Gölbaşı",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "Turgut Özal Bulvarı No:226, Çardak Bahçesi, İncek, Gölbaşı/Ankara",
+    "geo": {
+      "lat": 39.81302,
+      "lng": 32.71081
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nefes%20%C4%B0ncek%20Turgut%20%C3%96zal%20Bulvar%C4%B1%20No%3A226%2C%20%C3%87ardak%20Bah%C3%A7esi%2C%20%C4%B0ncek%2C%20G%C3%B6lba%C5%9F%C4%B1%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Serpme kahvaltı",
+        "Taze portakal suyu"
+      ],
+      "why": "Canlı gitar ve keman eşliğinde dolu dolu serpme kahvaltı.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "un-bakery-breakfast-club-incek",
+    "city": "ankara",
+    "name": "UN Bakery Breakfast Club İncek",
+    "slug": "un-bakery-breakfast-club-incek",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:un-bakery-breakfast-club-incek",
+        "url": "https://www.openstreetmap.org/?mlat=39.83989&mlon=32.74355",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "ink:un-bakery-breakfast-club-incek",
+        "url": "https://yemek.com/incekin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras",
+      "evcil-hayvan"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Fırın",
+      "Kahvaltı",
+      "Bahçeli Kafe"
+    ],
+    "summary": "Fırın ve kahvaltı. Öne çıkanlar: brioche fransız tostu, keçi peynirli kiş, avokadolu ekşi mayalı ekmek.",
+    "district": "Çankaya",
+    "neighborhood": "incek",
+    "neighborhoodLabel": "İncek",
+    "address": "1858. Sokak No:57, Ahlatlıbel Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.83989,
+      "lng": 32.74355
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=UN%20Bakery%20Breakfast%20Club%20%C4%B0ncek%201858.%20Sokak%20No%3A57%2C%20Ahlatl%C4%B1bel%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Brioche Fransız tostu",
+        "Keçi peynirli kiş",
+        "Avokadolu ekşi mayalı ekmek"
+      ],
+      "why": "Bahçesine köpeğinle gidebileceğin geç hafta sonu kahvaltısı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/incekin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
     }
   }
 ]

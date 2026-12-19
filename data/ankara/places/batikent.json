@@ -1,121 +1,5 @@
 [
   {
-    "id": "buta-baku-batikent",
-    "city": "ankara",
-    "name": "Buta Bakü",
-    "slug": "buta-baku-batikent",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-batikent-k#buta-baku-batikent",
-        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "way/429586467",
-        "url": "https://www.openstreetmap.org/way/429586467",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "way/429586467",
-        "url": "https://www.openstreetmap.org/way/429586467",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "gizli-cevher",
-      "grup-uygun",
-      "bahce-teras"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Azerbaycan Mutfağı",
-      "Kahvaltı"
-    ],
-    "summary": "Batıkent’te Azerbaycan peynirleri ve hafta sonu serpme kahvaltısıyla farklı bir sofra.",
-    "district": "Yenimahalle",
-    "neighborhood": "batikent",
-    "neighborhoodLabel": "Batıkent",
-    "address": "1667/2. Sokak, Uğur Mumcu Mahallesi, Yenimahalle/Ankara",
-    "geo": {
-      "lat": 39.95746,
-      "lng": 32.73986
-    },
-    "priceLevel": 2,
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "outdoor": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Buta%20Bak%C3%BC%20U%C4%9Fur%20Mumcu%20Mahallesi%20Ankara",
-      "website": "https://butaankara.com/"
-    }
-  },
-  {
-    "id": "maziden-cafe-batikent",
-    "city": "ankara",
-    "name": "Maziden Cafe",
-    "slug": "maziden-cafe-batikent",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-batikent-k#maziden-cafe-batikent",
-        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kahvaltı",
-      "Nostalji"
-    ],
-    "summary": "Kentkoop’ta eski Türk filmi temalı, parkın içinde serpme kahvaltı.",
-    "district": "Yenimahalle",
-    "neighborhood": "batikent",
-    "neighborhoodLabel": "Batıkent",
-    "address": "Başkent Bulvarı No:203, Yenimahalle/Ankara",
-    "geo": {
-      "lat": 39.96709,
-      "lng": 32.73067
-    },
-    "priceLevel": 2,
-    "score": 89,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Maziden%20Cafe%20Bat%C4%B1kent%20Ankara"
-    }
-  },
-  {
     "id": "batikent-meshur-etli-ekmek",
     "city": "ankara",
     "name": "Batıkent Konya Etli Ekmek & Bıçakarası",
@@ -130,8 +14,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "closed",
     "tags": [
       "aile-dostu",
       "grup-uygun",
@@ -169,86 +53,297 @@
     }
   },
   {
-    "id": "merhabalik-batikent",
+    "id": "han-corba-batikent",
     "city": "ankara",
-    "name": "MerhaBalık",
-    "slug": "merhabalik-batikent",
+    "name": "Han Çorba",
+    "slug": "han-corba-batikent",
     "sources": [
       {
-        "source": "forum-eksisozluk",
-        "externalId": "e-balik#merhabalik-batikent",
-        "url": "https://eksisozluk.com/ankarada-balik-yenilebilecek-en-iyi-mekan-listesi--6684290",
-        "fetchedAt": "2026-12-09T09:00:00Z"
+        "source": "isletme-profili",
+        "externalId": "hancorba",
+        "url": "https://www.instagram.com/hancorba/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
       },
       {
-        "source": "openstreetmap",
-        "externalId": "node/13059147422",
-        "url": "https://www.openstreetmap.org/node/13059147422",
-        "fetchedAt": "2026-12-09T09:00:00Z"
+        "source": "instagram-listesi",
+        "externalId": "Db8iSlvMkES:han-corba-batikent",
+        "url": "https://www.instagram.com/p/Db8iSlvMkES/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
       },
       {
-        "source": "osm-overpass",
-        "externalId": "node/13059147422",
-        "url": "https://www.openstreetmap.org/node/13059147422",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:han-corba-batikent",
+        "url": "https://www.openstreetmap.org/?mlat=39.98366&mlon=32.70043",
+        "fetchedAt": "2026-12-16T09:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
-      "grup-uygun",
-      "alkollu",
-      "canli-muzik"
+      "gece-acik",
+      "ekonomik",
+      "alkolsuz"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Balık",
-      "Meze",
-      "Canlı Müzik"
+      "Çorba"
     ],
-    "summary": "Batıkent tarafında mezeleri ve özenli servisiyle övülen, canlı müzikli balık restoranı.",
+    "summary": "Batıkent’in bilinen çorbacısı; Pursaklar ve Altındağ’da da şubesi var.",
     "district": "Yenimahalle",
     "neighborhood": "batikent",
     "neighborhoodLabel": "Batıkent",
-    "address": "1637. Sokak, Uğur Mumcu Mahallesi, Yenimahalle/Ankara",
+    "address": "2074. Sokak No:6/B, Kardelen Mahallesi, Yenimahalle/Ankara",
     "geo": {
-      "lat": 39.95351,
-      "lng": 32.73472
+      "lat": 39.98366,
+      "lng": 32.70043
     },
-    "priceLevel": 3,
-    "score": 87,
+    "priceLevel": 1,
+    "score": 82,
     "badges": [
-      "topluluk-onerisi"
+      "topluluk-onerisi",
+      "yeni"
     ],
-    "features": {
-      "alcohol": true
-    },
+    "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=MerhaBal%C4%B1k%20U%C4%9Fur%20Mumcu%20Mahallesi%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Han%20%C3%87orba%202074.%20Sokak%20No%3A6%2FB%2C%20Kardelen%20Mahallesi%2C%20Yenimahalle%2FAnkara",
+      "instagram": "https://www.instagram.com/hancorba/"
+    },
+    "highlights": {
+      "dishes": [
+        "Çorba"
+      ],
+      "why": "Reklamsız listelerin çorba tercihi; Batıkent’te sıcak bir durak.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgxfXwOtjvs/",
+      "date": "2026-12-10"
     }
   },
   {
-    "id": "retro-cafe-batikent-batikent",
+    "id": "silan-kebap-batikent",
     "city": "ankara",
-    "name": "Retro Cafe Batıkent",
-    "slug": "retro-cafe-batikent-batikent",
+    "name": "Şilan Kebap",
+    "slug": "silan-kebap-batikent",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "silanrestoran",
+        "url": "https://www.instagram.com/silanrestoran/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DeWXORCKkNi:silan-kebap-batikent",
+        "url": "https://www.instagram.com/p/DeWXORCKkNi/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:silan-kebap-batikent",
+        "url": "https://www.openstreetmap.org/?mlat=39.973&mlon=32.69953",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Pide",
+      "Lahmacun"
+    ],
+    "summary": "2001’den beri Batıkent’te pide, kebap ve lahmacun.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "2369. Sokak, Uygar Çarşısı, Yeni Batı Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.973,
+      "lng": 32.69953
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C5%9Eilan%20Kebap%202369.%20Sokak%2C%20Uygar%20%C3%87ar%C5%9F%C4%B1s%C4%B1%2C%20Yeni%20Bat%C4%B1%20Mahallesi%2C%20Yenimahalle%2FAnkara",
+      "instagram": "https://www.instagram.com/silanrestoran/"
+    },
+    "highlights": {
+      "dishes": [
+        "Pide",
+        "Kebap",
+        "Lahmacun"
+      ],
+      "why": "2001’den beri Batıkent’te; reklamsız “son dönem” listesinde.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DeWXORCKkNi/",
+      "date": "2026-10-11"
+    }
+  },
+  {
+    "id": "buta-baku-batikent",
+    "city": "ankara",
+    "name": "Buta Bakü",
+    "slug": "buta-baku-batikent",
     "sources": [
       {
         "source": "blog-listesi",
-        "externalId": "y-batikent-k#retro-cafe-batikent-batikent",
+        "externalId": "y-batikent-k#buta-baku-batikent",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "way/429586467",
+        "url": "https://www.openstreetmap.org/way/429586467",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "way/429586467",
+        "url": "https://www.openstreetmap.org/way/429586467",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "gizli-cevher",
+      "grup-uygun",
+      "bahce-teras"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Azerbaycan Mutfağı",
+      "Kahvaltı"
+    ],
+    "summary": "Batıkent’te Azerbaycan peynirleri ve hafta sonu serpme kahvaltısıyla farklı bir sofra.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "1667/2. Sokak, Uğur Mumcu Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.95746,
+      "lng": 32.73986
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "outdoor": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Buta%20Bak%C3%BC%20U%C4%9Fur%20Mumcu%20Mahallesi%20Ankara",
+      "website": "https://butaankara.com/"
+    },
+    "highlights": {
+      "dishes": [
+        "Azerbaycan yemekleri"
+      ],
+      "why": "Azerbaycan mutfağı için; reklamsız “son dönem” listesinde.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DeWXORCKkNi/",
+      "date": "2026-10-11"
+    }
+  },
+  {
+    "id": "mazali-patisserie-batikent",
+    "city": "ankara",
+    "name": "Mazâli Patisserie",
+    "slug": "mazali-patisserie-batikent",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "mazalipatisserie",
+        "url": "https://www.instagram.com/mazalipatisserie/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:mazali-patisserie-batikent",
+        "url": "https://www.openstreetmap.org/?mlat=39.98193&mlon=32.70547",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pastane",
+      "Kahvaltı",
+      "Tatlı"
+    ],
+    "summary": "Batıkent’te pasta, tatlı ve kahvaltı.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "2084. Cadde No:2/A, Kardelen Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.98193,
+      "lng": 32.70547
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Maz%C3%A2li%20Patisserie%202084.%20Cadde%20No%3A2%2FA%2C%20Kardelen%20Mahallesi%2C%20Yenimahalle%2FAnkara",
+      "instagram": "https://www.instagram.com/mazalipatisserie/"
+    }
+  },
+  {
+    "id": "maziden-cafe-batikent",
+    "city": "ankara",
+    "name": "Maziden Cafe",
+    "slug": "maziden-cafe-batikent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-batikent-k#maziden-cafe-batikent",
         "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
         "fetchedAt": "2026-12-09T15:00:00Z"
       }
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
+      "gizli-cevher",
       "aile-dostu",
       "alkolsuz"
     ],
@@ -257,76 +352,418 @@
     "category": "kahve",
     "subcategories": [
       "Kahvaltı",
-      "Kafe"
+      "Nostalji"
     ],
-    "summary": "Batıkent’te nostaljik dekorla serpme kahvaltı ve gözleme.",
+    "summary": "Kentkoop’ta eski Türk filmi temalı, parkın içinde serpme kahvaltı.",
     "district": "Yenimahalle",
     "neighborhood": "batikent",
     "neighborhoodLabel": "Batıkent",
-    "address": "2382. Sokak No:6, Yenimahalle/Ankara",
+    "address": "Başkent Bulvarı No:203, Yenimahalle/Ankara",
     "geo": {
-      "lat": 39.9771,
-      "lng": 32.6902
+      "lat": 39.96709,
+      "lng": 32.73067
     },
     "priceLevel": 2,
-    "score": 83,
+    "score": 80,
     "badges": [
+      "gizli-cevher",
       "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Retro%20Cafe%20Bat%C4%B1kent%20Bat%C4%B1kent%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Maziden%20Cafe%20Bat%C4%B1kent%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Serpme kahvaltı"
+      ],
+      "why": "Parkın içinde, eski Türk filmi havasında kahvaltı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-18"
     }
   },
   {
-    "id": "veyona-coffee-house-batikent",
+    "id": "batikent-dalyan-balik",
     "city": "ankara",
-    "name": "Veyona Coffee House",
-    "slug": "veyona-coffee-house-batikent",
+    "name": "Batıkent Dalyan Balık",
+    "slug": "batikent-dalyan-balik",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "y-batikent-k#veyona-coffee-house-batikent",
-        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:batikent-dalyan-balik",
+        "url": "https://www.openstreetmap.org/?mlat=39.99044&mlon=32.69697",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "bal:batikent-dalyan-balik",
+        "url": "https://yemek.com/ankaranin-en-iyi-balik-restoranlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
-      "tek-basina",
-      "alkolsuz"
+      "tek-basina"
     ],
     "verified": true,
     "kind": "place",
-    "category": "kahve",
+    "category": "yemek",
     "subcategories": [
-      "Kahve",
-      "Bagel"
+      "Balık"
     ],
-    "summary": "Batıkent’te haşhaşlı peynirli bageliyle sabah kahvecisi.",
+    "summary": "Balık. Öne çıkanlar: hamsi, mezgit, istavrit.",
     "district": "Yenimahalle",
     "neighborhood": "batikent",
     "neighborhoodLabel": "Batıkent",
-    "address": "Alacadağ Sokak No:4, Yenimahalle/Ankara",
+    "address": "2206. Sokak No:1/G, Turgut Özal Mahallesi, Yenimahalle/Ankara",
     "geo": {
-      "lat": 39.97255,
-      "lng": 32.69459
+      "lat": 39.99044,
+      "lng": 32.69697
     },
     "priceLevel": 2,
-    "score": 83,
+    "score": 78,
     "badges": [
-      "topluluk-onerisi"
+      "yeni"
     ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bat%C4%B1kent%20Dalyan%20Bal%C4%B1k%202206.%20Sokak%20No%3A1%2FG%2C%20Turgut%20%C3%96zal%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Hamsi",
+        "Mezgit",
+        "İstavrit"
+      ],
+      "why": "Batıkent’te mahalle usulü, hesabı yormayan balıkçı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-balik-restoranlari/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "cafe-bal-batikent",
+    "city": "ankara",
+    "name": "Cafe Bal",
+    "slug": "cafe-bal-batikent",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:cafe-bal-batikent",
+        "url": "https://www.openstreetmap.org/?mlat=39.96605&mlon=32.70358",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "bat:cafe-bal-batikent",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Mahalle Kafesi"
+    ],
+    "summary": "Kahvaltı ve mahalle kafesi. Öne çıkanlar: menemen, omlet, mercimek çorbası.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "Uğrak Çarşısı No:3/33, Uğrak Sitesi, Yeni Batı Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.96605,
+      "lng": 32.70358
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Cafe%20Bal%20U%C4%9Frak%20%C3%87ar%C5%9F%C4%B1s%C4%B1%20No%3A3%2F33%2C%20U%C4%9Frak%20Sitesi%2C%20Yeni%20Bat%C4%B1%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Menemen",
+        "Omlet",
+        "Mercimek çorbası"
+      ],
+      "why": "Sabah 06.30’da açılan mahalle kafesi; işe gitmeden kahvaltı için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "gul-gozleme-ve-manti-evi-batikent",
+    "city": "ankara",
+    "name": "Gül Gözleme ve Mantı Evi",
+    "slug": "gul-gozleme-ve-manti-evi-batikent",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:gul-gozleme-ve-manti-evi-batikent",
+        "url": "https://www.openstreetmap.org/?mlat=39.96427&mlon=32.71125",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "cib:gul-gozleme-ve-manti-evi-batikent",
+        "url": "https://yemek.com/ankarada-en-iyi-ciborek-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Gözleme",
+      "Mantı",
+      "Çibörek"
+    ],
+    "summary": "Gözleme ve mantı. Öne çıkanlar: gözleme, mantı, çibörek.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "1867. Cadde No:2, Kentkoop Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.96427,
+      "lng": 32.71125
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C3%BCl%20G%C3%B6zleme%20ve%20Mant%C4%B1%20Evi%201867.%20Cadde%20No%3A2%2C%20Kentkoop%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Gözleme",
+        "Mantı",
+        "Çibörek"
+      ],
+      "why": "Batıkent’te doyurucu porsiyonlu, alçakgönüllü aile işletmesi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-ciborek-nerede-yenir/",
+      "date": "2026-10-13"
+    }
+  },
+  {
+    "id": "la-gems-brunch-batikent",
+    "city": "ankara",
+    "name": "La Gems Brunch",
+    "slug": "la-gems-brunch-batikent",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:la-gems-brunch-batikent",
+        "url": "https://www.openstreetmap.org/?mlat=39.99218&mlon=32.70248",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "oka:la-gems-brunch-batikent",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Brunch",
+      "Kahvaltı"
+    ],
+    "summary": "Brunch ve kahvaltı. Öne çıkanlar: golden mornings menüsü, menemen, mini french toast.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "2178. Sokak No:1/A, Turgut Özal Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.99218,
+      "lng": 32.70248
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=La%20Gems%20Brunch%202178.%20Sokak%20No%3A1%2FA%2C%20Turgut%20%C3%96zal%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Golden Mornings menüsü",
+        "Menemen",
+        "Mini French toast"
+      ],
+      "why": "Batıkent’te serpmenin dışına çıkan brunch; önceden yer ayırtmakta fayda var.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "locakeyff-garden-batikent",
+    "city": "ankara",
+    "name": "Locakeyff Garden",
+    "slug": "locakeyff-garden-batikent",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:locakeyff-garden-batikent",
+        "url": "https://www.openstreetmap.org/?mlat=39.9893&mlon=32.70782",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "bat:locakeyff-garden-batikent",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Bahçeli Kafe"
+    ],
+    "summary": "Kahvaltı ve bahçeli kafe. Öne çıkanlar: kuymak, serpme kahvaltı.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "2164. Cadde, Kıvırcık Ali Parkı içi, Turgut Özal Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.9893,
+      "lng": 32.70782
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Locakeyff%20Garden%202164.%20Cadde%2C%20K%C4%B1v%C4%B1rc%C4%B1k%20Ali%20Park%C4%B1%20i%C3%A7i%2C%20Turgut%20%C3%96zal%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kuymak",
+        "Serpme kahvaltı"
+      ],
+      "why": "Parkın içinde, bahçede uzayan kahvaltılar için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "mutlu-gunler-firini-5744bd",
+    "city": "ankara",
+    "name": "Mutlu Günler Fırını",
+    "slug": "mutlu-gunler-firini-5744bd",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13575435013",
+        "url": "https://www.openstreetmap.org/node/13575435013",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "bat:mutlu-gunler-firini-5744bd",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "gece-acik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Fırın",
+      "Kahvaltı",
+      "Börek"
+    ],
+    "summary": "Fırın ve kahvaltı. Öne çıkanlar: iki kişilik serpme, peynirli su böreği, maydanozlu omlet.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "Şehit Levent Öztürk Caddesi No:3, Cumhuriyet Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.98744,
+      "lng": 32.658992
+    },
+    "priceLevel": 2,
+    "openingHours": "24/7",
+    "score": 78,
+    "badges": [],
     "features": {
-      "alcohol": false
+      "lateNight": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Veyona%20Coffee%20House%20Bat%C4%B1kent%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mutlu%20G%C3%BCnler%20F%C4%B1r%C4%B1n%C4%B1%20%C5%9Eehit%20Levent%20%C3%96zt%C3%BCrk%20Caddesi%20No%3A3%2C%20Cumhuriyet%20Mahallesi%2C%20Yenimahalle%2FAnkara",
+      "website": "https://mutlugunlerfirini.com.tr/"
+    },
+    "highlights": {
+      "dishes": [
+        "İki kişilik serpme",
+        "Peynirli su böreği",
+        "Maydanozlu omlet"
+      ],
+      "why": "Fırından yeni çıkan ekmekle doyurucu kahvaltı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-18"
     }
   },
   {
@@ -350,7 +787,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -383,6 +820,372 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.969016,32.715066",
       "website": "https://www.paribucineverse.com/"
+    }
+  },
+  {
+    "id": "pizza-silla-batikent",
+    "city": "ankara",
+    "name": "Pizza Silla",
+    "slug": "pizza-silla-batikent",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:pizza-silla-batikent",
+        "url": "https://www.openstreetmap.org/?mlat=39.9835&mlon=32.72028",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "piz:pizza-silla-batikent",
+        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza"
+    ],
+    "summary": "Pizza. Öne çıkanlar: margherita, karışık pizza.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "1940. Cadde No:1/A, Turgut Özal Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.9835,
+      "lng": 32.72028
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizza%20Silla%201940.%20Cadde%20No%3A1%2FA%2C%20Turgut%20%C3%96zal%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Margherita",
+        "Karışık pizza"
+      ],
+      "why": "Batıkent’te ailece paylaşılacak büyük porsiyon pizza.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "sushi-meet-batikent",
+    "city": "ankara",
+    "name": "Sushi Meet",
+    "slug": "sushi-meet-batikent",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:sushi-meet-batikent",
+        "url": "https://www.openstreetmap.org/?mlat=39.96686&mlon=32.71667",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "res:sushi-meet-batikent",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Suşi",
+      "Wok"
+    ],
+    "summary": "Suşi ve wok. Öne çıkanlar: special roll, combo suşi menüsü.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "1864. Cadde No:24/E, Kentkoop Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.96686,
+      "lng": 32.71667
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sushi%20Meet%201864.%20Cadde%20No%3A24%2FE%2C%20Kentkoop%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Special Roll",
+        "Combo suşi menüsü"
+      ],
+      "why": "Batıkent’te damak tadımıza yaklaştırılmış suşi ve wok.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "yeni-bati-simitcisi-batikent",
+    "city": "ankara",
+    "name": "Yeni Batı Simitçisi",
+    "slug": "yeni-bati-simitcisi-batikent",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:yeni-bati-simitcisi-batikent",
+        "url": "https://www.openstreetmap.org/?mlat=39.9901&mlon=32.65914",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "bat:yeni-bati-simitcisi-batikent",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Simit",
+      "Fırın",
+      "Kahvaltı"
+    ],
+    "summary": "Simit ve fırın. Öne çıkanlar: odun ateşinde simit, menemen.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "5400. Sokak No:8, Veysel Karani Bulvarı, Yeni Batı Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.9901,
+      "lng": 32.65914
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yeni%20Bat%C4%B1%20Simit%C3%A7isi%205400.%20Sokak%20No%3A8%2C%20Veysel%20Karani%20Bulvar%C4%B1%2C%20Yeni%20Bat%C4%B1%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Odun ateşinde simit",
+        "Menemen"
+      ],
+      "why": "Sabah 06.00’da odun ateşinden çıkan simit.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "merhabalik-batikent",
+    "city": "ankara",
+    "name": "MerhaBalık",
+    "slug": "merhabalik-batikent",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-balik#merhabalik-batikent",
+        "url": "https://eksisozluk.com/ankarada-balik-yenilebilecek-en-iyi-mekan-listesi--6684290",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13059147422",
+        "url": "https://www.openstreetmap.org/node/13059147422",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13059147422",
+        "url": "https://www.openstreetmap.org/node/13059147422",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "alkollu",
+      "canli-muzik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık",
+      "Meze",
+      "Canlı Müzik"
+    ],
+    "summary": "Batıkent tarafında mezeleri ve özenli servisiyle övülen, canlı müzikli balık restoranı.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "1637. Sokak, Uğur Mumcu Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.95351,
+      "lng": 32.73472
+    },
+    "priceLevel": 3,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=MerhaBal%C4%B1k%20U%C4%9Fur%20Mumcu%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "retro-cafe-batikent-batikent",
+    "city": "ankara",
+    "name": "Retro Cafe Batıkent",
+    "slug": "retro-cafe-batikent-batikent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-batikent-k#retro-cafe-batikent-batikent",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahvaltı",
+      "Kafe"
+    ],
+    "summary": "Batıkent’te nostaljik dekorla serpme kahvaltı ve gözleme.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "2382. Sokak No:6, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.9771,
+      "lng": 32.6902
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Retro%20Cafe%20Bat%C4%B1kent%20Bat%C4%B1kent%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Serpme kahvaltı",
+        "Pişi",
+        "Ballı kaymaklı gözleme"
+      ],
+      "why": "Eski eşyalarla dolu nostaljik bir salonda uzun kahvaltı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "veyona-coffee-house-batikent",
+    "city": "ankara",
+    "name": "Veyona Coffee House",
+    "slug": "veyona-coffee-house-batikent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-batikent-k#veyona-coffee-house-batikent",
+        "url": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Bagel"
+    ],
+    "summary": "Batıkent’te haşhaşlı peynirli bageliyle sabah kahvecisi.",
+    "district": "Yenimahalle",
+    "neighborhood": "batikent",
+    "neighborhoodLabel": "Batıkent",
+    "address": "Alacadağ Sokak No:4, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.97255,
+      "lng": 32.69459
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Veyona%20Coffee%20House%20Bat%C4%B1kent%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Haşhaşlı peynirli bagel",
+        "Latte"
+      ],
+      "why": "Bahçesinde bagel ve kahveyle kısa bir mola.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/batikent-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-18"
     }
   }
 ]

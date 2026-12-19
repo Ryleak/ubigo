@@ -1,194 +1,70 @@
 [
   {
-    "id": "firinci-orhan-oran-oran",
+    "id": "kalabur-balik-ayranci",
     "city": "ankara",
-    "name": "Fırıncı Orhan Oran",
-    "slug": "firinci-orhan-oran-oran",
+    "name": "Kalbur Balık",
+    "slug": "kalabur-balik-ayranci",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "y-kahv16#firinci-orhan-oran-oran",
-        "url": "https://yemek.com/ankara-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
+        "source": "ubigo-curated",
+        "externalId": "kalabur-balik-ayranci",
+        "url": "https://www.google.com/maps/search/?api=1&query=Kalabur%20Bal%C4%B1k%20%26%20Meze%20Ayranc%C4%B1%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
       },
       {
-        "source": "openstreetmap",
-        "externalId": "node/4614815297",
-        "url": "https://www.openstreetmap.org/node/4614815297",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4614815297",
-        "url": "https://www.openstreetmap.org/node/4614815297",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "source": "oggusto",
+        "externalId": "kalbur-balik",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
       }
     ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
-      "aile-dostu",
-      "alkolsuz",
+      "date-uygun",
       "grup-uygun",
-      "ekonomik"
+      "alkollu"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Fırın",
-      "Köy Kahvaltısı"
+      "Balık",
+      "Meze"
     ],
-    "summary": "Oran’da peynir tabağı ve köy kahvaltısıyla fırın-kafe.",
+    "summary": "1990’dan beri açık balık restoranı.",
     "district": "Çankaya",
     "neighborhood": "oran",
     "neighborhoodLabel": "Oran",
-    "address": "627. Cadde, Or-An Mahallesi, Çankaya/Ankara",
+    "address": "Oran Çarşı Merkezi, Rafet Canıtez Cad. No:23/24, Çankaya/Ankara",
     "geo": {
-      "lat": 39.84826,
-      "lng": 32.83464
+      "lat": 39.84661,
+      "lng": 32.82261
     },
-    "priceLevel": 2,
-    "score": 87,
+    "priceLevel": 3,
+    "openingHours": "Tu-Su 12:00-23:30",
+    "score": 88,
     "badges": [
-      "topluluk-onerisi"
+      "gizli-cevher"
     ],
     "features": {
-      "alcohol": false
+      "alcohol": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=F%C4%B1r%C4%B1nc%C4%B1%20Orhan%20Oran%20Or-An%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "palet-oran",
-    "city": "ankara",
-    "name": "Palet",
-    "slug": "palet-oran",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-tatli2#palet-oran",
-        "url": "https://yemek.com/ankara-tatlicilari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4627699748",
-        "url": "https://www.openstreetmap.org/node/4627699748",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4627699748",
-        "url": "https://www.openstreetmap.org/node/4627699748",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "alkolsuz",
-      "grup-uygun",
-      "ekonomik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Pastane",
-      "Kafe"
-    ],
-    "summary": "Oran’da pastaları ve kafe menüsüyle mahallenin tatlı durağı.",
-    "district": "Çankaya",
-    "neighborhood": "oran",
-    "neighborhoodLabel": "Oran",
-    "address": "Zülfü Tigrel Caddesi, Or-An Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.84724,
-      "lng": 32.82825
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kalbur%20Bal%C4%B1k%20Oran%20%C3%87ar%C5%9F%C4%B1%20Merkezi%2C%20Rafet%20Can%C4%B1tez%20Cad.%20No%3A23%2F24%2C%20%C3%87ankaya%2FAnkara"
     },
-    "priceLevel": 2,
-    "score": 87,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Palet%20Or-An%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "van-kahvalti-sarayi-oran",
-    "city": "ankara",
-    "name": "Van Kahvaltı Sarayı",
-    "slug": "van-kahvalti-sarayi-oran",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-eryaman-k#van-kahvalti-sarayi-oran",
-        "url": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/3732072579",
-        "url": "https://www.openstreetmap.org/node/3732072579",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/3732072579",
-        "url": "https://www.openstreetmap.org/node/3732072579",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "aile-dostu",
-      "alkolsuz",
-      "bahce-teras"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Van Kahvaltısı",
-      "Serpme Kahvaltı"
-    ],
-    "summary": "Otlu peynir, murtuğa ve kavutla zengin Van kahvaltısı sofrası.",
-    "district": "Çankaya",
-    "neighborhood": "oran",
-    "neighborhoodLabel": "Oran",
-    "address": "Ankara Caddesi No:453, Or-An Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.82137,
-      "lng": 32.79695
-    },
-    "priceLevel": 2,
-    "score": 87,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "outdoor": true,
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Van%20Kahvalt%C4%B1%20Saray%C4%B1%20Or-An%20Mahallesi%20Ankara",
-      "website": "https://vankahvaltisarayi.com.tr/",
-      "instagram": "https://www.instagram.com/vankahvaltisarayigolbasi/"
+    "highlights": {
+      "dishes": [
+        "Balık tandır",
+        "Balık pastırma",
+        "Mezeler"
+      ],
+      "why": "1990’dan beri balığı alışılmadık tariflerle işliyor; yer ayırtmak gerekiyor.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-balik-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -206,8 +82,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "closed",
     "tags": [
       "aile-dostu",
       "bahce-teras",
@@ -245,54 +121,132 @@
     }
   },
   {
-    "id": "bahce-miss-eymir-oran",
+    "id": "double-zero-panora-oran",
     "city": "ankara",
-    "name": "Bahçe Miss Eymir",
-    "slug": "bahce-miss-eymir-oran",
+    "name": "Double Zero Panora",
+    "slug": "double-zero-panora-oran",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "y-golbasi-k#bahce-miss-eymir-oran",
-        "url": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
+        "source": "openstreetmap-bina",
+        "externalId": "konum:double-zero-panora-oran",
+        "url": "https://www.openstreetmap.org/?mlat=39.84815&mlon=32.83304",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kah:double-zero-panora-oran",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
-      "bahce-teras",
-      "aile-dostu",
-      "alkolsuz"
+      "date-uygun"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Serpme Kahvaltı",
-      "Gözleme"
+      "Pizza",
+      "İtalyan",
+      "Kahvaltı"
     ],
-    "summary": "Eymir yolunda semaverli serpme kahvaltı ve gözleme.",
+    "summary": "Pizza ve İtalyan. Öne çıkanlar: avokadolu brioche, üç mantarlı omlet, padella.",
     "district": "Çankaya",
     "neighborhood": "oran",
     "neighborhoodLabel": "Oran",
-    "address": "Eymir Gölü Yolu No:213, Çankaya/Ankara",
+    "address": "Kudüs Caddesi No:3, Panora AVM, Oran Mahallesi, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8367,
-      "lng": 32.8422
+      "lat": 39.84815,
+      "lng": 32.83304
     },
-    "priceLevel": 2,
-    "score": 83,
+    "priceLevel": 3,
+    "score": 78,
     "badges": [
-      "topluluk-onerisi"
+      "yeni"
     ],
-    "features": {
-      "outdoor": true,
-      "alcohol": false
-    },
+    "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bah%C3%A7e%20Miss%20Eymir%20Oran%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Double%20Zero%20Panora%20Kud%C3%BCs%20Caddesi%20No%3A3%2C%20Panora%20AVM%2C%20Oran%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Avokadolu brioche",
+        "Üç mantarlı omlet",
+        "Padella"
+      ],
+      "why": "Pizzacının sabah menüsü: İtalyan dokunuşlu kahvaltı isteyenlere.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-05"
+    }
+  },
+  {
+    "id": "giotto-oran",
+    "city": "ankara",
+    "name": "Giotto",
+    "slug": "giotto-oran",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:giotto-oran",
+        "url": "https://www.openstreetmap.org/?mlat=39.84587&mlon=32.82767",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "res:giotto-oran",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "canli-muzik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Pizza",
+      "Canlı Müzik"
+    ],
+    "summary": "İtalyan ve pizza. Öne çıkanlar: taş fırın pizza, taze makarna, mezeler.",
+    "district": "Çankaya",
+    "neighborhood": "oran",
+    "neighborhoodLabel": "Oran",
+    "address": "Zülfü Tiğrel Caddesi No:1/5, Kuzu Effect AVM, Oran, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.84587,
+      "lng": 32.82767
+    },
+    "priceLevel": 4,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Giotto%20Z%C3%BClf%C3%BC%20Ti%C4%9Frel%20Caddesi%20No%3A1%2F5%2C%20Kuzu%20Effect%20AVM%2C%20Oran%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Taş fırın pizza",
+        "Taze makarna",
+        "Mezeler"
+      ],
+      "why": "Cuma ve cumartesi akşamları piyano eşliğinde İtalyan yemeği.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -316,7 +270,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -349,6 +303,333 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.847474,32.832189",
       "website": "https://www.paribucineverse.com/"
+    }
+  },
+  {
+    "id": "the-hunger-kuzu-effect-oran",
+    "city": "ankara",
+    "name": "The Hunger Kuzu Effect",
+    "slug": "the-hunger-kuzu-effect-oran",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:the-hunger-kuzu-effect-oran",
+        "url": "https://www.openstreetmap.org/?mlat=39.84587&mlon=32.82767",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kah:the-hunger-kuzu-effect-oran",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Kafe"
+    ],
+    "summary": "Kahvaltı ve kafe. Öne çıkanlar: pişili kahvaltı tabağı, yumurtalı sıcaklar, serpme kahvaltı.",
+    "district": "Çankaya",
+    "neighborhood": "oran",
+    "neighborhoodLabel": "Oran",
+    "address": "Zülfü Tiğrel Caddesi No:1/5, Kuzu Effect AVM No:124, Oran Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.84587,
+      "lng": 32.82767
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=The%20Hunger%20Kuzu%20Effect%20Z%C3%BClf%C3%BC%20Ti%C4%9Frel%20Caddesi%20No%3A1%2F5%2C%20Kuzu%20Effect%20AVM%20No%3A124%2C%20Oran%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Pişili kahvaltı tabağı",
+        "Yumurtalı sıcaklar",
+        "Serpme kahvaltı"
+      ],
+      "why": "Terası geniş; kalabalık kahvaltı buluşmalarında yer sıkıntısı çekmemek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-05"
+    }
+  },
+  {
+    "id": "bahce-miss-eymir-oran",
+    "city": "ankara",
+    "name": "Bahçe Miss Eymir",
+    "slug": "bahce-miss-eymir-oran",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-golbasi-k#bahce-miss-eymir-oran",
+        "url": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Serpme Kahvaltı",
+      "Gözleme"
+    ],
+    "summary": "Eymir yolunda semaverli serpme kahvaltı ve gözleme.",
+    "district": "Çankaya",
+    "neighborhood": "oran",
+    "neighborhoodLabel": "Oran",
+    "address": "Eymir Gölü Yolu No:213, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8367,
+      "lng": 32.8422
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "outdoor": true,
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bah%C3%A7e%20Miss%20Eymir%20Oran%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Semaverli serpme",
+        "Kıymalı gözleme",
+        "Pişi"
+      ],
+      "why": "Eymir yolunda ağaç altında, çocuklu ailelere rahat bir kahvaltı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/golbasinin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-10"
+    }
+  },
+  {
+    "id": "firinci-orhan-oran-oran",
+    "city": "ankara",
+    "name": "Fırıncı Orhan Oran",
+    "slug": "firinci-orhan-oran-oran",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kahv16#firinci-orhan-oran-oran",
+        "url": "https://yemek.com/ankara-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4614815297",
+        "url": "https://www.openstreetmap.org/node/4614815297",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4614815297",
+        "url": "https://www.openstreetmap.org/node/4614815297",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "alkolsuz",
+      "grup-uygun",
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Fırın",
+      "Köy Kahvaltısı"
+    ],
+    "summary": "Oran’da peynir tabağı ve köy kahvaltısıyla fırın-kafe.",
+    "district": "Çankaya",
+    "neighborhood": "oran",
+    "neighborhoodLabel": "Oran",
+    "address": "627. Cadde, Or-An Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.84826,
+      "lng": 32.83464
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=F%C4%B1r%C4%B1nc%C4%B1%20Orhan%20Oran%20Or-An%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kendin yaptığın açık büfe sandviç",
+        "Elmalı kurabiye"
+      ],
+      "why": "Ekmeği de içini de sen seçiyorsun; sabah saatlerinde açık.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/Dak_eIxs6RY/",
+      "date": "2026-07-09"
+    }
+  },
+  {
+    "id": "palet-oran",
+    "city": "ankara",
+    "name": "Palet",
+    "slug": "palet-oran",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tatli2#palet-oran",
+        "url": "https://yemek.com/ankara-tatlicilari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4627699748",
+        "url": "https://www.openstreetmap.org/node/4627699748",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4627699748",
+        "url": "https://www.openstreetmap.org/node/4627699748",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "alkolsuz",
+      "grup-uygun",
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Pastane",
+      "Kafe"
+    ],
+    "summary": "Oran’da pastaları ve kafe menüsüyle mahallenin tatlı durağı.",
+    "district": "Çankaya",
+    "neighborhood": "oran",
+    "neighborhoodLabel": "Oran",
+    "address": "Zülfü Tigrel Caddesi, Or-An Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.84724,
+      "lng": 32.82825
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Palet%20Or-An%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "van-kahvalti-sarayi-oran",
+    "city": "ankara",
+    "name": "Van Kahvaltı Sarayı",
+    "slug": "van-kahvalti-sarayi-oran",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-eryaman-k#van-kahvalti-sarayi-oran",
+        "url": "https://yemek.com/eryaman-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/3732072579",
+        "url": "https://www.openstreetmap.org/node/3732072579",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/3732072579",
+        "url": "https://www.openstreetmap.org/node/3732072579",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "aile-dostu",
+      "alkolsuz",
+      "bahce-teras"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Van Kahvaltısı",
+      "Serpme Kahvaltı"
+    ],
+    "summary": "Otlu peynir, murtuğa ve kavutla zengin Van kahvaltısı sofrası.",
+    "district": "Çankaya",
+    "neighborhood": "oran",
+    "neighborhoodLabel": "Oran",
+    "address": "Ankara Caddesi No:453, Or-An Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.82137,
+      "lng": 32.79695
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "outdoor": true,
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Van%20Kahvalt%C4%B1%20Saray%C4%B1%20Or-An%20Mahallesi%20Ankara",
+      "website": "https://vankahvaltisarayi.com.tr/",
+      "instagram": "https://www.instagram.com/vankahvaltisarayigolbasi/"
     }
   }
 ]

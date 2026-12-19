@@ -8,3 +8,4 @@ export * from './cinema.js';
 export * from './route.js';
 export * from './daytrip.js';
 export * from './weather.js';
+export * from './list.js';

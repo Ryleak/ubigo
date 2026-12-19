@@ -103,7 +103,7 @@ describe('SEO, safe JSON-LD, sitemap & RSS/Atom builders', () => {
   it('builds complete sitemap & sitemap-index excluding offline fallback', () => {
     const entries = getAnkaraSitemapEntries('https://ubigo.github.io', '/find-place/');
     expect(entries.length).toBe(
-      12 +
+      13 +
         GUIDES.length +
         ankaraPlaces.length +
         ankaraEvents.length +

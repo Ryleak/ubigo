@@ -1,5 +1,198 @@
 [
   {
+    "id": "alaturkuaz-doner-d8840e",
+    "city": "ankara",
+    "name": "Alaturkuaz Döner",
+    "slug": "alaturkuaz-doner-d8840e",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11559214222",
+        "url": "https://www.openstreetmap.org/node/11559214222",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DDUhvIyIFQK:alaturkuaz-doner-d8840e",
+        "url": "https://www.instagram.com/p/DDUhvIyIFQK/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DGQnzdMIyKf:alaturkuaz-doner-d8840e",
+        "url": "https://www.instagram.com/p/DGQnzdMIyKf/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Tavuk Döner",
+      "Döner"
+    ],
+    "summary": "Keçiören’de fiyatı makul tavuk döneriyle önerilen dönerci.",
+    "district": "Keçiören",
+    "neighborhood": "kecioren",
+    "neighborhoodLabel": "Keçiören",
+    "address": "Keçiören, Keçiören/Ankara",
+    "geo": {
+      "lat": 40.000388,
+      "lng": 32.87109
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=40.000388,32.871090"
+    }
+  },
+  {
+    "id": "l-icious-pizzas-kecioren",
+    "city": "ankara",
+    "name": "L’icious Pizza’s",
+    "slug": "l-icious-pizzas-kecioren",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "licious_pizzas",
+        "url": "https://www.instagram.com/licious_pizzas/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DDUhvIyIFQK:l-icious-pizzas-kecioren",
+        "url": "https://www.instagram.com/p/DDUhvIyIFQK/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:l-icious-pizzas-kecioren",
+        "url": "https://www.openstreetmap.org/?mlat=40.0084&mlon=32.8641",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza"
+    ],
+    "summary": "Keçiören’de gece geç saate kadar açık pizzacı. Pazartesi günleri kapalı.",
+    "district": "Keçiören",
+    "neighborhood": "kecioren",
+    "neighborhoodLabel": "Keçiören",
+    "address": "Aşıkpaşa Caddesi No:116/A, Uyanış Mahallesi, Keçiören/Ankara",
+    "geo": {
+      "lat": 40.0084,
+      "lng": 32.8641
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99icious%20Pizza%E2%80%99s%20A%C5%9F%C4%B1kpa%C5%9Fa%20Caddesi%20No%3A116%2FA%2C%20Uyan%C4%B1%C5%9F%20Mahallesi%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara",
+      "instagram": "https://www.instagram.com/licious_pizzas/"
+    },
+    "highlights": {
+      "dishes": [
+        "Pizza"
+      ],
+      "why": "Keçiören’de 02.00’ye kadar açık pizzacı; pazartesi kapalı.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/licious_pizzas/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "akat-pide-kebap-kecioren",
+    "city": "ankara",
+    "name": "Akat Pide & Kebap",
+    "slug": "akat-pide-kebap-kecioren",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:akat-pide-kebap-kecioren",
+        "url": "https://www.openstreetmap.org/?mlat=39.97283&mlon=32.85158",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "pde:akat-pide-kebap-kecioren",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide",
+      "Lahmacun",
+      "Kebap"
+    ],
+    "summary": "Pide ve lahmacun. Öne çıkanlar: ince hamurlu pide, lahmacun, adana kebap.",
+    "district": "Keçiören",
+    "neighborhood": "kecioren",
+    "neighborhoodLabel": "Keçiören",
+    "address": "Basın Caddesi No:33/A, Basınevleri Mahallesi, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.97283,
+      "lng": 32.85158
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Akat%20Pide%20%26%20Kebap%20Bas%C4%B1n%20Caddesi%20No%3A33%2FA%2C%20Bas%C4%B1nevleri%20Mahallesi%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "İnce hamurlu pide",
+        "Lahmacun",
+        "Adana kebap"
+      ],
+      "why": "1997’den beri Keçiören’de aynı işi yapıyor.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+      "date": "2026-10-28"
+    }
+  },
+  {
     "id": "cinefora-kecioren",
     "city": "ankara",
     "name": "Cinefora Keçiören",
@@ -14,7 +207,7 @@
     ],
     "firstSeen": "2026-12-09T03:00:00Z",
     "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -65,7 +258,7 @@
     ],
     "firstSeen": "2026-12-09T03:00:00Z",
     "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -102,6 +295,131 @@
     }
   },
   {
+    "id": "corbaci-cavus-kecioren",
+    "city": "ankara",
+    "name": "Çorbacı Çavuş",
+    "slug": "corbaci-cavus-kecioren",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:corbaci-cavus-kecioren",
+        "url": "https://www.openstreetmap.org/?mlat=39.99341&mlon=32.83197",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "crb:corbaci-cavus-kecioren",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-corbaci/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çorba",
+      "Izgara"
+    ],
+    "summary": "Çorba ve ızgara. Öne çıkanlar: damar çorbası, kelle paça.",
+    "district": "Keçiören",
+    "neighborhood": "kecioren",
+    "neighborhoodLabel": "Keçiören",
+    "address": "Şehit Mustafa Ercigez Caddesi No:77/C, Yayla Mahallesi, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.99341,
+      "lng": 32.83197
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87orbac%C4%B1%20%C3%87avu%C5%9F%20%C5%9Eehit%20Mustafa%20Ercigez%20Caddesi%20No%3A77%2FC%2C%20Yayla%20Mahallesi%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Damar çorbası",
+        "Kelle paça"
+      ],
+      "why": "Keçiören’de sabah 06.00’da başlayan büyük kâse çorba.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-corbaci/",
+      "date": "2026-10-28"
+    }
+  },
+  {
+    "id": "mehmet-borekcilik-kecioren",
+    "city": "ankara",
+    "name": "Mehmet Börekçilik",
+    "slug": "mehmet-borekcilik-kecioren",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:mehmet-borekcilik-kecioren",
+        "url": "https://www.openstreetmap.org/?mlat=39.98639&mlon=32.86456",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "sub:mehmet-borekcilik-kecioren",
+        "url": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Börek",
+      "Baklava"
+    ],
+    "summary": "Börek ve baklava. Öne çıkanlar: peynirli su böreği, karaköy böreği, adana usulü börek.",
+    "district": "Keçiören",
+    "neighborhood": "kecioren",
+    "neighborhoodLabel": "Keçiören",
+    "address": "Fatih Caddesi No:111/A, Tepebaşı Mahallesi, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.98639,
+      "lng": 32.86456
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mehmet%20B%C3%B6rek%C3%A7ilik%20Fatih%20Caddesi%20No%3A111%2FA%2C%20Tepeba%C5%9F%C4%B1%20Mahallesi%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Peynirli su böreği",
+        "Karaköy böreği",
+        "Adana usulü börek"
+      ],
+      "why": "Keçiören’de börek çeşidi geniş bir dükkân.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+      "date": "2026-10-15"
+    }
+  },
+  {
     "id": "prestige-subayevleri-vega",
     "city": "ankara",
     "name": "Prestige Subayevleri Vega AVM",
@@ -116,7 +434,7 @@
     ],
     "firstSeen": "2026-12-09T03:00:00Z",
     "lastSeen": "2026-12-09T03:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "date-uygun",

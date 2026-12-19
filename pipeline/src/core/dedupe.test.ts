@@ -191,4 +191,37 @@ describe('dedupePlaces — Jaro-Winkler + haversine + external ID matching', () 
     expect(res.places[0]?.summary).toBe('Editör özeti.');
     expect(res.places[0]?.badges).toContain('gizli-cevher');
   });
+
+  it('doğrulanmış kaydın aynı noktadaki eski otomatik ikizini tek kayıtta toplar', () => {
+    const osm = (id: string, name: string, lat: number) =>
+      makePlace({
+        id,
+        name,
+        category: 'kahve',
+        geo: { lat, lng: 32.82 },
+        sources: [
+          {
+            source: 'osm-overpass',
+            externalId: `node/${id}`,
+            url: 'https://www.openstreetmap.org/node/1',
+            fetchedAt: NOW,
+          },
+        ],
+      });
+    const curated = makePlace({
+      id: 'ornek-kahve-1919-sube',
+      name: 'Örnek Kahve 1919 (7. Cadde)',
+      verified: true,
+      geo: { lat: 39.92, lng: 32.82 },
+    });
+    const twin = osm('ikiz', 'Örnek Kahve 1919', 39.9205);
+    const branch = osm('baska-sube', 'Örnek Kahve 1919', 39.925);
+    const other = osm('komsu', 'Örnek Pastane', 39.92);
+
+    const res = dedupePlaces([curated, twin, branch, other], [], NOW);
+    expect(res.places.map((p) => p.id)).toEqual(['ornek-kahve-1919-sube', 'baska-sube', 'komsu']);
+    expect(res.places[0]?.sources.map((s) => s.externalId)).toContain('node/ikiz');
+    // Sonraki toplamada aynı OSM kaydı yeni kart açmaz.
+    expect(dedupePlaces(res.places, [twin], NOW).places).toHaveLength(3);
+  });
 });

@@ -9,7 +9,7 @@
 - Yayın GitHub Actions ile; veri toplama cron workflow'ları ile.
 - Güvenlikten taviz yok: kazınan/URL'den gelen her veri güvenilmez → sanitize + Zod. `innerHTML`/`set:html` yasak. CI güvenlik kapıları atlanmaz.
 - Action'lar SHA ile pin, minimum `permissions`, `pull_request_target` yasak.
-- Sadece yasal kaynak: resmi API / açık veri / izinli sayfa; Instagram/X kazıma YOK; yorum metni kopyalanmaz.
+- Sadece yasal kaynak: resmi API / açık veri / izinli sayfa. Instagram ve TikTok elle gezilir, ad ve liste fikri alınır; otomatik toplama YOK; gönderi metni, fotoğraf, yorum ve puan kopyalanmaz; adres ve konum ayrıca doğrulanır ([docs/adr/0008](docs/adr/0008-sosyal-medyadan-elle-kesif.md)).
 - İstemcide ücretli 3. parti API çağrısı yok.
 - Kayıt silinmez: `firstSeen/lastSeen/status`; biten etkinlik arşive; yeni kayıt "YENİ" rozetli (7 gün).
 - Şehir boyutu her yolda: `/{city}/...`, `data/{city}/...`.
@@ -34,6 +34,10 @@
 - [x] Faz 10 — Topluluk & Moderasyon Akışı: `pipeline/src/community/` Issue Form ayrıştırıcı + reklam/XSS/güvensiz-URL/yinelenen spam filtresi + `Place` aday/changelog triage (`pnpm community:triage`), Zod 4 `CommunityMetricsSchema` & `data/ankara/community-metrics.json` (`submittedAt` → `publishedAt` ortalama/medyan süre & SLA hesaplayıcı, `pnpm community:metrics`), `score.ts` yasal topluluk/kaynak sinyali entegrasyonu (Instagram/X kazıma olmadan, 5 öneri tavanı & spam cezası), `.github/PULL_REQUEST_TEMPLATE.md` + `.github/CODEOWNERS` + SHA-pin'li `community-digest.yml` (Pazartesi 09:19 TR haftalık özet), `CONTRIBUTING.md`, `/ankara/katki/` şeffaflık & katkı sayfası (OG PNG, `WebPage` JSON-LD, sitemap/SW uyumu), `pnpm audit` 0 açık, Vitest 154/154 + Playwright 24/24 (açık+koyu WCAG 2.2 AA & 0 CSP ihlali) (2026-12-08)
 - [x] Bakım modu: kaynak karantinası (tek kaynak bozulunca akış durmaz), kaynağından kaldırılan etkinliğin yayından çekilmesi, veri akışlarının yalnız `main`'de yazması, testlerin canlı veriden bağımsızlaşması, 34 rota; test verisinden sızan sahte etkinlikler silindi (2026-12-09)
 - [x] Son bakım: her gün ayrı etkinlik kartı, CSO Ada ve IF ileri tarihleri, sinema takvimi, bakımsız çalışan veri akışları (2026-12-10)
+- [x] Ayrı Yemek sayfası (`/ankara/yemek/`: semt, konum, haritadan seçme), doğrulanmış seçme listesi, çoklu etkinlik türü filtresi ([ADR 0007](docs/adr/0007-yemek-sayfasi-ve-dogrulanmis-secmeler.md)) (2026-12-16)
+- [x] "En iyi" listeleri (`data/ankara/listeler.json`, `/ankara/rehber/en-iyi-…/`) ve sosyal medyadan elle keşifle 71 yeni yer ([ADR 0008](docs/adr/0008-sosyal-medyadan-elle-kesif.md)) (2026-12-16)
+- [x] Yemek rehberi genişletildi: 288 yeni yer, 500’den fazla yerde kaynaklı "öne çıkan lezzetler" ve "neden gitmeli", 8 yeni "en iyi" listesi ([ADR 0008](docs/adr/0008-sosyal-medyadan-elle-kesif.md)) (2026-12-16)
+- [x] Yemek sayfasına Kahve sekmesi: kahve türleri, 3 "en iyi" listesi, 85 seçme kahveci ([ADR 0007](docs/adr/0007-yemek-sayfasi-ve-dogrulanmis-secmeler.md)) (2026-12-16)
 - [ ] Faz 11 — Çoklu Şehir (İstanbul/İzmir şablonu)
 
 ## Veri çekme takvimi (`.github/workflows/`)

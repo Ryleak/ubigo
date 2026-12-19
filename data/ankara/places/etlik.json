@@ -1,5 +1,612 @@
 [
   {
+    "id": "etlik-kuzu-kelle-sogus",
+    "city": "ankara",
+    "name": "Etlik Kuzu Kelle Söğüş",
+    "slug": "etlik-kuzu-kelle-sogus",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "etlikkuzusogus",
+        "url": "https://www.instagram.com/etlikkuzusogus/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DJMiXiKoZkW:etlik-kuzu-kelle-sogus",
+        "url": "https://www.instagram.com/p/DJMiXiKoZkW/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DDUhvIyIFQK:etlik-kuzu-kelle-sogus",
+        "url": "https://www.instagram.com/p/DDUhvIyIFQK/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:etlik-kuzu-kelle-sogus",
+        "url": "https://www.openstreetmap.org/?mlat=39.97516&mlon=32.8292",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "ekonomik",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kelle Söğüş",
+      "Sokak Lezzeti"
+    ],
+    "summary": "Öğleden gece üçe kadar açık kelle söğüşçü.",
+    "district": "Keçiören",
+    "neighborhood": "etlik",
+    "neighborhoodLabel": "Etlik",
+    "address": "Etlik Caddesi No:104/A, Etlik, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.97516,
+      "lng": 32.8292
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Etlik%20Kuzu%20Kelle%20S%C3%B6%C4%9F%C3%BC%C5%9F%20Etlik%20Caddesi%20No%3A104%2FA%2C%20Etlik%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara",
+      "instagram": "https://www.instagram.com/etlikkuzusogus/"
+    },
+    "highlights": {
+      "dishes": [
+        "İzmir usulü kuzu kelle söğüş"
+      ],
+      "why": "Ankara’da az bulunan bir lezzet; porsiyonu büyük.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DY7H6eNC30b/",
+      "date": "2026-05-29"
+    }
+  },
+  {
+    "id": "onur-kuzu-doner-etlik",
+    "city": "ankara",
+    "name": "Onur Kuzu Döner",
+    "slug": "onur-kuzu-doner-etlik",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "onurkuzudoner",
+        "url": "https://www.instagram.com/onurkuzudoner/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DJ1c544smOo:onur-kuzu-doner-etlik",
+        "url": "https://www.instagram.com/p/DJ1c544smOo/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DDUhvIyIFQK:onur-kuzu-doner-etlik",
+        "url": "https://www.instagram.com/p/DDUhvIyIFQK/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:onur-kuzu-doner-etlik",
+        "url": "https://www.openstreetmap.org/?mlat=39.9771&mlon=32.8401",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner",
+      "Kebap"
+    ],
+    "summary": "Etlik’te kuzu döner; yanında sütlacı da öneriliyor.",
+    "district": "Keçiören",
+    "neighborhood": "etlik",
+    "neighborhoodLabel": "Etlik",
+    "address": "General Doktor Tevfik Sağlam Caddesi No:97/C, Etlik, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.9771,
+      "lng": 32.8401
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Onur%20Kuzu%20D%C3%B6ner%20General%20Doktor%20Tevfik%20Sa%C4%9Flam%20Caddesi%20No%3A97%2FC%2C%20Etlik%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara",
+      "instagram": "https://www.instagram.com/onurkuzudoner/"
+    },
+    "highlights": {
+      "dishes": [
+        "Kuzu döner",
+        "Kebap"
+      ],
+      "why": "Etlik’te dana yerine kuzu döner arayanlara.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/onurkuzudoner/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "etoile-burger-ayvali",
+    "city": "ankara",
+    "name": "Étoile Burger",
+    "slug": "etoile-burger-ayvali",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "etoileburger",
+        "url": "https://www.instagram.com/etoileburger/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DDUhvIyIFQK:etoile-burger-ayvali",
+        "url": "https://www.instagram.com/p/DDUhvIyIFQK/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:etoile-burger-ayvali",
+        "url": "https://www.openstreetmap.org/?mlat=39.97336&mlon=32.82238",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "gizli-cevher"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Burger"
+    ],
+    "summary": "Keçiören’in ara sokağında smash burger; kaburga ve döş de yapıyor. Salı günleri kapalı.",
+    "district": "Keçiören",
+    "neighborhood": "etlik",
+    "neighborhoodLabel": "Etlik",
+    "address": "Yulgun Sokak No:4, Ayvalı Mahallesi, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.97336,
+      "lng": 32.82238
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "gizli-cevher",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%89toile%20Burger%20Yulgun%20Sokak%20No%3A4%2C%20Ayval%C4%B1%20Mahallesi%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara",
+      "instagram": "https://www.instagram.com/etoileburger/"
+    },
+    "highlights": {
+      "dishes": [
+        "Smash burger",
+        "Kaburga",
+        "Döş"
+      ],
+      "why": "Keçiören’de yavaş pişmiş et ve smash burger; paket servisi yok, salı kapalı.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/etoileburger/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "donerland-etlik",
+    "city": "ankara",
+    "name": "Dönerland Etlik",
+    "slug": "donerland-etlik",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:donerland-etlik",
+        "url": "https://www.openstreetmap.org/?mlat=39.97202&mlon=32.83829",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DZ4bi48i8IT:donerland-etlik",
+        "url": "https://www.instagram.com/p/DZ4bi48i8IT/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Tavuk Döner",
+      "Dürüm"
+    ],
+    "summary": "Tavuk Döner ve dürüm. Öne çıkanlar: sınırsız tavuk dürüm menüsü, sütlaç.",
+    "district": "Keçiören",
+    "neighborhood": "etlik",
+    "neighborhoodLabel": "Etlik",
+    "address": "Mestan Sokak No:28, Aşağı Eğlence Mahallesi, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.97202,
+      "lng": 32.83829
+    },
+    "priceLevel": 1,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=D%C3%B6nerland%20Etlik%20Mestan%20Sokak%20No%3A28%2C%20A%C5%9Fa%C4%9F%C4%B1%20E%C4%9Flence%20Mahallesi%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Sınırsız tavuk dürüm menüsü",
+        "Sütlaç"
+      ],
+      "why": "Tek fiyata doyana kadar tavuk dürüm.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DZ4bi48i8IT/",
+      "date": "2026-06-22"
+    }
+  },
+  {
+    "id": "edessa-kebapcisi-etlik",
+    "city": "ankara",
+    "name": "Edessa Kebapçısı",
+    "slug": "edessa-kebapcisi-etlik",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:edessa-kebapcisi-etlik",
+        "url": "https://www.openstreetmap.org/?mlat=39.9958&mlon=32.83617",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DX60PHOixlg:edessa-kebapcisi-etlik",
+        "url": "https://www.instagram.com/p/DX60PHOixlg/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Lahmacun"
+    ],
+    "summary": "Kebap ve lahmacun. Öne çıkanlar: zırh adana, lahmacun.",
+    "district": "Keçiören",
+    "neighborhood": "etlik",
+    "neighborhoodLabel": "Etlik",
+    "address": "301. Sokak No:14/C, Esertepe Mahallesi, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.9958,
+      "lng": 32.83617
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Edessa%20Kebap%C3%A7%C4%B1s%C4%B1%20301.%20Sokak%20No%3A14%2FC%2C%20Esertepe%20Mahallesi%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Zırh Adana",
+        "Lahmacun"
+      ],
+      "why": "Kıymayı zırhla çeken mahalle kebapçısı.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DX60PHOixlg/",
+      "date": "2026-05-04"
+    }
+  },
+  {
+    "id": "fika-profiterol-etlik",
+    "city": "ankara",
+    "name": "Fika Profiterol",
+    "slug": "fika-profiterol-etlik",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "fikaprofiterolcheesecake",
+        "url": "https://www.instagram.com/fikaprofiterolcheesecake/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:fika-profiterol-etlik",
+        "url": "https://www.openstreetmap.org/?mlat=39.97354&mlon=32.83655",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "gizli-cevher",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Tatlı",
+      "Cheesecake"
+    ],
+    "summary": "Etlik’te ev yapımı profiterol ve cheesecake.",
+    "district": "Keçiören",
+    "neighborhood": "etlik",
+    "neighborhoodLabel": "Etlik",
+    "address": "Sarayköy Sokak No:4/A, Aşağı Eğlence, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.97354,
+      "lng": 32.83655
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "gizli-cevher",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fika%20Profiterol%20Sarayk%C3%B6y%20Sokak%20No%3A4%2FA%2C%20A%C5%9Fa%C4%9F%C4%B1%20E%C4%9Flence%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara",
+      "instagram": "https://www.instagram.com/fikaprofiterolcheesecake/"
+    },
+    "highlights": {
+      "dishes": [
+        "Profiterol",
+        "Cheesecake"
+      ],
+      "why": "Etlik’te ev yapımı profiterol için.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/fikaprofiterolcheesecake/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "bagci-borek-baklava-etlik",
+    "city": "ankara",
+    "name": "Bağcı Börek & Baklava",
+    "slug": "bagci-borek-baklava-etlik",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:bagci-borek-baklava-etlik",
+        "url": "https://www.openstreetmap.org/?mlat=39.98396&mlon=32.83197",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "sub:bagci-borek-baklava-etlik",
+        "url": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Börek",
+      "Baklava"
+    ],
+    "summary": "Börek ve baklava. Öne çıkanlar: peynirli su böreği, baklava.",
+    "district": "Keçiören",
+    "neighborhood": "etlik",
+    "neighborhoodLabel": "Etlik",
+    "address": "Bağcı Caddesi No:17/A, Etlik Mahallesi, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.98396,
+      "lng": 32.83197
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ba%C4%9Fc%C4%B1%20B%C3%B6rek%20%26%20Baklava%20Ba%C4%9Fc%C4%B1%20Caddesi%20No%3A17%2FA%2C%20Etlik%20Mahallesi%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Peynirli su böreği",
+        "Baklava"
+      ],
+      "why": "Tek porsiyon da alınır, özel gün için kiloyla sipariş de verilir.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+      "date": "2026-10-15"
+    }
+  },
+  {
+    "id": "hanzade-konya-etliekmek-etlik",
+    "city": "ankara",
+    "name": "Hanzade Konya Etliekmek",
+    "slug": "hanzade-konya-etliekmek-etlik",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:hanzade-konya-etliekmek-etlik",
+        "url": "https://www.openstreetmap.org/?mlat=39.9771&mlon=32.8401",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "pde:hanzade-konya-etliekmek-etlik",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Etli Ekmek",
+      "Pide"
+    ],
+    "summary": "Etli Ekmek ve pide. Öne çıkanlar: etliekmek, bıçakarası, sac arası tatlısı.",
+    "district": "Keçiören",
+    "neighborhood": "etlik",
+    "neighborhoodLabel": "Etlik",
+    "address": "General Doktor Tevfik Sağlam Caddesi No:109/18, Aşağı Eğlence Mahallesi, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.9771,
+      "lng": 32.8401
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hanzade%20Konya%20Etliekmek%20General%20Doktor%20Tevfik%20Sa%C4%9Flam%20Caddesi%20No%3A109%2F18%2C%20A%C5%9Fa%C4%9F%C4%B1%20E%C4%9Flence%20Mahallesi%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Etliekmek",
+        "Bıçakarası",
+        "Sac arası tatlısı"
+      ],
+      "why": "Etlik’te Konya usulü etliekmek; pazartesi kapalı.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-pide-nerede-yenir/",
+      "date": "2026-10-28"
+    }
+  },
+  {
+    "id": "oses-cig-kofte-etlik",
+    "city": "ankara",
+    "name": "Oses Çiğ Köfte Etlik",
+    "slug": "oses-cig-kofte-etlik",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:oses-cig-kofte-etlik",
+        "url": "https://www.openstreetmap.org/?mlat=39.98097&mlon=32.82917",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "cig:oses-cig-kofte-etlik",
+        "url": "https://yemek.com/ankarada-cig-kofte-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çiğ Köfte",
+      "Sokak Lezzeti"
+    ],
+    "summary": "Çiğ Köfte ve sokak lezzeti. Öne çıkanlar: çiğ köfte dürüm, helva, açık ayran.",
+    "district": "Keçiören",
+    "neighborhood": "etlik",
+    "neighborhoodLabel": "Etlik",
+    "address": "Adnan Yüksel Caddesi No:72/A, Etlik Mahallesi, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.98097,
+      "lng": 32.82917
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Oses%20%C3%87i%C4%9F%20K%C3%B6fte%20Etlik%20Adnan%20Y%C3%BCksel%20Caddesi%20No%3A72%2FA%2C%20Etlik%20Mahallesi%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Çiğ köfte dürüm",
+        "Helva",
+        "Açık ayran"
+      ],
+      "why": "Acı sosu ve helvası kendi yapımı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-cig-kofte-nerede-yenir/",
+      "date": "2026-11-02"
+    }
+  },
+  {
     "id": "paribu-cineverse-ankamall",
     "city": "ankara",
     "name": "Paribu Cineverse ANKAmall",
@@ -26,7 +633,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -59,6 +666,69 @@
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.950851,32.830936",
       "website": "https://www.paribucineverse.com/"
+    }
+  },
+  {
+    "id": "tatlici-haci-etlik",
+    "city": "ankara",
+    "name": "Tatlıcı Hacı",
+    "slug": "tatlici-haci-etlik",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:tatlici-haci-etlik",
+        "url": "https://www.openstreetmap.org/?mlat=39.96746&mlon=32.83902",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "tul:tatlici-haci-etlik",
+        "url": "https://yemek.com/en-iyi-tulumba-tatlisi-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Tatlı",
+      "Dondurma"
+    ],
+    "summary": "Tatlı ve dondurma. Öne çıkanlar: tulumba, lokma, dondurma.",
+    "district": "Keçiören",
+    "neighborhood": "etlik",
+    "neighborhoodLabel": "Etlik",
+    "address": "General Doktor Tevfik Sağlam Caddesi No:76/C, Etlik, Keçiören/Ankara",
+    "geo": {
+      "lat": 39.96746,
+      "lng": 32.83902
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tatl%C4%B1c%C4%B1%20Hac%C4%B1%20General%20Doktor%20Tevfik%20Sa%C4%9Flam%20Caddesi%20No%3A76%2FC%2C%20Etlik%2C%20Ke%C3%A7i%C3%B6ren%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Tulumba",
+        "Lokma",
+        "Dondurma"
+      ],
+      "why": "Esnaf usulü tulumbayı paketletip eve götürmek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/en-iyi-tulumba-tatlisi-nerede-yenir/",
+      "date": "2026-11-02"
     }
   }
 ]

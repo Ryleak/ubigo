@@ -8,6 +8,7 @@ import {
   buildDayStrip,
   calendarDayCount,
   eventDays,
+  eventTypeIds,
   filterAndSortEvents,
   formatEventCountdownTr,
   formatEventDateParts,
@@ -18,12 +19,15 @@ import {
   isEventNew,
   isNightEvent,
   isEventNewlyAnnounced,
+  parseEventTypeParam,
   timeWindowDateKeys,
+  toggleEventType,
   type EventItem,
   type TimeWindowFilter,
 } from '../lib/events';
 import { formatDistance, type Geo } from '../lib/geo';
 import { liveEvents, useNow } from '../lib/live';
+import { eventsToMapItems } from '../lib/map-items';
 import { downloadIcsFile } from '../lib/ics';
 import { isSafeHttpsUrl } from '../lib/site';
 import { getWeatherForEventHour, type WeatherForecastData } from '../lib/weather';
@@ -32,8 +36,10 @@ import { neighborhoodSlugs, parseNeighborhoodParam } from '../lib/semt';
 import EventCalendar from './EventCalendar';
 import EventPosterShare from './EventPosterShare';
 import { FilterChip, FilterPanel, FilterRail, FilterSelect, ResultBar } from './FilterControls';
+import LazyMap from './LazyMap';
 import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
 import Pagination from './Pagination';
+import ViewToggle, { readViewParam, type ListView } from './ViewToggle';
 
 export interface EventsAppProps {
   events: readonly EventItem[];
@@ -75,6 +81,7 @@ export default function EventsApp({
   const [gpsGeo, setGpsGeo] = useState<Geo | null>(null);
   const [gpsStatus, setGpsStatus] = useState('');
   const [icsFeedback, setIcsFeedback] = useState('');
+  const [view, setView] = useState<ListView>('liste');
   const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
@@ -85,8 +92,7 @@ export default function EventsApp({
     } else if (zaman && /^day:\d{4}-\d{2}-\d{2}$/.test(zaman)) {
       setTimeWindow(zaman as `day:${string}`);
     }
-    const tur = params.get('tur');
-    if (tur && (tur === NIGHT_EVENT_FILTER || tur in EVENT_TYPE_LABELS)) setEventType(tur);
+    setEventType(parseEventTypeParam(params.get('tur') ?? ''));
     if (params.get('ucretsiz') === '1') setFreeOnly(true);
     if (params.get('yeni') === '1') setNewlyAnnouncedOnly(true);
     setNeighborhood(
@@ -94,6 +100,7 @@ export default function EventsApp({
     );
     const q = params.get('q');
     if (q) setQuery(q.slice(0, 80));
+    setView(readViewParam(params));
     setHydrated(true);
   }, [neighborhoods]);
 
@@ -114,8 +121,10 @@ export default function EventsApp({
     counts.set(NIGHT_EVENT_FILTER, dayCards.filter(isNightEvent).length);
     return Object.entries({ [NIGHT_EVENT_FILTER]: 'Gece hayatı', ...EVENT_TYPE_LABELS })
       .map(([id, label]) => ({ id, label, count: counts.get(id) ?? 0 }))
-      .filter((t) => t.count > 0);
+      .filter((t) => t.count > 0)
+      .sort((a, b) => b.count - a.count);
   }, [dayCards]);
+  const pickedTypes = eventTypeIds(eventType);
 
   const results = useMemo(
     () =>
@@ -190,11 +199,34 @@ export default function EventsApp({
     if (newlyAnnouncedOnly) params.set('yeni', '1');
     if (neighborhood !== 'tumu') params.set('semt', neighborhood);
     if (query.trim()) params.set('q', query.trim().slice(0, 80));
+    if (view === 'harita') params.set('gorunum', 'harita');
     if (rawPage > 1) params.set('s', String(rawPage));
     const qs = params.toString();
     const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
     window.history.replaceState(null, '', nextUrl);
-  }, [timeWindow, eventType, freeOnly, newlyAnnouncedOnly, neighborhood, query, rawPage, hydrated]);
+  }, [
+    timeWindow,
+    eventType,
+    freeOnly,
+    newlyAnnouncedOnly,
+    neighborhood,
+    query,
+    view,
+    rawPage,
+    hydrated,
+  ]);
+
+  const mapItems = useMemo(
+    () =>
+      view === 'harita'
+        ? eventsToMapItems(
+            results.map((r) => r.event),
+            base,
+          )
+        : [],
+    [view, results, base],
+  );
+  const unmappedCount = results.filter((r) => !r.event.venue.geo).length;
 
   function requestGps() {
     if (typeof navigator === 'undefined' || !navigator.geolocation) {
@@ -295,35 +327,40 @@ export default function EventsApp({
 
       {/* Filtreler, hemen altında listenin takvimi */}
       <section aria-label="Etkinlik filtreleri" class="space-y-3">
+        <FilterRail label="Etkinlik türü">
+          <FilterChip active={pickedTypes.length === 0} onClick={() => setEventType('tumu')}>
+            Tüm türler
+          </FilterChip>
+          {typeCounts.map((t) => (
+            <FilterChip
+              key={t.id}
+              active={pickedTypes.includes(t.id)}
+              count={t.count}
+              onClick={() => setEventType((v) => toggleEventType(v, t.id))}
+            >
+              {t.label}
+            </FilterChip>
+          ))}
+        </FilterRail>
+
         <FilterPanel
-          activeCount={[freeOnly, newlyAnnouncedOnly, sort !== 'date'].filter(Boolean).length}
+          activeCount={[freeOnly, newlyAnnouncedOnly].filter(Boolean).length}
           primary={
             <FilterSelect
-              id="etkinlik-tur"
-              label="Tür"
-              value={eventType}
-              onChange={setEventType}
+              id="etkinlik-sirala"
+              label="Sırala"
+              value={sort}
+              defaultValue="date"
+              onChange={(v) => setSort(v as 'date' | 'distance' | 'price')}
               options={[
-                { value: 'tumu', label: 'Tüm türler' },
-                ...typeCounts.map((t) => ({ value: t.id, label: `${t.label} (${t.count})` })),
+                { value: 'date', label: 'Tarihe göre' },
+                { value: 'price', label: 'En uygun' },
+                { value: 'distance', label: 'En yakın' },
               ]}
-              class="sm:w-56"
+              class="sm:w-44"
             />
           }
         >
-          <FilterSelect
-            id="etkinlik-sirala"
-            label="Sırala"
-            value={sort}
-            defaultValue="date"
-            onChange={(v) => setSort(v as 'date' | 'distance' | 'price')}
-            options={[
-              { value: 'date', label: 'Tarihe göre' },
-              { value: 'price', label: 'En uygun' },
-              { value: 'distance', label: 'En yakın' },
-            ]}
-            class="sm:w-44"
-          />
           <div class="col-span-2 flex gap-2">
             <FilterChip active={freeOnly} onClick={() => setFreeOnly((v) => !v)}>
               Ücretsiz
@@ -376,6 +413,7 @@ export default function EventsApp({
           onReset={resetAll}
         >
           {icsFeedback && <span class="text-sm text-[var(--color-free-ink)]">{icsFeedback}</span>}
+          <ViewToggle view={view} onChange={setView} />
         </ResultBar>
       </section>
 
@@ -395,6 +433,15 @@ export default function EventsApp({
           >
             Tüm etkinlikleri göster
           </button>
+        </div>
+      ) : view === 'harita' ? (
+        <div class="space-y-2">
+          <LazyMap items={mapItems} />
+          {unmappedCount > 0 && (
+            <p class="text-sm text-[var(--color-muted)]">
+              Adresi kesin olmayan {unmappedCount} etkinlik haritada yok, listede duruyor.
+            </p>
+          )}
         </div>
       ) : (
         <div ref={topRef} class="scroll-mt-24 space-y-8">

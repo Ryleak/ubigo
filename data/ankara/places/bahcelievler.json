@@ -26,7 +26,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -67,182 +67,6 @@
     }
   },
   {
-    "id": "a-la-lune-patisserie-bahcelievler",
-    "city": "ankara",
-    "name": "À La Lune Patisserie",
-    "slug": "a-la-lune-patisserie-bahcelievler",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/13620395394",
-        "url": "https://www.openstreetmap.org/node/13620395394",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/13620395394",
-        "url": "https://www.openstreetmap.org/node/13620395394",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "misafir-icin",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Pastane",
-      "Kruvasan",
-      "Kahvaltı"
-    ],
-    "summary": "Kruvasan, iri ekler ve meyveli pastalarıyla Bahçelievler’de Fransız usulü bir pastane-kafe.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Oğuzhan Asiltürk Cad. No:22/A, Yukarı Bahçelievler, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92451,
-      "lng": 32.8252
-    },
-    "priceLevel": 3,
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%80%20La%20Lune%20Patisserie%20Bah%C3%A7elievler%20Ankara"
-    }
-  },
-  {
-    "id": "mikado-ramen-bahcelievler",
-    "city": "ankara",
-    "name": "Mikado Ramen",
-    "slug": "mikado-ramen-bahcelievler",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/13827563501",
-        "url": "https://www.openstreetmap.org/node/13827563501",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/13827563501",
-        "url": "https://www.openstreetmap.org/node/13827563501",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "yagmurlu-gun",
-      "tek-basina",
-      "date-uygun",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Ramen",
-      "Japon"
-    ],
-    "summary": "Bahçelievler’de ramen kâseleri ve kısa bir Japon menüsüne odaklanan küçük restoran.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "49. Sok. No:10/A, Bahçelievler, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92814,
-      "lng": 32.8248
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 12:00-21:00",
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mikado%20Ramen%20Bah%C3%A7elievler%20Ankara",
-      "instagram": "https://www.instagram.com/mikadoramen"
-    }
-  },
-  {
-    "id": "ror-cafe-roastery-bahcelievler",
-    "city": "ankara",
-    "name": "ROR Cafe & Roastery",
-    "slug": "ror-cafe-roastery-bahcelievler",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/5289332049",
-        "url": "https://www.openstreetmap.org/node/5289332049",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/5289332049",
-        "url": "https://www.openstreetmap.org/node/5289332049",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "gece-acik",
-      "tek-basina",
-      "alkolsuz",
-      "bahce-teras",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kavurmacı",
-      "Cold Drip",
-      "Tatlı"
-    ],
-    "summary": "İmza içeceği cold drip olan, taze tatlılar da sunan geç saate kadar açık kavurmacı kafe.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "70. Sok. No:17, Yukarı Bahçelievler, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9221,
-      "lng": 32.82542
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Su 08:00-01:00",
-    "score": 94,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "outdoor": true,
-      "lateNight": true,
-      "wifi": true,
-      "workFriendly": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=ROR%20Cafe%20%26%20Roastery%20Bah%C3%A7elievler%20Ankara"
-    }
-  },
-  {
     "id": "da-vinci-board-game-cafe-bahcelievler",
     "city": "ankara",
     "name": "Da Vinci Kutu Oyunu Kafesi",
@@ -257,7 +81,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -296,436 +120,142 @@
     }
   },
   {
-    "id": "kardesler-uygur-mutfagi-bahcelievler",
+    "id": "paper-roasting-coffee-tunali",
     "city": "ankara",
-    "name": "Kardeşler Uygur Mutfağı",
-    "slug": "kardesler-uygur-mutfagi-bahcelievler",
+    "name": "Paper Roasting Coffee & Chocolate",
+    "slug": "paper-roasting-coffee-tunali",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "y-manti#kardesler-uygur-mutfagi-bahcelievler",
-        "url": "https://yemek.com/ankaranin-en-iyi-manticilari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/13947829317",
-        "url": "https://www.openstreetmap.org/node/13947829317",
-        "fetchedAt": "2026-12-09T09:00:00Z"
+        "source": "ubigo-curated",
+        "externalId": "paper-roasting-coffee-tunali",
+        "url": "https://www.google.com/maps/search/?api=1&query=Paper%20Roasting%20Coffee%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
       },
       {
         "source": "osm-overpass",
-        "externalId": "node/13947829317",
-        "url": "https://www.openstreetmap.org/node/13947829317",
+        "externalId": "node/14379185467",
+        "url": "https://www.openstreetmap.org/node/14379185467",
         "fetchedAt": "2026-12-10T07:47:50.502Z"
       }
     ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "ekonomik",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Uygur Mutfağı",
-      "Mantı",
-      "Lağman"
-    ],
-    "summary": "Bahçelievler’de buharda mantı ve çüçüre çorbasıyla Uygur mutfağını tanıtan küçük lokanta.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Şehit Mehmet Aras Sokak, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91948,
-      "lng": 32.82989
-    },
-    "priceLevel": 1,
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Karde%C5%9Fler%20Uygur%20Mutfa%C4%9F%C4%B1%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "tabu-cafe-bahcelievler",
-    "city": "ankara",
-    "name": "Tabu Cafe",
-    "slug": "tabu-cafe-bahcelievler",
-    "sources": [
-      {
-        "source": "gezgin-yorumlari",
-        "externalId": "yandex",
-        "url": "https://yandex.com.tr/maps/org/tabu_cafe/1122179468/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/12556377168",
-        "url": "https://www.openstreetmap.org/node/12556377168",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/12556377168",
-        "url": "https://www.openstreetmap.org/node/12556377168",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "yagmurlu-gun",
-      "gizli-cevher",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "activity",
-    "category": "aktivite",
-    "subcategories": [
-      "Oyun Kafe",
-      "Kutu Oyunu"
-    ],
-    "summary": "Bahçelievler’de kutu oyunlarıyla arkadaş grubu buluşmalarına uygun oyun kafe.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "70. Sokak, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92226,
-      "lng": 32.82639
-    },
-    "priceLevel": 1,
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tabu%20Cafe%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "zigana-pide-bahcelievler",
-    "city": "ankara",
-    "name": "Zigana Pide",
-    "slug": "zigana-pide-bahcelievler",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-yemek#zigana-pide-bahcelievler",
-        "url": "https://eksisozluk.com/ankaranin-en-iyi-yemek-mekanlari--2963033",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/6762386988",
-        "url": "https://www.openstreetmap.org/node/6762386988",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/6762386988",
-        "url": "https://www.openstreetmap.org/node/6762386988",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "gizli-cevher",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Karadeniz Pidesi"
-    ],
-    "summary": "Emek’te kalın, Trabzon usulü pidesiyle forumlarda önerilen pideci.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Bişkek Caddesi No:34, Emek Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92347,
-      "lng": 32.81747
-    },
-    "priceLevel": 1,
-    "score": 93,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zigana%20Pide%20Emek%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "kocatepe-coffee-1919-bahcelievler",
-    "city": "ankara",
-    "name": "Kocatepe Coffee 1919 (Bahçelievler 7. Cadde)",
-    "slug": "kocatepe-coffee-1919-bahcelievler",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/13620392479",
-        "url": "https://www.openstreetmap.org/node/13620392479",
-        "fetchedAt": "2026-12-09T12:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/13620392479",
-        "url": "https://www.openstreetmap.org/node/13620392479",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
       "tek-basina",
-      "alkolsuz",
-      "grup-uygun"
+      "date-uygun",
+      "evcil-hayvan"
     ],
     "verified": true,
     "kind": "place",
     "category": "kahve",
     "subcategories": [
-      "Kahve",
-      "Türk Kahvesi",
-      "Ders Çalışma"
+      "3. Dalga Kahve",
+      "Çalışma Kafesi"
     ],
-    "summary": "7. Cadde’de geniş masaları sayesinde bilgisayarla çalışmaya ve uzun sohbetlere uygun zincir kahveci şubesi.",
+    "summary": "Kendi kavurduğu çekirdekle demleme kahve ve çikolata.",
     "district": "Çankaya",
     "neighborhood": "bahcelievler",
     "neighborhoodLabel": "Bahçelievler",
-    "address": "7. Cadde, Bahçelievler, Çankaya/Ankara",
+    "address": "Bahçelievler, Çankaya/Ankara",
     "geo": {
-      "lat": 39.92193,
-      "lng": 32.82551
+      "lat": 39.916914,
+      "lng": 32.817083
     },
     "priceLevel": 2,
+    "openingHours": "Mo-Su 08:30-23:00",
     "score": 92,
     "badges": [
-      "topluluk-onerisi"
+      "editor-secimi"
+    ],
+    "features": {
+      "pets": true,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Paper%20Roasting%20Coffee%20%26%20Chocolate%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "V60 ve Chemex filtre kahve",
+        "Sıcak çikolata"
+      ],
+      "why": "Hem kahvesini kendi kavuruyor hem çikolatasını kendi yapıyor.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvecileri",
+      "date": "2026-10-15"
+    }
+  },
+  {
+    "id": "rispetto-coffee-tunali",
+    "city": "ankara",
+    "name": "Rispetto Coffee",
+    "slug": "rispetto-coffee-tunali",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "rispetto-coffee-tunali",
+        "url": "https://www.google.com/maps/search/?api=1&query=Rispetto%20Coffee%20Co.%20Tunal%C4%B1%20%2F%20Kavakl%C4%B1dere%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14007069263",
+        "url": "https://www.openstreetmap.org/node/14007069263",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma",
+      "date-uygun",
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "3. Dalga Kahve",
+      "Çalışma Kafesi"
+    ],
+    "summary": "Nitelikli kahve yapan Bahçelievler kafesi.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "59. Sokak No:15/C, Yukarı Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.922997,
+      "lng": 32.825035
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Sa 10:30-22:30; Su 13:00-22:30",
+    "score": 90,
+    "badges": [
+      "editor-secimi"
     ],
     "features": {
       "wifi": true,
       "workFriendly": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kocatepe%20Coffee%201919%20(Bah%C3%A7elievler%207.%20Cadde)%20Bah%C3%A7elievler%20Ankara"
-    }
-  },
-  {
-    "id": "sungur-bey-cafe-bahcelievler",
-    "city": "ankara",
-    "name": "Sungur Bey Cafe",
-    "slug": "sungur-bey-cafe-bahcelievler",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "node/14141044721",
-        "url": "https://www.openstreetmap.org/node/14141044721",
-        "fetchedAt": "2026-12-09T12:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/14141044721",
-        "url": "https://www.openstreetmap.org/node/14141044721",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "grup-uygun",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Açık Büfe Kahvaltı",
-      "Pastane"
-    ],
-    "summary": "Bahçelievler’de sabah saatlerinde açık büfe kahvaltısıyla bilinen, kalabalık aile sofraları için geniş kafe.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Bahçelievler, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.93261,
-      "lng": 32.82374
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rispetto%20Coffee%2059.%20Sokak%20No%3A15%2FC%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
     },
-    "priceLevel": 2,
-    "score": 92,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "kids": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sungur%20Bey%20Cafe%20Bah%C3%A7elievler%20Ankara"
-    }
-  },
-  {
-    "id": "kokorecci-haci-aoc",
-    "city": "ankara",
-    "name": "AOÇ Kömürde Kokoreç",
-    "slug": "kokorecci-haci-aoc",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "kokorecci-haci-aoc",
-        "url": "https://www.google.com/maps/search/?api=1&query=AO%C3%87%20K%C3%B6m%C3%BCrde%20Kokore%C3%A7%20Bah%C3%A7elievler%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "gece-acik",
-      "grup-uygun",
-      "ekonomik",
-      "misafir-icin",
-      "otopark"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kokoreç",
-      "Sokak Lezzeti",
-      "Gece Açık"
-    ],
-    "summary": "Ankara’nın tartışmasız gece ritüeli: kömür ateşinde çıtır kokoreç ve köpüklü ayran.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Atatürk Orman Çiftliği, Yenimahalle/Ankara",
-    "geo": {
-      "lat": 39.9368,
-      "lng": 32.8015
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 12:00-04:00",
-    "score": 91,
-    "badges": [
-      "editor-secimi",
-      "mahalle-favorisi"
-    ],
-    "features": {
-      "parking": true,
-      "alcohol": false,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=AO%C3%87%20K%C3%B6m%C3%BCrde%20Kokore%C3%A7%20Bah%C3%A7elievler%20Ankara"
-    }
-  },
-  {
-    "id": "cukuraga-sofrasi-bahcelievler",
-    "city": "ankara",
-    "name": "Çukurağa Sofrası",
-    "slug": "cukuraga-sofrasi-bahcelievler",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kebap#cukuraga-sofrasi-bahcelievler",
-        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "o-rest#cukuraga-sofrasi-bahcelievler",
-        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-bina",
-        "externalId": "node/9689419637#cukuraga-sofrasi-bahcelievler",
-        "url": "https://www.openstreetmap.org/node/9689419637",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/9689419637",
-        "url": "https://www.openstreetmap.org/node/9689419637",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "misafir-icin",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kebap",
-      "Meze"
-    ],
-    "summary": "Emek’te güçlü meze tabağı ve kebaplarıyla kebapçı listelerinin üst sıralarında.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Bosna Hersek Caddesi No:22, Emek Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91662,
-      "lng": 32.81876
-    },
-    "priceLevel": 3,
-    "openingHours": "Mo-Su 09:00-01:00",
-    "score": 91,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87ukura%C4%9Fa%20Sofras%C4%B1%20Emek%20Mahallesi%20Ankara"
+    "highlights": {
+      "dishes": [
+        "Brownie",
+        "Brezilya limonatası",
+        "Kahve"
+      ],
+      "why": "Reklamsız listelerde hem kahvesi hem brownie’siyle geçiyor.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/Da7xBJmqKym/",
+      "date": "2026-07-18"
     }
   },
   {
@@ -743,7 +273,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "dans",
@@ -795,7 +325,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -847,8 +377,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "closed",
     "tags": [
       "date-uygun",
       "sessiz-calisma",
@@ -886,55 +416,6 @@
     }
   },
   {
-    "id": "metin-usta-cag-kebap-bahcelievler",
-    "city": "ankara",
-    "name": "Metin Usta Cağ Kebap",
-    "slug": "metin-usta-cag-kebap-bahcelievler",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kebap#metin-usta-cag-kebap-bahcelievler",
-        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Cağ Kebabı"
-    ],
-    "summary": "Emek’te Erzurum usulü cağ kebabı için kebapçı listelerine giren usta işi dükkan.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Bişkek Caddesi No:23, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91719,
-      "lng": 32.81739
-    },
-    "priceLevel": 2,
-    "score": 89,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Metin%20Usta%20Ca%C4%9F%20Kebap%20Bah%C3%A7elievler%20Ankara"
-    }
-  },
-  {
     "id": "haci-baba-baklava-bahcelievler",
     "city": "ankara",
     "name": "Antep Baklava & Katmer Ustası",
@@ -949,8 +430,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "closed",
     "tags": [
       "aile-dostu",
       "grup-uygun",
@@ -1005,7 +486,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1053,7 +534,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1135,7 +616,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1232,7 +713,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1284,68 +765,6 @@
     ]
   },
   {
-    "id": "ankara-agora-meyhane-bahcelievler",
-    "city": "ankara",
-    "name": "Ankara Agora Meyhane",
-    "slug": "ankara-agora-meyhane-bahcelievler",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-yilbasi#ankara-agora-meyhane-bahcelievler",
-        "url": "https://yemek.com/ankara-yilbasi-mekanlari/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/13970194802",
-        "url": "https://www.openstreetmap.org/node/13970194802",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/13970194802",
-        "url": "https://www.openstreetmap.org/node/13970194802",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "alkollu",
-      "canli-muzik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Meyhane",
-      "Meze"
-    ],
-    "summary": "Bahçelievler 7. Cadde’de fasıl ve mezelerle klasik meyhane akşamı.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "61. Cadde, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92353,
-      "lng": 32.82627
-    },
-    "priceLevel": 3,
-    "score": 87,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ankara%20Agora%20Meyhane%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
-    }
-  },
-  {
     "id": "black-pub-bahcelievler",
     "city": "ankara",
     "name": "Bahçeli Craft Pub & Bahçe",
@@ -1360,8 +779,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "closed",
     "tags": [
       "grup-uygun",
       "bahce-teras",
@@ -1412,7 +831,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1444,120 +863,15 @@
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=HMBRGR%20Bah%C3%A7elievler%20Bah%C3%A7elievler%20Ankara"
-    }
-  },
-  {
-    "id": "the-italian-cut-bahcelievler",
-    "city": "ankara",
-    "name": "The Italian Cut",
-    "slug": "the-italian-cut-bahcelievler",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-pizza#the-italian-cut-bahcelievler",
-        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/4452950189",
-        "url": "https://www.openstreetmap.org/node/4452950189",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/4452950189",
-        "url": "https://www.openstreetmap.org/node/4452950189",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Pizza",
-      "İtalyan"
-    ],
-    "summary": "Bahçelievler 3. Cadde’de ince hamur ve farklı soslu pizzalar.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Azerbaycan Caddesi, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92031,
-      "lng": 32.82967
     },
-    "priceLevel": 2,
-    "score": 87,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=The%20Italian%20Cut%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "gaziantepli-durdu-usta-katmer-kunefe-bahcelievler",
-    "city": "ankara",
-    "name": "Gaziantepli Durdu Usta Katmer Künefe",
-    "slug": "gaziantepli-durdu-usta-katmer-kunefe-bahcelievler",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-katmer#gaziantepli-durdu-usta-katmer-kunefe-bahcelievler",
-        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "openstreetmap-bina",
-        "externalId": "node/9689419637#gaziantepli-durdu-usta-katmer-kunefe-bahcelievler",
-        "url": "https://www.openstreetmap.org/node/9689419637",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "alkolsuz",
-      "aile-dostu"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Katmer",
-      "Künefe"
-    ],
-    "summary": "Emek’te çikolatalı ve simit katmer çeşitleriyle tatlı molası.",
-    "district": "Çankaya",
-    "neighborhood": "bahcelievler",
-    "neighborhoodLabel": "Bahçelievler",
-    "address": "Bosna Hersek Caddesi No:22, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91662,
-      "lng": 32.81876
-    },
-    "priceLevel": 2,
-    "score": 86,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziantepli%20Durdu%20Usta%20Katmer%20K%C3%BCnefe%20Bah%C3%A7elievler%20Ankara"
+    "highlights": {
+      "dishes": [
+        "Burger"
+      ],
+      "why": "Yeni Ankara’nın 2026 listesinde Bahçelievler’in en bilinen burgercilerinden.",
+      "sourceName": "Yeni Ankara",
+      "sourceUrl": "https://www.yeniankara.com.tr/ankara/ankaranin-en-iyi-hamburgercileri-nerede-iste-en-cok-tercih-edilen-mekanlar-181395",
+      "date": "2026-09-01"
     }
   },
   {
@@ -1575,8 +889,8 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "closed",
     "tags": [
       "aile-dostu",
       "grup-uygun",
@@ -1610,51 +924,481 @@
     }
   },
   {
-    "id": "kokorec-piro-bahcelievler",
+    "id": "figza-bahcelievler",
     "city": "ankara",
-    "name": "Kokoreç Piro",
-    "slug": "kokorec-piro-bahcelievler",
+    "name": "Figza",
+    "slug": "figza-bahcelievler",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "y-kokorec#kokorec-piro-bahcelievler",
-        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
+        "source": "isletme-profili",
+        "externalId": "figza.tr",
+        "url": "https://www.instagram.com/figza.tr/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DgxfXwOtjvs:figza-bahcelievler",
+        "url": "https://www.instagram.com/p/DgxfXwOtjvs/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DeWXORCKkNi:figza-bahcelievler",
+        "url": "https://www.instagram.com/p/DeWXORCKkNi/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:figza-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92894&mlon=32.82241",
+        "fetchedAt": "2026-12-16T09:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
-      "ekonomik",
-      "gece-acik"
+      "date-uygun",
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Kokoreç"
+      "Pizza",
+      "İtalyan"
     ],
-    "summary": "Emek’te kokoreç için önerilen küçük dükkan.",
+    "summary": "Klasik tarifleri güncel hamur tekniğiyle yapan Napoli usulü pizzacı.",
     "district": "Çankaya",
     "neighborhood": "bahcelievler",
     "neighborhoodLabel": "Bahçelievler",
-    "address": "Bişkek Caddesi No:69, Çankaya/Ankara",
+    "address": "Kazakistan Caddesi No:41, Bahçelievler, Çankaya/Ankara",
     "geo": {
-      "lat": 39.91719,
-      "lng": 32.81739
+      "lat": 39.92894,
+      "lng": 32.82241
     },
-    "priceLevel": 1,
-    "score": 83,
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Figza%20Kazakistan%20Caddesi%20No%3A41%2C%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/figza.tr/"
+    },
+    "highlights": {
+      "dishes": [
+        "Pizza"
+      ],
+      "why": "Klasik tarifleri modern teknikle yapan bir şefin pizzacısı; reklamsız listelerde.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DeWXORCKkNi/",
+      "date": "2026-10-11"
+    }
+  },
+  {
+    "id": "grano-coffee-sandwiches-c80425",
+    "city": "ankara",
+    "name": "Grano Coffee & Sandwiches",
+    "slug": "grano-coffee-sandwiches-c80425",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/7074604086",
+        "url": "https://www.openstreetmap.org/node/7074604086",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kahve:grano-coffee-sandwiches-c80425",
+        "url": "https://saatolog.com.tr/ankaranin-en-iyi-kahvecileri.html",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "3. Dalga Kahve",
+      "Sandviç",
+      "Kahvaltı"
+    ],
+    "summary": "2014’ten beri açık; demleme kahve ile İtalyan espressosu bir arada.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bişkek Caddesi, Emek, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.917412,
+      "lng": 32.816629
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Grano%20Coffee%20%26%20Sandwiches%20Bi%C5%9Fkek%20Caddesi%2C%20Emek%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/granoankara/"
+    },
+    "highlights": {
+      "dishes": [
+        "Chemex",
+        "Espresso",
+        "Sandviçler"
+      ],
+      "why": "2014’ten beri açık; demleme kahve ile İtalyan espressosu bir arada.",
+      "sourceName": "Saatolog",
+      "sourceUrl": "https://saatolog.com.tr/ankaranin-en-iyi-kahvecileri.html",
+      "date": "2026-02-17"
+    }
+  },
+  {
+    "id": "prod-coffee-roastery",
+    "city": "ankara",
+    "name": "PROD Coffee & Roastery",
+    "slug": "prod-coffee-roastery",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:prod-coffee-roastery",
+        "url": "https://www.openstreetmap.org/?mlat=39.92814&mlon=32.8248",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kahve:prod-coffee-roastery",
+        "url": "https://perfectdailygrind.com/2026/03/specialty-coffee-in-turkey/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve"
+    ],
+    "summary": "Açık kavrum ve yeni demleme yöntemleriyle Ankara’da adı geçen kavurmacılardan.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "49. Sokak No:14, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92814,
+      "lng": 32.8248
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 10:00-24:00",
+    "score": 84,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=PROD%20Coffee%20%26%20Roastery%2049.%20Sokak%20No%3A14%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/prodcoffeeroastery/"
+    },
+    "highlights": {
+      "dishes": [
+        "Açık kavrum demleme kahve"
+      ],
+      "why": "Açık kavrum ve yeni demleme yöntemleriyle Ankara’da adı geçen kavurmacılardan.",
+      "sourceName": "Perfect Daily Grind",
+      "sourceUrl": "https://perfectdailygrind.com/2026/03/specialty-coffee-in-turkey/",
+      "date": "2026-03-16"
+    }
+  },
+  {
+    "id": "a-la-lune-patisserie-bahcelievler",
+    "city": "ankara",
+    "name": "À La Lune Patisserie",
+    "slug": "a-la-lune-patisserie-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13620395394",
+        "url": "https://www.openstreetmap.org/node/13620395394",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13620395394",
+        "url": "https://www.openstreetmap.org/node/13620395394",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "misafir-icin",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Pastane",
+      "Kruvasan",
+      "Kahvaltı"
+    ],
+    "summary": "Kruvasan, iri ekler ve meyveli pastalarıyla Bahçelievler’de Fransız usulü bir pastane-kafe.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Oğuzhan Asiltürk Cad. No:22/A, Yukarı Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92451,
+      "lng": 32.8252
+    },
+    "priceLevel": 3,
+    "score": 82,
     "badges": [
       "topluluk-onerisi"
     ],
-    "features": {
-      "lateNight": true
-    },
+    "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kokore%C3%A7%20Piro%20Bah%C3%A7elievler%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%80%20La%20Lune%20Patisserie%20Bah%C3%A7elievler%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Meyve görünümlü pasta",
+        "Kruvasan"
+      ],
+      "why": "Görüntüsü gerçek meyveyi andıran pastalarını görmek için bile gidilir.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-pastaneleri/",
+      "date": "2026-11-19"
+    }
+  },
+  {
+    "id": "chop-n-blend-bahcelievler",
+    "city": "ankara",
+    "name": "Chop N Blend",
+    "slug": "chop-n-blend-bahcelievler",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "chop.n.blend",
+        "url": "https://www.instagram.com/chop.n.blend/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Da7xBJmqKym:chop-n-blend-bahcelievler",
+        "url": "https://www.instagram.com/p/Da7xBJmqKym/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:chop-n-blend-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.9206&mlon=32.82969",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Salata",
+      "Sağlıklı Kase",
+      "Smoothie"
+    ],
+    "summary": "Salata, kase ve soğuk sıkım içecek; Beytepe ve Çukurambar’da da şubesi var.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Azerbaycan Caddesi No:133/1, Yukarı Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9206,
+      "lng": 32.82969
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Chop%20N%20Blend%20Azerbaycan%20Caddesi%20No%3A133%2F1%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/chop.n.blend/"
+    },
+    "highlights": {
+      "dishes": [
+        "Teriyaki Harmony",
+        "Tuna Melt Roll",
+        "Pancarlı Red Rush"
+      ],
+      "why": "Kasenin içini kendiniz seçiyorsunuz; hafif ama doyurucu.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DfZFtrqoxgj/",
+      "date": "2026-11-06"
+    }
+  },
+  {
+    "id": "mersimek-bahcelievler",
+    "city": "ankara",
+    "name": "Mersimek",
+    "slug": "mersimek-bahcelievler",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "mersi_mek",
+        "url": "https://www.instagram.com/mersi_mek/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Da7xBJmqKym:mersimek-bahcelievler",
+        "url": "https://www.instagram.com/p/Da7xBJmqKym/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:mersimek-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.93105&mlon=32.82823",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çorba",
+      "Beyran",
+      "Yöresel"
+    ],
+    "summary": "Bahçelievler’de beyranıyla önerilen küçük dükkan. Pazar günleri kapalı.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "58. Sokak No:16/A, Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.93105,
+      "lng": 32.82823
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mersimek%2058.%20Sokak%20No%3A16%2FA%2C%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/mersi_mek/"
+    },
+    "highlights": {
+      "dishes": [
+        "Beyran",
+        "Firik pilavı",
+        "Kavurma"
+      ],
+      "why": "Az bilinen bir yer; Antep beyranını Bahçelievler’de içmek için. Pazar kapalı.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/Da7xBJmqKym/",
+      "date": "2026-07-18"
+    }
+  },
+  {
+    "id": "mikado-ramen-bahcelievler",
+    "city": "ankara",
+    "name": "Mikado Ramen",
+    "slug": "mikado-ramen-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13827563501",
+        "url": "https://www.openstreetmap.org/node/13827563501",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13827563501",
+        "url": "https://www.openstreetmap.org/node/13827563501",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "yagmurlu-gun",
+      "tek-basina",
+      "date-uygun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Ramen",
+      "Japon"
+    ],
+    "summary": "Bahçelievler’de ramen kâseleri ve kısa bir Japon menüsüne odaklanan küçük restoran.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "49. Sok. No:10/A, Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92814,
+      "lng": 32.8248
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 12:00-21:00",
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Mikado%20Ramen%20Bah%C3%A7elievler%20Ankara",
+      "instagram": "https://www.instagram.com/mikadoramen"
+    },
+    "highlights": {
+      "dishes": [],
+      "why": "Japon mutfağını merak edenlere küçük, sakin bir restoran.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-date-mekanlari/",
+      "date": "2026-11-22"
     }
   },
   {
@@ -1672,7 +1416,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1708,6 +1452,75 @@
     }
   },
   {
+    "id": "periperi-burger-bahcelievler",
+    "city": "ankara",
+    "name": "PeriPeri Burger",
+    "slug": "periperi-burger-bahcelievler",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "periperiburger",
+        "url": "https://www.instagram.com/periperiburger/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Da7xBJmqKym:periperi-burger-bahcelievler",
+        "url": "https://www.instagram.com/p/Da7xBJmqKym/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:periperi-burger-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.9275&mlon=32.8292",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Burger"
+    ],
+    "summary": "Günlük hazırlanıp bitince kapanan küçük burgerci. Gitmeden o günkü durumuna bak.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Taşkent Caddesi No:55/A, Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9275,
+      "lng": 32.8292
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=PeriPeri%20Burger%20Ta%C5%9Fkent%20Caddesi%20No%3A55%2FA%2C%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/periperiburger/"
+    },
+    "highlights": {
+      "dishes": [
+        "Smash burger"
+      ],
+      "why": "Günlük hazırlanan malzeme bitince kapanıyor; taze smash burger için erken gidin.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/Da7xBJmqKym/",
+      "date": "2026-07-18"
+    }
+  },
+  {
     "id": "rakkas-fasil-meyhane",
     "city": "ankara",
     "name": "Rakkas Fasıl Meyhane",
@@ -1722,7 +1535,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1755,6 +1568,2195 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rakkas%20Fas%C4%B1l%20Meyhane%20A%C5%9Fkabat%20Caddesi%20No%3A46%2F16%2C%207%20Kap%C4%B1%2C%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "ror-cafe-roastery-bahcelievler",
+    "city": "ankara",
+    "name": "ROR Cafe & Roastery",
+    "slug": "ror-cafe-roastery-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/5289332049",
+        "url": "https://www.openstreetmap.org/node/5289332049",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/5289332049",
+        "url": "https://www.openstreetmap.org/node/5289332049",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "tek-basina",
+      "alkolsuz",
+      "bahce-teras",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "Cold Drip",
+      "Tatlı"
+    ],
+    "summary": "İmza içeceği cold drip olan, taze tatlılar da sunan geç saate kadar açık kavurmacı kafe.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "70. Sokak No:26/A, Yukarı Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9221,
+      "lng": 32.82542
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 08:00-01:00",
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "outdoor": true,
+      "lateNight": true,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=ROR%20Cafe%20%26%20Roastery%2070.%20Sokak%20No%3A26%2FA%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Cold drip",
+        "Filtre kahve",
+        "Tatlılar"
+      ],
+      "why": "Kendi kavurduğu çekirdekle açık kavrum kahve içmek için.",
+      "sourceName": "Perfect Daily Grind",
+      "sourceUrl": "https://perfectdailygrind.com/2026/03/specialty-coffee-in-turkey/",
+      "date": "2026-03-16"
+    }
+  },
+  {
+    "id": "vizavi-bahcelievler",
+    "city": "ankara",
+    "name": "Vizavi",
+    "slug": "vizavi-bahcelievler",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "vizavicafe_restaurant",
+        "url": "https://www.instagram.com/vizavicafe_restaurant/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Da7xBJmqKym:vizavi-bahcelievler",
+        "url": "https://www.instagram.com/p/Da7xBJmqKym/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:vizavi-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.9321&mlon=32.82862",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Falafel",
+      "Humus",
+      "Filistin Mutfağı"
+    ],
+    "summary": "Beşevler metrosuna yakın, falafel ve humus yapan Filistin lokantası.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Taşkent Caddesi No:3, Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9321,
+      "lng": 32.82862
+    },
+    "priceLevel": 1,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vizavi%20Ta%C5%9Fkent%20Caddesi%20No%3A3%2C%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/vizavicafe_restaurant/"
+    },
+    "highlights": {
+      "dishes": [
+        "Falafel",
+        "Humus",
+        "Künefe"
+      ],
+      "why": "Filistin mutfağı; falafeli ve humusu şehrin en iyilerinden gösteriliyor.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/Da7xBJmqKym/",
+      "date": "2026-07-18"
+    }
+  },
+  {
+    "id": "a4-kahve-46f476",
+    "city": "ankara",
+    "name": "A4 Kahve Bahçelievler",
+    "slug": "a4-kahve-46f476",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/5300714822",
+        "url": "https://www.openstreetmap.org/node/5300714822",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "kahve:a4-kahve-46f476",
+        "url": "https://www.instagram.com/p/DgiOJjajU4v/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "3. Dalga Kahve",
+      "Tatlı",
+      "Çalışma Kafesi"
+    ],
+    "summary": "7. Cadde’nin köşesinde kahve, tatlı ve çalışma masası bir arada.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "70. Sokak No:17, Yukarı Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.921973,
+      "lng": 32.82573
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=A4%20Kahve%20Bah%C3%A7elievler%2070.%20Sokak%20No%3A17%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/a4kahve/"
+    },
+    "highlights": {
+      "dishes": [
+        "Kahve",
+        "Dakuaz"
+      ],
+      "why": "7. Cadde’nin köşesinde kahve, tatlı ve çalışma masası bir arada.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgiOJjajU4v/",
+      "date": "2026-12-04"
+    }
+  },
+  {
+    "id": "barbun-balik-bahcelievler",
+    "city": "ankara",
+    "name": "Barbun Balık",
+    "slug": "barbun-balik-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:barbun-balik-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92845&mlon=32.82678",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DdWV-qFKHbn:barbun-balik-bahcelievler",
+        "url": "https://www.instagram.com/p/DdWV-qFKHbn/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık",
+      "Meze"
+    ],
+    "summary": "Balık ve meze. Öne çıkanlar: patlıcan kumpir, balık simidi, karidesli avokado.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Azerbaycan Caddesi No:108, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92845,
+      "lng": 32.82678
+    },
+    "priceLevel": 3,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Barbun%20Bal%C4%B1k%20Azerbaycan%20Caddesi%20No%3A108%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Patlıcan kumpir",
+        "Balık simidi",
+        "Karidesli avokado"
+      ],
+      "why": "Balıkçıda alışılmadık mezeler arayanlara.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DdWV-qFKHbn/",
+      "date": "2026-09-16"
+    }
+  },
+  {
+    "id": "d-dose-367877",
+    "city": "ankara",
+    "name": "D-Dose Bahçelievler",
+    "slug": "d-dose-367877",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12556364810",
+        "url": "https://www.openstreetmap.org/node/12556364810",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DgUxS9zoFAz:d-dose-367877",
+        "url": "https://www.instagram.com/p/DgUxS9zoFAz/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Tatlı",
+      "Kahve",
+      "Fırın"
+    ],
+    "summary": "Tatlı ve kahve. Öne çıkanlar: klasik tarçınlı çörek, lotuslu tarçınlı çörek, fıstıklı tarçınlı çörek.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Aşkabat Caddesi No:70/BA, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.918186,
+      "lng": 32.827381
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=D-Dose%20Bah%C3%A7elievler%20A%C5%9Fkabat%20Caddesi%20No%3A70%2FBA%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Klasik tarçınlı çörek",
+        "Lotuslu tarçınlı çörek",
+        "Fıstıklı tarçınlı çörek"
+      ],
+      "why": "Tek işi tarçınlı çörek, üstünü sen seçiyorsun.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgUxS9zoFAz/",
+      "date": "2026-11-29"
+    }
+  },
+  {
+    "id": "kardesler-uygur-mutfagi-bahcelievler",
+    "city": "ankara",
+    "name": "Kardeşler Uygur Mutfağı",
+    "slug": "kardesler-uygur-mutfagi-bahcelievler",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-manti#kardesler-uygur-mutfagi-bahcelievler",
+        "url": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13947829317",
+        "url": "https://www.openstreetmap.org/node/13947829317",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13947829317",
+        "url": "https://www.openstreetmap.org/node/13947829317",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "ekonomik",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Uygur Mutfağı",
+      "Mantı",
+      "Lağman"
+    ],
+    "summary": "Bahçelievler’de buharda mantı ve çüçüre çorbasıyla Uygur mutfağını tanıtan küçük lokanta.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Şehit Mehmet Aras Sokak, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91948,
+      "lng": 32.82989
+    },
+    "priceLevel": 1,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Karde%C5%9Fler%20Uygur%20Mutfa%C4%9F%C4%B1%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Çüçüre çorbası",
+        "Buharda iri mantı",
+        "El açması hamur işleri"
+      ],
+      "why": "Ankara’da Uygur mutfağını deneyebileceğiniz az sayıda yerden biri.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+      "date": "2026-11-26"
+    }
+  },
+  {
+    "id": "kocatepe-coffee-1919-bahcelievler",
+    "city": "ankara",
+    "name": "Kocatepe Coffee 1919 (Bahçelievler 7. Cadde)",
+    "slug": "kocatepe-coffee-1919-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13620392479",
+        "url": "https://www.openstreetmap.org/node/13620392479",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13620392479",
+        "url": "https://www.openstreetmap.org/node/13620392479",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13620392478",
+        "url": "https://www.openstreetmap.org/node/13620392478",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma",
+      "tek-basina",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Türk Kahvesi",
+      "Ders Çalışma"
+    ],
+    "summary": "7. Cadde’de geniş masaları sayesinde bilgisayarla çalışmaya ve uzun sohbetlere uygun zincir kahveci şubesi.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "7. Cadde, Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92193,
+      "lng": 32.82551
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kocatepe%20Coffee%201919%20(Bah%C3%A7elievler%207.%20Cadde)%20Bah%C3%A7elievler%20Ankara"
+    }
+  },
+  {
+    "id": "metin-usta-cag-kebap-bahcelievler",
+    "city": "ankara",
+    "name": "Metin Usta Cağ Kebap",
+    "slug": "metin-usta-cag-kebap-bahcelievler",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kebap#metin-usta-cag-kebap-bahcelievler",
+        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gizli-cevher",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Cağ Kebabı"
+    ],
+    "summary": "Emek’te Erzurum usulü cağ kebabı için kebapçı listelerine giren usta işi dükkan.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bişkek Caddesi No:23, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91719,
+      "lng": 32.81739
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Metin%20Usta%20Ca%C4%9F%20Kebap%20Bah%C3%A7elievler%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Cağ kebabı"
+      ],
+      "why": "Emek tarafında Erzurum usulü cağ kebabı için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
+    }
+  },
+  {
+    "id": "ramen-city-bahcelievler",
+    "city": "ankara",
+    "name": "Ramen City",
+    "slug": "ramen-city-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:ramen-city-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92331&mlon=32.82504",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DVLppqDAg9h:ramen-city-bahcelievler",
+        "url": "https://www.instagram.com/p/DVLppqDAg9h/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Ramen",
+      "Japon"
+    ],
+    "summary": "Ramen ve Japon. Öne çıkanlar: ramen, osaka sandviçi, suşi burger.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "59. Sokak No:12, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92331,
+      "lng": 32.82504
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ramen%20City%2059.%20Sokak%20No%3A12%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Ramen",
+        "Osaka sandviçi",
+        "Suşi burger"
+      ],
+      "why": "Japonya’nın sokak yemeklerini Bahçelievler’de denemek için.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DVLppqDAg9h/",
+      "date": "2026-02-25"
+    }
+  },
+  {
+    "id": "sungur-bey-cafe-bahcelievler",
+    "city": "ankara",
+    "name": "Sungur Bey Cafe",
+    "slug": "sungur-bey-cafe-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap",
+        "externalId": "node/14141044721",
+        "url": "https://www.openstreetmap.org/node/14141044721",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14141044721",
+        "url": "https://www.openstreetmap.org/node/14141044721",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Açık Büfe Kahvaltı",
+      "Pastane"
+    ],
+    "summary": "Bahçelievler’de sabah saatlerinde açık büfe kahvaltısıyla bilinen, kalabalık aile sofraları için geniş kafe.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bahçelievler, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.93261,
+      "lng": 32.82374
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "kids": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sungur%20Bey%20Cafe%20Bah%C3%A7elievler%20Ankara"
+    }
+  },
+  {
+    "id": "tabu-cafe-bahcelievler",
+    "city": "ankara",
+    "name": "Tabu Cafe",
+    "slug": "tabu-cafe-bahcelievler",
+    "sources": [
+      {
+        "source": "gezgin-yorumlari",
+        "externalId": "yandex",
+        "url": "https://yandex.com.tr/maps/org/tabu_cafe/1122179468/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12556377168",
+        "url": "https://www.openstreetmap.org/node/12556377168",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12556377168",
+        "url": "https://www.openstreetmap.org/node/12556377168",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "yagmurlu-gun",
+      "gizli-cevher",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "activity",
+    "category": "aktivite",
+    "subcategories": [
+      "Oyun Kafe",
+      "Kutu Oyunu"
+    ],
+    "summary": "Bahçelievler’de kutu oyunlarıyla arkadaş grubu buluşmalarına uygun oyun kafe.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "70. Sokak, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92226,
+      "lng": 32.82639
+    },
+    "priceLevel": 1,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tabu%20Cafe%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "zigana-pide-bahcelievler",
+    "city": "ankara",
+    "name": "Zigana Pide",
+    "slug": "zigana-pide-bahcelievler",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-yemek#zigana-pide-bahcelievler",
+        "url": "https://eksisozluk.com/ankaranin-en-iyi-yemek-mekanlari--2963033",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/6762386988",
+        "url": "https://www.openstreetmap.org/node/6762386988",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/6762386988",
+        "url": "https://www.openstreetmap.org/node/6762386988",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "gizli-cevher",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Karadeniz Pidesi"
+    ],
+    "summary": "Emek’te kalın, Trabzon usulü pidesiyle forumlarda önerilen pideci.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bişkek Caddesi No:34, Emek Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92347,
+      "lng": 32.81747
+    },
+    "priceLevel": 1,
+    "score": 80,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zigana%20Pide%20Emek%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Karadeniz pidesi",
+        "Güveçte kuru fasulye",
+        "Sütlaç"
+      ],
+      "why": "Kuru fasulye odun ateşinde saatlerce pişiyor; pidenin yanına söylemeye değer.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DXt4viBi-wG/",
+      "date": "2026-04-29"
+    }
+  },
+  {
+    "id": "8-dil-pizza-bahcelievler",
+    "city": "ankara",
+    "name": "8 Dil Pizza",
+    "slug": "8-dil-pizza-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:8-dil-pizza-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.93008&mlon=32.82605",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "piz:8-dil-pizza-bahcelievler",
+        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "Sokak Lezzeti"
+    ],
+    "summary": "Pizza ve sokak lezzeti. Öne çıkanlar: dilim pizza.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Azerbaycan Caddesi No:31/A, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.93008,
+      "lng": 32.82605
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=8%20Dil%20Pizza%20Azerbaycan%20Caddesi%20No%3A31%2FA%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Dilim pizza"
+      ],
+      "why": "Büyük dilim, bol malzeme, kısa bekleme.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "cukuraga-sofrasi-bahcelievler",
+    "city": "ankara",
+    "name": "Çukurağa Sofrası",
+    "slug": "cukuraga-sofrasi-bahcelievler",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kebap#cukuraga-sofrasi-bahcelievler",
+        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#cukuraga-sofrasi-bahcelievler",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "node/9689419637#cukuraga-sofrasi-bahcelievler",
+        "url": "https://www.openstreetmap.org/node/9689419637",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/9689419637",
+        "url": "https://www.openstreetmap.org/node/9689419637",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "misafir-icin",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Meze"
+    ],
+    "summary": "Emek’te güçlü meze tabağı ve kebaplarıyla kebapçı listelerinin üst sıralarında.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bosna Hersek Caddesi No:22, Emek Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91662,
+      "lng": 32.81876
+    },
+    "priceLevel": 3,
+    "openingHours": "Mo-Su 09:00-01:00",
+    "score": 78,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%87ukura%C4%9Fa%20Sofras%C4%B1%20Emek%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kebap",
+        "Meze"
+      ],
+      "why": "Bahçelievler’de kebabı mezeyle uzun uzun yemek isteyenler için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
+    }
+  },
+  {
+    "id": "gadasini-aldigim-manti-7cb20c",
+    "city": "ankara",
+    "name": "Gadasını Aldığım Mantı",
+    "slug": "gadasini-aldigim-manti-7cb20c",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12434089270",
+        "url": "https://www.openstreetmap.org/node/12434089270",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "cib:gadasini-aldigim-manti-7cb20c",
+        "url": "https://yemek.com/ankarada-en-iyi-ciborek-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Mantı",
+      "Kayseri Yağlaması",
+      "Gözleme"
+    ],
+    "summary": "Mantı ve Kayseri yağlaması. Öne çıkanlar: mantı, yağlama, gözleme, çibörek.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Oğuzhan Asiltürk Caddesi No:9/E, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.924797,
+      "lng": 32.824554
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 09:00-21:00",
+    "score": 78,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gadas%C4%B1n%C4%B1%20Ald%C4%B1%C4%9F%C4%B1m%20Mant%C4%B1%20O%C4%9Fuzhan%20Asilt%C3%BCrk%20Caddesi%20No%3A9%2FE%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Mantı",
+        "Yağlama",
+        "Gözleme",
+        "Çibörek"
+      ],
+      "why": "Hamur işini ortaya söyleyip hepsinden tatmak için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-ciborek-nerede-yenir/",
+      "date": "2026-10-13"
+    }
+  },
+  {
+    "id": "hammurabi-borek-bahcelievler",
+    "city": "ankara",
+    "name": "Hammurabi Börek",
+    "slug": "hammurabi-borek-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:hammurabi-borek-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92476&mlon=32.82301",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "sub:hammurabi-borek-bahcelievler",
+        "url": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Börek",
+      "Waffle"
+    ],
+    "summary": "Börek ve waffle. Öne çıkanlar: su böreği, waffle.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Oğuzhan Asiltürk Caddesi No:5/D, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92476,
+      "lng": 32.82301
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hammurabi%20B%C3%B6rek%20O%C4%9Fuzhan%20Asilt%C3%BCrk%20Caddesi%20No%3A5%2FD%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Su böreği",
+        "Waffle"
+      ],
+      "why": "Biri börek biri tatlı isteyince ikisini de bulduğun yer.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+      "date": "2026-10-15"
+    }
+  },
+  {
+    "id": "hey-stefan-a92d0f",
+    "city": "ankara",
+    "name": "Hey Stefan!",
+    "slug": "hey-stefan-a92d0f",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/7074604286",
+        "url": "https://www.openstreetmap.org/node/7074604286",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "isletme-profili",
+        "externalId": "heystefan.tr:hey-stefan-a92d0f",
+        "url": "https://www.instagram.com/heystefan.tr/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "bahce-teras",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "Sandviç"
+    ],
+    "summary": "Pizza ve sandviç. Öne çıkanlar: artizan pizza, focaccia sandviç, taze kahve.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bişkek Caddesi No:213/A, Emek Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.917353,
+      "lng": 32.817525
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [],
+    "features": {
+      "outdoor": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hey%20Stefan!%20Bi%C5%9Fkek%20Caddesi%20No%3A213%2FA%2C%20Emek%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/heystefan.tr/"
+    },
+    "highlights": {
+      "dishes": [
+        "Artizan pizza",
+        "Focaccia sandviç",
+        "Taze kahve"
+      ],
+      "why": "Sabah kahvesinden akşam pizzasına açık; focaccia sandviçi için bile uğranır.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/heystefan.tr/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "isler-gucler-izgara-kokorec-bahcelievler",
+    "city": "ankara",
+    "name": "İşler Güçler Izgara & Kokoreç",
+    "slug": "isler-gucler-izgara-kokorec-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:isler-gucler-izgara-kokorec-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92896&mlon=32.82923",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kok:isler-gucler-izgara-kokorec-bahcelievler",
+        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kokoreç",
+      "Köfte",
+      "Gece Açık"
+    ],
+    "summary": "Kokoreç ve köfte. Öne çıkanlar: kokoreç, ızgara köfte.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Taşkent Caddesi No:19/B, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92896,
+      "lng": 32.82923
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0%C5%9Fler%20G%C3%BC%C3%A7ler%20Izgara%20%26%20Kokore%C3%A7%20Ta%C5%9Fkent%20Caddesi%20No%3A19%2FB%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kokoreç",
+        "Izgara köfte"
+      ],
+      "why": "Yirmi dört saat açık; Bahçelievler’de saat kaç olursa olsun sıcak yemek var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "kaymaklava-bahcelievler",
+    "city": "ankara",
+    "name": "Kaymaklava",
+    "slug": "kaymaklava-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:kaymaklava-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.9247&mlon=32.82683",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kun:kaymaklava-bahcelievler",
+        "url": "https://yemek.com/ankarada-en-iyi-kunefe-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Künefe",
+      "Baklava"
+    ],
+    "summary": "Künefe ve baklava. Öne çıkanlar: künefe, baklava.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Oğuzhan Asiltürk Caddesi No:34/A, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9247,
+      "lng": 32.82683
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kaymaklava%20O%C4%9Fuzhan%20Asilt%C3%BCrk%20Caddesi%20No%3A34%2FA%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Künefe",
+        "Baklava"
+      ],
+      "why": "7. Cadde yürüyüşünün sonunda şerbetli tatlı için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kunefe-nerede-yenir/",
+      "date": "2026-10-27"
+    }
+  },
+  {
+    "id": "kolajen-corba-bahcelievler",
+    "city": "ankara",
+    "name": "Kolajen Çorba",
+    "slug": "kolajen-corba-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:kolajen-corba-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92852&mlon=32.8273",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "crb:kolajen-corba-bahcelievler",
+        "url": "https://www.ankaraeniyi.com/ankara-en-iyi-corbaci/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çorba",
+      "Gece Açık"
+    ],
+    "summary": "Çorba. Öne çıkanlar: kelle paça, tuzlama, mercimek.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Prof. Muammer Aksoy Caddesi No:78/B, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92852,
+      "lng": 32.8273
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kolajen%20%C3%87orba%20Prof.%20Muammer%20Aksoy%20Caddesi%20No%3A78%2FB%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kelle paça",
+        "Tuzlama",
+        "Mercimek"
+      ],
+      "why": "Açık mutfakta yapılan çorbalar, gece 03.30’a kadar.",
+      "sourceName": "Ankara En İyi",
+      "sourceUrl": "https://www.ankaraeniyi.com/ankara-en-iyi-corbaci/",
+      "date": "2026-10-28"
+    }
+  },
+  {
+    "id": "limon-cigkofte-bahcelievler",
+    "city": "ankara",
+    "name": "Limon Çiğköfte",
+    "slug": "limon-cigkofte-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:limon-cigkofte-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92852&mlon=32.8273",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "cig:limon-cigkofte-bahcelievler",
+        "url": "https://yemek.com/ankarada-cig-kofte-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çiğ Köfte",
+      "Sokak Lezzeti"
+    ],
+    "summary": "Çiğ Köfte ve sokak lezzeti. Öne çıkanlar: yağlı çiğ köfte dürüm, doritoslu suşi çiğ köfte.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Prof. Muammer Aksoy Caddesi No:61/B, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92852,
+      "lng": 32.8273
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Limon%20%C3%87i%C4%9Fk%C3%B6fte%20Prof.%20Muammer%20Aksoy%20Caddesi%20No%3A61%2FB%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Yağlı çiğ köfte dürüm",
+        "Doritoslu suşi çiğ köfte"
+      ],
+      "why": "Yağlı dürüm seven ve öğrenci bütçesi olanlara.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-cig-kofte-nerede-yenir/",
+      "date": "2026-11-02"
+    }
+  },
+  {
+    "id": "sandal-meze-balik-f27b9a",
+    "city": "ankara",
+    "name": "Sandal Meze Balık",
+    "slug": "sandal-meze-balik-f27b9a",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13947829225",
+        "url": "https://www.openstreetmap.org/node/13947829225",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "bal:sandal-meze-balik-f27b9a",
+        "url": "https://yemek.com/ankaranin-en-iyi-balik-restoranlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık",
+      "Meze"
+    ],
+    "summary": "Balık ve meze. Öne çıkanlar: mevsim balığı, mezeler.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "69. Sokak No:62/A, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.919514,
+      "lng": 32.830047
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sandal%20Meze%20Bal%C4%B1k%2069.%20Sokak%20No%3A62%2FA%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Mevsim balığı",
+        "Mezeler"
+      ],
+      "why": "Bahçelievler’de küçük ve samimi balık sofrası.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-balik-restoranlari/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "senorita-chocolate-bahcelievler",
+    "city": "ankara",
+    "name": "Senorita Chocolate Bahçelievler",
+    "slug": "senorita-chocolate-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:senorita-chocolate-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92852&mlon=32.8273",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "tat:senorita-chocolate-bahcelievler",
+        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çikolatalı Tatlı",
+      "Tatlı"
+    ],
+    "summary": "Çikolatalı Tatlı ve tatlı. Öne çıkanlar: mathilda, violetta, çikolatalı kek.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Prof. Muammer Aksoy Caddesi No:76, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92852,
+      "lng": 32.8273
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Senorita%20Chocolate%20Bah%C3%A7elievler%20Prof.%20Muammer%20Aksoy%20Caddesi%20No%3A76%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Mathilda",
+        "Violetta",
+        "Çikolatalı kek"
+      ],
+      "why": "Yoğun çikolata sevenlere, sadece çikolatalı tatlıların yapıldığı yer.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
+    }
+  },
+  {
+    "id": "sinemis-manti-evi-bahcelievler",
+    "city": "ankara",
+    "name": "Sinemis Mantı Evi",
+    "slug": "sinemis-manti-evi-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:sinemis-manti-evi-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92896&mlon=32.82923",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "bos:sinemis-manti-evi-bahcelievler",
+        "url": "https://yemek.com/ankarada-bosnak-boregi-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Mantı",
+      "Börek"
+    ],
+    "summary": "Mantı ve börek. Öne çıkanlar: mantı, boşnak böreği.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Taşkent Caddesi No:19/A, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92896,
+      "lng": 32.82923
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sinemis%20Mant%C4%B1%20Evi%20Ta%C5%9Fkent%20Caddesi%20No%3A19%2FA%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Mantı",
+        "Boşnak böreği"
+      ],
+      "why": "Mantıcı ama Boşnak böreği de yapıyor; gitmeden sormakta fayda var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-bosnak-boregi-nerede-yenir/",
+      "date": "2026-11-30"
+    }
+  },
+  {
+    "id": "sun-co-bahcelievler",
+    "city": "ankara",
+    "name": "Sun Co.",
+    "slug": "sun-co-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:sun-co-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92642&mlon=32.82575",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "okv:sun-co-bahcelievler",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvecileri",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Tatlı"
+    ],
+    "summary": "Kahve ve tatlı. Öne çıkanlar: espresso, pastane tatlıları.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "36. Sokak No:34, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92642,
+      "lng": 32.82575
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sun%20Co.%2036.%20Sokak%20No%3A34%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Espresso",
+        "Pastane tatlıları"
+      ],
+      "why": "Ahşap barlı, loş ışıklı şık bir kahve molası.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvecileri",
+      "date": "2026-10-15"
+    }
+  },
+  {
+    "id": "sushi-kai-bahcelievler",
+    "city": "ankara",
+    "name": "Sushi Kai",
+    "slug": "sushi-kai-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:sushi-kai-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.91983&mlon=32.82516",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "sus:sushi-kai-bahcelievler",
+        "url": "https://yemek.com/ankara-en-iyi-sushi-restoranlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Suşi",
+      "Japon"
+    ],
+    "summary": "Suşi ve Japon. Öne çıkanlar: klasik roll, şefin roll’leri.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "66. Sokak No:20/B, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91983,
+      "lng": 32.82516
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sushi%20Kai%2066.%20Sokak%20No%3A20%2FB%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Klasik roll",
+        "Şefin roll’leri"
+      ],
+      "why": "Bahçelievler’de fiyatı makul suşi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-sushi-restoranlari/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "sushi-shot-bahcelievler",
+    "city": "ankara",
+    "name": "Sushi Shot",
+    "slug": "sushi-shot-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:sushi-shot-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92852&mlon=32.8273",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "sus:sushi-shot-bahcelievler",
+        "url": "https://yemek.com/ankara-en-iyi-sushi-restoranlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Suşi",
+      "Japon"
+    ],
+    "summary": "Suşi ve Japon. Öne çıkanlar: klasik roll çeşitleri.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Prof. Muammer Aksoy Caddesi No:19/B, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92852,
+      "lng": 32.8273
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sushi%20Shot%20Prof.%20Muammer%20Aksoy%20Caddesi%20No%3A19%2FB%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Klasik roll çeşitleri"
+      ],
+      "why": "Küçük tezgâhta hızlı ve uygun fiyatlı suşi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-sushi-restoranlari/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "tunus-islak-hamburger-bahcelievler",
+    "city": "ankara",
+    "name": "Tunus Islak Hamburger Bahçelievler",
+    "slug": "tunus-islak-hamburger-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:tunus-islak-hamburger-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92845&mlon=32.82678",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "isl:tunus-islak-hamburger-bahcelievler",
+        "url": "https://yemek.com/ankarada-en-iyi-islak-hamburger-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Islak Burger",
+      "Sokak Lezzeti"
+    ],
+    "summary": "Islak Burger ve sokak lezzeti. Öne çıkanlar: cheddarlı ıslak hamburger, kaşarlı ıslak hamburger, acılı ıslak hamburger.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Azerbaycan Caddesi No:36/A, Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92845,
+      "lng": 32.82678
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tunus%20Islak%20Hamburger%20Bah%C3%A7elievler%20Azerbaycan%20Caddesi%20No%3A36%2FA%2C%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Cheddarlı ıslak hamburger",
+        "Kaşarlı ıslak hamburger",
+        "Acılı ıslak hamburger"
+      ],
+      "why": "Islak hamburgerin en çok çeşidi bu şubede.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-islak-hamburger-nerede-yenir/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "venus-pasta-bahcelievler",
+    "city": "ankara",
+    "name": "Venüs Pasta",
+    "slug": "venus-pasta-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:venus-pasta-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92259&mlon=32.83113",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "pas:venus-pasta-bahcelievler",
+        "url": "https://yemek.com/ankaranin-en-iyi-pastaneleri/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pastane"
+    ],
+    "summary": "Pastane. Öne çıkanlar: yaş pasta, kurabiye, poğaça.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "77. Sokak No:3, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92259,
+      "lng": 32.83113
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ven%C3%BCs%20Pasta%2077.%20Sokak%20No%3A3%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Yaş pasta",
+        "Kurabiye",
+        "Poğaça"
+      ],
+      "why": "1958’den beri Bahçelievler’in mahalle pastanesi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-pastaneleri/",
+      "date": "2026-11-19"
+    }
+  },
+  {
+    "id": "zula-cafe-bahcelievler",
+    "city": "ankara",
+    "name": "Zula Cafe",
+    "slug": "zula-cafe-bahcelievler",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:zula-cafe-bahcelievler",
+        "url": "https://www.openstreetmap.org/?mlat=39.92258&mlon=32.83122",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "dat:zula-cafe-bahcelievler",
+        "url": "https://yemek.com/ankaranin-en-iyi-date-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Kafe"
+    ],
+    "summary": "Kahvaltı ve kafe. Öne çıkanlar: menemen, omlet, tost.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Taşkent Caddesi No:107/F, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92258,
+      "lng": 32.83122
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zula%20Cafe%20Ta%C5%9Fkent%20Caddesi%20No%3A107%2FF%2C%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Menemen",
+        "Omlet",
+        "Tost"
+      ],
+      "why": "Pazar sabahı için sakin ve gündelik.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-date-mekanlari/",
+      "date": "2026-11-22"
+    }
+  },
+  {
+    "id": "ankara-agora-meyhane-bahcelievler",
+    "city": "ankara",
+    "name": "Ankara Agora Meyhane",
+    "slug": "ankara-agora-meyhane-bahcelievler",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-yilbasi#ankara-agora-meyhane-bahcelievler",
+        "url": "https://yemek.com/ankara-yilbasi-mekanlari/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/13970194802",
+        "url": "https://www.openstreetmap.org/node/13970194802",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13970194802",
+        "url": "https://www.openstreetmap.org/node/13970194802",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "alkollu",
+      "canli-muzik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Meze"
+    ],
+    "summary": "Bahçelievler 7. Cadde’de fasıl ve mezelerle klasik meyhane akşamı.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "61. Cadde, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92353,
+      "lng": 32.82627
+    },
+    "priceLevel": 3,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ankara%20Agora%20Meyhane%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "gaziantepli-durdu-usta-katmer-kunefe-bahcelievler",
+    "city": "ankara",
+    "name": "Gaziantepli Durdu Usta Katmer Künefe",
+    "slug": "gaziantepli-durdu-usta-katmer-kunefe-bahcelievler",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-katmer#gaziantepli-durdu-usta-katmer-kunefe-bahcelievler",
+        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "node/9689419637#gaziantepli-durdu-usta-katmer-kunefe-bahcelievler",
+        "url": "https://www.openstreetmap.org/node/9689419637",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "alkolsuz",
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Katmer",
+      "Künefe"
+    ],
+    "summary": "Emek’te çikolatalı ve simit katmer çeşitleriyle tatlı molası.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bosna Hersek Caddesi No:22, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91662,
+      "lng": 32.81876
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziantepli%20Durdu%20Usta%20Katmer%20K%C3%BCnefe%20Bah%C3%A7elievler%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Klasik katmer",
+        "Simit katmer",
+        "Çikolatalı katmer"
+      ],
+      "why": "Asıl işi katmer: ince hamur, bol fıstık.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
+      "date": "2026-10-27"
+    }
+  },
+  {
+    "id": "kokorec-piro-bahcelievler",
+    "city": "ankara",
+    "name": "Kokoreç Piro",
+    "slug": "kokorec-piro-bahcelievler",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kokorec#kokorec-piro-bahcelievler",
+        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kokoreç"
+    ],
+    "summary": "Emek’te kokoreç için önerilen küçük dükkan.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Bişkek Caddesi No:69, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91719,
+      "lng": 32.81739
+    },
+    "priceLevel": 1,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kokore%C3%A7%20Piro%20Bah%C3%A7elievler%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kokoreç"
+      ],
+      "why": "Emek’te 04.00’e kadar açık; porsiyonu bol.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "the-italian-cut-bahcelievler",
+    "city": "ankara",
+    "name": "The Italian Cut",
+    "slug": "the-italian-cut-bahcelievler",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-pizza#the-italian-cut-bahcelievler",
+        "url": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/4452950189",
+        "url": "https://www.openstreetmap.org/node/4452950189",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4452950189",
+        "url": "https://www.openstreetmap.org/node/4452950189",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-10T07:47:50.502Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "İtalyan"
+    ],
+    "summary": "Bahçelievler 3. Cadde’de ince hamur ve farklı soslu pizzalar.",
+    "district": "Çankaya",
+    "neighborhood": "bahcelievler",
+    "neighborhoodLabel": "Bahçelievler",
+    "address": "Azerbaycan Caddesi, Yukarı Bahçelievler Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92031,
+      "lng": 32.82967
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=The%20Italian%20Cut%20Yukar%C4%B1%20Bah%C3%A7elievler%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Pizza"
+      ],
+      "why": "Bahçelievler’de pizza arayanlara; yemek.com’un 2026 seçkisinde.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
     }
   }
 ]

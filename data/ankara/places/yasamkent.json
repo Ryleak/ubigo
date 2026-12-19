@@ -1,5 +1,194 @@
 [
   {
+    "id": "vicolo-italiano-cayyolu",
+    "city": "ankara",
+    "name": "Vicolo Italiano",
+    "slug": "vicolo-italiano-cayyolu",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "vicolo-italiano",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Makarna"
+    ],
+    "summary": "Çayyolu’nda İtalyan restoranı.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "Alacaatlı Cad. No:9, Çayyolu, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.87142,
+      "lng": 32.68798
+    },
+    "priceLevel": 3,
+    "score": 86,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vicolo%20Italiano%20Alacaatl%C4%B1%20Cad.%20No%3A9%2C%20%C3%87ayyolu%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Makarna"
+      ],
+      "why": "Çayyolu’nda makarna rehberlerine giren İtalyan lokantası.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
+      "date": "2026-10-27"
+    }
+  },
+  {
+    "id": "double-zero-4e2e02",
+    "city": "ankara",
+    "name": "Double Zero",
+    "slug": "double-zero-4e2e02",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11169230802",
+        "url": "https://www.openstreetmap.org/node/11169230802",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DNI1ph9IiXr:double-zero-4e2e02",
+        "url": "https://www.instagram.com/p/DNI1ph9IiXr/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Napoli Pizzası",
+      "İtalyan"
+    ],
+    "summary": "Double Zero’nun Çayyolu tarafındaki şubesi.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "3382. Sk. No:42/B;10-12, Yaşamkent, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.85388,
+      "lng": 32.655775
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.853880,32.655775"
+    },
+    "highlights": {
+      "dishes": [
+        "Margherita",
+        "Cafe de Paris",
+        "Quattro formaggi"
+      ],
+      "why": "Yaşamkent’te Napoli usulü pizza için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-pizzacilar/",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "id": "flora-yasamkent",
+    "city": "ankara",
+    "name": "Flora",
+    "slug": "flora-yasamkent",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "floraankara",
+        "url": "https://www.instagram.com/floraankara/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DUJMqgQijhL:flora-yasamkent",
+        "url": "https://www.instagram.com/p/DUJMqgQijhL/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:flora-yasamkent",
+        "url": "https://www.openstreetmap.org/?mlat=39.86314&mlon=32.65553",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "romantik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Restoran"
+    ],
+    "summary": "Yaşamkent’te buluşma ve kutlama için seçilen İtalyan restoranı. Rezervasyonla gitmek iyi olur.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "3144. Sokak, Yaşamkent, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.86314,
+      "lng": 32.65553
+    },
+    "priceLevel": 3,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Flora%203144.%20Sokak%2C%20Ya%C5%9Famkent%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/floraankara/"
+    },
+    "highlights": {
+      "dishes": [
+        "İtalyan mutfağı"
+      ],
+      "why": "Bahçesi ve ferah salonuyla Yaşamkent’te sakin akşam yemeği için; yer ayırtın.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/floraankara/",
+      "date": "2026-12-16"
+    }
+  },
+  {
     "id": "kraz-coffeeshop-alacaatli",
     "city": "ankara",
     "name": "Kraz Coffeeshop",
@@ -20,7 +209,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -44,7 +233,7 @@
       "lng": 32.6884
     },
     "priceLevel": 2,
-    "score": 94,
+    "score": 82,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -54,6 +243,196 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kraz%20Coffeeshop%20Ya%C5%9Famkent%20Ankara"
+    }
+  },
+  {
+    "id": "oz-urfalim-030380",
+    "city": "ankara",
+    "name": "Öz Urfalım Kebap",
+    "slug": "oz-urfalim-030380",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11169230798",
+        "url": "https://www.openstreetmap.org/node/11169230798",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DgX5QZFN2vA:oz-urfalim-030380",
+        "url": "https://www.instagram.com/p/DgX5QZFN2vA/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Lahmacun"
+    ],
+    "summary": "Kebap ve lahmacun. Öne çıkanlar: isotlu özel lahmacun, patlıcan kebabı.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "Şehit Eren Bülbül Caddesi No:42/B, Beker Plaza, Alacaatlı Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.85374,
+      "lng": 32.655987
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96z%20Urfal%C4%B1m%20Kebap%20%C5%9Eehit%20Eren%20B%C3%BClb%C3%BCl%20Caddesi%20No%3A42%2FB%2C%20Beker%20Plaza%2C%20Alacaatl%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "İsotlu özel lahmacun",
+        "Patlıcan kebabı"
+      ],
+      "why": "Acı sevenlere isotlu lahmacun.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgX5QZFN2vA/",
+      "date": "2026-11-30"
+    }
+  },
+  {
+    "id": "yigitbey-yasamkent",
+    "city": "ankara",
+    "name": "Yiğitbey Yaşamkent",
+    "slug": "yigitbey-yasamkent",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:yigitbey-yasamkent",
+        "url": "https://www.openstreetmap.org/?mlat=39.86455&mlon=32.65124",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DcYZHpWs1_z:yigitbey-yasamkent",
+        "url": "https://www.instagram.com/p/DcYZHpWs1_z/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kahvaltı",
+      "Serpme Kahvaltı"
+    ],
+    "summary": "Kahvaltı ve serpme kahvaltı. Öne çıkanlar: serpme kahvaltı, fırın hamur işleri, kasap sucuğu.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "3160. Sokak No:30, Yaşamkent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.86455,
+      "lng": 32.65124
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yi%C4%9Fitbey%20Ya%C5%9Famkent%203160.%20Sokak%20No%3A30%2C%20Ya%C5%9Famkent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Serpme kahvaltı",
+        "Fırın hamur işleri",
+        "Kasap sucuğu"
+      ],
+      "why": "Çocuk alanı olan geniş serpme kahvaltı.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DcYZHpWs1_z/",
+      "date": "2026-08-23"
+    }
+  },
+  {
+    "id": "344-mehmet-usta-yasamkent",
+    "city": "ankara",
+    "name": "344 Mehmet Usta",
+    "slug": "344-mehmet-usta-yasamkent",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:344-mehmet-usta-yasamkent",
+        "url": "https://www.openstreetmap.org/?mlat=39.8575&mlon=32.64495",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "ifu:344-mehmet-usta-yasamkent",
+        "url": "https://yemek.com/umitkoy-iftar-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Lahmacun",
+      "Künefe"
+    ],
+    "summary": "Kebap ve lahmacun. Öne çıkanlar: adana sarma beyti, maraş lahmacunu, fıstıklı künefe.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "Mehmet Rıfat Börekçi Caddesi No:37/D, Alacaatlı Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8575,
+      "lng": 32.64495
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=344%20Mehmet%20Usta%20Mehmet%20R%C4%B1fat%20B%C3%B6rek%C3%A7i%20Caddesi%20No%3A37%2FD%2C%20Alacaatl%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Adana sarma beyti",
+        "Maraş lahmacunu",
+        "Fıstıklı künefe"
+      ],
+      "why": "Yaşamkent’te Maraş usulü lahmacun bulabileceğin yer.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/umitkoy-iftar-mekanlari/",
+      "date": "2026-12-15"
     }
   },
   {
@@ -77,7 +456,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -100,7 +479,7 @@
       "lng": 32.6851
     },
     "priceLevel": 2,
-    "score": 90,
+    "score": 78,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -109,6 +488,146 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Farro%20Artisan%20Bakery%20Ya%C5%9Famkent%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Banoffee kruvasan",
+        "Vişneli çikolatalı tart",
+        "Pastel de nata"
+      ],
+      "why": "Kahvesi de tatlısı kadar özenli bir mahalle fırını.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
+    }
+  },
+  {
+    "id": "pidemis-yasamkent",
+    "city": "ankara",
+    "name": "Pidemis Yaşamkent",
+    "slug": "pidemis-yasamkent",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:pidemis-yasamkent",
+        "url": "https://www.openstreetmap.org/?mlat=39.85755&mlon=32.64547",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "ifu:pidemis-yasamkent",
+        "url": "https://yemek.com/umitkoy-iftar-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide",
+      "Lahmacun",
+      "Çiğ Köfte"
+    ],
+    "summary": "Pide ve lahmacun. Öne çıkanlar: karışık pide, lahmacun, çiğ köfte.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "3297. Cadde No:55/23, Karina Plaza, Yaşamkent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.85755,
+      "lng": 32.64547
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pidemis%20Ya%C5%9Famkent%203297.%20Cadde%20No%3A55%2F23%2C%20Karina%20Plaza%2C%20Ya%C5%9Famkent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Karışık pide",
+        "Lahmacun",
+        "Çiğ köfte"
+      ],
+      "why": "Ailece, hesaplı bir pide akşamı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/umitkoy-iftar-mekanlari/",
+      "date": "2026-12-15"
+    }
+  },
+  {
+    "id": "tomruk-kokorec-midye-yasamkent",
+    "city": "ankara",
+    "name": "Tomruk Kokoreç & Midye",
+    "slug": "tomruk-kokorec-midye-yasamkent",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:tomruk-kokorec-midye-yasamkent",
+        "url": "https://www.openstreetmap.org/?mlat=39.8618&mlon=32.64003",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "mid:tomruk-kokorec-midye-yasamkent",
+        "url": "https://yemek.com/ankarada-midye-dolma-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kokoreç",
+      "Pide",
+      "Köfte"
+    ],
+    "summary": "Kokoreç ve pide. Öne çıkanlar: kokoreç, köfte, pide.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "3250. Cadde No:19/B, Yaşamkent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8618,
+      "lng": 32.64003
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tomruk%20Kokore%C3%A7%20%26%20Midye%203250.%20Cadde%20No%3A19%2FB%2C%20Ya%C5%9Famkent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kokoreç",
+        "Köfte",
+        "Pide"
+      ],
+      "why": "Yaşamkent’te akşam kokoreci için hareketli bir dükkân.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-midye-dolma-nerede-yenir/",
+      "date": "2026-10-22"
     }
   },
   {
@@ -138,7 +657,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -161,13 +680,115 @@
       "lng": 32.65592
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi"
     ],
     "features": {},
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Burger%20Station%20Alacaatl%C4%B1%20Mahallesi%20Ankara"
+    }
+  },
+  {
+    "id": "le-pain-eatery-yasamkent",
+    "city": "ankara",
+    "name": "Le Pain Eatery",
+    "slug": "le-pain-eatery-yasamkent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-umitkoy-k#le-pain-eatery-yasamkent",
+        "url": "https://yemek.com/umitkoy-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Tartin",
+      "Kahvaltı"
+    ],
+    "summary": "Çayyolu’nda tartinler ve hafta sonu serpme kahvaltısıyla bistro-fırın.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "2811. Cadde No:2, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8717,
+      "lng": 32.68917
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Le%20Pain%20Eatery%20Ya%C5%9Famkent%20Ankara"
+    }
+  },
+  {
+    "id": "mesrep-yasamkent",
+    "city": "ankara",
+    "name": "Meşrep",
+    "slug": "mesrep-yasamkent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-yilbasi#mesrep-yasamkent",
+        "url": "https://yemek.com/ankara-yilbasi-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "canli-muzik",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Fasıl",
+      "Canlı Müzik"
+    ],
+    "summary": "Alacaatlı’da hafta içi de fasılla meyhane kültürünü sürdüren, eğlenceli akşamların adresi.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "3313/1. Sokak No:1, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8596,
+      "lng": 32.6854
+    },
+    "priceLevel": 3,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": true,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Frep%20Ya%C5%9Famkent%20Ankara"
     }
   },
   {
@@ -197,7 +818,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -222,7 +843,7 @@
       "lng": 32.68574
     },
     "priceLevel": 1,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -231,6 +852,13 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Volkan%20Piknik%20%C3%87ayyolu%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [],
+      "why": "Çayyolu’nda Kültür Yolu Festivali’nin 60 Lezzet Noktası’ndan biri.",
+      "sourceName": "Türkiye Gazetesi",
+      "sourceUrl": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+      "date": "2026-09-27"
     }
   },
   {
@@ -260,7 +888,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -286,7 +914,7 @@
       "lng": 32.68709
     },
     "priceLevel": 2,
-    "score": 87,
+    "score": 74,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -296,108 +924,17 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zahire%20Pastanesi%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%20Ankara"
-    }
-  },
-  {
-    "id": "le-pain-eatery-yasamkent",
-    "city": "ankara",
-    "name": "Le Pain Eatery",
-    "slug": "le-pain-eatery-yasamkent",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-umitkoy-k#le-pain-eatery-yasamkent",
-        "url": "https://yemek.com/umitkoy-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Tartin",
-      "Kahvaltı"
-    ],
-    "summary": "Çayyolu’nda tartinler ve hafta sonu serpme kahvaltısıyla bistro-fırın.",
-    "district": "Çankaya",
-    "neighborhood": "yasamkent",
-    "neighborhoodLabel": "Yaşamkent",
-    "address": "2811. Cadde No:2, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8717,
-      "lng": 32.68917
     },
-    "priceLevel": 2,
-    "score": 83,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Le%20Pain%20Eatery%20Ya%C5%9Famkent%20Ankara"
-    }
-  },
-  {
-    "id": "mesrep-yasamkent",
-    "city": "ankara",
-    "name": "Meşrep",
-    "slug": "mesrep-yasamkent",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-yilbasi#mesrep-yasamkent",
-        "url": "https://yemek.com/ankara-yilbasi-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
-    "status": "active",
-    "tags": [
-      "alkollu",
-      "canli-muzik",
-      "grup-uygun",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Meyhane",
-      "Fasıl",
-      "Canlı Müzik"
-    ],
-    "summary": "Alacaatlı’da hafta içi de fasılla meyhane kültürünü sürdüren, eğlenceli akşamların adresi.",
-    "district": "Çankaya",
-    "neighborhood": "yasamkent",
-    "neighborhoodLabel": "Yaşamkent",
-    "address": "3313/1. Sokak No:1, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8596,
-      "lng": 32.6854
-    },
-    "priceLevel": 3,
-    "score": 83,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": true,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Me%C5%9Frep%20Ya%C5%9Famkent%20Ankara"
+    "highlights": {
+      "dishes": [
+        "Çıtır fıstıklı baklava",
+        "Kazandibi",
+        "Gofret baklava"
+      ],
+      "why": "Çayyolu tarafında hem baklava hem sütlü tatlıyı tek yerde bulmak için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
     }
   }
 ]

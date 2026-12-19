@@ -457,6 +457,49 @@ describe('tek mekânlı / çok şubeli kaynaklar', () => {
     expect(ex.items[0]?.eventType).toBe('sergi');
     expect(ex.items[0]?.endsAt).toBe('2027-01-10T23:59:00+03:00');
   });
+
+  it('uniteankara ay takviminden her günü seans yapar, o güne yazılmamış saati uydurmaz', async () => {
+    const res = await collectNamed('uniteankara');
+    expect(res.items.map((e) => e.name).sort()).toEqual([
+      'Örnek Eğitim',
+      'Örnek Film Gecesi',
+      'Örnek Market',
+      'Örnek Sergi',
+    ]);
+    const byName = (n: string) => res.items.find((e) => e.name === n);
+    const egitim = byName('Örnek Eğitim');
+    // Pazar (13 Aralık) için saat yazılmadığından o gün seans üretilmez.
+    expect(egitim?.sessions.map((s) => s.startsAt)).toEqual([
+      '2026-12-12T16:00:00+03:00',
+      '2026-12-15T18:30:00+03:00',
+    ]);
+    expect(egitim?.eventType).toBe('atolye');
+    expect(egitim?.priceMin).toBe(4400);
+    expect(egitim?.summary).toBeUndefined();
+    expect(byName('Örnek Market')?.sessions).toHaveLength(2);
+    expect(byName('Örnek Market')?.eventType).toBe('festival');
+    const sergi = byName('Örnek Sergi');
+    expect(sergi?.allDay).toBe(true);
+    expect(sergi?.eventType).toBe('sergi');
+    expect(sergi?.endsAt).toBe('2026-12-20T23:59:00+03:00');
+    expect(sergi?.venue.placeId).toBe('unite-ortak-mekan-cinnah');
+    const months = getEventSourceConfig('uniteankara')?.morePages?.urls(
+      new Date('2026-12-08T09:30:00+03:00'),
+    );
+    expect(months?.[0]).toBe('https://uniteankara.com/program/?bx-ay=2027-01');
+  });
+
+  it('ankarakisfestivali yalnız gün verdiği için gün boyu aralık olur', async () => {
+    const res = await collectNamed('ankarakisfestivali');
+    expect(res.items).toHaveLength(1);
+    const f = res.items[0];
+    expect(f?.allDay).toBe(true);
+    expect(f?.eventType).toBe('festival');
+    expect(f?.startsAt).toBe('2026-12-18T00:00:00+03:00');
+    expect(f?.endsAt).toBe('2026-12-27T23:59:00+03:00');
+    expect(f?.venue.name).toBe('Bilkent Center');
+    expect(f?.sources[0]?.externalId).toBe('ankara-kis-festivali-2026');
+  });
 });
 
 describe('başka il adresli JSON-LD kayıtları', () => {

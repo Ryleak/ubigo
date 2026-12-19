@@ -188,7 +188,7 @@ flowchart LR
 | Ankara BB / Çankaya Bld. | Ücretsiz kültür etkinlikleri | Resmi site / açık veri portalı | Açık veri varsa öncelik | Günlük |
 | Biletix / Bubilet / Biletinial / Passo | Konser, stand-up, festival | **Önce affiliate/partner feed**; yoksa ToS izin veriyorsa kamuya açık liste; izin yoksa **sadece derin link** | Hukuki risk en yüksek kalem | 6 saatte 1 |
 | Müzeler (muze.gov.tr vb.) | Saat, ücret, kapalı gün | Resmi site / küratör | Az değişir | Aylık |
-| Instagram / X (Twitter) | Trend/gizli yer sinyali | Resmi API'ler çok kısıtlı/ücretli; **kazıma ToS ihlali → yapılmayacak** | Alternatif: topluluk önerisi (link ile) + editör | Manuel |
+| Instagram / X (Twitter) | Trend/gizli yer sinyali | Resmi API'ler çok kısıtlı/ücretli; **kazıma ToS ihlali → yapılmayacak** | Elle gezilir, ad ve liste fikri alınır (ADR 0008); topluluk önerisi + editör | Manuel |
 | Topluluk | Mekan önerisi, düzeltme | GitHub Issue Forms → moderasyon → PR | Spam/zararlı içerik → manuel onay | Sürekli |
 
 **Nazik tarama kuralları:** Kimliği belli `User-Agent` (site adı + iletişim), istekler arası gecikme + jitter, `ETag/If-Modified-Since`, eşzamanlılık ≤ 2, robots.txt'e uyum, hata durumunda üstel geri çekilme, kaynak başına günlük istek tavanı.

@@ -12,6 +12,7 @@ import {
   MovieListSchema,
   NeighborhoodListSchema,
   PlaceListSchema,
+  PlaceRankingListSchema,
   RouteListSchema,
   WeatherForecastSchema,
   type CityConfig,
@@ -164,6 +165,24 @@ async function validateCity(cityConfig: CityConfig): Promise<void> {
     hiddenGems = allPlaces.filter(
       (p) => p.status !== 'closed' && p.badges.includes('gizli-cevher'),
     ).length;
+
+    const rankingsPath = path.join(cityDir, 'listeler.json');
+    if (await exists(rankingsPath)) {
+      const rankings = PlaceRankingListSchema.parse(await readJson(rankingsPath));
+      assertUnique(rankings, `${citySlug}/listeler`);
+      const open = new Set(allPlaces.filter((p) => p.status !== 'closed').map((p) => p.id));
+      for (const list of rankings) {
+        if (new Set(list.places).size !== list.places.length) {
+          throw new Error(`[${citySlug}/listeler] "${list.slug}" aynı mekanı iki kez içeriyor`);
+        }
+        const missing = list.places.filter((id) => !open.has(id));
+        if (missing.length > 0) {
+          throw new Error(
+            `[${citySlug}/listeler] "${list.slug}" kapalı ya da bilinmeyen mekan içeriyor: ${missing.join(', ')}`,
+          );
+        }
+      }
+    }
 
     const placesDir = path.join(cityDir, 'places');
     const shardFiles = (await readdir(placesDir)).filter(

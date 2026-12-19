@@ -7,6 +7,7 @@ export type EventType =
   | 'opera-bale'
   | 'klasik-muzik'
   | 'konser'
+  | 'parti'
   | 'stand-up'
   | 'festival'
   | 'sergi'
@@ -80,8 +81,9 @@ export const EVENT_TYPE_LABELS: Record<EventType, string> = {
   'opera-bale': 'Opera & Bale',
   'klasik-muzik': 'Klasik Müzik',
   konser: 'Konser',
+  parti: 'Parti & DJ',
   'stand-up': 'Stand-Up',
-  festival: 'Festival',
+  festival: 'Festival & Fuar',
   sergi: 'Sergi',
   atolye: 'Atölye',
   'dans-gecesi': 'Dans Gecesi',
@@ -293,7 +295,38 @@ export interface EventFilterState {
 export const NIGHT_EVENT_FILTER = 'gece';
 
 export function isNightEvent(ev: EventItem): boolean {
-  return ev.eventType === 'dans-gecesi' || ev.tags.includes('gece-acik');
+  return (
+    ev.eventType === 'dans-gecesi' || ev.eventType === 'parti' || ev.tags.includes('gece-acik')
+  );
+}
+
+/** Seçili türler; 'tumu' ya da boş için boş dizi. Değer semt gibi virgüllü tutulur. */
+export function eventTypeIds(value: string): string[] {
+  return value === 'tumu' ? [] : value.split(',').filter((t) => t.length > 0);
+}
+
+/** URL'deki `tur` değerini bilinen türlerle süzer ("parti,konser"; tek değer de geçerli). */
+export function parseEventTypeParam(raw: string): string {
+  const valid = raw
+    .slice(0, 300)
+    .split(',')
+    .map((t) => t.trim())
+    .filter((t) => t === NIGHT_EVENT_FILTER || Object.hasOwn(EVENT_TYPE_LABELS, t));
+  return [...new Set(valid)].join(',') || 'tumu';
+}
+
+/** Türü seçime ekler ya da çıkarır. */
+export function toggleEventType(value: string, id: string): string {
+  const current = eventTypeIds(value);
+  const next = current.includes(id) ? current.filter((t) => t !== id) : [...current, id];
+  return next.join(',') || 'tumu';
+}
+
+/** Etkinlik seçili türlerden en az birine uyuyor mu? Seçim yoksa hepsi geçer. */
+export function matchesEventType(value: string, ev: EventItem): boolean {
+  const picked = eventTypeIds(value);
+  if (picked.length === 0) return true;
+  return picked.some((t) => (t === NIGHT_EVENT_FILTER ? isNightEvent(ev) : t === ev.eventType));
 }
 
 export function isEventNewlyAnnounced(ev: EventItem, now = new Date()): boolean {
@@ -524,9 +557,7 @@ export function filterAndSortEvents(
 
   const matched: EventWithDistance[] = [];
   for (const ev of events.flatMap((item) => eventDays(item, filters.timeWindow, now))) {
-    if (filters.eventType === NIGHT_EVENT_FILTER) {
-      if (!isNightEvent(ev)) continue;
-    } else if (filters.eventType !== 'tumu' && ev.eventType !== filters.eventType) continue;
+    if (!matchesEventType(filters.eventType, ev)) continue;
     if (filters.freeOnly && !ev.isFree) continue;
     if (filters.newlyAnnouncedOnly && !isEventNewlyAnnounced(ev, now)) continue;
     if (!matchesNeighborhood(filters.neighborhood, ev.venue.neighborhood)) continue;

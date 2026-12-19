@@ -6,6 +6,7 @@ import {
   type CityBounds,
 } from '../../core/geo.js';
 import { normalizedNameSimilarity } from '../../core/dedupe.js';
+import { eventTypeTags, refineEventType } from '../../core/event-classify.js';
 import { normalizeTurkish, shortHash, slugifyTurkish } from '../../core/text-tr.js';
 import { sanitizeHttpsUrl, sanitizeText } from '../../sanitize.js';
 import { extractConcertBlockCandidates } from './concert-blocks.js';
@@ -18,9 +19,11 @@ import {
 } from './layouts.js';
 import {
   extractErimtanCandidates,
+  extractFestivalLdCandidates,
   extractIfturquieCandidates,
   extractIfPerformanceCandidates,
   extractJollyJokerCandidates,
+  extractUniteProgramCandidates,
 } from './layouts-venues.js';
 import { extractJsonListCandidates } from './json-api.js';
 import {
@@ -97,7 +100,9 @@ export type EventHtmlLayout =
   | 'jollyjoker-cards'
   | 'ifperformance-json'
   | 'erimtan'
-  | 'ifturquie';
+  | 'ifturquie'
+  | 'unite-program'
+  | 'festival-ld';
 
 function extractLayoutCandidates(
   html: string,
@@ -126,6 +131,10 @@ function extractLayoutCandidates(
       return extractErimtanCandidates(html, pageUrl);
     case 'ifturquie':
       return extractIfturquieCandidates(html);
+    case 'unite-program':
+      return extractUniteProgramCandidates(html);
+    case 'festival-ld':
+      return extractFestivalLdCandidates(html);
     default:
       return [];
   }
@@ -172,6 +181,14 @@ interface KnownStage {
 }
 
 const KNOWN_ANKARA_STAGES: KnownStage[] = [
+  {
+    // Alışveriş merkezinin kendisi; ad benzerliğiyle içindeki sinemaya eşlenmesin.
+    aliases: ['bilkent center'],
+    name: 'Bilkent Center',
+    district: 'Çankaya',
+    neighborhood: 'bilkent',
+    geo: { lat: 39.884, lng: 32.75853 },
+  },
   {
     aliases: ['erimtan'],
     name: 'Erimtan Arkeoloji ve Sanat Müzesi',
@@ -501,7 +518,7 @@ export function parseEventDateIso(raw: string | undefined): string | null {
 }
 
 /**
- * Classifies an event into one of Ubigo's 12 `EventType` categories using Schema.org `@type` and Turkish hints.
+ * Classifies an event into one of Ubigo's `EventType` categories using Schema.org `@type` and Turkish hints.
  */
 export function inferEventType(hint: string | undefined, fallback: EventType): EventType {
   const norm = normalizeTurkish(hint ?? '');
@@ -751,24 +768,7 @@ function deriveEventTags(
 ): MoodTag[] {
   const tags = new Set<MoodTag>();
   if (isFree) tags.add('ekonomik');
-  if (eventType === 'dans-gecesi') {
-    tags.add('dans');
-    tags.add('date-uygun');
-    tags.add('gece-acik');
-  } else if (eventType === 'konser' || eventType === 'klasik-muzik' || eventType === 'opera-bale') {
-    tags.add('canli-muzik');
-    tags.add('date-uygun');
-    if (eventType !== 'konser') tags.add('misafir-icin');
-  } else if (eventType === 'tiyatro' || eventType === 'stand-up') {
-    tags.add('date-uygun');
-    tags.add('grup-uygun');
-    tags.add('yagmurlu-gun');
-  } else if (eventType === 'sergi' || eventType === 'soylesi' || eventType === 'atolye') {
-    tags.add('tek-basina');
-    tags.add('yagmurlu-gun');
-  } else if (eventType === 'cocuk') {
-    tags.add('aile-dostu');
-  }
+  for (const tag of eventTypeTags(eventType)) tags.add(tag);
 
   const hourMatch = /T(\d{2}):/.exec(startsAtIso);
   const hour = hourMatch ? Number(hourMatch[1]) : 20;
@@ -1259,7 +1259,11 @@ export function parseEventDocument(html: string, ctx: EventParserContext): Event
       (ctx.defaultIsFree === true && raw.priceMin === undefined) ||
       (raw.priceMin === 0 && (raw.priceMax === undefined || raw.priceMax === 0));
 
-    const eventType = inferEventType(raw.eventTypeHint ?? cleanName, ctx.defaultEventType);
+    const eventType = refineEventType(
+      cleanName,
+      venue.name,
+      inferEventType(raw.eventTypeHint ?? cleanName, ctx.defaultEventType),
+    );
     const cleanSummary = raw.summary ? sanitizeText(raw.summary, 260) : undefined;
     const tags = deriveEventTags(eventType, effectiveStart, isFree, cleanName);
 

@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Badge from '../../../components/Badge.astro';
 import RouteActions from '../../../components/RouteActions';
+import RouteMap from '../../../components/RouteMap';
 import RouteCard from '../../../components/RouteCard.astro';
 import {
   MOOD_LABELS,
@@ -12,6 +13,7 @@ import {
   type RouteItem,
 } from '../../../lib/data';
 import { buildDirectionsLinks } from '../../../lib/geo';
+import type { MapItem } from '../../../lib/map-items';
 import {
   ROUTE_THEME_LABELS,
   buildApplePlaceUrl,
@@ -50,6 +52,19 @@ const legs = buildRouteMapsLegs(route.stops, route.mode);
 const stayTotalMin = estimateRouteStayMin(route.stops);
 const budgetSummary = summarizeRouteBudget(route.stops);
 const validPlaceSlugs = new Set(ankaraPlaces.map((p) => p.slug));
+
+const mapItems: MapItem[] = route.stops.map((stop) => ({
+  id: `durak-${stop.order}`,
+  name: stop.name,
+  kind: 'gezi',
+  geo: stop.geo,
+  meta: `${stop.order}. durak · ~${stop.stayMin} dk`,
+  note: stop.tip,
+  order: stop.order,
+  ...(stop.placeId && validPlaceSlugs.has(stop.placeId)
+    ? { href: `${base}/ankara/mekan/${stop.placeId}/` }
+    : {}),
+}));
 
 const suggestUrl = getSuggestFormUrl();
 const reportUrl = buildReportFormUrl(`${route.name} (/ankara/rota/${route.slug}/)`);
@@ -138,6 +153,10 @@ const otherRoutes = ankaraRoutes.filter((r) => r.slug !== route.slug).slice(0, 2
         <span class="text-xs text-[var(--color-muted)]">
           Her durak için tahmini süre, bütçe notu ve editör ipucu
         </span>
+      </div>
+
+      <div class="no-print">
+        <RouteMap client:load items={mapItems} />
       </div>
 
       <ol class="space-y-4">

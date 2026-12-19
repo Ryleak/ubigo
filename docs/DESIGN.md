@@ -60,6 +60,7 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 ### Kartlar
 - Kartın **tamamı** tıklanır (başlıktaki bağlantı `after:absolute after:inset-0` ile kartı kaplar). Kart başına 3 buton yok; ikincil eylemler detay sayfasındadır.
 - Yapı sabit: üstte meta satırı (`text-sm muted`), başlık (`text-lg font-semibold`, en fazla 2 satır), özet (`line-clamp-2`), altta `mt-auto` ile meta/rozet satırı.
+- Mekan kartında "neden gitmeli" cümlesi varsa özetin yerine yazılır; öne çıkan lezzetler bilgi satırının hemen üstünde tek satırdır (`truncate`). Kaynak ve tarih detay sayfasındadır.
 - Köşe `rounded-2xl`, iç boşluk `p-4`, çerçeve `border-[var(--color-border)]`, gölge yok.
 - **En/boy:** kartlar içerikle büyür, `aspect-*` ile kare zorlanmaz. Izgara kartları aynı satırda eşit yükseklikte durur (`flex h-full flex-col`). Kutucuk tipi kısayollar sabit yüksekliktedir (mobil `h-[5.5rem]` dikey, `sm:` üstü `h-14` yatay).
 - Rozet kart başına en fazla 2.
@@ -81,12 +82,26 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 
 ### Filtreler
 - Her liste sayfasında aynı parçalar (`components/FilterControls.tsx`): arama, çip sırası, açılır seçimler, sonuç satırı.
-- En önemli ayrım çip sırasıdır; az kullanılanlar (dil, format, mevsim, sıralama) adı içinde yazan açılır seçimdir ve mobilde "Filtreler" düğmesinin ardında durur.
+- En önemli ayrım çip sırasıdır (etkinlikte tür, yemekte yemek türü); birden çok çip birlikte seçilebilir ve her çip kaç kayıt olduğunu gösterir; az kullanılanlar (dil, format, mevsim, sıralama) adı içinde yazan açılır seçimdir ve mobilde "Filtreler" düğmesinin ardında durur.
 - Sonuç satırı kaç kayıt kaldığını gösterir; filtre varsa "Filtreleri temizle" çıkar.
 
+### Yemek sayfası
+- `/ankara/yemek/` (`components/FoodApp.tsx`) yalnız yemek yerleri içindir: arama, semt ve "Yakınımdakiler" (tek ana eylem), yemek türü çipleri, hızlı seçimler.
+- Başlığın altında "Ankara’nın en iyileri" şeridi durur: `data/ankara/listeler.json` içindeki her liste bir bağlantıdır ve rehber sayfasını açar. Filtre değildir; filtre çipleriyle karışmasın diye çip değil düz bağlantıdır.
+- Açılışta "Tüm yerler" seçilidir; arama ya da konum yoksa önerilenler yine üstte durur. "Önerilenler" yalnız elle seçilmiş, adı ve adresi kaynaktan doğrulanmış yerleri gösterir. Altındaki satır hangi listeye bakıldığını söyler.
+- Başlangıç noktası tektir: semt, cihaz konumu ya da haritada dokunulan yer. Biri seçilince öteki kalkar. Konum adres satırına yazılmaz.
+- Harita görünümünde liste haritada görünen alanı izler.
+
+### Harita
+- Liste sayfalarında (Keşfet, Yemek, Etkinlik, Aktivite, Gezilecek, Gizli cevherler, Günübirlik, Rehber, Favoriler) sonuç satırının yanında "Liste / Harita" düğmesi durur (`components/ViewToggle.tsx`); seçim `?gorunum=harita` ile adreste kalır. Rota sayfasında harita, durakların üstündeki "Durakları haritada gör" düğmesiyle açılır; hiçbir sayfada kendiliğinden yüklenmez (ADR 0003). Hepsi aynı bileşendir (`components/PlacesMap.tsx`).
+- Yer, türünün simgesi ve **adıyla** yazılır; sayı balonu yok. Yakınlaştıkça adlar tıklamadan açılır, sığmayan yer küçük nokta kalır. Uzakta yazı yoktur, yalnız noktalar.
+- **Üst üste binme yasak:** simge, ad, nokta, harita düğmesi ve açık kart birbirinin üstüne gelmez; yer darsa listede önde olan yazılır (`lib/map-layout.ts`). `tests/e2e/map.spec.ts` her sayfada 375 ve 1280 px'te, yakın ve uzak görünümde ölçer.
+- Seçilen yer haritanın alt kenarında küçük kartla açılır; aynı binadaki öteki yerler kartta sıralanır.
+- Tür renkleri `--color-map-*` token'larıdır, yalnız haritada kullanılır.
+
 ### Gezinme
-- Mobil alt menü: Keşfet, Etkinlik, Plan, Rotalar, Aktiviteler. Favoriler üst çubuktaki kalptedir.
-- Üst menü (`lg:` üstü): tüm bölümler açıkta, "Daha fazla" yok; sonda "Öneri ↗". Mobilde alt menüde olmayanlar "Menü" açılırında. Mobilde üst menü yerine **alt menü** (5 simgeli sekme, `safe-area` boşluklu).
+- Mobil alt menü: Keşfet, Yemek, Etkinlik, Plan, Aktiviteler. Favoriler üst çubuktaki kalptedir.
+- Üst menü (`lg:` üstü): tüm bölümler açıkta, "Daha fazla" yok; sonda "Öneri ↗". Gizli cevherler üst menüde değil, Keşfet başlığının altında ve mobil menüdedir. Mobilde alt menüde olmayanlar "Menü" açılırında. Mobilde üst menü yerine **alt menü** (5 simgeli sekme, `safe-area` boşluklu).
 - Uzun listelerde numaralı sayfalama (`components/Pagination.tsx`, sayfa başı 12, `?s=` URL'de).
 
 ## 4. Hareket ve erişilebilirlik

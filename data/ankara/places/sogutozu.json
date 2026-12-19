@@ -14,7 +14,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -80,7 +80,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -115,6 +115,385 @@
     }
   },
   {
+    "id": "fish-and-fish-sogutozu",
+    "city": "ankara",
+    "name": "Fish and Fish",
+    "slug": "fish-and-fish-sogutozu",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:fish-and-fish-sogutozu",
+        "url": "https://www.openstreetmap.org/?mlat=39.91287&mlon=32.768",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DWRJ6u-glEd:fish-and-fish-sogutozu",
+        "url": "https://www.instagram.com/p/DWRJ6u-glEd/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık"
+    ],
+    "summary": "Balık. Öne çıkanlar: balık çeşitleri.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "2124. Cadde No:16/C, Yaşam İş Merkezi, Mustafa Kemal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91287,
+      "lng": 32.768
+    },
+    "priceLevel": 2,
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fish%20and%20Fish%202124.%20Cadde%20No%3A16%2FC%2C%20Ya%C5%9Fam%20%C4%B0%C5%9F%20Merkezi%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Balık çeşitleri"
+      ],
+      "why": "Maidan çevresinde geniş menülü balıkçı.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DWRJ6u-glEd/",
+      "date": "2026-03-24"
+    }
+  },
+  {
+    "id": "kita-mu-ankara-a6d2fb",
+    "city": "ankara",
+    "name": "KITA MU",
+    "slug": "kita-mu-ankara-a6d2fb",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14061810003",
+        "url": "https://www.openstreetmap.org/node/14061810003",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DguIzGkDFAR:kita-mu-ankara-a6d2fb",
+        "url": "https://www.instagram.com/p/DguIzGkDFAR/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "gece-acik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık & Deniz Ürünleri",
+      "Modern Mutfak"
+    ],
+    "summary": "Balık & Deniz Ürünleri ve modern mutfak. Öne çıkanlar: deniz lezzetleri.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "Dumlupınar Bulvarı No:274/7A-71, Mahall Ankara, Mustafa Kemal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.908003,
+      "lng": 32.753104
+    },
+    "priceLevel": 4,
+    "openingHours": "Mo-Su 12:00-01:00",
+    "score": 80,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=KITA%20MU%20Dumlup%C4%B1nar%20Bulvar%C4%B1%20No%3A274%2F7A-71%2C%20Mahall%20Ankara%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://www.instagram.com/kitamu.ankara/"
+    },
+    "highlights": {
+      "dishes": [
+        "Deniz lezzetleri"
+      ],
+      "why": "Mahall’de paylaşmalık deniz ürünleriyle özel akşam yemeği için.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DguIzGkDFAR/",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "afitap-muhur-sogutozu",
+    "city": "ankara",
+    "name": "Afitap Mühür Söğütözü",
+    "slug": "afitap-muhur-sogutozu",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:afitap-muhur-sogutozu",
+        "url": "https://www.openstreetmap.org/?mlat=39.90827&mlon=32.81267",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "mey:afitap-muhur-sogutozu",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "alkollu",
+      "grup-uygun",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane",
+      "Ocakbaşı",
+      "Meze"
+    ],
+    "summary": "Meyhane ve ocakbaşı. Öne çıkanlar: günlük mezeler, kebap.",
+    "district": "Yenimahalle",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "1444. Cadde No:7/F, Beştepe Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.90827,
+      "lng": 32.81267
+    },
+    "priceLevel": 4,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Afitap%20M%C3%BCh%C3%BCr%20S%C3%B6%C4%9F%C3%BCt%C3%B6z%C3%BC%201444.%20Cadde%20No%3A7%2FF%2C%20Be%C5%9Ftepe%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Günlük mezeler",
+        "Kebap"
+      ],
+      "why": "Meze sofrasıyla ocakbaşını aynı masada buluşturuyor.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-meyhaneleri",
+      "date": "2026-10-15"
+    }
+  },
+  {
+    "id": "degirmentepe-oltu-cag-kebap-sogutozu",
+    "city": "ankara",
+    "name": "Değirmentepe Oltu Cağ Kebap",
+    "slug": "degirmentepe-oltu-cag-kebap-sogutozu",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:degirmentepe-oltu-cag-kebap-sogutozu",
+        "url": "https://www.openstreetmap.org/?mlat=39.91204&mlon=32.80342",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "lez:degirmentepe-oltu-cag-kebap-sogutozu",
+        "url": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Cağ Kebabı",
+      "Kebap",
+      "Pide"
+    ],
+    "summary": "Cağ Kebabı ve kebap. Öne çıkanlar: cağ kebap, kıtırcık pide.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "Söğütözü Caddesi No:17/A, Söğütözü, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91204,
+      "lng": 32.80342
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=De%C4%9Firmentepe%20Oltu%20Ca%C4%9F%20Kebap%20S%C3%B6%C4%9F%C3%BCt%C3%B6z%C3%BC%20Caddesi%20No%3A17%2FA%2C%20S%C3%B6%C4%9F%C3%BCt%C3%B6z%C3%BC%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Cağ kebap",
+        "Kıtırcık pide"
+      ],
+      "why": "Söğütözü’nde cağ kebabını şişle isteyenlere.",
+      "sourceName": "Türkiye Gazetesi",
+      "sourceUrl": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+      "date": "2026-09-27"
+    }
+  },
+  {
+    "id": "jw-steakhouse-sogutozu",
+    "city": "ankara",
+    "name": "JW Steakhouse",
+    "slug": "jw-steakhouse-sogutozu",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:jw-steakhouse-sogutozu",
+        "url": "https://www.openstreetmap.org/?mlat=39.90477&mlon=32.80956",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "res:jw-steakhouse-sogutozu",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Steakhouse",
+      "Et",
+      "Otel Restoranı"
+    ],
+    "summary": "Steakhouse ve et. Öne çıkanlar: chateaubriand, tomahawk.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "Muhsin Yazıcıoğlu Caddesi No:1, JW Marriott, Söğütözü, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90477,
+      "lng": 32.80956
+    },
+    "priceLevel": 4,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=JW%20Steakhouse%20Muhsin%20Yaz%C4%B1c%C4%B1o%C4%9Flu%20Caddesi%20No%3A1%2C%20JW%20Marriott%2C%20S%C3%B6%C4%9F%C3%BCt%C3%B6z%C3%BC%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Chateaubriand",
+        "Tomahawk"
+      ],
+      "why": "İş yemeği ve kutlamalar için otel konforunda et.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "lemonde-via-flat-sogutozu",
+    "city": "ankara",
+    "name": "Lemonde Via Flat",
+    "slug": "lemonde-via-flat-sogutozu",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:lemonde-via-flat-sogutozu",
+        "url": "https://www.openstreetmap.org/?mlat=39.91671&mlon=32.80568",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "oka:lemonde-via-flat-sogutozu",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "bahce-teras"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Bahçeli Kafe",
+      "Kahvaltı"
+    ],
+    "summary": "Kahvaltı ve kahve. Öne çıkanlar: çift kişilik serpme kahvaltı, sucuklu acukalı tost, latte.",
+    "district": "Yenimahalle",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "Nergiz Sokak No:7/2, Via Flat, Beştepe Mahallesi, Yenimahalle/Ankara",
+    "geo": {
+      "lat": 39.91671,
+      "lng": 32.80568
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Lemonde%20Via%20Flat%20Nergiz%20Sokak%20No%3A7%2F2%2C%20Via%20Flat%2C%20Be%C5%9Ftepe%20Mahallesi%2C%20Yenimahalle%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Çift kişilik serpme kahvaltı",
+        "Sucuklu acukalı tost",
+        "Latte"
+      ],
+      "why": "Armada yakınında ferah bahçe; kahvaltı da uzun kahve buluşması da olur.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+      "date": "2026-11-18"
+    }
+  },
+  {
     "id": "paribu-cineverse-cepa",
     "city": "ankara",
     "name": "Paribu Cineverse Cepa",
@@ -135,7 +514,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -191,7 +570,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -224,6 +603,128 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.909745,32.775414"
+    }
+  },
+  {
+    "id": "rossa-butcha-sogutozu",
+    "city": "ankara",
+    "name": "Rossa Butcha",
+    "slug": "rossa-butcha-sogutozu",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:rossa-butcha-sogutozu",
+        "url": "https://www.openstreetmap.org/?mlat=39.90948&mlon=32.75517",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "isletme-profili",
+        "externalId": "rossabutcha:rossa-butcha-sogutozu",
+        "url": "https://www.instagram.com/rossabutcha/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Pizza"
+    ],
+    "summary": "İtalyan ve pizza. Öne çıkanlar: pizza, makarna, ızgara et.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "Dumlupınar Bulvarı No:266 B/10, Tepe Prime, Mustafa Kemal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90948,
+      "lng": 32.75517
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rossa%20Butcha%20Dumlup%C4%B1nar%20Bulvar%C4%B1%20No%3A266%20B%2F10%2C%20Tepe%20Prime%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/rossabutcha/"
+    },
+    "highlights": {
+      "dishes": [
+        "Pizza",
+        "Makarna",
+        "Izgara et"
+      ],
+      "why": "Tepe Prime’da pizza, makarna ve ızgara eti aynı masada birleştiren İtalyan.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/rossabutcha/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "sirali-kebap-sogutozu",
+    "city": "ankara",
+    "name": "Sıralı Kebap",
+    "slug": "sirali-kebap-sogutozu",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:sirali-kebap-sogutozu",
+        "url": "https://www.openstreetmap.org/?mlat=39.90948&mlon=32.75517",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "lez:sirali-kebap-sogutozu",
+        "url": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap"
+    ],
+    "summary": "Kebap. Öne çıkanlar: kebap.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "Dumlupınar Bulvarı No:266/82, Tepe Prime A Blok, Mustafa Kemal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90948,
+      "lng": 32.75517
+    },
+    "priceLevel": 4,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=S%C4%B1ral%C4%B1%20Kebap%20Dumlup%C4%B1nar%20Bulvar%C4%B1%20No%3A266%2F82%2C%20Tepe%20Prime%20A%20Blok%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kebap"
+      ],
+      "why": "Hem İncili 2027 seçkisinde hem Kültür Yolu’nun 60 Lezzet Noktası listesinde.",
+      "sourceName": "Türkiye Gazetesi",
+      "sourceUrl": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+      "date": "2026-09-27"
     }
   }
 ]

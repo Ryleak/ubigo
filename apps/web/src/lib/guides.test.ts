@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import rankings from '../../../../data/ankara/listeler.json';
+import { parseCuisineParam } from './cuisines';
 import type { EventItem } from './events';
 import {
   GUIDES,
@@ -17,6 +19,18 @@ describe('rehber sayfaları', () => {
     for (const g of GUIDES) {
       expect(Boolean(g.places) !== Boolean(g.events), g.slug).toBe(true);
       if (g.places) expect(getGuidePlaces(g).length, g.slug).toBeGreaterThan(0);
+    }
+  });
+
+  it('"en iyi" listesi dosyadaki sırayla ve eksiksiz görünür', () => {
+    for (const r of rankings) {
+      const guide = GUIDES.find((g) => g.slug === r.slug);
+      expect(guide && getGuidePlaces(guide).map((p) => p.id), r.slug).toEqual(r.places);
+      if (r.cuisine)
+        expect(
+          parseCuisineParam(r.cuisine, r.category === 'kahve' ? 'kahve' : 'yemek'),
+          r.slug,
+        ).toEqual([r.cuisine]);
     }
   });
 

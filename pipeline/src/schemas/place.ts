@@ -54,6 +54,18 @@ export const PlaceOfferSchema = z
   .refine((o) => o.priceMax === undefined || (o.price ?? Infinity) < o.priceMax, 'Geçersiz aralık');
 export type PlaceOffer = z.infer<typeof PlaceOfferSchema>;
 
+/** Öne çıkan lezzetler ve gitme nedeni. Kaynağı ve tarihi zorunludur; bir yıldan eskisi sitede görünmez. */
+export const PlaceHighlightsSchema = z.object({
+  /** Kaynak yemek adı vermiyorsa boş kalır. */
+  dishes: z.array(SafeTextSchema(60)).max(5),
+  why: SafeTextSchema(200),
+  sourceName: SafeTextSchema(60),
+  sourceUrl: SafeHttpsUrlSchema(),
+  /** Kaynağın yayım tarihi; işletme profilinde okunduğu gün. */
+  date: z.iso.date(),
+});
+export type PlaceHighlights = z.infer<typeof PlaceHighlightsSchema>;
+
 export const PlaceSchema = BaseEntitySchema.extend({
   kind: PlaceKindSchema,
   category: CategoryIdSchema,
@@ -72,6 +84,7 @@ export const PlaceSchema = BaseEntitySchema.extend({
   features: PlaceFeaturesSchema.default({}),
   links: PlaceLinksSchema,
   offers: z.array(PlaceOfferSchema).max(6).optional(),
+  highlights: PlaceHighlightsSchema.optional(),
 });
 
 export type Place = z.infer<typeof PlaceSchema>;

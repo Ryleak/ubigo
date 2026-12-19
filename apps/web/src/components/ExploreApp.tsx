@@ -1,22 +1,18 @@
-import type { ComponentType } from 'preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import BottomSheet from './BottomSheet';
 import { FilterChip, FilterRail } from './FilterControls';
+import LazyMap from './LazyMap';
 import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
 import Pagination from './Pagination';
-import type { PlacesMapProps } from './PlacesMap';
+import PlaceListCard from './PlaceListCard';
+import ViewToggle, { readViewParam, type ListView } from './ViewToggle';
 import type { ExplorePlace, NeighborhoodItem } from '../lib/data';
-import {
-  EMPTY_MANIFEST,
-  loadCatalogShard,
-  placeDetailHref,
-  selectShards,
-  type CatalogManifest,
-} from '../lib/place-catalog';
+import { EMPTY_MANIFEST, placeDetailHref, type CatalogManifest } from '../lib/place-catalog';
+import { usePlaceCatalog } from '../lib/use-place-catalog';
 import { BADGE_LABELS, CATEGORY_LABELS, MOOD_LABELS, formatPriceLevel } from '../lib/labels';
-import { formatFixMenuFrom } from '../lib/offers';
 import { readFavorites, toggleFavorite } from '../lib/favorites';
 import { formatDistance, type Geo } from '../lib/geo';
+import { resultToMapItem } from '../lib/map-items';
 import { clampPage, parsePageParam, totalPages } from '../lib/pagination';
 import { joinNeighborhoods, matchesNeighborhood, neighborhoodSlugs } from '../lib/semt';
 import {
@@ -48,14 +44,6 @@ const PAGE_SIZE = 12;
 /** Gece hayatı seçilince kategori sırasının altında görünen süzgeçler. */
 const NIGHT_TAGS = ['fix-menu', 'canli-muzik', 'dans'] as const;
 
-const BADGE_VARIANT_CLASS: Record<string, string> = {
-  accent: 'bg-[var(--color-accent-soft)] text-[var(--color-accent-ink)]',
-  gem: 'bg-[var(--color-gem-soft)] text-[var(--color-gem-ink)]',
-  new: 'bg-[var(--color-new-soft)] text-[var(--color-new-ink)]',
-  free: 'bg-[var(--color-free-soft)] text-[var(--color-free-ink)]',
-  neutral: 'bg-[var(--color-surface-alt)] text-[var(--color-muted)]',
-};
-
 export default function ExploreApp({
   places: featuredPlaces,
   neighborhoods,
@@ -63,25 +51,18 @@ export default function ExploreApp({
   city = 'ankara',
   catalogManifest = EMPTY_MANIFEST,
 }: ExploreAppProps) {
-  const neighborhoodMap = useMemo(
-    () => new Map(neighborhoods.map((n) => [n.slug, n])),
-    [neighborhoods],
-  );
-  const [catalogPlaces, setCatalogPlaces] = useState<ExplorePlace[]>([]);
-  const [loadedShards, setLoadedShards] = useState<ReadonlySet<string>>(() => new Set());
-  const [catalogStatus, setCatalogStatus] = useState<'idle' | 'loading' | 'error'>('idle');
-  const places = useMemo(() => {
-    if (catalogPlaces.length === 0) return featuredPlaces;
-    const seen = new Set(featuredPlaces.map((p) => p.slug));
-    const merged = [...featuredPlaces];
-    for (const p of catalogPlaces) {
-      if (!seen.has(p.slug)) {
-        seen.add(p.slug);
-        merged.push(p);
-      }
-    }
-    return merged;
-  }, [featuredPlaces, catalogPlaces]);
+  const [filters, setFilters] = useState<PlaceFilters>(DEFAULT_FILTERS);
+  const [hydrated, setHydrated] = useState(false);
+  const { places, status: catalogStatus } = usePlaceCatalog({
+    featured: featuredPlaces,
+    manifest: catalogManifest,
+    neighborhoods,
+    base,
+    city,
+    category: filters.category,
+    neighborhood: filters.neighborhood,
+    enabled: hydrated,
+  });
 
   const validNeighborhoods = useMemo(
     () => new Set(neighborhoods.map((n) => n.slug)),
@@ -115,8 +96,6 @@ export default function ExploreApp({
     return Object.keys(MOOD_LABELS).filter((tag) => (counts.get(tag) ?? 0) > 0);
   }, [places]);
 
-  const [filters, setFilters] = useState<PlaceFilters>(DEFAULT_FILTERS);
-  const [hydrated, setHydrated] = useState(false);
   const [now, setNow] = useState<Date>(() => new Date('2026-12-08T12:00:00+03:00'));
 
   const [gpsGeo, setGpsGeo] = useState<Geo | null>(null);
@@ -124,10 +103,7 @@ export default function ExploreApp({
   const [gpsMessage, setGpsMessage] = useState('');
 
   const [sheetOpen, setSheetOpen] = useState(false);
-  const [viewMode, setViewMode] = useState<'list' | 'map'>('list');
-  const [MapComponent, setMapComponent] = useState<ComponentType<PlacesMapProps> | null>(null);
-  const [mapLoading, setMapLoading] = useState(false);
-  const [mapError, setMapError] = useState('');
+  const [view, setView] = useState<ListView>('liste');
 
   const [favorites, setFavorites] = useState<string[]>([]);
   const [pickedSlug, setPickedSlug] = useState<string | null>(null);
@@ -146,6 +122,7 @@ export default function ExploreApp({
     );
     setFilters(parsed);
     setPage(parsePageParam(window.location.search));
+    setView(readViewParam(new URLSearchParams(window.location.search)));
     setHydrated(true);
 
     // Geri/ileri tuşu: sayfa ve filtreleri URL'den yeniden oku
@@ -176,62 +153,9 @@ export default function ExploreApp({
     }
   }, [allSubcategories, hydrated]);
 
-  // Katalog shard'larını etkin süzgece göre tembel yükle (kategori ve semt seçimi daraltır).
-  useEffect(() => {
-    if (!hydrated || catalogManifest.shards.length === 0) return;
-    const categoryOpt = filters.category !== 'tumu' ? { categories: [filters.category] } : {};
-    const picked = neighborhoodSlugs(filters.neighborhood);
-    const candidates =
-      picked.length === 0
-        ? selectShards(catalogManifest, categoryOpt)
-        : picked.flatMap((slug) =>
-            selectShards(catalogManifest, { ...categoryOpt, neighborhood: slug }),
-          );
-    const wanted = [...new Map(candidates.map((s) => [s.file, s])).values()].filter(
-      (s) => !loadedShards.has(s.file),
-    );
-    if (wanted.length === 0) return;
-    let cancelled = false;
-    setCatalogStatus('loading');
-    const load = () =>
-      Promise.all(
-        wanted.map((s) =>
-          loadCatalogShard(base, city, s, catalogManifest.version, neighborhoodMap),
-        ),
-      )
-        .then((lists) => {
-          if (cancelled) return;
-          setCatalogPlaces((prev) => {
-            const next = [...prev];
-            for (const list of lists) next.push(...list);
-            return next;
-          });
-          setLoadedShards((prev) => {
-            const next = new Set(prev);
-            for (const s of wanted) next.add(s.file);
-            return next;
-          });
-          setCatalogStatus('idle');
-        })
-        .catch(() => {
-          if (!cancelled) setCatalogStatus('error');
-        });
-    // İlk boyamayı bekletmemek için boşta kalınca başlat.
-    const w = window as Window & {
-      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
-    };
-    if (typeof w.requestIdleCallback === 'function') {
-      w.requestIdleCallback(() => void load(), { timeout: 1200 });
-    } else {
-      window.setTimeout(() => void load(), 50);
-    }
-    return () => {
-      cancelled = true;
-    };
-  }, [hydrated, filters.category, filters.neighborhood, catalogManifest, loadedShards]);
-
   function buildUrl(nextFilters: PlaceFilters, nextPage: number): string {
     const params = filtersToSearchParams(nextFilters);
+    if (view === 'harita') params.set('gorunum', 'harita');
     if (nextPage > 1) params.set('s', String(nextPage));
     const qs = params.toString();
     return qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
@@ -243,7 +167,7 @@ export default function ExploreApp({
     if (nextUrl !== `${window.location.pathname}${window.location.search}`) {
       window.history.replaceState(null, '', nextUrl);
     }
-  }, [filters, page, hydrated]);
+  }, [filters, page, view, hydrated]);
 
   const refLocation = useMemo(
     () => resolveReferenceLocation(filters.neighborhood, gpsGeo, neighborhoods),
@@ -256,6 +180,11 @@ export default function ExploreApp({
   const results = useMemo(
     () => filterAndSortPlaces(places, filters, refLocation, now),
     [places, filters, refLocation, now],
+  );
+
+  const mapItems = useMemo(
+    () => (view === 'harita' ? results.map((r) => resultToMapItem(r, base, city)) : []),
+    [view, results, base, city],
   );
 
   // Contextual subcategories based on active category & neighborhood
@@ -360,24 +289,6 @@ export default function ExploreApp({
     }, 20);
   }
 
-  function handleSwitchToMap() {
-    setViewMode('map');
-    if (!MapComponent && !mapLoading) {
-      setMapLoading(true);
-      setMapError('');
-      import('./PlacesMap')
-        .then((mod) => {
-          setMapComponent(() => mod.default);
-        })
-        .catch(() => {
-          setMapError('Harita yüklenemedi. Liste görünümünü kullanabilirsiniz.');
-        })
-        .finally(() => {
-          setMapLoading(false);
-        });
-    }
-  }
-
   function handleToggleFav(slug: string) {
     setFavorites(toggleFavorite(slug));
   }
@@ -461,7 +372,6 @@ export default function ExploreApp({
   const pageStart = (currentPage - 1) * PAGE_SIZE;
   const visibleResults = results.slice(pageStart, pageStart + PAGE_SIZE);
 
-  const chipActive = 'bg-[var(--color-ink)] text-[var(--color-canvas)]';
   const toolBtn =
     'inline-flex h-10 items-center gap-1.5 rounded-full border px-4 text-sm font-medium transition-colors';
   const toolIdle =
@@ -678,36 +588,7 @@ export default function ExploreApp({
             <span class="hidden sm:inline">Bana seç</span>
           </button>
 
-          <div
-            role="group"
-            aria-label="Görünüm seçimi"
-            class="inline-flex h-10 rounded-full border border-[var(--color-border)] p-0.5"
-          >
-            <button
-              type="button"
-              aria-pressed={viewMode === 'list'}
-              onClick={() => setViewMode('list')}
-              class={`rounded-full px-3.5 text-sm font-medium ${
-                viewMode === 'list'
-                  ? chipActive
-                  : 'text-[var(--color-muted)] hover:text-[var(--color-ink)]'
-              }`}
-            >
-              Liste
-            </button>
-            <button
-              type="button"
-              aria-pressed={viewMode === 'map'}
-              onClick={handleSwitchToMap}
-              class={`rounded-full px-3.5 text-sm font-medium ${
-                viewMode === 'map'
-                  ? chipActive
-                  : 'text-[var(--color-muted)] hover:text-[var(--color-ink)]'
-              }`}
-            >
-              Harita
-            </button>
-          </div>
+          <ViewToggle view={view} onChange={setView} />
         </div>
       </section>
 
@@ -785,29 +666,14 @@ export default function ExploreApp({
       )}
 
       {/* Liste ya da harita */}
-      {viewMode === 'map' ? (
-        <div>
-          {mapLoading && (
-            <div class="rounded-2xl border border-[var(--color-border)] p-10 text-center text-sm text-[var(--color-muted)]">
-              Harita yükleniyor...
-            </div>
-          )}
-          {mapError && (
-            <div class="rounded-2xl border border-[var(--color-border)] p-6 text-sm text-[var(--color-ink)]">
-              {mapError}
-            </div>
-          )}
-          {MapComponent && (
-            <MapComponent
-              results={results}
-              refLocation={refLocation}
-              maxDistanceKm={filters.maxDistanceKm}
-              favorites={favorites}
-              onToggleFavorite={handleToggleFav}
-              base={base}
-            />
-          )}
-        </div>
+      {view === 'harita' ? (
+        <LazyMap
+          items={mapItems}
+          refLocation={refLocation}
+          maxDistanceKm={filters.maxDistanceKm}
+          favorites={favorites}
+          onToggleFavorite={handleToggleFav}
+        />
       ) : results.length === 0 ? (
         <div class="py-16 text-center">
           <h2 class="text-lg font-semibold text-[var(--color-ink)]">Sonuç bulunamadı</h2>
@@ -825,93 +691,16 @@ export default function ExploreApp({
       ) : (
         <div ref={listTopRef} class="scroll-mt-24 space-y-8">
           <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {visibleResults.map(({ place, distanceKm, openStatus, isNew }) => {
-              const isFav = favorites.includes(place.slug);
-              const detailUrl = placeDetailHref(base, city, place);
-              const gem = place.badges.includes('gizli-cevher');
-
-              return (
-                <li
-                  key={place.slug}
-                  class="group relative flex flex-col rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 transition-colors hover:border-[var(--color-muted)]"
-                >
-                  <div class="flex items-start justify-between gap-3">
-                    <div class="min-w-0">
-                      <p class="truncate text-xs text-[var(--color-muted)]">
-                        {CATEGORY_LABELS[place.category] ?? place.category} ·{' '}
-                        {place.neighborhoodLabel}
-                      </p>
-                      <h3 class="mt-1 text-base leading-snug font-semibold text-[var(--color-ink)]">
-                        <a href={detailUrl} class="after:absolute after:inset-0 after:rounded-2xl">
-                          {place.name}
-                        </a>
-                      </h3>
-                    </div>
-                    <button
-                      type="button"
-                      aria-pressed={isFav}
-                      aria-label={
-                        isFav ? `Favoride: ${place.name} (çıkar)` : `Kaydet: ${place.name}`
-                      }
-                      onClick={() => handleToggleFav(place.slug)}
-                      class={`relative z-10 -mt-1 -mr-1 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-colors hover:bg-[var(--color-surface-alt)] ${
-                        isFav ? 'text-[var(--color-accent)]' : 'text-[var(--color-muted)]'
-                      }`}
-                    >
-                      <svg
-                        aria-hidden="true"
-                        viewBox="0 0 20 20"
-                        class="h-5 w-5"
-                        fill={isFav ? 'currentColor' : 'none'}
-                        stroke="currentColor"
-                        stroke-width="1.6"
-                      >
-                        <path
-                          d="M10 17s-6.5-3.9-6.5-8.6A3.6 3.6 0 0 1 10 6.1a3.6 3.6 0 0 1 6.5 2.3C16.5 13.1 10 17 10 17Z"
-                          stroke-linejoin="round"
-                        />
-                      </svg>
-                    </button>
-                  </div>
-
-                  <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-[var(--color-muted)]">
-                    {place.summary}
-                  </p>
-
-                  <div class="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 pt-4 text-xs text-[var(--color-muted)]">
-                    <span class="font-medium text-[var(--color-ink)]">
-                      {formatDistance(distanceKm)}
-                    </span>
-                    <span>
-                      {place.fixMenuFrom === undefined
-                        ? formatPriceLevel(place.priceLevel)
-                        : formatFixMenuFrom(place.fixMenuFrom)}
-                    </span>
-                    {openStatus.status !== 'unknown' && (
-                      <span
-                        class={
-                          openStatus.status === 'open'
-                            ? 'font-medium text-[var(--color-free-ink)]'
-                            : ''
-                        }
-                      >
-                        {openStatus.label}
-                      </span>
-                    )}
-                    {(isNew || place.badges.includes('yeni')) && (
-                      <span class={`rounded px-1.5 py-0.5 font-medium ${BADGE_VARIANT_CLASS.new}`}>
-                        Yeni
-                      </span>
-                    )}
-                    {gem && (
-                      <span class={`rounded px-1.5 py-0.5 font-medium ${BADGE_VARIANT_CLASS.gem}`}>
-                        {BADGE_LABELS['gizli-cevher']?.label ?? 'Gizli cevher'}
-                      </span>
-                    )}
-                  </div>
-                </li>
-              );
-            })}
+            {visibleResults.map((result) => (
+              <PlaceListCard
+                key={result.place.slug}
+                result={result}
+                isFavorite={favorites.includes(result.place.slug)}
+                onToggleFavorite={handleToggleFav}
+                base={base}
+                city={city}
+              />
+            ))}
           </ul>
 
           <div class="space-y-2">

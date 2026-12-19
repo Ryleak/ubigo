@@ -32,7 +32,9 @@ const weekend = timed.find(
   (e) => uniqueName(e) && [0, 6].includes(new Date(`${dayOf(e.startsAt)}T12:00:00Z`).getUTCDay()),
 );
 const multiSession = timed.find((e) => uniqueName(e) && e.sessions.length > 2);
-const atCso = timed.find((e) => e.venue.placeId === 'cso-ada-ankara');
+const atCso = timed.find(
+  (e) => e.venue.placeId === 'cso-ada-ankara' && Date.parse(e.startsAt) > Date.now(),
+);
 
 function attachPageGuards(page: Page) {
   const consoleErrors: string[] = [];

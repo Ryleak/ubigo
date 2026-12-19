@@ -3,11 +3,14 @@ import type { DaytripItem, DaytripSeason } from '../lib/data';
 import { SEASON_LABELS } from '../lib/labels';
 import { buildDirectionsLinks } from '../lib/geo';
 import { LIST_PAGE_SIZE, usePagination } from '../lib/use-pagination';
+import { daytripToMapItem } from '../lib/map-items';
 import { matchesQuery } from '../lib/search';
 import { isSafeHttpsUrl } from '../lib/site';
 import { FilterChip, FilterPanel, FilterRail, FilterSelect, ResultBar } from './FilterControls';
+import LazyMap from './LazyMap';
 import Pagination from './Pagination';
 import SearchField from './SearchField';
+import ViewToggle, { readViewParam, type ListView } from './ViewToggle';
 import {
   CAMP_DOG_LABELS,
   CAMP_FEE_LABELS,
@@ -58,6 +61,7 @@ export default function DaytripsFilterApp({
   const [filter, setFilter] = useState<DaytripFilterState>(DEFAULT_DAYTRIP_FILTER);
   const [sortBy, setSortBy] = useState<DaytripSort>('distance');
   const [query, setQuery] = useState('');
+  const [view, setView] = useState<ListView>('liste');
   const [hydrated, setHydrated] = useState(false);
 
   const update = (patch: Partial<DaytripFilterState>) => setFilter((f) => ({ ...f, ...patch }));
@@ -77,6 +81,7 @@ export default function DaytripsFilterApp({
         .replace(/[<>]/g, '')
         .slice(0, 80),
     );
+    setView(readViewParam(new URLSearchParams(window.location.search)));
     setHydrated(true);
   }, []);
 
@@ -111,11 +116,14 @@ export default function DaytripsFilterApp({
     if (!hydrated) return;
     const params = new URLSearchParams(buildDaytripQuery(filter, sortBy));
     if (query.trim()) params.set('q', query.trim());
+    if (view === 'harita') params.set('gorunum', 'harita');
     if (rawPage > 1) params.set('s', String(rawPage));
     const qs = params.toString();
     const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
     window.history.replaceState(null, '', nextUrl);
-  }, [filter, sortBy, query, rawPage, hydrated]);
+  }, [filter, sortBy, query, view, rawPage, hydrated]);
+
+  const mapItems = useMemo(() => filtered.map(daytripToMapItem), [filtered]);
 
   useEffect(() => {
     if (!hydrated || !hashSlug.current) return;
@@ -246,7 +254,9 @@ export default function DaytripsFilterApp({
           noun={isCamp ? 'kamp yeri' : 'kaçamak'}
           hasFilter={hasFilter}
           onReset={resetFilters}
-        />
+        >
+          <ViewToggle view={view} onChange={setView} />
+        </ResultBar>
 
         {isCamp && (
           <p class="text-xs leading-relaxed text-[var(--color-muted)]">
@@ -270,6 +280,8 @@ export default function DaytripsFilterApp({
             Tüm Kaçamakları Göster
           </button>
         </div>
+      ) : view === 'harita' ? (
+        <LazyMap items={mapItems} />
       ) : (
         <div ref={topRef} class="scroll-mt-24 space-y-8">
           <div class="grid grid-cols-1 gap-5 md:grid-cols-2">

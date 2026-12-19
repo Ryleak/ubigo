@@ -32,6 +32,8 @@ En düşük riskli, en istikrarlı ve ücretsiz ana veri omurgası.
 | **Başka Sinema** (`baskasinema.com`) | Bağımsız/sanat filmleri (Büyülü Fener vb.) | `robots: Allow /`, `sitemap.xml`, **JSON-LD var** (200) | JSON-LD + HTML | Günlük |
 | **Institut français** (`ifturquie.org`) | Ankara Fransız Kültür sinema, sergi, söyleşi | `robots` yalnız WooCommerce/`wp-admin` yollarını yasaklar. Eski `/tr/etkinlikler/` başka sayfaya yönleniyor; `/ankara/` güncel etkinliklere bağlantı verir, tarih ve mekân `/etkinlik/{slug}/` sayfasında (2026-12-09) | HTML (`htmlLayout: 'ifturquie'`) | Günde 2 |
 | **Erimtan Arkeoloji ve Sanat Müzesi** (`erimtanmuseum.org`) | Atölye, Salı konserleri, konferans, süreli sergi | `robots.txt` yok (404). `/tr/takvim` `<time datetime>` + başlık listesi; `/tr/sureli-sergiler` tarih aralığı (2026-12-09) | HTML (`erimtan`, `erimtan-sergi`) | Günlük |
+| **UNITE Ortak Mekan** (`uniteankara.com`) | Atölye, söyleşi, sergi, market | `robots` yalnız yönetim/sepet yollarını kapatıyor, ayrı kullanım koşulu sayfası bulunamadı. `/program/?bx-ay=YYYY-MM` ay takvimi: gün, ad, saat; fiyat ve tür `ItemList` JSON-LD'den (2026-12-16) | HTML (`uniteankara`): bu ay + sonraki 3 ay; açıklama ve görsel alınmaz, saati yazılmayan güne seans üretilmez | Günlük |
+| **Ankara Kış Festivali** (`ankarakisfestivali.com`) | Yılda bir, aralık | `robots: Allow /`; kullanıcı sözleşmesi metin/görsel kopyalamayı yasaklıyor, otomatik okuma yasağı yazmıyor (2026-12-16) | `Festival` JSON-LD (`ankarakisfestivali`): yalnız ad, tarih, yer + bağlantı | Günlük |
 | **Goethe-Institut Ankara** (`goethe.de/ins/tr/tr/sta/ank`) | Film, konser, söyleşi | Etkinlik ve şube sayfaları collector UA'sına **403** dönüyor (2026-12-09) | Collector yok | — |
 | **Instituto Cervantes Ankara** | Kurs ağırlıklı; ara sıra kültür etkinliği | Ankara, İstanbul merkezine bağlı bir uzantı (Başkent Üni.); `cervantes.org/tr/ankara` 404, `ankara.cervantes.es` DNS'te yok, Ankara'ya özel herkese açık ajanda yok (2026-12-09) | Collector yok | — |
 | **İtalyan Kültür Merkezi (IIC Ankara)** | Film haftası, konser, söyleşi | `iicankara.esteri.it` DNS'te çözülmüyor; Büyükelçilik etkinlikleri yalnız PDF broşürde (2026-12-09) | Collector yok | — |
@@ -68,7 +70,7 @@ Teknik olarak temiz (`HTTP 200`, çoğu **Schema.org JSON-LD** yayınlıyor ve `
 | **Biletino** (`biletino.com`) | Bağımsız konser, atölye, parti | `robots`: yalnız hesap/arama yolları yasak; Ankara şehir sayfası 200 ama JSON-LD/SSR verisi yok | Collector yok (ayrıştırılabilir yapı yok); kürasyon + direkt link |
 | **etkinlik.io** (`etkinlik.io`) | Şehir etkinlik toplayıcısı | `robots: Allow /` (bilet yönlendirme yolları yasak); veriyi başka biletçilerden derliyor | Collector yok: birincil kaynak değil, ikincil toplayıcı; kaynak biletçiler tercih edilir |
 
-**Sosyal medya keşif notu (2026-12-09):** Instagram'dan veri alınmaz; en fazla ad öğrenilir, bilgi biletçinin/mekânın kendi sayfasından ya da OSM'den doğrulanır. Ankara kulüp gecelerinin önemli bir kısmı yukarıdaki BUGECE'de listeleniyor; Bubilet `/ankara` sayfası collector UA'sıyla 200 dönüyor ve RSC listesinden okunuyor; Biletinial şehir sayfası 404, mekân sayfaları JSON-LD veriyor ancak `startDate` değerleri seans saatiyle tutarsız (ör. 23:00) olduğundan collector'a alınmadı.
+**Sosyal medya keşif notu (2026-12-09):** Instagram ve TikTok elle gezilir, ad ve liste fikri alınır (ADR 0008); bilgi biletçinin/mekânın kendi sayfasından ya da OSM'den doğrulanır. Ankara kulüp gecelerinin önemli bir kısmı yukarıdaki BUGECE'de listeleniyor; Bubilet `/ankara` sayfası collector UA'sıyla 200 dönüyor ve RSC listesinden okunuyor; Biletinial şehir sayfası 404, mekân sayfaları JSON-LD veriyor ancak `startDate` değerleri seans saatiyle tutarsız (ör. 23:00) olduğundan collector'a alınmadı.
 
 ---
 
@@ -78,10 +80,11 @@ Bu sitelerden **asla** otomatik kazıma yapılmaz. Kullanıcıya fayda sağlayan
 
 | Kaynak | Neden Kazıma Yok? | Ubigo'da Nasıl Kullanılır? |
 |---|---|---|
+| **Event312** (`event312.com`) | Kullanım şartları madde 5 bot ve kazıyıcıyı yasaklıyor (2026-12-16); robots.txt açık olsa da collector yazılmaz | Otomatik çekim yok, elle bakılır |
 | **Biletix** (`biletix.com`) | Ticketmaster/Biletix ToS otomatik kazımayı kısıtlar (JSON-LD olsa da hukuki risk yüksek) | Affiliate/resmi feed onayı yoksa **direkt Ankara etkinlik sayfasına link** |
 | **Passo** (`passo.com.tr`) | Sıkı ToS (spor/konser biletleme) | Resmi iş birliği yoksa **direkt link** |
 | **Google Maps / Google Travel** | ToS: veri/puan/yorum kalıcı saklama & kazıma kesin yasak | Her mekan/rota kartında **"Google'da Gör"** ve **"Yol Tarifi"** linki |
-| **Instagram / TikTok** | ToS kesin yasak + anti-bot | Kazıma YOK. Gizli cevherler **kullanıcı öneri kuyruğu (Issue Forms) + editör seçimi** ile |
+| **Instagram / TikTok** | ToS kesin yasak + anti-bot | Otomatik toplama YOK. Elle gezilip ad ve liste fikri alınır ([ADR 0008](adr/0008-sosyal-medyadan-elle-kesif.md)); ayrıca **kullanıcı önerisi + editör seçimi** |
 | **Tripadvisor / Yelp / Zomato** | Yorum/puan kazıma ToS yasak (Zomato TR aktif değil) | Kullanılmaz / isteğe bağlı dış link |
 | **Yemeksepeti / GetirYemek** | Paket servis odaklı + sıkı ToS/anti-bot | Kapsam dışı (Ubigo dışarı çıkma/mekan keşfi odaklı) |
 | **Meetup** | Resmi API ücretli (Pro) | Topluluk etkinlikleri için manuel kürasyon / dış link |

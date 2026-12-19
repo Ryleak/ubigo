@@ -1,5 +1,273 @@
 [
   {
+    "id": "pizza-sapore-cigdem",
+    "city": "ankara",
+    "name": "Pizza Sapore",
+    "slug": "pizza-sapore-cigdem",
+    "sources": [
+      {
+        "source": "oggusto",
+        "externalId": "pizza-sapore",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T20:28:38Z",
+    "lastSeen": "2026-12-15T20:28:38Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza"
+    ],
+    "summary": "Çiğdem’de butik pizzacı.",
+    "district": "Çankaya",
+    "neighborhood": "yuzuncuyil",
+    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
+    "address": "Çiğdem, 1551. Cadde No:3/15, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88278,
+      "lng": 32.79946
+    },
+    "priceLevel": 2,
+    "score": 86,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Pizza%20Sapore%20%C3%87i%C4%9Fdem%2C%201551.%20Cadde%20No%3A3%2F15%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Robespierre pizza"
+      ],
+      "why": "Çiğdem’de kendine özgü pizzalarıyla öne çıkıyor.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "dostlar-manti-cigdem",
+    "city": "ankara",
+    "name": "Dostlar Mantı ve Gözleme",
+    "slug": "dostlar-manti-cigdem",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "dostlarmanti1996",
+        "url": "https://www.instagram.com/dostlarmanti1996/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DE2bC7wu36E:dostlar-manti-cigdem",
+        "url": "https://www.instagram.com/p/DE2bC7wu36E/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DFfmiZCoVu7:dostlar-manti-cigdem",
+        "url": "https://www.instagram.com/p/DFfmiZCoVu7/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:dostlar-manti-cigdem",
+        "url": "https://www.openstreetmap.org/?mlat=39.88278&mlon=32.79946",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "ekonomik",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Mantı",
+      "Gözleme"
+    ],
+    "summary": "1996’dan beri Çiğdem’de el açması mantı ve gözleme.",
+    "district": "Çankaya",
+    "neighborhood": "yuzuncuyil",
+    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
+    "address": "1551. Cadde, Seğmenler İş Merkezi No:3/22, Çiğdem Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88278,
+      "lng": 32.79946
+    },
+    "priceLevel": 2,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Dostlar%20Mant%C4%B1%20ve%20G%C3%B6zleme%201551.%20Cadde%2C%20Se%C4%9Fmenler%20%C4%B0%C5%9F%20Merkezi%20No%3A3%2F22%2C%20%C3%87i%C4%9Fdem%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/dostlarmanti1996/"
+    },
+    "highlights": {
+      "dishes": [
+        "Mantı",
+        "Etli yaprak sarma",
+        "Gözleme"
+      ],
+      "why": "Ailece gidince herkes ayrı tabak seçebiliyor.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-manticilari/",
+      "date": "2026-11-26"
+    }
+  },
+  {
+    "id": "kavas-usta-isci-bloklari",
+    "city": "ankara",
+    "name": "Kavas Usta",
+    "slug": "kavas-usta-isci-bloklari",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "kavasusta",
+        "url": "https://www.instagram.com/kavasusta/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DJ1c544smOo:kavas-usta-isci-bloklari",
+        "url": "https://www.instagram.com/p/DJ1c544smOo/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:kavas-usta-isci-bloklari",
+        "url": "https://www.openstreetmap.org/?mlat=39.89752&mlon=32.79981",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner",
+      "Pide",
+      "Kebap"
+    ],
+    "summary": "İşçi Blokları’nda Ankara döneri, pide ve lahmacun; haftanın her günü açık.",
+    "district": "Çankaya",
+    "neighborhood": "yuzuncuyil",
+    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
+    "address": "1526. Sokak No:6/B, İşçi Blokları, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89752,
+      "lng": 32.79981
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kavas%20Usta%201526.%20Sokak%20No%3A6%2FB%2C%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/kavasusta/"
+    },
+    "highlights": {
+      "dishes": [
+        "Ankara döneri",
+        "Kıymalı pide",
+        "Lahmacun"
+      ],
+      "why": "Mahalle arasında döneriyle övülen, haftanın her günü açık adres.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DaTAnEmKQtm/",
+      "date": "2026-07-02"
+    }
+  },
+  {
+    "id": "sarimsak-izgara-durum-restaurant-d4b258",
+    "city": "ankara",
+    "name": "Sarımsak Izgara Dürüm Restaurant",
+    "slug": "sarimsak-izgara-durum-restaurant-d4b258",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13946188235",
+        "url": "https://www.openstreetmap.org/node/13946188235",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Db8iSlvMkES:sarimsak-izgara-durum-restaurant-d4b258",
+        "url": "https://www.instagram.com/p/Db8iSlvMkES/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Dürüm",
+      "Izgara"
+    ],
+    "summary": "100. Yıl tarafında ızgara ve dürüm.",
+    "district": "Çankaya",
+    "neighborhood": "yuzuncuyil",
+    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
+    "address": "Yüzüncüyıl / Balgat Güneyi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.867389,
+      "lng": 32.821562
+    },
+    "priceLevel": 2,
+    "score": 82,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.867389,32.821562"
+    },
+    "highlights": {
+      "dishes": [
+        "Izgara dürüm"
+      ],
+      "why": "İki ayrı reklamsız “20 mekân” listesinde yer alan dürümcü.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgxfXwOtjvs/",
+      "date": "2026-12-10"
+    }
+  },
+  {
     "id": "baklavaci-hacibaba-yuzuncuyil",
     "city": "ankara",
     "name": "Baklavacı Hacıbaba",
@@ -32,7 +300,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -51,13 +319,13 @@
     "district": "Çankaya",
     "neighborhood": "yuzuncuyil",
     "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
-    "address": "Şehit Fehmi Alemdar Yaya Üst Geçidi, İşçi Blokları Mahallesi, Çankaya/Ankara",
+    "address": "Mevlana Bulvarı No:176/A, İşçi Blokları Mahallesi, Çankaya/Ankara",
     "geo": {
       "lat": 39.89252,
       "lng": 32.8123
     },
     "priceLevel": 3,
-    "score": 91,
+    "score": 78,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -65,7 +333,16 @@
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Baklavac%C4%B1%20Hac%C4%B1baba%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%20Mahallesi%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Baklavac%C4%B1%20Hac%C4%B1baba%20Mevlana%20Bulvar%C4%B1%20No%3A176%2FA%2C%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Fıstıklı baklava"
+      ],
+      "why": "İncili 2027 lezzet noktaları arasında; Ankara’da fıstıklı baklavanın en bilinen adresi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/en-iyi-baklavacilar/",
+      "date": "2026-11-24"
     }
   }
 ]

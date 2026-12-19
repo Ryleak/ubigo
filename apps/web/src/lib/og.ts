@@ -138,6 +138,14 @@ function buildCityOgEntries(bundle: CityBundle): OgCardSpec[] {
       footerMeta: `${places.length} Mekan & Aktivite`,
     },
     {
+      slug: buildCityOgSlug(citySlug, 'yemek'),
+      cityName,
+      badge: 'Yemek',
+      title: `${cityName}’da ne yenir, nerede yenir?`,
+      subtitle: 'Semte, konumuna ya da haritada seçtiğin noktaya göre yemek yerleri.',
+      footerMeta: `${places.filter((p) => p.category === 'yemek').length} Seçme Yer`,
+    },
+    {
       slug: buildCityOgSlug(citySlug, 'etkinlik'),
       cityName,
       badge: 'Etkinlik Takvimi',

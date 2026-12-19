@@ -1,8 +1,8 @@
 {
-  "version": "1a1g9eq",
-  "generatedAt": "2026-12-18T09:01:18.601Z",
-  "total": 5049,
-  "featuredTotal": 341,
+  "version": "1vyraos",
+  "generatedAt": "2026-12-19T11:48:36.651Z",
+  "total": 5370,
+  "featuredTotal": 730,
   "shards": [
     {
       "file": "aktivite-1.json",
@@ -64,7 +64,7 @@
     {
       "file": "gece-hayati-1.json",
       "category": "gece-hayati",
-      "count": 95,
+      "count": 93,
       "neighborhoods": [
         "ayranci",
         "tunali-kavaklidere",
@@ -87,7 +87,7 @@
         "kecioren",
         "eryaman"
       ],
-      "gzipBytes": 5048
+      "gzipBytes": 4976
     },
     {
       "file": "gezilecek-1.json",
@@ -167,7 +167,7 @@
     {
       "file": "kahve-1.json",
       "category": "kahve",
-      "count": 765,
+      "count": 741,
       "neighborhoods": [
         "ayranci",
         "tunali-kavaklidere",
@@ -218,7 +218,7 @@
         "polatli",
         "haymana"
       ],
-      "gzipBytes": 33322
+      "gzipBytes": 32263
     },
     {
       "file": "sinema-1.json",
@@ -234,7 +234,7 @@
     {
       "file": "yemek-1.json",
       "category": "yemek",
-      "count": 1399,
+      "count": 1496,
       "neighborhoods": [
         "ayranci",
         "tunali-kavaklidere",
@@ -273,16 +273,16 @@
         "mamak",
         "yenimahalle",
         "demetevler",
-        "ostim"
+        "ostim",
+        "eryaman"
       ],
-      "gzipBytes": 61052
+      "gzipBytes": 64660
     },
     {
       "file": "yemek-2.json",
       "category": "yemek",
-      "count": 409,
+      "count": 270,
       "neighborhoods": [
-        "eryaman",
         "elvankent",
         "baglica",
         "sincan",
@@ -299,65 +299,65 @@
         "serefli-kochisar",
         "camlidere"
       ],
-      "gzipBytes": 17201
+      "gzipBytes": 11844
     }
   ],
   "countsByCategory": {
-    "gezilecek": 1797,
-    "gece-hayati": 167,
+    "gezilecek": 1799,
     "etkinlik": 2,
-    "yemek": 1962,
-    "kahve": 827,
+    "gece-hayati": 167,
+    "yemek": 2282,
     "sinema": 29,
-    "aktivite": 265
+    "aktivite": 265,
+    "kahve": 826
   },
   "countsByNeighborhood": {
-    "bahcelievler": 170,
-    "ulus": 99,
-    "kizilay": 188,
-    "dikmen": 83,
-    "golbasi": 185,
-    "cebeci": 97,
-    "balgat": 61,
-    "ayranci": 122,
-    "incek": 52,
-    "cankaya-yildiz": 126,
-    "tunali-kavaklidere": 109,
-    "gop-filistin": 94,
-    "sihhiye": 32,
-    "tunus-bestekar": 83,
-    "yasamkent": 182,
-    "batikent": 181,
-    "anittepe": 88,
-    "maltepe": 47,
-    "eryaman": 306,
-    "ostim": 76,
-    "emek": 28,
+    "bahcelievler": 185,
+    "ulus": 113,
+    "tunus-bestekar": 89,
+    "maltepe": 50,
+    "kizilay": 221,
+    "tunali-kavaklidere": 132,
+    "hamamonu": 74,
+    "ayranci": 135,
+    "emek": 39,
+    "gop-filistin": 103,
+    "mamak": 76,
+    "incek": 61,
+    "golbasi": 189,
+    "dikmen": 90,
+    "cayyolu-umitkoy": 146,
+    "anittepe": 93,
+    "balgat": 71,
     "etimesgut": 142,
-    "yenimahalle": 205,
-    "mamak": 71,
-    "hamamonu": 73,
-    "sincan": 162,
-    "yuzuncuyil": 113,
-    "cayyolu-umitkoy": 123,
-    "demetevler": 142,
-    "beysukent": 31,
-    "elvankent": 233,
-    "konutkent": 74,
-    "sogutozu": 57,
-    "bilkent": 82,
-    "odtu": 120,
-    "oran": 104,
-    "cukurambar": 34,
-    "siteler": 80,
+    "oran": 107,
+    "sogutozu": 64,
+    "konutkent": 77,
+    "cankaya-yildiz": 143,
+    "bilkent": 84,
+    "beysukent": 38,
+    "yuzuncuyil": 116,
+    "yasamkent": 188,
+    "kecioren": 211,
+    "ostim": 79,
+    "cukurambar": 48,
+    "etlik": 105,
+    "aydinlikevler": 58,
+    "cebeci": 101,
+    "yenimahalle": 214,
+    "batikent": 192,
+    "sihhiye": 33,
+    "elvankent": 235,
+    "siteler": 82,
+    "eryaman": 314,
+    "sincan": 165,
     "polatli": 53,
-    "aydinlikevler": 56,
+    "odtu": 121,
     "akyurt": 32,
-    "etlik": 95,
-    "baglica": 119,
-    "kecioren": 207,
+    "baglica": 123,
+    "pursaklar": 74,
+    "demetevler": 143,
     "kahramankazan": 27,
-    "pursaklar": 71,
     "nallihan": 19,
     "gudul": 9,
     "beypazari": 18,

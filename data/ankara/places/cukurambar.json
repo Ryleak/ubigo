@@ -1,50 +1,219 @@
 [
   {
-    "id": "ozikizler-kunefe-cukurambar",
+    "id": "et-i-ala-cukurambar",
     "city": "ankara",
-    "name": "Özikizler Künefe",
-    "slug": "ozikizler-kunefe-cukurambar",
+    "name": "Et-i Âlâ",
+    "slug": "et-i-ala-cukurambar",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "y-katmer#ozikizler-kunefe-cukurambar",
-        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
+        "source": "isletme-profili",
+        "externalId": "eti.ala",
+        "url": "https://www.instagram.com/eti.ala/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Db8iSlvMkES:et-i-ala-cukurambar",
+        "url": "https://www.instagram.com/p/Db8iSlvMkES/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DFfmiZCoVu7:et-i-ala-cukurambar",
+        "url": "https://www.instagram.com/p/DFfmiZCoVu7/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:et-i-ala-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90981&mlon=32.8079",
+        "fetchedAt": "2026-12-16T09:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
+      "misafir-icin",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Steakhouse",
+      "Et"
+    ],
+    "summary": "Çukurambar’da et ağırlıklı steakhouse.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1443. Cadde No:51/B, Kızılırmak Mahallesi, Çukurambar, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90981,
+      "lng": 32.8079
+    },
+    "priceLevel": 4,
+    "score": 84,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Et-i%20%C3%82l%C3%A2%201443.%20Cadde%20No%3A51%2FB%2C%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%2C%20%C3%87ukurambar%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/eti.ala/"
+    },
+    "highlights": {
+      "dishes": [
+        "Steak"
+      ],
+      "why": "Özenli sunumlu et sofrası isteyenlere; reklamsız listelerin et tercihi.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgxfXwOtjvs/",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "id": "sitki-usta-cukurambar",
+    "city": "ankara",
+    "name": "Sıtkı Usta",
+    "slug": "sitki-usta-cukurambar",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "sitkiustankara",
+        "url": "https://www.instagram.com/sitkiustankara/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DJCZK-NIkhd:sitki-usta-cukurambar",
+        "url": "https://www.instagram.com/p/DJCZK-NIkhd/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DFfmiZCoVu7:sitki-usta-cukurambar",
+        "url": "https://www.instagram.com/p/DFfmiZCoVu7/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:sitki-usta-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.9046&mlon=32.80969",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "misafir-icin",
+      "aile-dostu",
       "alkolsuz"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Katmer",
-      "Künefe"
+      "Baklava",
+      "Kadayıf",
+      "Tatlı"
     ],
-    "summary": "Çukurambar’da fondülü simit katmeriyle bilinen künefeci.",
+    "summary": "Baklava ve kadayıfıyla önerilen tatlıcı; GATA tarafında da şubesi var.",
     "district": "Çankaya",
     "neighborhood": "cukurambar",
     "neighborhoodLabel": "Çukurambar",
-    "address": "Ufuk Üniversitesi Caddesi No:11, Çankaya/Ankara",
+    "address": "Muhsin Yazıcıoğlu Caddesi No:13, Çukurambar, Çankaya/Ankara",
     "geo": {
-      "lat": 39.90677,
-      "lng": 32.80719
+      "lat": 39.9046,
+      "lng": 32.80969
     },
     "priceLevel": 2,
-    "score": 83,
+    "score": 84,
     "badges": [
-      "topluluk-onerisi"
+      "topluluk-onerisi",
+      "yeni"
     ],
-    "features": {
-      "alcohol": false
-    },
+    "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zikizler%20K%C3%BCnefe%20%C3%87ukurambar%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=S%C4%B1tk%C4%B1%20Usta%20Muhsin%20Yaz%C4%B1c%C4%B1o%C4%9Flu%20Caddesi%20No%3A13%2C%20%C3%87ukurambar%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/sitkiustankara/"
+    },
+    "highlights": {
+      "dishes": [
+        "Kadayıf",
+        "Baklava"
+      ],
+      "why": "Diyarbakır kökenli tatlıcı; kadayıf ve baklava için.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/sitkiustankara/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "tetra-n-roastery-9e8abb",
+    "city": "ankara",
+    "name": "Tetra N Roastery",
+    "slug": "tetra-n-roastery-9e8abb",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12921944762",
+        "url": "https://www.openstreetmap.org/node/12921944762",
+        "fetchedAt": "2026-12-10T07:47:50.502Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kahve:tetra-n-roastery-9e8abb",
+        "url": "https://perfectdailygrind.com/2026/03/specialty-coffee-in-turkey/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kavurmacı",
+      "3. Dalga Kahve"
+    ],
+    "summary": "ODTÜ tarafında, Türkiye’nin tanınan kavurmacılarından birinin kendi dükkanı.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1516. Cadde No:50/3, İşçi Blokları Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.895599,
+      "lng": 32.796833
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 09:00-23:00",
+    "score": 84,
+    "badges": [],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tetra%20N%20Roastery%201516.%20Cadde%20No%3A50%2F3%2C%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://tetranroastery.com/"
+    },
+    "highlights": {
+      "dishes": [
+        "Açık kavrum demleme kahve"
+      ],
+      "why": "ODTÜ tarafında, Türkiye’nin tanınan kavurmacılarından birinin kendi dükkanı.",
+      "sourceName": "Perfect Daily Grind",
+      "sourceUrl": "https://perfectdailygrind.com/2026/03/specialty-coffee-in-turkey/",
+      "date": "2026-03-16"
     }
   },
   {
@@ -68,7 +237,7 @@
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-17T01:05:46.957Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -101,6 +270,802 @@
     },
     "links": {
       "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96k%C3%BCz%20Besa%20Kule%20%C4%B0%C5%9F%20Merkezi%2C%20%C3%87ukurambar%2C%20%C3%87ankaya%2FAnkara"
+    }
+  },
+  {
+    "id": "erdem-1071-et-lokantasi-cukurambar",
+    "city": "ankara",
+    "name": "Erdem 1071 Et Lokantası",
+    "slug": "erdem-1071-et-lokantasi-cukurambar",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:erdem-1071-et-lokantasi-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90827&mlon=32.81267",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "lez:erdem-1071-et-lokantasi-cukurambar",
+        "url": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Et Lokantası",
+      "Et"
+    ],
+    "summary": "Et Lokantası ve et; Çukurambar.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1444. Cadde No:25, 1071 Usta Plaza, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90827,
+      "lng": 32.81267
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Erdem%201071%20Et%20Lokantas%C4%B1%201444.%20Cadde%20No%3A25%2C%201071%20Usta%20Plaza%2C%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [],
+      "why": "Kültür Yolu Festivali’nin 60 Lezzet Noktası listesine giren et lokantası.",
+      "sourceName": "Türkiye Gazetesi",
+      "sourceUrl": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+      "date": "2026-09-27"
+    }
+  },
+  {
+    "id": "ferfene-steakhouse-cukurambar",
+    "city": "ankara",
+    "name": "Ferfene Steakhouse",
+    "slug": "ferfene-steakhouse-cukurambar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:ferfene-steakhouse-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.91107&mlon=32.81268",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "res:ferfene-steakhouse-cukurambar",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Steakhouse",
+      "Et"
+    ],
+    "summary": "Steakhouse ve et. Öne çıkanlar: dallas steak, dry aged bonfile, tütsülenmiş kuzu kol, ilik çorbası.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "Ufuk Üniversitesi Caddesi No:4/2, Next Level Ofis, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91107,
+      "lng": 32.81268
+    },
+    "priceLevel": 4,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ferfene%20Steakhouse%20Ufuk%20%C3%9Cniversitesi%20Caddesi%20No%3A4%2F2%2C%20Next%20Level%20Ofis%2C%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Dallas steak",
+        "Dry aged bonfile",
+        "Tütsülenmiş kuzu kol",
+        "İlik çorbası"
+      ],
+      "why": "Dinlendirilmiş et için; özel akşam yemeğine uygun.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "loba-coffee-bakery-cukurambar",
+    "city": "ankara",
+    "name": "Loba Coffee & Bakery Çukurambar",
+    "slug": "loba-coffee-bakery-cukurambar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:loba-coffee-bakery-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.89421&mlon=32.80514",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "tat:loba-coffee-bakery-cukurambar",
+        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kahve",
+      "Fırın",
+      "Kruvasan"
+    ],
+    "summary": "Kahve ve fırın. Öne çıkanlar: küp kruvasan, dondurma, kahve.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "Hasan Celal Güzel Caddesi No:12/18, Çukurambar, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89421,
+      "lng": 32.80514
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Loba%20Coffee%20%26%20Bakery%20%C3%87ukurambar%20Hasan%20Celal%20G%C3%BCzel%20Caddesi%20No%3A12%2F18%2C%20%C3%87ukurambar%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Küp kruvasan",
+        "Dondurma",
+        "Kahve"
+      ],
+      "why": "Küp kruvasanı ve sade mekânıyla yemek sonrası kahve durağı.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+      "date": "2026-10-22"
+    }
+  },
+  {
+    "id": "misbasak-cukurambar",
+    "city": "ankara",
+    "name": "Misbaşak Çukurambar",
+    "slug": "misbasak-cukurambar",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:misbasak-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.89956&mlon=32.81195",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "sub:misbasak-cukurambar",
+        "url": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Fırın",
+      "Börek",
+      "Gözleme"
+    ],
+    "summary": "Fırın ve börek. Öne çıkanlar: su böreği, gözleme, sandviç.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1450. Sokak No:16/70, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89956,
+      "lng": 32.81195
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Misba%C5%9Fak%20%C3%87ukurambar%201450.%20Sokak%20No%3A16%2F70%2C%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Su böreği",
+        "Gözleme",
+        "Sandviç"
+      ],
+      "why": "Plazalar arasında ayranla hızlı bir börek.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+      "date": "2026-10-15"
+    }
+  },
+  {
+    "id": "nihat-bey-et-balik-cukurambar",
+    "city": "ankara",
+    "name": "Nihat Bey Et & Balık",
+    "slug": "nihat-bey-et-balik-cukurambar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:nihat-bey-et-balik-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.89956&mlon=32.81195",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "bal:nihat-bey-et-balik-cukurambar",
+        "url": "https://yemek.com/ankaranin-en-iyi-balik-restoranlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık",
+      "Et",
+      "Pide"
+    ],
+    "summary": "Balık ve et. Öne çıkanlar: balık çorbası, balık kokoreç, levrek.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1450. Sokak No:1/F, ATM İş Merkezi B Blok, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89956,
+      "lng": 32.81195
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nihat%20Bey%20Et%20%26%20Bal%C4%B1k%201450.%20Sokak%20No%3A1%2FF%2C%20ATM%20%C4%B0%C5%9F%20Merkezi%20B%20Blok%2C%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Balık çorbası",
+        "Balık kokoreç",
+        "Levrek"
+      ],
+      "why": "Masada balık yemeyen varsa et ve pidesi de olan orta yol.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-balik-restoranlari/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "onno-midye-kokorec-cukurambar",
+    "city": "ankara",
+    "name": "Onno Midye Kokoreç",
+    "slug": "onno-midye-kokorec-cukurambar",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:onno-midye-kokorec-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.8967&mlon=32.80043",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "kok:onno-midye-kokorec-cukurambar",
+        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Midye",
+      "Kokoreç",
+      "Gece Açık"
+    ],
+    "summary": "Midye ve kokoreç. Öne çıkanlar: midye dolma, kokoreç, köfte.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1470. Sokak No:9, Çukurambar, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8967,
+      "lng": 32.80043
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Onno%20Midye%20Kokore%C3%A7%201470.%20Sokak%20No%3A9%2C%20%C3%87ukurambar%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Midye dolma",
+        "Kokoreç",
+        "Köfte"
+      ],
+      "why": "Midye ile kokoreci aynı masada, gece 03.00’e kadar yemek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "sarayli-tatlicizadem-cukurambar",
+    "city": "ankara",
+    "name": "Saraylı Tatlıcızadem",
+    "slug": "sarayli-tatlicizadem-cukurambar",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:sarayli-tatlicizadem-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90334&mlon=32.81385",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "sub:sarayli-tatlicizadem-cukurambar",
+        "url": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Baklava",
+      "Börek",
+      "Tatlı"
+    ],
+    "summary": "Baklava ve börek. Öne çıkanlar: baklava, tepsi su böreği.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "Mevlana Bulvarı No:132/B, Opet içi, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90334,
+      "lng": 32.81385
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sarayl%C4%B1%20Tatl%C4%B1c%C4%B1zadem%20Mevlana%20Bulvar%C4%B1%20No%3A132%2FB%2C%20Opet%20i%C3%A7i%2C%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Baklava",
+        "Tepsi su böreği"
+      ],
+      "why": "Kalabalık sofraya tepsiyle su böreği ve baklava almak için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+      "date": "2026-10-15"
+    }
+  },
+  {
+    "id": "sehri-polatli-corbacisi-cukurambar",
+    "city": "ankara",
+    "name": "Şehri Polatlı Çorbacısı",
+    "slug": "sehri-polatli-corbacisi-cukurambar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:sehri-polatli-corbacisi-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90349&mlon=32.8103",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "cor:sehri-polatli-corbacisi-cukurambar",
+        "url": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çorba",
+      "Gece Açık"
+    ],
+    "summary": "Çorba. Öne çıkanlar: terbiyeli kelle paça, tavuk suyu çorba, bamya çorbası.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "Muhsin Yazıcıoğlu Caddesi No:17/9, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90349,
+      "lng": 32.8103
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C5%9Eehri%20Polatl%C4%B1%20%C3%87orbac%C4%B1s%C4%B1%20Muhsin%20Yaz%C4%B1c%C4%B1o%C4%9Flu%20Caddesi%20No%3A17%2F9%2C%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Terbiyeli kelle paça",
+        "Tavuk suyu çorba",
+        "Bamya çorbası"
+      ],
+      "why": "Çukurambar’da günün her saati açık, Polatlı usulü çorba.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "thaicurry-cukurambar",
+    "city": "ankara",
+    "name": "Thaicurry",
+    "slug": "thaicurry-cukurambar",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:thaicurry-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90907&mlon=32.80344",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "lez:thaicurry-cukurambar",
+        "url": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Uzak Doğu",
+      "Dünya Mutfağı"
+    ],
+    "summary": "Uzak Doğu ve dünya mutfağı. Öne çıkanlar: tay usulü köri.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1480. Sokak No:2/7, Besa Kule, Çukurambar, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90907,
+      "lng": 32.80344
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Thaicurry%201480.%20Sokak%20No%3A2%2F7%2C%20Besa%20Kule%2C%20%C3%87ukurambar%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Tay usulü köri"
+      ],
+      "why": "Ankara’da Tay mutfağı bulmak zor; 60 Lezzet Noktası listesinde.",
+      "sourceName": "Türkiye Gazetesi",
+      "sourceUrl": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+      "date": "2026-09-27"
+    }
+  },
+  {
+    "id": "uskudar-islak-hamburger-cukurambar",
+    "city": "ankara",
+    "name": "Üsküdar Islak Hamburger",
+    "slug": "uskudar-islak-hamburger-cukurambar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:uskudar-islak-hamburger-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.89752&mlon=32.79981",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "isl:uskudar-islak-hamburger-cukurambar",
+        "url": "https://yemek.com/ankarada-en-iyi-islak-hamburger-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Islak Burger",
+      "Sokak Lezzeti"
+    ],
+    "summary": "Islak Burger ve sokak lezzeti. Öne çıkanlar: ıslak hamburger.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1526. Sokak No:2, İşçi Blokları Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89752,
+      "lng": 32.79981
+    },
+    "priceLevel": 1,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%9Csk%C3%BCdar%20Islak%20Hamburger%201526.%20Sokak%20No%3A2%2C%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Islak hamburger"
+      ],
+      "why": "Menüsü tek işe odaklı: Çukurambar’da gece ıslak hamburger.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-islak-hamburger-nerede-yenir/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "vinozza-cukurambar",
+    "city": "ankara",
+    "name": "Vinozza",
+    "slug": "vinozza-cukurambar",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:vinozza-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90907&mlon=32.80344",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "isletme-profili",
+        "externalId": "vinozza.tr:vinozza-cukurambar",
+        "url": "https://www.instagram.com/vinozza.tr/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pizza",
+      "Sandviç"
+    ],
+    "summary": "Pizza ve sandviç. Öne çıkanlar: pizza, sandviç.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "1480. Sokak No:2B/5, Besa Kule, Çukurambar, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90907,
+      "lng": 32.80344
+    },
+    "priceLevel": 2,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vinozza%201480.%20Sokak%20No%3A2B%2F5%2C%20Besa%20Kule%2C%20%C3%87ukurambar%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/vinozza.tr/"
+    },
+    "highlights": {
+      "dishes": [
+        "Pizza",
+        "Sandviç"
+      ],
+      "why": "Çukurambar’da iş çıkışı pizza ya da sıcak sandviç için.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/vinozza.tr/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "zerzevan-restaurant-cukurambar",
+    "city": "ankara",
+    "name": "Zerzevan Restaurant",
+    "slug": "zerzevan-restaurant-cukurambar",
+    "sources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:zerzevan-restaurant-cukurambar",
+        "url": "https://www.openstreetmap.org/?mlat=39.90677&mlon=32.80719",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "lez:zerzevan-restaurant-cukurambar",
+        "url": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Yöresel Mutfak"
+    ],
+    "summary": "Kebap ve yöresel mutfak; Çukurambar.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "Ufuk Üniversitesi Caddesi No:12/A, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90677,
+      "lng": 32.80719
+    },
+    "priceLevel": 3,
+    "score": 78,
+    "badges": [
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Zerzevan%20Restaurant%20Ufuk%20%C3%9Cniversitesi%20Caddesi%20No%3A12%2FA%2C%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [],
+      "why": "60 Lezzet Noktası listesindeki Çukurambar restoranı.",
+      "sourceName": "Türkiye Gazetesi",
+      "sourceUrl": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
+      "date": "2026-09-27"
+    }
+  },
+  {
+    "id": "ozikizler-kunefe-cukurambar",
+    "city": "ankara",
+    "name": "Özikizler Künefe",
+    "slug": "ozikizler-kunefe-cukurambar",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-katmer#ozikizler-kunefe-cukurambar",
+        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "status": "active",
+    "tags": [
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Katmer",
+      "Künefe"
+    ],
+    "summary": "Çukurambar’da fondülü simit katmeriyle bilinen künefeci.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "Ufuk Üniversitesi Caddesi No:11, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90677,
+      "lng": 32.80719
+    },
+    "priceLevel": 2,
+    "score": 74,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zikizler%20K%C3%BCnefe%20%C3%87ukurambar%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Künefe",
+        "Katmer",
+        "Baklava"
+      ],
+      "why": "Künefeyi dondurmayla kapatmak için; reklamsız “son dönem” listesinde.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DeWXORCKkNi/",
+      "date": "2026-10-11"
     }
   }
 ]

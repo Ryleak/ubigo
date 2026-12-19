@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import NeighborhoodMultiSelect from './NeighborhoodMultiSelect';
 import { FilterChip, FilterRail, ResultBar } from './FilterControls';
+import LazyMap from './LazyMap';
 import Pagination from './Pagination';
 import SearchField from './SearchField';
+import ViewToggle, { readViewParam, type ListView } from './ViewToggle';
 import type { ExplorePlace, NeighborhoodItem } from '../lib/data';
 import { usePagination } from '../lib/use-pagination';
 import {
@@ -12,6 +14,7 @@ import {
   type CatalogManifest,
 } from '../lib/place-catalog';
 import { BADGE_LABELS, CATEGORY_LABELS, formatPriceLevel } from '../lib/labels';
+import { placeToMapItem } from '../lib/map-items';
 import { formatFixMenuFrom } from '../lib/offers';
 import { scoreSearchMatch, tokenizeQuery } from '../lib/search';
 import { matchesNeighborhood, parseNeighborhoodParam } from '../lib/semt';
@@ -151,6 +154,7 @@ export default function PlaceGridFilterApp({
   const [rainyOnly, setRainyOnly] = useState(false);
   const [query, setQuery] = useState('');
   const [neighborhood, setNeighborhood] = useState('tumu');
+  const [view, setView] = useState<ListView>('liste');
   const [hydrated, setHydrated] = useState(false);
   const neighborhoodCounts = useMemo(() => {
     const map = new Map<string, number>();
@@ -170,6 +174,7 @@ export default function PlaceGridFilterApp({
     setNeighborhood(
       parseNeighborhoodParam(params.get('semt') ?? '', new Set(neighborhoods.map((n) => n.slug))),
     );
+    setView(readViewParam(params));
     setHydrated(true);
   }, [filterBy, validOptionKeys, neighborhoods]);
 
@@ -232,11 +237,28 @@ export default function PlaceGridFilterApp({
     if (rainyOnly) params.set('yagmurlu', '1');
     if (query.trim()) params.set('q', query.trim());
     if (neighborhood !== 'tumu') params.set('semt', neighborhood);
+    if (view === 'harita') params.set('gorunum', 'harita');
     if (rawPage > 1) params.set('s', String(rawPage));
     const qs = params.toString();
     const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
     window.history.replaceState(null, '', nextUrl);
-  }, [selected, freeOnly, guestOnly, rainyOnly, query, neighborhood, filterBy, rawPage, hydrated]);
+  }, [
+    selected,
+    freeOnly,
+    guestOnly,
+    rainyOnly,
+    query,
+    neighborhood,
+    filterBy,
+    view,
+    rawPage,
+    hydrated,
+  ]);
+
+  const mapItems = useMemo(
+    () => (view === 'harita' ? filtered.map((p) => placeToMapItem(p, base, city)) : []),
+    [view, filtered, base, city],
+  );
 
   function resetFilters() {
     setSelected('tumu');
@@ -326,7 +348,9 @@ export default function PlaceGridFilterApp({
                 ? ' · geniş katalog yüklenemedi'
                 : ''
           }
-        />
+        >
+          <ViewToggle view={view} onChange={setView} />
+        </ResultBar>
       </section>
 
       {filtered.length === 0 ? (
@@ -342,6 +366,8 @@ export default function PlaceGridFilterApp({
             Filtreleri Sıfırla
           </button>
         </div>
+      ) : view === 'harita' ? (
+        <LazyMap items={mapItems} />
       ) : (
         <div ref={topRef} class="scroll-mt-24 space-y-8">
           <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -364,9 +390,19 @@ export default function PlaceGridFilterApp({
                     </a>
                   </h2>
                   <p class="mt-2 line-clamp-2 text-sm leading-relaxed text-[var(--color-muted)]">
-                    {place.summary}
+                    {place.why ?? place.summary}
                   </p>
-                  <div class="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1.5 pt-4 text-sm">
+                  {place.dishes && (
+                    <p class="mt-auto truncate pt-3 text-sm text-[var(--color-ink)]">
+                      <span class="sr-only">Öne çıkan: </span>
+                      {place.dishes.join(', ')}
+                    </p>
+                  )}
+                  <div
+                    class={`flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm ${
+                      place.dishes ? 'pt-2' : 'mt-auto pt-4'
+                    }`}
+                  >
                     <span class="font-medium text-[var(--color-ink)]">
                       {place.fixMenuFrom === undefined
                         ? formatPriceLevel(place.priceLevel)
