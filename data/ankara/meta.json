@@ -1,14 +1,14 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-16T16:44:59.180Z",
+  "updatedAt": "2026-12-19T11:48:38.229Z",
   "counts": {
     "places": 5105,
     "activities": 265,
     "totalVenues": 5370,
     "hiddenGems": 78,
-    "events": 292,
-    "movies": 77,
+    "events": 278,
+    "movies": 78,
     "routes": 34,
     "daytrips": 91,
     "sights": 1827,
@@ -24,13 +24,13 @@
     {
       "name": "devtiyatro",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
-      "itemCount": 124
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "itemCount": 103
     },
     {
       "name": "operabale",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
       "itemCount": 8
     },
     {
@@ -42,28 +42,29 @@
     },
     {
       "name": "abb-kultur",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-16T08:10:31.922Z",
-      "itemCount": 1
+      "itemCount": 1,
+      "error": "robots.txt tarafından engellendi: /event"
     },
     {
       "name": "cankaya-kultur",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
       "itemCount": 0
     },
     {
       "name": "cermodern",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
-      "itemCount": 13
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "itemCount": 11
     },
     {
       "name": "ifturquie",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
-      "itemCount": 4,
-      "lastModified": "Wed, 16 Dec 2026 08:10:41 GMT"
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "itemCount": 5,
+      "lastModified": "Fri, 18 Dec 2026 14:05:40 GMT"
     },
     {
       "name": "dansara",
@@ -74,22 +75,22 @@
     },
     {
       "name": "mambo-dance",
-      "status": "error",
-      "lastFetchedAt": "2026-12-15T17:04:19.146Z",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
       "itemCount": 1,
-      "error": "HTTP 403 yanıtı alındı: https://mambo.dance/ankara/"
+      "etag": "W/\"36f9d1f3c58687c0e281799491da03a3-ssl\""
     },
     {
       "name": "bachatahub",
       "status": "not-modified",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
       "itemCount": 0,
       "etag": "\"mik96svwax1leb\""
     },
     {
       "name": "u-concert",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
       "itemCount": 6
     },
     {
@@ -102,7 +103,7 @@
     {
       "name": "biletmio",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
       "itemCount": 0
     },
     {
@@ -114,8 +115,8 @@
     {
       "name": "baskasinema",
       "status": "ok",
-      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
-      "itemCount": 3
+      "lastFetchedAt": "2026-12-18T15:57:47.081Z",
+      "itemCount": 0
     },
     {
       "name": "buyulu-fener",
@@ -127,15 +128,15 @@
     {
       "name": "kult-kizilirmak",
       "status": "ok",
-      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
+      "lastFetchedAt": "2026-12-18T15:57:47.081Z",
       "itemCount": 24
     },
     {
       "name": "paribu-cineverse",
       "status": "ok",
-      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
-      "itemCount": 25,
-      "lastModified": "Tue, 15 Dec 2026 17:08:33 GMT"
+      "lastFetchedAt": "2026-12-18T15:57:47.081Z",
+      "itemCount": 17,
+      "lastModified": "Fri, 18 Dec 2026 15:56:31 GMT"
     },
     {
       "name": "cinemapink",
@@ -146,40 +147,41 @@
     },
     {
       "name": "osm-overpass",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-10T07:47:50.502Z",
-      "itemCount": 4984
+      "itemCount": 4984,
+      "error": "HTTP 504 yanıtı alındı: https://maps.mail.ru/osm/tools/overpass/api/interpreter"
     },
     {
       "name": "paribu-salonlar",
       "status": "ok",
-      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
-      "itemCount": 20
+      "lastFetchedAt": "2026-12-18T15:57:47.081Z",
+      "itemCount": 14
     },
     {
       "name": "worldcinezone",
       "status": "ok",
-      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
-      "itemCount": 8
+      "lastFetchedAt": "2026-12-18T15:57:47.081Z",
+      "itemCount": 3
     },
     {
       "name": "cinefora",
       "status": "ok",
-      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
-      "itemCount": 6
+      "lastFetchedAt": "2026-12-18T15:57:47.081Z",
+      "itemCount": 3
     },
     {
       "name": "cermodern-sergi",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
       "itemCount": 1
     },
     {
       "name": "jollyjoker",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
-      "itemCount": 29,
-      "etag": "\"18bkyxg7efs30df\""
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "itemCount": 34,
+      "etag": "\"hz5hz5f11j38t1\""
     },
     {
       "name": "ifperformance",
@@ -191,25 +193,25 @@
     {
       "name": "erimtan",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
       "itemCount": 6
     },
     {
       "name": "erimtan-sergi",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
       "itemCount": 1
     },
     {
       "name": "bugece",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
-      "itemCount": 6
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "itemCount": 7
     },
     {
       "name": "bilkent-ticket",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
+      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
       "itemCount": 13
     },
     {
@@ -222,13 +224,13 @@
     {
       "name": "biletinial-salonlar",
       "status": "ok",
-      "lastFetchedAt": "2026-12-15T17:14:03.339Z",
-      "itemCount": 12
+      "lastFetchedAt": "2026-12-18T15:57:47.081Z",
+      "itemCount": 7
     },
     {
       "name": "met-norway",
       "status": "ok",
-      "lastFetchedAt": "2026-12-16T08:17:16.088Z",
+      "lastFetchedAt": "2026-12-19T07:05:36.515Z",
       "itemCount": 200
     }
   ]
