@@ -58,16 +58,18 @@ async function zoom(page: Page, name: 'Yakınlaştır' | 'Uzaklaştır') {
   await page.waitForTimeout(700);
 }
 
+// Her genişlik yalnız kendi cihaz profilinde koşar; ikisini çaprazlamak CI süresini ikiye katlıyordu.
 for (const viewport of [
-  { width: 375, height: 812 },
-  { width: 1280, height: 900 },
+  { width: 375, height: 812, project: 'mobile-chromium' },
+  { width: 1280, height: 900, project: 'desktop-chromium' },
 ]) {
   for (const { name, path } of PAGES) {
     test(`${name} haritası ${viewport.width} px: hiçbir şey üst üste binmez, uzakta yazı kalmaz`, async ({
       page,
-    }) => {
+    }, testInfo) => {
+      test.skip(testInfo.project.name !== viewport.project, 'bu genişlik öteki profilde koşuyor');
       test.slow();
-      await page.setViewportSize(viewport);
+      await page.setViewportSize({ width: viewport.width, height: viewport.height });
       await page.goto(path, { waitUntil: 'networkidle' });
       const region = page.getByRole('region', { name: 'Etkileşimli Ankara mekan haritası' });
       if (name === 'rota') {
