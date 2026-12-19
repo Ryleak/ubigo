@@ -78,6 +78,1003 @@
     ]
   },
   {
+    "id": "frekans-opera-sahnesi-c0338e",
+    "city": "ankara",
+    "name": "FREKANS",
+    "slug": "frekans-opera-sahnesi-c0338e",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-frekans-3288-2026-12-16",
+        "url": "https://biletinial.com/opera-bale/frekans-ankara-dob",
+        "fetchedAt": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "source": "operabale",
+        "externalId": "dob-frekans-3288-2026-12-19",
+        "url": "https://biletinial.com/opera-bale/frekans-ankara-dob",
+        "fetchedAt": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-19T06:59:13.015Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "startsAt": "2026-12-19T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "startsAt": "2026-12-19T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "venue": {
+      "name": "OPERA SAHNESİ",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9369,
+        "lng": 32.8535
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/frekans-ankara-dob",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "erdem-ozkan-sinatra-ile-bir-gece-cso-ada-ankara-e3bbed",
+    "city": "ankara",
+    "name": "Erdem Özkan – Sinatra ile Bir Gece",
+    "slug": "erdem-ozkan-sinatra-ile-bir-gece-cso-ada-ankara-e3bbed",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16001-2026-12-19",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/15986/16001/erdem-ozkan-sinatra-ile-bir-gece",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-19T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/15986/16001/erdem-ozkan-sinatra-ile-bir-gece"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/15986/16001/erdem-ozkan-sinatra-ile-bir-gece",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "rachmaninoff-schumann-bilkent-concert-hall-4cd31b",
+    "city": "ankara",
+    "name": "Rachmaninoff & Schumann",
+    "slug": "rachmaninoff-schumann-bilkent-concert-hall-4cd31b",
+    "sources": [
+      {
+        "source": "bilkent-ticket",
+        "externalId": "bilet-3374",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3374",
+        "fetchedAt": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-19T06:59:13.015Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-19T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://ticket.bilkent.edu.tr/bilet/3374"
+        ],
+        "lastSeen": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "venue": {
+      "name": "Bilkent Concert Hall",
+      "district": "Çankaya",
+      "neighborhood": "bilkent",
+      "geo": {
+        "lat": 39.8682,
+        "lng": 32.7488
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bilkent Bilet",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3374",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "serdar-ceylan-bateri-cocuk-orkestrasi-yeni-yil-90-lar-konseri-cso-ada-ankara-325595",
+    "city": "ankara",
+    "name": "Serdar Ceylan Bateri Çocuk Orkestrası Yeni Yıl 90’lar Konseri",
+    "slug": "serdar-ceylan-bateri-cocuk-orkestrasi-yeni-yil-90-lar-konseri-cso-ada-ankara-325595",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-15995-2026-12-19",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/15980/15995/serdar-ceylan-bateri-cocuk-orkestrasi-yeni-yil-90-lar-konseri",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "cocuk",
+    "startsAt": "2026-12-19T19:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T19:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/15980/15995/serdar-ceylan-bateri-cocuk-orkestrasi-yeni-yil-90-lar-konseri"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/15980/15995/serdar-ceylan-bateri-cocuk-orkestrasi-yeni-yil-90-lar-konseri",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "iki-kisilik-hirgur-oda-tiyatrosu-b9f1c6",
+    "city": "ankara",
+    "name": "İKİ KİŞİLİK HIRGÜR",
+    "slug": "iki-kisilik-hirgur-oda-tiyatrosu-b9f1c6",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-281eca43",
+        "url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
+        "fetchedAt": "2026-12-14T23:30:04.455Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-9d097dee",
+        "url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
+        "fetchedAt": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-d96dcc78",
+        "url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-4a99110d",
+        "url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
+        "fetchedAt": "2026-12-18T08:51:36.076Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-71987cf9",
+        "url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
+        "fetchedAt": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-19T06:59:13.015Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "İki ateş arasında, tarafsız bir bölgede bulunan adam ve kadın, dışarıdaki savaşa kayıtsız kalırken kendi savaşlarına ara vermeksizin devam ederler. Kabuklarına çekilmiş bu insanların savaşı şiddetlenirken dışarıdaki savaş da kapılarını çalmaya başlar. Oyunda,",
+    "startsAt": "2026-12-19T18:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T18:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur"
+        ],
+        "lastSeen": "2026-12-14T23:30:04.455Z"
+      },
+      {
+        "startsAt": "2026-12-16T18:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur"
+        ],
+        "lastSeen": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "startsAt": "2026-12-17T18:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur"
+        ],
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "startsAt": "2026-12-18T18:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur"
+        ],
+        "lastSeen": "2026-12-18T08:51:36.076Z"
+      },
+      {
+        "startsAt": "2026-12-19T18:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur"
+        ],
+        "lastSeen": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "venue": {
+      "name": "ODA TİYATROSU",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/iki-kisilik-hirgur",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "grinch-heykel-atolyesi-unite-ortak-mekan-850302",
+    "city": "ankara",
+    "name": "Grinch Heykel Atölyesi",
+    "slug": "grinch-heykel-atolyesi-unite-ortak-mekan-850302",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-grinch-heykel-atolyesi",
+        "url": "https://uniteankara.com/etkinlik/grinch-heykel-atolyesi/",
+        "fetchedAt": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-16T16:28:16.531Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-19T18:00:00+03:00",
+    "endsAt": "2026-12-19T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T18:00:00+03:00",
+        "endsAt": "2026-12-12T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      },
+      {
+        "startsAt": "2026-12-19T18:00:00+03:00",
+        "endsAt": "2026-12-19T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T16:28:16.531Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 850,
+    "priceMax": 850,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/grinch-heykel-atolyesi/",
+        "priceMin": 850,
+        "priceMax": 850,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kucuk-kurbaga-cso-ada-ankara-949875",
+    "city": "ankara",
+    "name": "Küçük Kurbağa",
+    "slug": "kucuk-kurbaga-cso-ada-ankara-949875",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16111-2026-12-19",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16096/16111/kucuk-kurbaga",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "cocuk",
+    "startsAt": "2026-12-19T17:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T17:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16096/16111/kucuk-kurbaga"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16096/16111/kucuk-kurbaga",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sinema-soylesi-cache-sakli-michael-haneke-institut-francais-ankara-e43440",
+    "city": "ankara",
+    "name": "SİNEMA & SÖYLEŞİ | Caché (Saklı) – Michael Haneke",
+    "slug": "sinema-soylesi-cache-sakli-michael-haneke-institut-francais-ankara-e43440",
+    "sources": [
+      {
+        "source": "ifturquie",
+        "externalId": "ifturquie-sinema-soylesi-cache-sakli-michael-haneke",
+        "url": "https://www.ifturquie.org/etkinlik/sinema-soylesi-cache-sakli-michael-haneke/",
+        "fetchedAt": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:31:02.540Z",
+    "lastSeen": "2026-12-19T06:59:13.015Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "soylesi",
+    "startsAt": "2026-12-19T17:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T17:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifturquie.org/etkinlik/sinema-soylesi-cache-sakli-michael-haneke/"
+        ],
+        "lastSeen": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "venue": {
+      "name": "Institut français Ankara",
+      "district": "Çankaya",
+      "neighborhood": "cankaya-yildiz"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Institut français",
+        "url": "https://www.ifturquie.org/etkinlik/sinema-soylesi-cache-sakli-michael-haneke/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "gokyuzu-sinasi-sahnesi-37da98",
+    "city": "ankara",
+    "name": "GÖKYÜZÜ",
+    "slug": "gokyuzu-sinasi-sahnesi-37da98",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-c2d188ea",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
+        "fetchedAt": "2026-12-09T12:23:38.610Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-4c8e8c77",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
+        "fetchedAt": "2026-12-10T06:24:23.681Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-3abd9ce9",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
+        "fetchedAt": "2026-12-11T15:52:08.151Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-92a09d4d",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
+        "fetchedAt": "2026-12-12T08:28:34.422Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-c4aba4b1",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
+        "fetchedAt": "2026-12-14T23:30:04.455Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-10351834",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
+        "fetchedAt": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-8cf0270d",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-29882393",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
+        "fetchedAt": "2026-12-18T08:51:36.076Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-1dba0bff",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
+        "fetchedAt": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-19T06:59:13.015Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Halley Kuyruklu Yıldızı dünyaya yaklaşırken, bir kasabada varlıklı bir ailenin küçük kızı öldürülür. Suçlanan çiftin erkeği idam edilir; genç kadın ise hamile olduğunu söyleyerek cezadan kurtulmaya çalışır. Gerçeği öğrenmek için 12 kadından oluşan bir jüri top",
+    "startsAt": "2026-12-19T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-09T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T20:39:40.417Z"
+      },
+      {
+        "startsAt": "2026-12-10T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/gokyuzu"
+        ],
+        "lastSeen": "2026-12-10T06:24:23.681Z"
+      },
+      {
+        "startsAt": "2026-12-11T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/gokyuzu"
+        ],
+        "lastSeen": "2026-12-11T15:52:08.151Z"
+      },
+      {
+        "startsAt": "2026-12-12T15:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/gokyuzu"
+        ],
+        "lastSeen": "2026-12-12T08:28:34.422Z"
+      },
+      {
+        "startsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/gokyuzu"
+        ],
+        "lastSeen": "2026-12-14T23:30:04.455Z"
+      },
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/gokyuzu"
+        ],
+        "lastSeen": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "startsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/gokyuzu"
+        ],
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "startsAt": "2026-12-18T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/gokyuzu"
+        ],
+        "lastSeen": "2026-12-18T08:51:36.076Z"
+      },
+      {
+        "startsAt": "2026-12-19T15:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/gokyuzu"
+        ],
+        "lastSeen": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "venue": {
+      "name": "ŞİNASİ SAHNESİ",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9038,
+        "lng": 32.8602
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gokyuzu",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "esaretin-bedeli-akun-sahnesi-41aa5d",
+    "city": "ankara",
+    "name": "ESARETİN BEDELİ",
+    "slug": "esaretin-bedeli-akun-sahnesi-41aa5d",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-7b0bc89c",
+        "url": "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli",
+        "fetchedAt": "2026-12-14T23:30:04.455Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-034fcb4b",
+        "url": "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli",
+        "fetchedAt": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-b3d72bb0",
+        "url": "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-a6469672",
+        "url": "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli",
+        "fetchedAt": "2026-12-18T08:51:36.076Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-4753f801",
+        "url": "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli",
+        "fetchedAt": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-19T06:59:13.015Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "“Korku sizi tutsak eder. Umut ise özgür bırakır.” Shawshank Hapishanesinde iki kez müebbet hapse çarptırılan Andy Dufrense, hapishane şartlarına ve zor koşullara karşı çabucak pes edeceği düşünülse de ayakta kalmak için büyük direnç gösterir. Uzun yıllarını ha",
+    "startsAt": "2026-12-19T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli"
+        ],
+        "lastSeen": "2026-12-14T23:30:04.455Z"
+      },
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli"
+        ],
+        "lastSeen": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "startsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli"
+        ],
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "startsAt": "2026-12-18T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli"
+        ],
+        "lastSeen": "2026-12-18T08:51:36.076Z"
+      },
+      {
+        "startsAt": "2026-12-19T15:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli"
+        ],
+        "lastSeen": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "venue": {
+      "name": "AKÜN SAHNESİ",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9056,
+        "lng": 32.8605
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/esaretin-bedeli",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sen-de-gitme-triyandafilis-cuneyt-gokcer-sahnesi-4e1f21",
+    "city": "ankara",
+    "name": "SEN DE GİTME TRİYANDAFİLİS",
+    "slug": "sen-de-gitme-triyandafilis-cuneyt-gokcer-sahnesi-4e1f21",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-648d476e",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
+        "fetchedAt": "2026-12-14T23:30:04.455Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-4d1ed3bf",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
+        "fetchedAt": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-f3d96266",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-b347a598",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
+        "fetchedAt": "2026-12-18T08:51:36.076Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-0df576c3",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
+        "fetchedAt": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-19T06:59:13.015Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "…Gidenlerin, kalanların ve bekleyenlerin hikayesi … Kilitli kapılara vurulan yumrukların, büyümüş bedenlere hapsolan çocuk ruhların hikayesi… Ayla Kutlu’nun aynı adlı eserinden yola çıkılan bu müzikli oyun, Emre Basalak’ın oyunlaştırması ile büyüklere anlatıla",
+    "startsAt": "2026-12-19T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis"
+        ],
+        "lastSeen": "2026-12-14T23:30:04.455Z"
+      },
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis"
+        ],
+        "lastSeen": "2026-12-16T08:10:31.922Z"
+      },
+      {
+        "startsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis"
+        ],
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "startsAt": "2026-12-18T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis"
+        ],
+        "lastSeen": "2026-12-18T08:51:36.076Z"
+      },
+      {
+        "startsAt": "2026-12-19T15:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis"
+        ],
+        "lastSeen": "2026-12-19T06:59:13.015Z"
+      }
+    ],
+    "venue": {
+      "name": "CÜNEYT GÖKÇER SAHNESİ",
+      "district": "Çankaya",
+      "neighborhood": "cayyolu-umitkoy",
+      "geo": {
+        "lat": 39.8891,
+        "lng": 32.6914
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "anadolu-uygarliklarina-zamanda-yolculuk-seramik-ve-keramik-bezemelerini-kesfedel-fc0a2f",
+    "city": "ankara",
+    "name": "Anadolu Uygarlıklarına Zamanda Yolculuk: Seramik ve Keramik Bezemelerini Keşfedelim",
+    "slug": "anadolu-uygarliklarina-zamanda-yolculuk-seramik-ve-keramik-bezemelerini-kesfedel-fc0a2f",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16090-2026-12-19",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16075/16090/anadolu-uygarliklarina-zamanda-yolculuk-seramik-ve-keramik-bezemelerini-kesfedelim",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-19T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T15:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16075/16090/anadolu-uygarliklarina-zamanda-yolculuk-seramik-ve-keramik-bezemelerini-kesfedelim"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16075/16090/anadolu-uygarliklarina-zamanda-yolculuk-seramik-ve-keramik-bezemelerini-kesfedelim",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "bitkiler-iklim-ve-yasam-aglari-erimtan-arkeoloji-ve-sanat-muzesi-f15618",
+    "city": "ankara",
+    "name": "Bitkiler, İklim ve Yaşam Ağları",
+    "slug": "bitkiler-iklim-ve-yasam-aglari-erimtan-arkeoloji-ve-sanat-muzesi-f15618",
+    "sources": [
+      {
+        "source": "erimtan",
+        "externalId": "erimtan-bitkiler-iklim-ve-yasam-aglari-2026-12-19",
+        "url": "https://erimtanmuseum.org/tr/bitkiler-iklim-ve-yasam-aglari",
+        "fetchedAt": "2026-12-17T19:21:20.386Z"
+      }
+    ],
+    "firstSeen": "2026-12-11T00:45:24.398Z",
+    "lastSeen": "2026-12-17T19:21:20.386Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "soylesi",
+    "startsAt": "2026-12-19T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T15:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://erimtanmuseum.org/tr/bitkiler-iklim-ve-yasam-aglari"
+        ],
+        "lastSeen": "2026-12-17T19:21:20.386Z"
+      }
+    ],
+    "venue": {
+      "name": "Erimtan Arkeoloji ve Sanat Müzesi",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Erimtan Müzesi",
+        "url": "https://erimtanmuseum.org/tr/bitkiler-iklim-ve-yasam-aglari",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "bremen-mizikacilari-sarkilar-ulkesinde-cso-ada-ankara-3f49dc",
     "city": "ankara",
     "name": "Bremen Mızıkacıları Şarkılar Ülkesinde",
@@ -241,12 +1238,12 @@
         "source": "bugece",
         "externalId": "berlin-frequency-12-18-26--8e25cc1d",
         "url": "https://bugece.co/tr/event/berlin-frequency-12-18-26--8e25cc1d",
-        "fetchedAt": "2026-12-18T20:49:47.292Z"
+        "fetchedAt": "2026-12-09T09:00:00Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-18T20:49:47.292Z",
-    "updatedAt": "2026-12-19T06:59:13.015Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -259,22 +1256,12 @@
     "eventType": "parti",
     "summary": "Berlin kulüp sahnesinden esinlenen techno setleriyle uygun fiyatlı hafta sonu öncesi gecesi.",
     "startsAt": "2026-12-18T23:00:00+03:00",
-    "endsAt": "2026-12-19T02:00:00.000Z",
+    "endsAt": "2026-12-19T05:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-18T23:00:00+03:00",
         "endsAt": "2026-12-19T05:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T20:39:40.417Z"
-      },
-      {
-        "startsAt": "2026-12-18T20:00:00.000Z",
-        "endsAt": "2026-12-19T02:00:00.000Z",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://bugece.co/tr/event/berlin-frequency-12-18-26--8e25cc1d"
-        ],
-        "lastSeen": "2026-12-18T20:49:47.292Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -1601,7 +2588,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-19T06:59:13.015Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -3057,7 +4044,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-19T06:59:13.015Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3075,8 +4062,7 @@
       {
         "startsAt": "2026-12-12T23:00:00+03:00",
         "endsAt": "2026-12-13T05:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T09:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -3118,7 +4104,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-19T06:59:13.015Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3136,8 +4122,7 @@
       {
         "startsAt": "2026-12-12T23:00:00+03:00",
         "endsAt": "2026-12-13T05:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T09:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -3992,7 +4977,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-19T06:59:13.015Z",
+    "updatedAt": "2026-12-19T17:55:58.173Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -4010,8 +4995,7 @@
       {
         "startsAt": "2026-12-11T23:00:00+03:00",
         "endsAt": "2026-12-12T05:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T09:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {

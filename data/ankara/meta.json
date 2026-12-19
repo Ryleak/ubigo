@@ -1,13 +1,13 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-19T13:36:55.421Z",
+  "updatedAt": "2026-12-19T18:02:37.447Z",
   "counts": {
     "places": 5105,
     "activities": 265,
     "totalVenues": 5370,
     "hiddenGems": 78,
-    "events": 278,
+    "events": 265,
     "movies": 79,
     "routes": 34,
     "daytrips": 91,
@@ -24,13 +24,13 @@
     {
       "name": "devtiyatro",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
-      "itemCount": 103
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
+      "itemCount": 98
     },
     {
       "name": "operabale",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
       "itemCount": 8
     },
     {
@@ -50,20 +50,20 @@
     {
       "name": "cankaya-kultur",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
       "itemCount": 0
     },
     {
       "name": "cermodern",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
       "itemCount": 11
     },
     {
       "name": "ifturquie",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
-      "itemCount": 5,
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
+      "itemCount": 4,
       "lastModified": "Fri, 18 Dec 2026 14:05:40 GMT"
     },
     {
@@ -75,22 +75,22 @@
     },
     {
       "name": "mambo-dance",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-19T06:59:13.015Z",
       "itemCount": 1,
-      "etag": "W/\"36f9d1f3c58687c0e281799491da03a3-ssl\""
+      "error": "HTTP 403 yanıtı alındı: https://mambo.dance/ankara/"
     },
     {
       "name": "bachatahub",
       "status": "not-modified",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
       "itemCount": 0,
       "etag": "\"mik96svwax1leb\""
     },
     {
       "name": "u-concert",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
       "itemCount": 6
     },
     {
@@ -103,7 +103,7 @@
     {
       "name": "biletmio",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
       "itemCount": 0
     },
     {
@@ -173,15 +173,15 @@
     {
       "name": "cermodern-sergi",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
       "itemCount": 1
     },
     {
       "name": "jollyjoker",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
       "itemCount": 34,
-      "etag": "\"hz5hz5f11j38t1\""
+      "etag": "\"48u6vu978339b1\""
     },
     {
       "name": "ifperformance",
@@ -193,26 +193,26 @@
     {
       "name": "erimtan",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
-      "itemCount": 6
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
+      "itemCount": 4
     },
     {
       "name": "erimtan-sergi",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
       "itemCount": 1
     },
     {
       "name": "bugece",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
       "itemCount": 7
     },
     {
       "name": "bilkent-ticket",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T06:59:13.015Z",
-      "itemCount": 13
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
+      "itemCount": 12
     },
     {
       "name": "biletiva",
@@ -228,9 +228,22 @@
       "itemCount": 7
     },
     {
+      "name": "uniteankara",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
+      "itemCount": 11,
+      "lastModified": "Sat, 19 Dec 2026 17:36:34 GMT"
+    },
+    {
+      "name": "ankarakisfestivali",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-19T17:55:58.173Z",
+      "itemCount": 1
+    },
+    {
       "name": "met-norway",
       "status": "ok",
-      "lastFetchedAt": "2026-12-19T07:05:36.515Z",
+      "lastFetchedAt": "2026-12-19T18:02:37.447Z",
       "itemCount": 200
     }
   ]
