@@ -78,6 +78,78 @@
     ]
   },
   {
+    "id": "pixel-berlin-frequency-2026-12-18",
+    "city": "ankara",
+    "name": "Berlin Frequency",
+    "slug": "pixel-berlin-frequency-2026-12-18",
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "berlin-frequency-12-18-26--8e25cc1d",
+        "url": "https://bugece.co/tr/event/berlin-frequency-12-18-26--8e25cc1d",
+        "fetchedAt": "2026-12-18T20:49:47.292Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-18T20:49:47.292Z",
+    "updatedAt": "2026-12-19T06:59:13.015Z",
+    "status": "past",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "alkollu",
+      "grup-uygun",
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "konser",
+    "summary": "Berlin kulüp sahnesinden esinlenen techno setleriyle uygun fiyatlı hafta sonu öncesi gecesi.",
+    "startsAt": "2026-12-18T23:00:00+03:00",
+    "endsAt": "2026-12-19T02:00:00.000Z",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T23:00:00+03:00",
+        "endsAt": "2026-12-19T05:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T20:39:40.417Z"
+      },
+      {
+        "startsAt": "2026-12-18T20:00:00.000Z",
+        "endsAt": "2026-12-19T02:00:00.000Z",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://bugece.co/tr/event/berlin-frequency-12-18-26--8e25cc1d"
+        ],
+        "lastSeen": "2026-12-18T20:49:47.292Z"
+      }
+    ],
+    "venue": {
+      "name": "Pixel Ankara",
+      "placeId": "pixel-ankara-teras-club",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9061,
+        "lng": 32.857
+      }
+    },
+    "isFree": false,
+    "priceMin": 250,
+    "priceMax": 250,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/berlin-frequency-12-18-26--8e25cc1d",
+        "priceMin": 250,
+        "priceMax": 250,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "cem-adrian-jolly-joker-ankara-5ed4d3",
     "city": "ankara",
     "name": "Cem Adrian",
@@ -1319,7 +1391,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-18T20:49:47.292Z",
+    "updatedAt": "2026-12-19T06:59:13.015Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -2778,7 +2850,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-18T20:49:47.292Z",
+    "updatedAt": "2026-12-19T06:59:13.015Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -2838,7 +2910,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-18T20:49:47.292Z",
+    "updatedAt": "2026-12-19T06:59:13.015Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3711,7 +3783,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-18T20:49:47.292Z",
+    "updatedAt": "2026-12-19T06:59:13.015Z",
     "status": "past",
     "tags": [
       "gece-acik",
