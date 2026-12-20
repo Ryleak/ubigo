@@ -78,6 +78,278 @@
     ]
   },
   {
+    "id": "kitap-lansmani-ve-soylesi-erimtan-arkeoloji-ve-sanat-muzesi-0d2366",
+    "city": "ankara",
+    "name": "Kitap Lansmanı ve Söyleşi",
+    "slug": "kitap-lansmani-ve-soylesi-erimtan-arkeoloji-ve-sanat-muzesi-0d2366",
+    "sources": [
+      {
+        "source": "erimtan",
+        "externalId": "erimtan-kitap-lansmani-ve-soylesi-2026-12-20",
+        "url": "https://erimtanmuseum.org/tr/kitap-lansmani-ve-soylesi",
+        "fetchedAt": "2026-12-20T05:40:52.963Z"
+      }
+    ],
+    "firstSeen": "2026-12-11T15:52:08.151Z",
+    "lastSeen": "2026-12-20T05:40:52.963Z",
+    "updatedAt": "2026-12-20T16:21:16.344Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "soylesi",
+    "startsAt": "2026-12-20T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-20T15:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://erimtanmuseum.org/tr/kitap-lansmani-ve-soylesi"
+        ],
+        "lastSeen": "2026-12-20T05:40:52.963Z"
+      }
+    ],
+    "venue": {
+      "name": "Erimtan Arkeoloji ve Sanat Müzesi",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Erimtan Müzesi",
+        "url": "https://erimtanmuseum.org/tr/kitap-lansmani-ve-soylesi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sanat-tarihinde-cinler-periler-ve-hayaletler-cermodern-2e104a",
+    "city": "ankara",
+    "name": "Sanat Tarihinde Cinler, Periler ve Hayaletler",
+    "slug": "sanat-tarihinde-cinler-periler-ve-hayaletler-cermodern-2e104a",
+    "sources": [
+      {
+        "source": "cermodern",
+        "externalId": "cermodern-sanat-tarihinde-cinler-periler-ve-hayaletler",
+        "url": "https://www.cermodern.org/sanat-tarihinde-cinler-periler-ve-hayaletler",
+        "fetchedAt": "2026-12-20T05:40:52.963Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-20T05:40:52.963Z",
+    "updatedAt": "2026-12-20T16:21:16.344Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "soylesi",
+    "startsAt": "2026-12-20T14:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-20T14:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.cermodern.org/sanat-tarihinde-cinler-periler-ve-hayaletler"
+        ],
+        "lastSeen": "2026-12-20T05:40:52.963Z"
+      }
+    ],
+    "venue": {
+      "name": "CerModern",
+      "placeId": "cermodern-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9329,
+        "lng": 32.8492
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CerModern",
+        "url": "https://www.cermodern.org/sanat-tarihinde-cinler-periler-ve-hayaletler",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "findikkiran-muzikali-cso-ada-ankara-1c19db",
+    "city": "ankara",
+    "name": "Fındıkkıran Müzikali",
+    "slug": "findikkiran-muzikali-cso-ada-ankara-1c19db",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16069-2026-12-20",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16054/16069/findikkiran-muzikali",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-20T16:21:16.344Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2026-12-20T13:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-20T13:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16054/16069/findikkiran-muzikali"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16054/16069/findikkiran-muzikali",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "henri-matisse-ile-kes-yapistir-kolaj-atolyesi-erimtan-arkeoloji-ve-sanat-muzesi-9dc637",
+    "city": "ankara",
+    "name": "Henri Matisse ile Kes Yapıştır Kolaj Atölyesi",
+    "slug": "henri-matisse-ile-kes-yapistir-kolaj-atolyesi-erimtan-arkeoloji-ve-sanat-muzesi-9dc637",
+    "sources": [
+      {
+        "source": "erimtan",
+        "externalId": "erimtan-henri-matisse-ile-kes-yapistir-kolaj-atolyesi-2026-12-20",
+        "url": "https://erimtanmuseum.org/tr/henri-matisse-ile-kes-yapistir-kolaj-atolyesi",
+        "fetchedAt": "2026-12-20T05:40:52.963Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-20T05:40:52.963Z",
+    "updatedAt": "2026-12-20T16:21:16.344Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-20T12:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-20T12:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://erimtanmuseum.org/tr/henri-matisse-ile-kes-yapistir-kolaj-atolyesi"
+        ],
+        "lastSeen": "2026-12-20T05:40:52.963Z"
+      }
+    ],
+    "venue": {
+      "name": "Erimtan Arkeoloji ve Sanat Müzesi",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Erimtan Müzesi",
+        "url": "https://erimtanmuseum.org/tr/henri-matisse-ile-kes-yapistir-kolaj-atolyesi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cocuklar-icin-yilbasi-balosu-2027-park-f3bece",
+    "city": "ankara",
+    "name": "ÇOCUKLAR İÇİN YILBAŞI BALOSU 2027",
+    "slug": "cocuklar-icin-yilbasi-balosu-2027-park-f3bece",
+    "sources": [
+      {
+        "source": "u-concert",
+        "externalId": "u-concert-bbc8b342",
+        "url": "https://u-concert.com/yilsasi_balosu_2027_ankara/",
+        "fetchedAt": "2026-12-20T05:40:52.963Z"
+      }
+    ],
+    "firstSeen": "2026-12-13T00:35:21.407Z",
+    "lastSeen": "2026-12-20T05:40:52.963Z",
+    "updatedAt": "2026-12-20T16:21:16.344Z",
+    "status": "past",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "cocuk",
+    "summary": "Minik misafirlerimizi unutulmaz bir yılbaşı masalına davet ediyoruz! ✨Taisiia Solkina Kaplan | Solka..",
+    "startsAt": "2026-12-20T11:00:00+03:00",
+    "endsAt": "2026-12-20T14:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-20T11:00:00+03:00",
+        "endsAt": "2026-12-20T14:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://u-concert.com/yilsasi_balosu_2027_ankara/"
+        ],
+        "lastSeen": "2026-12-20T05:40:52.963Z"
+      }
+    ],
+    "venue": {
+      "name": "Park",
+      "placeId": "park-0980b9",
+      "district": "Kızılcahamam",
+      "neighborhood": "kizilcahamam",
+      "geo": {
+        "lat": 40.469425,
+        "lng": 32.64269
+      }
+    },
+    "isFree": false,
+    "priceMin": 3300,
+    "priceMax": 3300,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "u-concert",
+        "url": "https://u-concert.com/yilsasi_balosu_2027_ankara/",
+        "priceMin": 3300,
+        "priceMax": 3300,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "kite-basswell-2026-12-19",
     "city": "ankara",
     "name": "Basswell — Kite Ankara",
@@ -87,12 +359,12 @@
         "source": "bugece",
         "externalId": "basswell-kite-ankara-12-19-26--a115ebc6",
         "url": "https://bugece.co/tr/event/basswell-kite-ankara-12-19-26--a115ebc6",
-        "fetchedAt": "2026-12-19T17:55:58.173Z"
+        "fetchedAt": "2026-12-09T09:00:00Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-19T17:55:58.173Z",
-    "updatedAt": "2026-12-20T05:40:52.963Z",
+    "lastSeen": "2026-12-09T09:00:00Z",
+    "updatedAt": "2026-12-20T16:21:16.344Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -105,22 +377,12 @@
     "eventType": "parti",
     "summary": "Hard techno sahnesinin tanınan isimlerinden birinin solo setiyle cumartesi gecesi.",
     "startsAt": "2026-12-19T23:00:00+03:00",
-    "endsAt": "2026-12-20T02:00:00.000Z",
+    "endsAt": "2026-12-20T05:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-19T23:00:00+03:00",
         "endsAt": "2026-12-20T05:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T20:39:40.417Z"
-      },
-      {
-        "startsAt": "2026-12-19T20:00:00.000Z",
-        "endsAt": "2026-12-20T02:00:00.000Z",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://bugece.co/tr/event/basswell-kite-ankara-12-19-26--a115ebc6"
-        ],
-        "lastSeen": "2026-12-19T17:55:58.173Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -134,14 +396,14 @@
       }
     },
     "isFree": false,
-    "priceMin": 500,
+    "priceMin": 650,
     "priceMax": 650,
     "currency": "TRY",
     "tickets": [
       {
         "provider": "BUGECE",
         "url": "https://bugece.co/tr/event/basswell-kite-ankara-12-19-26--a115ebc6",
-        "priceMin": 500,
+        "priceMin": 650,
         "priceMax": 650,
         "soldOut": false
       }
@@ -559,7 +821,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-20T05:40:52.963Z",
+    "updatedAt": "2026-12-20T16:21:16.344Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -577,8 +839,7 @@
         "startsAt": "2026-12-19T20:00:00+03:00",
         "endsAt": "2026-12-19T22:00:00+03:00",
         "hall": "Ana Salon",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -1651,7 +1912,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-20T05:40:52.963Z",
+    "updatedAt": "2026-12-20T16:21:16.344Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -2996,7 +3257,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-20T05:40:52.963Z",
+    "updatedAt": "2026-12-20T16:21:16.344Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -4452,7 +4713,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-20T05:40:52.963Z",
+    "updatedAt": "2026-12-20T16:21:16.344Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -4512,7 +4773,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-20T05:40:52.963Z",
+    "updatedAt": "2026-12-20T16:21:16.344Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -5385,7 +5646,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-20T05:40:52.963Z",
+    "updatedAt": "2026-12-20T16:21:16.344Z",
     "status": "past",
     "tags": [
       "gece-acik",
