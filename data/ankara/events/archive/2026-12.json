@@ -78,6 +78,62 @@
     ]
   },
   {
+    "id": "parla-akun-sahnesi-7cb108",
+    "city": "ankara",
+    "name": "PARLA",
+    "slug": "parla-akun-sahnesi-7cb108",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-f029b024",
+        "url": "https://devtiyatro.gov.tr/oyunlar/parla",
+        "fetchedAt": "2026-12-20T16:21:16.344Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-20T16:21:16.344Z",
+    "updatedAt": "2026-12-21T16:16:39.962Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Bebek tiyatrosu “Parla”, Devlet Tiyatroları’nda ilk defa minik seyircisiyle buluşuyor. Oyunumuzu en az 18 ayını doldurmuş, en fazla ise 36 aylık olan minikler için hazırladık. Seyircimize küçük bir peri masalı anlatacağız. İçinde ışığın ve sihrin olduğu bir ma",
+    "startsAt": "2026-12-21T11:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-21T11:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/parla"
+        ],
+        "lastSeen": "2026-12-20T16:21:16.344Z"
+      }
+    ],
+    "venue": {
+      "name": "AKÜN SAHNESİ",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9056,
+        "lng": 32.8605
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/parla",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "kaptan-kadavra-i-deny-soldout-performance-hall-ankara-af9170",
     "city": "ankara",
     "name": "Kaptan Kadavra & I Deny",
@@ -819,7 +875,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-21T06:22:05.141Z",
+    "updatedAt": "2026-12-21T16:16:39.962Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -1276,7 +1332,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-21T06:22:05.141Z",
+    "updatedAt": "2026-12-21T16:16:39.962Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -2309,7 +2365,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-21T06:22:05.141Z",
+    "updatedAt": "2026-12-21T16:16:39.962Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -2325,14 +2381,12 @@
       {
         "startsAt": "2026-12-19T10:00:00+03:00",
         "endsAt": "2026-12-19T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-20T10:00:00+03:00",
         "endsAt": "2026-12-20T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -2346,7 +2400,6 @@
     },
     "isFree": false,
     "priceMin": 850,
-    "priceMax": 850,
     "currency": "TRY",
     "tickets": [
       {
@@ -2435,7 +2488,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-21T06:22:05.141Z",
+    "updatedAt": "2026-12-21T16:16:39.962Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -2451,14 +2504,12 @@
       {
         "startsAt": "2026-12-19T00:00:00+03:00",
         "endsAt": "2026-12-19T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-20T00:00:00+03:00",
         "endsAt": "2026-12-20T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -2501,7 +2552,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-21T06:22:05.141Z",
+    "updatedAt": "2026-12-21T16:16:39.962Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -2518,14 +2569,12 @@
       {
         "startsAt": "2026-12-19T00:00:00+03:00",
         "endsAt": "2026-12-19T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-20T00:00:00+03:00",
         "endsAt": "2026-12-20T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -2557,7 +2606,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-21T06:22:05.141Z",
+    "updatedAt": "2026-12-21T16:16:39.962Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3902,7 +3951,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-21T06:22:05.141Z",
+    "updatedAt": "2026-12-21T16:16:39.962Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5358,7 +5407,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-21T06:22:05.141Z",
+    "updatedAt": "2026-12-21T16:16:39.962Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -5418,7 +5467,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-21T06:22:05.141Z",
+    "updatedAt": "2026-12-21T16:16:39.962Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6291,7 +6340,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-21T06:22:05.141Z",
+    "updatedAt": "2026-12-21T16:16:39.962Z",
     "status": "past",
     "tags": [
       "gece-acik",

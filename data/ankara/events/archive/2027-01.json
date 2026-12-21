@@ -1,5 +1,117 @@
 [
   {
+    "id": "adel-seni-secti-sinasi-sahnesi-1b0bf4",
+    "city": "ankara",
+    "name": "ADEL SENİ SEÇTİ",
+    "slug": "adel-seni-secti-sinasi-sahnesi-1b0bf4",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-3074f748",
+        "url": "https://devtiyatro.gov.tr/oyunlar/adel-seni-secti",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-3df0ad16",
+        "url": "https://devtiyatro.gov.tr/oyunlar/adel-seni-secti",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-b9e74a36",
+        "url": "https://devtiyatro.gov.tr/oyunlar/adel-seni-secti",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-fed2c7b2",
+        "url": "https://devtiyatro.gov.tr/oyunlar/adel-seni-secti",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-c7b7b0fe",
+        "url": "https://devtiyatro.gov.tr/oyunlar/adel-seni-secti",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      }
+    ],
+    "firstSeen": "2026-12-14T23:30:04.455Z",
+    "lastSeen": "2026-12-17T07:46:43.525Z",
+    "updatedAt": "2026-12-21T16:16:39.962Z",
+    "status": "stale",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "“Adel Seni Seçti” oyunu, absürd tiyatro türünde yazılmış bir oyun. Oyunun ekseninde yazarın diğer oyunlarında da olduğu gibi “ÖLÜM” ana tema. Oyunun çeşitli yerlerinde karşımıza çıkan SAÇMA sapan ölümler gittikçe artmaktadır. Absürd tiyatronun tanımı bir anlam",
+    "startsAt": "2027-01-05T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-05T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/adel-seni-secti"
+        ],
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "startsAt": "2027-01-06T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/adel-seni-secti"
+        ],
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "startsAt": "2027-01-07T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/adel-seni-secti"
+        ],
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "startsAt": "2027-01-08T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/adel-seni-secti"
+        ],
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "startsAt": "2027-01-09T15:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/adel-seni-secti"
+        ],
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      }
+    ],
+    "venue": {
+      "name": "ŞİNASİ SAHNESİ",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9038,
+        "lng": 32.8602
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/adel-seni-secti",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "anne-boleyn-buyuk-tiyatro-b86d42",
     "city": "ankara",
     "name": "ANNE BOLEYN",
