@@ -1,13 +1,13 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-20T16:27:23.159Z",
+  "updatedAt": "2026-12-21T06:25:14.383Z",
   "counts": {
     "places": 5105,
     "activities": 265,
     "totalVenues": 5370,
     "hiddenGems": 78,
-    "events": 253,
+    "events": 241,
     "movies": 79,
     "routes": 34,
     "daytrips": 91,
@@ -23,15 +23,17 @@
     },
     {
       "name": "devtiyatro",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-20T16:21:16.344Z",
-      "itemCount": 98
+      "itemCount": 98,
+      "error": "Ağ hatası: fetch failed"
     },
     {
       "name": "operabale",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-20T16:21:16.344Z",
-      "itemCount": 8
+      "itemCount": 8,
+      "error": "Ağ hatası: fetch failed"
     },
     {
       "name": "csoada",
@@ -50,7 +52,7 @@
     {
       "name": "cankaya-kultur",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T16:21:16.344Z",
+      "lastFetchedAt": "2026-12-21T06:22:05.141Z",
       "itemCount": 0
     },
     {
@@ -77,21 +79,21 @@
     {
       "name": "mambo-dance",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T16:21:16.344Z",
+      "lastFetchedAt": "2026-12-21T06:22:05.141Z",
       "itemCount": 1,
-      "etag": "W/\"70a7858dde62a43ef229a47be3620b61-ssl\""
+      "etag": "W/\"fca8e7a0c59ed93d63dafe3092f82af1-ssl\""
     },
     {
       "name": "bachatahub",
-      "status": "not-modified",
-      "lastFetchedAt": "2026-12-20T16:21:16.344Z",
+      "status": "ok",
+      "lastFetchedAt": "2026-12-21T06:22:05.141Z",
       "itemCount": 0,
-      "etag": "\"mik96svwax1leb\""
+      "etag": "W/\"15w37ebrxc71leb\""
     },
     {
       "name": "u-concert",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T16:21:16.344Z",
+      "lastFetchedAt": "2026-12-21T06:22:05.141Z",
       "itemCount": 5
     },
     {
@@ -104,7 +106,7 @@
     {
       "name": "biletmio",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T16:21:16.344Z",
+      "lastFetchedAt": "2026-12-21T06:22:05.141Z",
       "itemCount": 0
     },
     {
@@ -181,9 +183,9 @@
     {
       "name": "jollyjoker",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T16:21:16.344Z",
-      "itemCount": 33,
-      "etag": "\"ue3ezthayq3746\""
+      "lastFetchedAt": "2026-12-21T06:22:05.141Z",
+      "itemCount": 32,
+      "etag": "\"sv3duh2ffc36au\""
     },
     {
       "name": "ifperformance",
@@ -195,25 +197,25 @@
     {
       "name": "erimtan",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T16:21:16.344Z",
+      "lastFetchedAt": "2026-12-21T06:22:05.141Z",
       "itemCount": 2
     },
     {
       "name": "erimtan-sergi",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T16:21:16.344Z",
+      "lastFetchedAt": "2026-12-21T06:22:05.141Z",
       "itemCount": 1
     },
     {
       "name": "bugece",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T16:21:16.344Z",
+      "lastFetchedAt": "2026-12-21T06:22:05.141Z",
       "itemCount": 5
     },
     {
       "name": "bilkent-ticket",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T16:21:16.344Z",
+      "lastFetchedAt": "2026-12-21T06:22:05.141Z",
       "itemCount": 12
     },
     {
@@ -232,20 +234,20 @@
     {
       "name": "uniteankara",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T16:21:16.344Z",
+      "lastFetchedAt": "2026-12-21T06:22:05.141Z",
       "itemCount": 11,
-      "lastModified": "Sun, 20 Dec 2026 10:27:49 GMT"
+      "lastModified": "Mon, 21 Dec 2026 02:32:23 GMT"
     },
     {
       "name": "ankarakisfestivali",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T16:21:16.344Z",
+      "lastFetchedAt": "2026-12-21T06:22:05.141Z",
       "itemCount": 1
     },
     {
       "name": "met-norway",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T16:27:23.159Z",
+      "lastFetchedAt": "2026-12-21T06:25:14.383Z",
       "itemCount": 200
     }
   ]
