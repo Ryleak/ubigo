@@ -1,14 +1,14 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-21T16:23:12.956Z",
+  "updatedAt": "2026-12-21T16:27:10.472Z",
   "counts": {
     "places": 5105,
     "activities": 265,
     "totalVenues": 5370,
     "hiddenGems": 78,
     "events": 252,
-    "movies": 79,
+    "movies": 76,
     "routes": 34,
     "daytrips": 91,
     "sights": 1827,
@@ -114,9 +114,10 @@
     },
     {
       "name": "baskasinema",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-20T11:11:31.182Z",
-      "itemCount": 0
+      "itemCount": 0,
+      "error": "Kayıtların 12/26 kadarı doğrulamadan geçmedi; kaynak karantinada."
     },
     {
       "name": "buyulu-fener",
@@ -128,15 +129,15 @@
     {
       "name": "kult-kizilirmak",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T11:11:31.182Z",
-      "itemCount": 20
+      "lastFetchedAt": "2026-12-21T16:27:10.472Z",
+      "itemCount": 18
     },
     {
       "name": "paribu-cineverse",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T11:11:31.182Z",
+      "lastFetchedAt": "2026-12-21T16:27:10.472Z",
       "itemCount": 17,
-      "lastModified": "Sun, 20 Dec 2026 11:01:42 GMT"
+      "lastModified": "Mon, 21 Dec 2026 16:26:30 GMT"
     },
     {
       "name": "cinemapink",
@@ -155,19 +156,19 @@
     {
       "name": "paribu-salonlar",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T11:11:31.182Z",
+      "lastFetchedAt": "2026-12-21T16:27:10.472Z",
       "itemCount": 14
     },
     {
       "name": "worldcinezone",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T11:11:31.182Z",
+      "lastFetchedAt": "2026-12-21T16:27:10.472Z",
       "itemCount": 3
     },
     {
       "name": "cinefora",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T11:11:31.182Z",
+      "lastFetchedAt": "2026-12-21T16:27:10.472Z",
       "itemCount": 3
     },
     {
@@ -224,7 +225,7 @@
     {
       "name": "biletinial-salonlar",
       "status": "ok",
-      "lastFetchedAt": "2026-12-20T11:11:31.182Z",
+      "lastFetchedAt": "2026-12-21T16:27:10.472Z",
       "itemCount": 7
     },
     {
