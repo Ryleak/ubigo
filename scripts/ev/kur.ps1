@@ -27,7 +27,7 @@ if (-not $NodeDir) {
 }
 if (-not $NodeDir) { Write-Output 'Node bulunamadı. Klasörünü ver: kur.ps1 -NodeDir C:\...\node'; exit 1 }
 $env:Path = "$NodeDir;$env:Path"
-if ([int](node -p 'process.versions.node.split(".")[0]') -lt 22) { Write-Output 'Node 22 ya da üstü gerekli.'; exit 1 }
+if ([int]((node -p process.versions.node) -split '\.')[0] -lt 22) { Write-Output 'Node 22 ya da üstü gerekli.'; exit 1 }
 
 if (-not (Test-Path (Join-Path $Dir '.git'))) {
   git clone --quiet -c core.autocrlf=false $Repo $Dir
