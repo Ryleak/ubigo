@@ -243,18 +243,6 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     expectedPeriodHours: 24,
   },
   {
-    name: 'mambo-dance',
-    tier: 2,
-    sourceUrl: 'https://mambo.dance/ankara/',
-    allowedHosts: ['mambo.dance'],
-    ticketProviderLabel: 'MAMBO Dance',
-    license: 'Schema.org JSON-LD',
-    rateLimitPerDay: 12,
-    minDelayMs: 1500,
-    defaultEventType: 'dans-gecesi',
-    expectedPeriodHours: 24,
-  },
-  {
     name: 'bachatahub',
     tier: 2,
     sourceUrl: 'https://www.bachatahub.com/en/turkey/ankara',

@@ -52,7 +52,7 @@ Teknik olarak temiz (`HTTP 200`, çoğu **Schema.org JSON-LD** yayınlıyor ve `
 | Kaynak | Kapsam | Teknik Durum (Doğrulandı) | Strateji |
 |---|---|---|---|
 | **Dansara** (`dansara.app`) | Ankara salsa/bachata/tango geceleri | `robots: Allow /` (`/admin`, `/davet/` hariç). `/ankara` 404; `/dans-gecesi/ankara` gece bağlantılarını listeler, `/gece/{slug}` sayfasında **DanceEvent JSON-LD** var (2026-12-09) | Bağlantı izleme + JSON-LD |
-| **MAMBO Dance** (`mambo.dance/ankara/`) | Ankara Latin dans geceleri & workshoplar | SSR 197 KB, **JSON-LD var** (200) | JSON-LD çek + direkt link |
+| **MAMBO Dance** (`mambo.dance`) | Ankara Latin dans geceleri & workshoplar | Kullanım şartları yazılı izin olmadan otomatik toplamayı ve listelerin başka takvime aktarılmasını yasaklıyor (2026-12-22) | **Çekilmez.** Kaynak kaldırıldı; izin için info@mambo.dance |
 | **BachataHub** (`bachatahub.com/en/turkey/ankara`) | Ankara bachata/salsa etkinlikleri | `robots: Allow /`, **JSON-LD var** (200) | JSON-LD çek + direkt link |
 | **Trio Dans / Latino Dans / ankaradansgeceleri.com** | Haftalık düzenli sosyal dans programları | `robots: Allow /` (200) | Haftalık kontrol / kürasyon + link |
 | **Spotla** (`spotla.com.tr`) | Yerel kültür/sanat/atölye | Collector'a 403 dönüyor (2026-12-09) | Kapalı (`disabled`) |
@@ -154,6 +154,6 @@ Eski yapılandırmadaki `baskasinema.com/vizyondakiler/`, `buyulufener.com.tr/pr
 
 1. **Faz 5 (Mekan & Hava Durumu):** `osm-overpass` + `met-norway` + (ToS onayıyla `foursquare`) + editör seed verisi
 2. **Faz 6a (Kamu Kültür — Sıfır Risk):** `devtiyatro` (JSON-LD), `operabale`, `csoada`, `abb-kultur`, `cankaya-kultur`, `cermodern` (JSON-LD), `ifturquie`, `muze`
-3. **Faz 6b (Dans & Gece Hayatı):** `dansara` (JSON-LD), `mambo-dance` (JSON-LD), `bachatahub` (JSON-LD) + haftalık kürasyon (club/bar/canlı müzik)
+3. **Faz 6b (Dans & Gece Hayatı):** `dansara` (JSON-LD), `bachatahub` (JSON-LD) + haftalık kürasyon (club/bar/canlı müzik)
 4. **Faz 6c (Bilet & Yerel Toplayıcılar):** `spotla` (JSON-LD), `u-concert` (JSON-LD), `bubilet` (JSON-LD/partner), `biletinial`, `mobilet`, `biletmio` — her biri için tek tek kontrat testi + anomali kapısı + dedupe
 5. **Faz 7 (Sinema):** `tmdb` (API) + `baskasinema` (JSON-LD) + salon kürasyonu
