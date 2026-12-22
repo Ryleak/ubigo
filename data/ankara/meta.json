@@ -1,13 +1,13 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-22T04:23:32.245Z",
+  "updatedAt": "2026-12-22T06:19:12.941Z",
   "counts": {
     "places": 5105,
     "activities": 265,
     "totalVenues": 5370,
     "hiddenGems": 78,
-    "events": 252,
+    "events": 293,
     "movies": 76,
     "routes": 34,
     "daytrips": 91,
@@ -35,17 +35,17 @@
     },
     {
       "name": "csoada",
-      "status": "error",
-      "lastFetchedAt": "2026-12-10T01:09:03.275Z",
-      "itemCount": 67,
-      "error": "Ağ hatası: fetch failed"
+      "status": "ok",
+      "lastFetchedAt": "2026-12-22T06:18:31.109Z",
+      "itemCount": 63,
+      "typicalItemCount": 63
     },
     {
       "name": "abb-kultur",
-      "status": "error",
-      "lastFetchedAt": "2026-12-16T08:10:31.922Z",
-      "itemCount": 1,
-      "error": "robots.txt tarafından engellendi: /event"
+      "status": "ok",
+      "lastFetchedAt": "2026-12-22T06:18:31.109Z",
+      "itemCount": 2,
+      "typicalItemCount": 2
     },
     {
       "name": "cankaya-kultur",
@@ -68,10 +68,10 @@
     },
     {
       "name": "dansara",
-      "status": "error",
-      "lastFetchedAt": "2026-12-10T01:09:03.275Z",
-      "itemCount": 7,
-      "error": "HTTP 403 yanıtı alındı: https://dansara.app/dans-gecesi/ankara"
+      "status": "ok",
+      "lastFetchedAt": "2026-12-22T06:18:31.109Z",
+      "itemCount": 6,
+      "typicalItemCount": 6
     },
     {
       "name": "mambo-dance",
@@ -95,10 +95,10 @@
     },
     {
       "name": "bubilet",
-      "status": "error",
-      "lastFetchedAt": "2026-12-10T01:09:03.275Z",
-      "itemCount": 20,
-      "error": "robots.txt tarafından engellendi: /ankara"
+      "status": "ok",
+      "lastFetchedAt": "2026-12-22T06:18:31.109Z",
+      "itemCount": 24,
+      "typicalItemCount": 24
     },
     {
       "name": "biletmio",
@@ -141,10 +141,10 @@
     },
     {
       "name": "cinemapink",
-      "status": "error",
-      "lastFetchedAt": "2026-12-09T08:04:07.830Z",
-      "itemCount": 6,
-      "error": "cinemapink: hiçbir seans yanıtı alınamadı."
+      "status": "ok",
+      "lastFetchedAt": "2026-12-22T06:19:12.941Z",
+      "itemCount": 4,
+      "typicalItemCount": 5
     },
     {
       "name": "osm-overpass",
@@ -186,10 +186,10 @@
     },
     {
       "name": "ifperformance",
-      "status": "error",
-      "lastFetchedAt": "2026-12-10T01:09:03.275Z",
-      "itemCount": 77,
-      "error": "robots.txt tarafından engellendi: /api/v1/event/calendars?page=1"
+      "status": "ok",
+      "lastFetchedAt": "2026-12-22T06:18:31.109Z",
+      "itemCount": 76,
+      "typicalItemCount": 76
     },
     {
       "name": "erimtan",
@@ -217,10 +217,10 @@
     },
     {
       "name": "biletiva",
-      "status": "error",
-      "lastFetchedAt": "2026-12-10T05:59:30.638Z",
-      "itemCount": 0,
-      "error": "biletiva: hiçbir seans yanıtı alınamadı."
+      "status": "ok",
+      "lastFetchedAt": "2026-12-22T06:19:12.941Z",
+      "itemCount": 11,
+      "typicalItemCount": 11
     },
     {
       "name": "biletinial-salonlar",

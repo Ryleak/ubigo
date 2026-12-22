@@ -1,5 +1,333 @@
 [
   {
+    "id": "jw-marriott-ta-yeni-yil-jw-marriott-ankara-cd3290",
+    "city": "ankara",
+    "name": "JW Marriott'ta Yeni Yıl",
+    "slug": "jw-marriott-ta-yeni-yil-jw-marriott-ankara-cd3290",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27077",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/jw-marriottta-yeni-yil",
+        "fetchedAt": "2026-12-09T20:39:40.417Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T20:39:40.417Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "status": "stale",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T16:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T16:30:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "JW Marriott Ankara",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 20000,
+    "priceMax": 20000,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/jw-marriottta-yeni-yil",
+        "priceMin": 20000,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "visnelik-christmas-market-odtu-md-visnelik-e92ccb",
+    "city": "ankara",
+    "name": "Vişnelik Christmas Market",
+    "slug": "visnelik-christmas-market-odtu-md-visnelik-e92ccb",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-16487",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/visnelik-christmas-market",
+        "fetchedAt": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-09T21:35:10.485Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "status": "stale",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "festival",
+    "startsAt": "2026-12-26T06:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T06:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "venue": {
+      "name": "ODTÜ MD Vişnelik",
+      "district": "Çankaya",
+      "neighborhood": "odtu",
+      "geo": {
+        "lat": 39.891,
+        "lng": 32.779
+      }
+    },
+    "isFree": true,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/visnelik-christmas-market",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ozgur-turhan-yepyenisi-cankaya-sahne-ed77f7",
+    "city": "ankara",
+    "name": "Özgür Turhan - Yepyenisi",
+    "slug": "ozgur-turhan-yepyenisi-cankaya-sahne-ed77f7",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-16168",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ozgur-turhan-yepyenisi",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T00:44:01.828Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "status": "stale",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-25T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-16T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2026-12-25T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2027-01-31T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "Çankaya Sahne",
+      "placeId": "cankaya-sahne-63ed66",
+      "district": "Çankaya",
+      "neighborhood": "ayranci",
+      "geo": {
+        "lat": 39.901224,
+        "lng": 32.85762
+      }
+    },
+    "isFree": false,
+    "priceMin": 1120,
+    "priceMax": 1120,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ozgur-turhan-yepyenisi",
+        "priceMin": 1120,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "boru-cevap-ali-bicim-mesut-can-tomay-meb-sura-salonu-949943",
+    "city": "ankara",
+    "name": "BORU & CEVAP - Ali Biçim & Mesut Can Tomay",
+    "slug": "boru-cevap-ali-bicim-mesut-can-tomay-meb-sura-salonu-949943",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-21299",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/boru-cevap-ali-bicim-mesut-can-tomay",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "status": "stale",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-24T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "MEB Şura Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9311,
+        "lng": 32.8258
+      }
+    },
+    "isFree": false,
+    "priceMin": 1300,
+    "priceMax": 1300,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/boru-cevap-ali-bicim-mesut-can-tomay",
+        "priceMin": 1300,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "buray-konseri-congresium-ankara-73e7de",
+    "city": "ankara",
+    "name": "Buray Konseri",
+    "slug": "buray-konseri-congresium-ankara-73e7de",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-6515",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/buray",
+        "fetchedAt": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-09T21:35:10.485Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "status": "stale",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-23T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-23T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 2000,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/buray",
+        "priceMin": 2000,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "hmt-red-and-gold-party-if-performance-tepe-prime-461ec5",
+    "city": "ankara",
+    "name": "Hmt Red and Gold Party",
+    "slug": "hmt-red-and-gold-party-if-performance-tepe-prime-461ec5",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4299",
+        "url": "https://www.ifperformance.com/etkinlik/1633/hmt-red-and-gold-party/4299",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "status": "stale",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-22T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-22T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1633/hmt-red-and-gold-party/4299"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Tepe Prime",
+      "placeId": "if-performance-hall-tepe-prime",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9086,
+        "lng": 32.7552
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1633/hmt-red-and-gold-party/4299",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "gun-eksilmesin-penceremden-oda-tiyatrosu-sahnesi-811d73",
     "city": "ankara",
     "name": "GÜN EKSİLMESİN PENCEREMDEN",
@@ -1042,7 +1370,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -1499,7 +1827,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -2532,7 +2860,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -2655,7 +2983,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -2719,7 +3047,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -2773,7 +3101,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -4118,7 +4446,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5574,7 +5902,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -5634,7 +5962,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6507,7 +6835,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
     "status": "past",
     "tags": [
       "gece-acik",

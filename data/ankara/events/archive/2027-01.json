@@ -1,5 +1,354 @@
 [
   {
+    "id": "zengin-mutfagi-congresium-ankara-b51bb8",
+    "city": "ankara",
+    "name": "Zengin Mutfağı",
+    "slug": "zengin-mutfagi-congresium-ankara-b51bb8",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-1005",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/zengin-mutfagi",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "status": "stale",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2027-01-27T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-27T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 990,
+    "priceMax": 990,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/zengin-mutfagi",
+        "priceMin": 990,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "tolgshow-congresium-ankara-0db307",
+    "city": "ankara",
+    "name": "Tolgshow",
+    "slug": "tolgshow-congresium-ankara-0db307",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-9132",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/tolgshow",
+        "fetchedAt": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T21:35:10.485Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "status": "stale",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2027-01-19T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-19T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      },
+      {
+        "startsAt": "2027-01-20T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      },
+      {
+        "startsAt": "2027-01-21T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 1750,
+    "priceMax": 1750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/tolgshow",
+        "priceMin": 1750,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "birbirimizi-hic-goremeyecekmisiz-arcadium-sinemasi-47ba4e",
+    "city": "ankara",
+    "name": "Birbirimizi Hiç Göremeyecekmişiz",
+    "slug": "birbirimizi-hic-goremeyecekmisiz-arcadium-sinemasi-47ba4e",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27085",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/birbirimizi-hic-goremeyecekmisiz",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "status": "stale",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2027-01-15T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-15T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2027-01-16T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2027-02-28T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "Arcadium Sineması",
+      "placeId": "arcadium-umitkoy",
+      "district": "Çankaya",
+      "neighborhood": "cayyolu-umitkoy",
+      "geo": {
+        "lat": 39.882934,
+        "lng": 32.686124
+      }
+    },
+    "isFree": false,
+    "priceMin": 1250,
+    "priceMax": 1250,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/birbirimizi-hic-goremeyecekmisiz",
+        "priceMin": 1250,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "hande-bizi-sezen-e-gotur-congresium-ankara-65d416",
+    "city": "ankara",
+    "name": "Hande Bizi Sezen'e Götür",
+    "slug": "hande-bizi-sezen-e-gotur-congresium-ankara-65d416",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-15466",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/hande-bizi-sezene-gotur",
+        "fetchedAt": "2026-12-09T20:39:40.417Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T20:39:40.417Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "status": "stale",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2027-01-14T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-14T18:00:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 2016,
+    "priceMax": 2016,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/hande-bizi-sezene-gotur",
+        "priceMin": 2016,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "baba-meb-sura-salonu-c4ea63",
+    "city": "ankara",
+    "name": "Baba",
+    "slug": "baba-meb-sura-salonu-c4ea63",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-14251",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/baba",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T00:44:01.828Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "status": "stale",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2027-01-14T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-14T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "MEB Şura Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9311,
+        "lng": 32.8258
+      }
+    },
+    "isFree": false,
+    "priceMin": 2750,
+    "priceMax": 2750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/baba",
+        "priceMin": 2750,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ilker-ayrik-la-gercekler-acidir-ataturk-sanat-merkezi-cdafa9",
+    "city": "ankara",
+    "name": "İlker Ayrık'la Gerçekler Acıdır",
+    "slug": "ilker-ayrik-la-gercekler-acidir-ataturk-sanat-merkezi-cdafa9",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-4523",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ilker-ayrikla-gercekler-acidir-",
+        "fetchedAt": "2026-12-09T20:39:40.417Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T18:06:03.065Z",
+    "lastSeen": "2026-12-09T20:39:40.417Z",
+    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "status": "stale",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2027-01-10T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-10T17:30:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Atatürk Sanat Merkezi",
+      "placeId": "ataturk-sanat-merkezi-7c9d51",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.908664,
+        "lng": 32.766953
+      }
+    },
+    "isFree": false,
+    "priceMin": 1500,
+    "priceMax": 1500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ilker-ayrikla-gercekler-acidir-",
+        "priceMin": 1500,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "adel-seni-secti-sinasi-sahnesi-1b0bf4",
     "city": "ankara",
     "name": "ADEL SENİ SEÇTİ",
