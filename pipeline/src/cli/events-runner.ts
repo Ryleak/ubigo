@@ -189,15 +189,17 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
           error: quarantine,
         });
       } else if (res.status === 'ok') {
-        sourceHorizon.set(
-          res.source,
-          Math.max(
-            0,
-            ...res.items.map((e) =>
-              Math.max(...e.sessions.map((s) => Date.parse(s.startsAt)), Date.parse(e.startsAt)),
+        if (!EVENT_SOURCE_CONFIGS.find((c) => c.name === res.source)?.partialListing) {
+          sourceHorizon.set(
+            res.source,
+            Math.max(
+              0,
+              ...res.items.map((e) =>
+                Math.max(...e.sessions.map((s) => Date.parse(s.startsAt)), Date.parse(e.startsAt)),
+              ),
             ),
-          ),
-        );
+          );
+        }
         const merged = dedupeEvents(
           workingEvents,
           res.items.map((e) => reclassifyEvent(e, typeOverrides)),

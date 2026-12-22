@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
+import { extractBubiletRscCandidates } from './events/layouts';
 import { PoliteHttpClient } from '../core/http.js';
 import { EventSchema, NeighborhoodListSchema, PlaceListSchema } from '../schemas/index.js';
 import {
@@ -155,6 +156,33 @@ describe('Tier 1 & Tier 2 Event Collectors — Offline Fixture Contract Tests', 
     expect(play?.sessions).toHaveLength(2);
     expect(play?.priceMin).toBe(450);
     expect(play?.tickets[0]?.url).toBe('https://www.bubilet.com.tr/ankara/etkinlik/ornek-oyun');
+  });
+
+  it('bubilet kategori sayfası, adında tırnak olan etkinlik ve çok salonlu etkinlik', () => {
+    const events = [
+      {
+        id: 1,
+        name: 'Şef "Usta" Gecesi',
+        slug: 'sef-usta-gecesi',
+        dates: ['2027-01-10T18:00:00+00:00'],
+        venues: [{ name: 'Congresium Ankara' }],
+      },
+      {
+        id: 2,
+        name: 'Gezici Oyun',
+        slug: 'gezici-oyun',
+        dates: ['2027-01-11T18:00:00+00:00', '2027-01-12T18:00:00+00:00'],
+        venues: [{ name: 'Birinci Salon' }, { name: 'İkinci Salon' }],
+      },
+    ];
+    const payload = JSON.stringify(`7:["$","$L32",null,{"events":${JSON.stringify(events)}}]`);
+    const out = extractBubiletRscCandidates(`<script>self.__next_f.push([1,${payload}])</script>`);
+    expect(out.map((e) => e.name)).toEqual(['Şef "Usta" Gecesi']);
+
+    const cfg = getEventSourceConfig('bubilet');
+    expect(cfg?.partialListing).toBe(true);
+    const pages = 1 + (cfg?.morePages?.urls(new Date()).length ?? 0);
+    expect(pages * 3).toBeLessThanOrEqual(cfg?.rateLimitPerDay ?? 0);
   });
 
   it('biletinial respects robots.txt by skipping /kino/ URLs and keeps valid events', async () => {
