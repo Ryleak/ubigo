@@ -12,6 +12,8 @@ export interface EventSourceConfig {
   readonly disabled?: boolean;
   /** `home`: bulut sunucularını geri çeviren kaynak, ev ağından okunur (ADR 0009). */
   readonly network?: SourceNetwork;
+  /** Liste tüm etkinlikleri vermiyor: listede görünmemek etkinliğin kaldırıldığını göstermez. */
+  readonly partialListing?: boolean;
   readonly allowedHosts: readonly string[];
   readonly disallowedPathPrefixes?: readonly string[];
   readonly ticketProviderLabel: string;
@@ -296,12 +298,26 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     tier: 2,
     // JSON-LD yok; şehir sayfasının RSC yükündeki etkinlik listesi okunur (robots: /_next/ hariç Allow).
     sourceUrl: 'https://www.bubilet.com.tr/ankara',
+    // Her sayfa en çok 24 etkinlik verir (sayfa numarası yok); kategori sayfaları listeyi genişletir.
+    morePages: {
+      urls: () =>
+        [
+          'konser',
+          'tiyatro',
+          'eglence',
+          'stand-up',
+          'festival',
+          'cocuk-aktiviteleri',
+          'yilbasi',
+        ].map((tag) => `https://www.bubilet.com.tr/ankara/etiket/${tag}`),
+    },
+    partialListing: true,
     cities: ['ankara'],
     htmlLayout: 'bubilet-rsc',
     allowedHosts: ['bubilet.com.tr'],
     ticketProviderLabel: 'Bubilet',
     license: 'Şehir sayfası olgusal özet (ad/tarih/salon/fiyat) + doğrudan bilet linki',
-    rateLimitPerDay: 24,
+    rateLimitPerDay: 40,
     minDelayMs: 1500,
     defaultEventType: 'konser',
     expectedPeriodHours: 14,

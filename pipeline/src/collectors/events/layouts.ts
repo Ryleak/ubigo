@@ -342,10 +342,12 @@ export function extractBubiletRscCandidates(
   citySlug = 'ankara',
 ): RawEventCandidate[] {
   if (html.length > 4_000_000) return [];
-  const doc = html.replace(/\\"/g, '"');
+  // RSC yükü JS dizgisi içindedir; ad içindeki tırnaklar (\\\") JSON kaçışı olarak kalmalı.
+  const doc = html.replace(/\\(["\\])/g, '$1');
   const out: RawEventCandidate[] = [];
   const seen = new Set<string>();
-  const marker = `"citySlug":"${citySlug}","events":[`;
+  // Şehir ve kategori sayfalarındaki etkinlik dizileri aynı biçimdedir.
+  const marker = '"events":[';
   let from = 0;
   for (;;) {
     const at = doc.indexOf(marker, from);
@@ -380,6 +382,8 @@ export function extractBubiletRscCandidates(
           : undefined;
       const venueName = typeof v0?.['name'] === 'string' ? stripTags(v0['name']) : '';
       if (dates.length === 0 || !venueName) continue;
+      // Birden çok salonda hangi tarihin nerede olduğu listede yazmaz; yanlış yer gösterilmez.
+      if (venues.length > 1 && dates.length > 1) continue;
       seen.add(slug);
       const price =
         typeof rec['price'] === 'number' && rec['price'] >= 0 ? rec['price'] : undefined;

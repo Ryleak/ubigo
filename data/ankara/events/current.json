@@ -2722,6 +2722,59 @@
     ]
   },
   {
+    "id": "buray-konseri-congresium-ankara-73e7de",
+    "city": "ankara",
+    "name": "Buray Konseri",
+    "slug": "buray-konseri-congresium-ankara-73e7de",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-6515",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/buray",
+        "fetchedAt": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-09T21:35:10.485Z",
+    "updatedAt": "2026-12-09T21:35:10.485Z",
+    "status": "active",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-23T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-23T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 2000,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/buray",
+        "priceMin": 2000,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "juke-box-pop-korosu-if-performance-tepe-prime-992c4a",
     "city": "ankara",
     "name": "Juke Box Pop Korosu",
@@ -3469,6 +3522,61 @@
         "provider": "Bubilet",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/mert-demir-",
         "priceMin": 1200,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "boru-cevap-ali-bicim-mesut-can-tomay-meb-sura-salonu-949943",
+    "city": "ankara",
+    "name": "BORU & CEVAP - Ali Biçim & Mesut Can Tomay",
+    "slug": "boru-cevap-ali-bicim-mesut-can-tomay-meb-sura-salonu-949943",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-21299",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/boru-cevap-ali-bicim-mesut-can-tomay",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-10T01:09:03.275Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-24T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "MEB Şura Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9311,
+        "lng": 32.8258
+      }
+    },
+    "isFree": false,
+    "priceMin": 1300,
+    "priceMax": 1300,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/boru-cevap-ali-bicim-mesut-can-tomay",
+        "priceMin": 1300,
         "soldOut": false
       }
     ]
@@ -4291,6 +4399,72 @@
     ]
   },
   {
+    "id": "ozgur-turhan-yepyenisi-cankaya-sahne-ed77f7",
+    "city": "ankara",
+    "name": "Özgür Turhan - Yepyenisi",
+    "slug": "ozgur-turhan-yepyenisi-cankaya-sahne-ed77f7",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-16168",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ozgur-turhan-yepyenisi",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T00:44:01.828Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-10T01:09:03.275Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-25T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-16T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2026-12-25T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2027-01-31T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "Çankaya Sahne",
+      "placeId": "cankaya-sahne-63ed66",
+      "district": "Çankaya",
+      "neighborhood": "ayranci",
+      "geo": {
+        "lat": 39.901224,
+        "lng": 32.85762
+      }
+    },
+    "isFree": false,
+    "priceMin": 1120,
+    "priceMax": 1120,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ozgur-turhan-yepyenisi",
+        "priceMin": 1120,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "afife-congresium-ankara-2eea5f",
     "city": "ankara",
     "name": "Afife",
@@ -4943,6 +5117,56 @@
       {
         "provider": "Duyuru",
         "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "visnelik-christmas-market-odtu-md-visnelik-e92ccb",
+    "city": "ankara",
+    "name": "Vişnelik Christmas Market",
+    "slug": "visnelik-christmas-market-odtu-md-visnelik-e92ccb",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-16487",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/visnelik-christmas-market",
+        "fetchedAt": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-09T21:35:10.485Z",
+    "updatedAt": "2026-12-09T21:35:10.485Z",
+    "status": "active",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "festival",
+    "startsAt": "2026-12-26T06:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T06:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "venue": {
+      "name": "ODTÜ MD Vişnelik",
+      "district": "Çankaya",
+      "neighborhood": "odtu",
+      "geo": {
+        "lat": 39.891,
+        "lng": 32.779
+      }
+    },
+    "isFree": true,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/visnelik-christmas-market",
         "soldOut": false
       }
     ]
@@ -8355,6 +8579,54 @@
     ]
   },
   {
+    "id": "jw-marriott-ta-yeni-yil-jw-marriott-ankara-cd3290",
+    "city": "ankara",
+    "name": "JW Marriott'ta Yeni Yıl",
+    "slug": "jw-marriott-ta-yeni-yil-jw-marriott-ankara-cd3290",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27077",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/jw-marriottta-yeni-yil",
+        "fetchedAt": "2026-12-09T20:39:40.417Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T20:39:40.417Z",
+    "updatedAt": "2026-12-09T20:39:40.417Z",
+    "status": "active",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T16:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T16:30:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "JW Marriott Ankara",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 20000,
+    "priceMax": 20000,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/jw-marriottta-yeni-yil",
+        "priceMin": 20000,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "yilbasi-partisi-if-performance-hall-tunus-f0d31a",
     "city": "ankara",
     "name": "Yılbaşı Partisi",
@@ -11085,6 +11357,61 @@
     ]
   },
   {
+    "id": "ilker-ayrik-la-gercekler-acidir-ataturk-sanat-merkezi-cdafa9",
+    "city": "ankara",
+    "name": "İlker Ayrık'la Gerçekler Acıdır",
+    "slug": "ilker-ayrik-la-gercekler-acidir-ataturk-sanat-merkezi-cdafa9",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-4523",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ilker-ayrikla-gercekler-acidir-",
+        "fetchedAt": "2026-12-09T20:39:40.417Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T18:06:03.065Z",
+    "lastSeen": "2026-12-09T20:39:40.417Z",
+    "updatedAt": "2026-12-09T20:39:40.417Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2027-01-10T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-10T17:30:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Atatürk Sanat Merkezi",
+      "placeId": "ataturk-sanat-merkezi-7c9d51",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.908664,
+        "lng": 32.766953
+      }
+    },
+    "isFree": false,
+    "priceMin": 1500,
+    "priceMax": 1500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ilker-ayrikla-gercekler-acidir-",
+        "priceMin": 1500,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "aida-garifullina-murat-karahan-yeni-yil-konseri-congresium-ankara-bcaa08",
     "city": "ankara",
     "name": "Aida Garifullina & Murat Karahan: Yeni Yıl Konseri",
@@ -12059,6 +12386,61 @@
     ]
   },
   {
+    "id": "baba-meb-sura-salonu-c4ea63",
+    "city": "ankara",
+    "name": "Baba",
+    "slug": "baba-meb-sura-salonu-c4ea63",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-14251",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/baba",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T00:44:01.828Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-10T01:09:03.275Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2027-01-14T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-14T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "MEB Şura Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9311,
+        "lng": 32.8258
+      }
+    },
+    "isFree": false,
+    "priceMin": 2750,
+    "priceMax": 2750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/baba",
+        "priceMin": 2750,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "tahsin-hasoglu-yenimahalle-nazim-hikmet-kultur-merkezi-yildiz-kenter-salonu-fc17a3",
     "city": "ankara",
     "name": "Tahsin Hasoğlu",
@@ -12231,6 +12613,59 @@
       {
         "provider": "IF Performance",
         "url": "https://www.ifperformance.com/etkinlik/1628/umut-aksoy-sextet/4292",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "hande-bizi-sezen-e-gotur-congresium-ankara-65d416",
+    "city": "ankara",
+    "name": "Hande Bizi Sezen'e Götür",
+    "slug": "hande-bizi-sezen-e-gotur-congresium-ankara-65d416",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-15466",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/hande-bizi-sezene-gotur",
+        "fetchedAt": "2026-12-09T20:39:40.417Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T20:39:40.417Z",
+    "updatedAt": "2026-12-09T20:39:40.417Z",
+    "status": "active",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2027-01-14T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-14T18:00:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 2016,
+    "priceMax": 2016,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/hande-bizi-sezene-gotur",
+        "priceMin": 2016,
         "soldOut": false
       }
     ]
@@ -12466,6 +12901,72 @@
         "provider": "Bubilet",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/etekler-ve-pantolonlar-oyunu",
         "priceMin": 842,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "birbirimizi-hic-goremeyecekmisiz-arcadium-sinemasi-47ba4e",
+    "city": "ankara",
+    "name": "Birbirimizi Hiç Göremeyecekmişiz",
+    "slug": "birbirimizi-hic-goremeyecekmisiz-arcadium-sinemasi-47ba4e",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27085",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/birbirimizi-hic-goremeyecekmisiz",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-10T01:09:03.275Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2027-01-15T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-15T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2027-01-16T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2027-02-28T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "Arcadium Sineması",
+      "placeId": "arcadium-umitkoy",
+      "district": "Çankaya",
+      "neighborhood": "cayyolu-umitkoy",
+      "geo": {
+        "lat": 39.882934,
+        "lng": 32.686124
+      }
+    },
+    "isFree": false,
+    "priceMin": 1250,
+    "priceMax": 1250,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/birbirimizi-hic-goremeyecekmisiz",
+        "priceMin": 1250,
         "soldOut": false
       }
     ]
@@ -13387,6 +13888,71 @@
       {
         "provider": "CerModern",
         "url": "https://www.cermodern.org/palto",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "tolgshow-congresium-ankara-0db307",
+    "city": "ankara",
+    "name": "Tolgshow",
+    "slug": "tolgshow-congresium-ankara-0db307",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-9132",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/tolgshow",
+        "fetchedAt": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T21:35:10.485Z",
+    "updatedAt": "2026-12-09T21:35:10.485Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2027-01-19T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-19T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      },
+      {
+        "startsAt": "2027-01-20T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      },
+      {
+        "startsAt": "2027-01-21T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T21:35:10.485Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 1750,
+    "priceMax": 1750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/tolgshow",
+        "priceMin": 1750,
         "soldOut": false
       }
     ]
@@ -15059,6 +15625,61 @@
     ]
   },
   {
+    "id": "zengin-mutfagi-congresium-ankara-b51bb8",
+    "city": "ankara",
+    "name": "Zengin Mutfağı",
+    "slug": "zengin-mutfagi-congresium-ankara-b51bb8",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-1005",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/zengin-mutfagi",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-10T01:09:03.275Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2027-01-27T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-27T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 990,
+    "priceMax": 990,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/zengin-mutfagi",
+        "priceMin": 990,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "ugur-bakir-ile-karisik-mp3-jolly-joker-ankara-8bf186",
     "city": "ankara",
     "name": "Uğur Bakır ile Karışık MP3",
@@ -16091,6 +16712,59 @@
     ]
   },
   {
+    "id": "zulfu-livaneli-congresium-ankara-338be6",
+    "city": "ankara",
+    "name": "Zülfü Livaneli",
+    "slug": "zulfu-livaneli-congresium-ankara-338be6",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-25902",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/zulfu-livaneli",
+        "fetchedAt": "2026-12-09T20:39:40.417Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T18:06:03.065Z",
+    "lastSeen": "2026-12-09T20:39:40.417Z",
+    "updatedAt": "2026-12-09T20:39:40.417Z",
+    "status": "active",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2027-02-03T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-02-03T18:00:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 2240,
+    "priceMax": 2240,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/zulfu-livaneli",
+        "priceMin": 2240,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "kibariye-husnu-senlendirici-jolly-joker-ankara-ab70ad",
     "city": "ankara",
     "name": "Kibariye & Hüsnü Şenlendirici",
@@ -16203,6 +16877,60 @@
         "url": "https://u-concert.com/rock-sympho-show-prime-orchestra_ankara/",
         "priceMin": 990,
         "priceMax": 990,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "anadolu-atesi-congresium-ankara-714e35",
+    "city": "ankara",
+    "name": "Anadolu Ateşi",
+    "slug": "anadolu-atesi-congresium-ankara-714e35",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-493",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/anadolu-atesi-gosterisi",
+        "fetchedAt": "2026-12-09T20:39:40.417Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-09T20:39:40.417Z",
+    "updatedAt": "2026-12-09T20:39:40.417Z",
+    "status": "active",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "startsAt": "2027-02-04T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-02-04T17:30:00+00:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 1500,
+    "priceMax": 1500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/anadolu-atesi-gosterisi",
+        "priceMin": 1500,
         "soldOut": false
       }
     ]
@@ -16593,6 +17321,60 @@
       {
         "provider": "Bilkent Bilet",
         "url": "https://ticket.bilkent.edu.tr/bilet/3526",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ajda-pekkan-congresium-ankara-7c55a4",
+    "city": "ankara",
+    "name": "Ajda Pekkan",
+    "slug": "ajda-pekkan-congresium-ankara-7c55a4",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-3029",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ajda-pekkan",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-10T01:09:03.275Z",
+    "status": "active",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2027-02-06T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-02-06T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 2016,
+    "priceMax": 2016,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ajda-pekkan",
+        "priceMin": 2016,
         "soldOut": false
       }
     ]
@@ -17041,6 +17823,60 @@
       {
         "provider": "IF Performance",
         "url": "https://www.ifperformance.com/etkinlik/1309/brazzaville/4305",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cem-adrian-konseri-yenimahalle-nazim-hikmet-kultur-merkezi-genco-erkal-sahnesi-78abbd",
+    "city": "ankara",
+    "name": "Cem Adrian Konseri",
+    "slug": "cem-adrian-konseri-yenimahalle-nazim-hikmet-kultur-merkezi-genco-erkal-sahnesi-78abbd",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-48",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/cem-adrian-konseri",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T00:44:01.828Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-10T01:09:03.275Z",
+    "status": "active",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2027-02-12T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-02-12T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "Yenimahalle Nazım Hikmet Kültür Merkezi-Genco Erkal Sahnesi",
+      "district": "Yenimahalle",
+      "neighborhood": "batikent",
+      "geo": {
+        "lat": 39.9634,
+        "lng": 32.7931
+      }
+    },
+    "isFree": false,
+    "priceMin": 1200,
+    "priceMax": 1200,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/cem-adrian-konseri",
+        "priceMin": 1200,
         "soldOut": false
       }
     ]
