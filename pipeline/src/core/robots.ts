@@ -6,6 +6,8 @@ export interface RobotsRule {
 export interface ParsedRobotsTxt {
   rules: RobotsRule[];
   crawlDelayMs: number | null;
+  /** robots.txt okunamadı, sunucu 401/403 döndü: yasak kuralı değil, erişim reddi. */
+  refusedStatus?: number;
 }
 
 interface AgentGroup {

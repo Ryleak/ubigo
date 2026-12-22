@@ -8,6 +8,7 @@ import {
   BILETINIAL_CONFIG,
   CHAIN_SOURCE_CONFIGS,
   createBiletinialCollector,
+  dropBackedUpShowtimes,
   parseBiletinialCityFilms,
   MOVIE_SOURCE_CONFIGS,
   buildIstanbulStart,
@@ -226,6 +227,28 @@ describe('Cinema Collectors (TMDB + Başka Sinema + Büyülü Fener + Kült + Pa
     expect(res.warnings.some((w) => w.includes('robots.txt'))).toBe(true);
   });
 
+  it('tanınmayan https bilet sitesi seansı düşürmez, bağlantı film sayfasına gider', async () => {
+    const cfg = getMovieSourceConfig('baskasinema');
+    if (!cfg) throw new Error('missing baskasinema config');
+    const swap = (html: string) =>
+      html.replaceAll('https://biletinial.com/', 'https://yeni-biletci.example/');
+    const res = await createMovieHallCollector(cfg, {
+      fixtureHtml: loadHtmlFixture('baskasinema'),
+      fixturePages: Object.fromEntries(
+        Object.entries(loadFixturePages('baskasinema') ?? {}).map(([u, h]) => [u, swap(h)]),
+      ),
+    }).collect({
+      city: 'ankara',
+      now: new Date('2026-12-08T09:50:00+03:00'),
+      http: new PoliteHttpClient(),
+      neighborhoods,
+    });
+    const bay = res.items.find((m) => m.name === 'Bir Arada Yalnız');
+    expect(bay?.showtimes.map((s) => s.cinemaId)).toEqual(['buyulu-fener-sinemasi-kizilay']);
+    expect(bay?.showtimes[0]?.ticketUrl).toContain('baskasinema.com/filmler/');
+    expect(JSON.stringify(res.items)).not.toContain('yeni-biletci');
+  });
+
   it('buyulu-fener reads Next.js seances from both halls, merges films and rejects other cities', async () => {
     const cfg = getMovieSourceConfig('buyulu-fener');
     if (!cfg) throw new Error('missing buyulu-fener config');
@@ -431,7 +454,7 @@ describe('Cinema Collectors (TMDB + Başka Sinema + Büyülü Fener + Kült + Pa
     );
   });
 
-  it('biletinial-salonlar reads city films, event ids and seances; skips halls that have their own source', async () => {
+  it('biletinial-salonlar reads city films, event ids and seances; keeps only halls without their own source or with a backup role', async () => {
     const cityHtml =
       loadChainFixtures('biletinial-salonlar')['https://biletinial.com/tr-tr/sinema/ankara'] ?? '';
     const slugs = parseBiletinialCityFilms(cityHtml, 50);
@@ -450,13 +473,18 @@ describe('Cinema Collectors (TMDB + Başka Sinema + Büyülü Fener + Kült + Pa
     const ids = new Set(res.items.flatMap((m) => m.showtimes.map((s) => s.cinemaId)));
     expect(ids.has('acity-cinevizyon')).toBe(true);
     expect(ids.has('bilkent-cinederin')).toBe(true);
-    for (const own of [
-      'buyulu-fener-sinemasi-kizilay',
-      'world-cinezone-gordion',
-      'cinefora-kecioren',
-    ]) {
+    for (const own of ['world-cinezone-gordion', 'cinefora-kecioren']) {
       expect(ids.has(own)).toBe(false);
     }
+    // Büyülü Fener'in kendi sitesi okunamazsa seansı buradan gelir; okunursa ikinci kez yazılmaz.
+    const cinemaIds = (movies: typeof res.items) =>
+      movies.flatMap((m) => m.showtimes.map((s) => s.cinemaId));
+    expect(cinemaIds(dropBackedUpShowtimes(res.source, res.items, new Set()))).toContain(
+      'buyulu-fener-sinemasi-kizilay',
+    );
+    const withOwn = dropBackedUpShowtimes(res.source, res.items, new Set(['buyulu-fener']));
+    expect(cinemaIds(withOwn)).not.toContain('buyulu-fener-sinemasi-kizilay');
+    expect(cinemaIds(withOwn)).toContain('acity-cinevizyon');
     const aile = res.items.find((m) => m.name === '2 Aile Arasında');
     expect(aile?.releaseDateTR).toBe('2026-12-04');
     expect(aile?.runtimeMin).toBe(137);

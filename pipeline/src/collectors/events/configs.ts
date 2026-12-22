@@ -1,3 +1,4 @@
+import type { SourceNetwork } from '../../core/source-select.js';
 import type { EventHtmlLayout } from './parser.js';
 import type { EventType } from '../../schemas/index.js';
 
@@ -9,6 +10,8 @@ export interface EventSourceConfig {
   readonly cities?: readonly string[];
   /** Kapalı kaynak: site artık erişilemiyor ya da kazımaya kapalı (neden `docs/SOURCES.md`). */
   readonly disabled?: boolean;
+  /** `home`: bulut sunucularını geri çeviren kaynak, ev ağından okunur (ADR 0009). */
+  readonly network?: SourceNetwork;
   readonly allowedHosts: readonly string[];
   readonly disallowedPathPrefixes?: readonly string[];
   readonly ticketProviderLabel: string;
@@ -99,6 +102,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   },
   {
     name: 'csoada',
+    network: 'home',
     tier: 1,
     cities: ['ankara'],
     sourceUrl: 'https://csoadaankara.gov.tr/tr/Event',
@@ -121,6 +125,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   },
   {
     name: 'abb-kultur',
+    network: 'home',
     tier: 1,
     cities: ['ankara'],
     sourceUrl: 'https://kultursanat.ankara.bel.tr/event',
@@ -212,6 +217,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   // ================= Tier 2: Dans & İzinli Bilet Kaynakları =================
   {
     name: 'dansara',
+    network: 'home',
     tier: 2,
     // Şehir sayfası gece bağlantılarını listeler; her gece sayfasında DanceEvent JSON-LD var.
     sourceUrl: 'https://dansara.app/dans-gecesi/ankara',
@@ -286,6 +292,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   },
   {
     name: 'bubilet',
+    network: 'home',
     tier: 2,
     // JSON-LD yok; şehir sayfasının RSC yükündeki etkinlik listesi okunur (robots: /_next/ hariç Allow).
     sourceUrl: 'https://www.bubilet.com.tr/ankara',
@@ -370,6 +377,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   },
   {
     name: 'ifperformance',
+    network: 'home',
     tier: 2,
     cities: ['ankara'],
     // Sitenin kendi listesinin kullandığı herkese açık, sayfalı takvim; İstanbul şubesi elenir.

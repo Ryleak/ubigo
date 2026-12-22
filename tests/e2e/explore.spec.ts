@@ -177,7 +177,10 @@ test('Ayrancı + pizza flow, filters, lazy map, detail page, favorites JSON impo
     'href',
     /^https:\/\/yandex\.com\.tr\/maps\/\?/,
   );
-  await expect(page.getByRole('link', { name: /Google’da Gör/i }).first()).toBeVisible();
+  await expect(page.getByRole('link', { name: /Google puanı ve yorumlar/i })).toHaveAttribute(
+    'href',
+    /^https:\/\/www\.google\.com\/maps\/search\/.*(?:St%C3%BCdyo|query=St%C3%BCdyo)/,
+  );
 
   // Share / Copy link feedback
   await page.getByRole('button', { name: /Paylaş \/ Linki Kopyala/i }).click();

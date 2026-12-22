@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { ANKARA_CENTER, buildDirectionsLinks, formatDistance, haversineKm } from './geo';
+import {
+  ANKARA_CENTER,
+  buildDirectionsLinks,
+  buildGooglePlaceUrl,
+  formatDistance,
+  haversineKm,
+} from './geo';
 
 describe('haversineKm & geo utilities', () => {
   it('returns 0 for identical coordinates', () => {
@@ -36,5 +42,29 @@ describe('haversineKm & geo utilities', () => {
     expect(links.apple).toContain('Ayranc');
     expect(links.yandex).toMatch(/^https:\/\/yandex\.com\.tr\/maps\/\?/);
     expect(links.yandex).toContain('39.8978');
+  });
+
+  it('cadde/sokak adresi olan mekanı Google’da adıyla, yalnız ilçesi bilineni konumuyla açar', () => {
+    const geo = { lat: 39.8978, lng: 32.8548 };
+    const destination = (address?: string) =>
+      new URL(buildDirectionsLinks(geo, 'Biso Cafe', address).google).searchParams.get(
+        'destination',
+      );
+    expect(destination('336. Sokak No:10/A, Çankaya/Ankara')).toBe(
+      'Biso Cafe, 336. Sokak No:10/A, Çankaya/Ankara',
+    );
+    expect(destination('Akdeniz Cad. Çankaya/Ankara')).toContain('Biso Cafe');
+    expect(destination('Etimesgut, Etimesgut/Ankara')).toBe('39.8978,32.8548');
+    // "Sokullu", "Çağdaş Sk" gibi adlarda yalnız tam sözcük sayılır.
+    expect(destination('Sokullu, Çankaya/Ankara')).toBe('39.8978,32.8548');
+    expect(destination()).toBe('39.8978,32.8548');
+
+    const near = buildGooglePlaceUrl(geo, 'Çay & Simit / 2?', 'Çankaya/Ankara');
+    expect(near).toBe(
+      'https://www.google.com/maps/search/%C3%87ay%20%26%20Simit%20%2F%202%3F/@39.8978,32.8548,18z',
+    );
+    expect(
+      new URL(buildGooglePlaceUrl(geo, 'Biso', '336. Sokak, Ankara')).searchParams.get('query'),
+    ).toBe('Biso, 336. Sokak, Ankara');
   });
 });

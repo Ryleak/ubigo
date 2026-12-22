@@ -48,14 +48,18 @@ GitHub zamanlanmış işleri saatlerce geciktirip atlayabildiği için sabit saa
 | `data-events.yml` | 9 saat | 6 saat | Tüm etkinlik kaynakları + MET Norway hava durumu |
 | `data-cinema.yml` | 20 saat | 6 saat | TMDB, Başka Sinema, salon seansları |
 | `data-archive.yml` | 20 saat | 6 saat | Biten etkinlikleri arşivler (veri çekmez) |
-| `data-places.yml` | 156 saat (6,5 gün) | 24 saat | OpenStreetMap mekanları + fix menü fiyatları + hava durumu |
-| `health.yml` | 22 saat (ayrıca 07.37 TR) | 22 saat | Bayat/bozuk kaynağı denetler, akışları açık tutar |
+| `data-places.yml` | 156 saat (6,5 gün) | 6 saat | OpenStreetMap mekanları + fix menü fiyatları + hava durumu |
+| `health.yml` | 8 saat (ayrıca 07.37 TR) | 8 saat | Bayat/bozuk kaynağı denetler, akışları açık tutar |
 
 Veri akışları `data-main` kuyruğunda sırayla yazar.
 
+Kaynak koruması (`pipeline/src/core/source-watch.ts`): geçici hatada kaynak aynı çalışmada bir kez daha okunur; hata vermeden boşalan kaynak ve süresi dolacak sertifika sağlık denetiminde uyarı olur. Bozulan kaynağın eldeki verisi silinmez.
+
+GitHub sunucularını geri çeviren 7 kaynak (`network: 'home'`) evdeki PC'den günde üç kez okunur: `scripts/ev/` (Windows `kur.ps1`, macOS `kur.sh`; [docs/adr/0009](docs/adr/0009-ev-agindan-toplama.md)).
+
 ## Alınan kararlar
 - **K1 Barındırma:** GitHub Pages (GitHub Actions ile deploy). `<meta>` CSP + Trusted Types + CI güvenlik kapıları.
-- **K2 Google Places:** Kullanılmıyor. Yorum/puan saklanmaz; "Google'da Gör" linki. Sıralama: OSM + (uygunsa Foursquare) + editör/topluluk skoru.
+- **K2 Google Places:** Kullanılmıyor. Yorum/puan saklanmaz; "Google puanı ve yorumlar" düğmesi mekanın Google sayfasını açar (`buildGooglePlaceUrl`); yol tarifi, adreste cadde/sokak varsa mekanın adıyla, yoksa koordinatla açılır. Sıralama: OSM + (uygunsa Foursquare) + editör/topluluk skoru.
 - **K3 Bilet & keşif kaynakları:** Faz 0'da `robots.txt`/ToS/API kontrolü (`docs/SOURCES.md`); izinli olanlar çekilir, olmayanlara direkt link + kürasyon.
 - **K4 Repo:** Public.
 - **K5 İsim:** **Ubigo** (`Ubi` = Nerede + `Go`).

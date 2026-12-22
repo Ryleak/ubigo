@@ -799,7 +799,7 @@ export function buildPlaceBlockItem(
 ): PlanBlockItem {
   const startsAt = buildIstanbulIso(dateKey, startMin);
   const endsAt = buildIstanbulIso(dateKey, endMin);
-  const dirs = buildDirectionsLinks(place.geo, place.name);
+  const dirs = buildDirectionsLinks(place.geo, place.name, place.address);
   const profile = COMPANION_PROFILES[prefs.companion];
   const matchedBoost = profile.boostTags.find((t) => place.tags.includes(t));
 
@@ -2305,7 +2305,7 @@ export function resolveShortlistEntries(
     if (item.kind === 'p') {
       const place = catalog.places.find((p) => p.slug === item.slug);
       if (!place) continue;
-      const dirs = buildDirectionsLinks(place.geo, place.name);
+      const dirs = buildDirectionsLinks(place.geo, place.name, place.address);
       out.push({
         kind: 'p',
         slug: place.slug,

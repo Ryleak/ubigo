@@ -1,11 +1,19 @@
 import { access, mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
+import { X509Certificate } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
 import { getCityRoutesFileName, resolveCityConfig } from '../cities/registry.js';
 import { EVENT_SOURCE_CONFIGS } from '../collectors/events/configs.js';
 import { MOVIE_SOURCE_CONFIGS, TMDB_EXPECTED_PERIOD_HOURS } from '../collectors/movies/configs.js';
+import {
+  BILETINIAL_CONFIG,
+  CHAIN_SOURCE_CONFIGS,
+  homeMovieSources,
+} from '../collectors/movies/index.js';
 import { PoliteHttpClient } from '../core/http.js';
+import { readIntermediateCerts } from '../core/intermediate-certs.js';
+import { silentDropMessage } from '../core/source-watch.js';
 import { MAX_SHARD_GZIP_BYTES, type CityMeta } from '../core/shard.js';
 import {
   CommunityMetricsSchema,
@@ -20,6 +28,12 @@ import {
 } from '../schemas/index.js';
 import { sanitizeHttpsUrl } from '../sanitize.js';
 
+/** Ev sunucusunun okuduğu kaynaklar (ADR 0009). */
+const HOME_SOURCES: ReadonlySet<string> = new Set([
+  ...EVENT_SOURCE_CONFIGS.filter((c) => c.network === 'home').map((c) => c.name),
+  ...homeMovieSources(),
+]);
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..', '..', '..');
 
@@ -30,6 +44,8 @@ const SOURCE_EXPECTED_PERIOD_HOURS: Record<string, number> = {
   tmdb: TMDB_EXPECTED_PERIOD_HOURS,
   ...Object.fromEntries(EVENT_SOURCE_CONFIGS.map((c) => [c.name, c.expectedPeriodHours])),
   ...Object.fromEntries(MOVIE_SOURCE_CONFIGS.map((c) => [c.name, c.expectedPeriodHours])),
+  ...Object.fromEntries(CHAIN_SOURCE_CONFIGS.map((c) => [c.name, 24])),
+  [BILETINIAL_CONFIG.name]: 24,
 };
 
 async function exists(p: string): Promise<boolean> {
@@ -129,9 +145,18 @@ async function main(): Promise<void> {
       continue;
     }
     if (src.status === 'error') {
+      const backup = MOVIE_SOURCE_CONFIGS.find((c) => c.name === src.name)?.backup?.source;
+      if (backup && meta.sources.some((s) => s.name === backup && s.status === 'ok')) {
+        notes.push(
+          `${src.name} okunamıyor (${src.error ?? 'bilinmeyen hata'}); seansları ${backup} kaynağından geliyor.`,
+        );
+        continue;
+      }
       issues.push(`Kaynak hata durumunda: ${src.name} (${src.error ?? 'bilinmeyen hata'})`);
       continue;
     }
+    const drop = silentDropMessage(src);
+    if (drop) issues.push(drop);
     const periodHours = SOURCE_EXPECTED_PERIOD_HOURS[src.name];
     if (!periodHours) continue;
 
@@ -143,7 +168,17 @@ async function main(): Promise<void> {
     const ageHours = (now.getTime() - fetchedMs) / (60 * 60 * 1000);
     if (ageHours > periodHours * 2) {
       issues.push(
-        `Bayat kaynak (> 2× periyot): ${src.name} (${Math.round(ageHours)} sa önce; sınır ${periodHours * 2} sa)`,
+        `Bayat kaynak (> 2× periyot): ${src.name} (${Math.round(ageHours)} sa önce; sınır ${periodHours * 2} sa)${HOME_SOURCES.has(src.name) ? ' — ev toplayıcısı çalışmıyor olabilir' : ''}`,
+      );
+    }
+  }
+
+  // Ara sertifikalar 60 gün içinde bitecekse yenilenmeli (docs/adr/0009); bitince kaynak kapanır.
+  for (const pem of readIntermediateCerts()) {
+    const cert = new X509Certificate(pem);
+    if (Date.parse(cert.validTo) - now.getTime() < 60 * 24 * 60 * 60 * 1000) {
+      issues.push(
+        `Ara sertifikanın süresi doluyor: ${cert.subject.replaceAll('\n', ', ')} (${cert.validTo})`,
       );
     }
   }

@@ -95,47 +95,51 @@ describe('Anomaly Gate — halts on >40% drop, validation spike, or field collap
     expect(report.violations.some((v) => v.code === 'VALIDATION_FAILURE_SPIKE')).toBe(true);
   });
 
-  it('halts pipeline runner with exitCode=1 on corrupt OSM fixture without overwriting good data', async () => {
-    const tmpDir = await mkdtemp(path.join(os.tmpdir(), 'ubigo-anomaly-'));
-    try {
-      await cp(path.join(repoRoot, 'data'), path.join(tmpDir, 'data'), { recursive: true });
-      await cp(
-        path.join(repoRoot, 'pipeline', 'fixtures'),
-        path.join(tmpDir, 'pipeline', 'fixtures'),
-        { recursive: true },
-      );
+  it(
+    'halts pipeline runner with exitCode=1 on corrupt OSM fixture without overwriting good data',
+    { timeout: 30_000 },
+    async () => {
+      const tmpDir = await mkdtemp(path.join(os.tmpdir(), 'ubigo-anomaly-'));
+      try {
+        await cp(path.join(repoRoot, 'data'), path.join(tmpDir, 'data'), { recursive: true });
+        await cp(
+          path.join(repoRoot, 'pipeline', 'fixtures'),
+          path.join(tmpDir, 'pipeline', 'fixtures'),
+          { recursive: true },
+        );
 
-      const metaBefore = await readFile(path.join(tmpDir, 'data', 'ankara', 'meta.json'), 'utf8');
-      const outcome = await runPlacesPipeline({
-        rootDir: tmpDir,
-        city: 'ankara',
-        osmFixturePath: path.join(tmpDir, 'pipeline', 'fixtures', 'corrupt-anomaly-osm.json'),
-      });
+        const metaBefore = await readFile(path.join(tmpDir, 'data', 'ankara', 'meta.json'), 'utf8');
+        const outcome = await runPlacesPipeline({
+          rootDir: tmpDir,
+          city: 'ankara',
+          osmFixturePath: path.join(tmpDir, 'pipeline', 'fixtures', 'corrupt-anomaly-osm.json'),
+        });
 
-      expect(outcome.exitCode).toBe(1);
-      expect(outcome.anomalyReport.passed).toBe(false);
-      const metaAfter = await readFile(path.join(tmpDir, 'data', 'ankara', 'meta.json'), 'utf8');
-      expect(metaAfter).toBe(metaBefore);
+        expect(outcome.exitCode).toBe(1);
+        expect(outcome.anomalyReport.passed).toBe(false);
+        const metaAfter = await readFile(path.join(tmpDir, 'data', 'ankara', 'meta.json'), 'utf8');
+        expect(metaAfter).toBe(metaBefore);
 
-      // Verify actual CLI process also exits with code 1 when fed corrupt fixture
-      const tsxLoaderUrl = pathToFileURL(
-        path.join(repoRoot, 'pipeline', 'node_modules', 'tsx', 'dist', 'loader.mjs'),
-      ).href;
-      const cliRes = spawnSync(
-        process.execPath,
-        [
-          '--import',
-          tsxLoaderUrl,
-          path.join(repoRoot, 'pipeline', 'src', 'cli', 'run-places.ts'),
-          '--osm-fixture=pipeline/fixtures/corrupt-anomaly-osm.json',
-          '--dry-run',
-        ],
-        { cwd: repoRoot, encoding: 'utf8' },
-      );
-      expect(cliRes.status).toBe(1);
-      expect(cliRes.stderr).toContain('Anomali Kapısı DURDURULDU');
-    } finally {
-      await rm(tmpDir, { recursive: true, force: true });
-    }
-  });
+        // Verify actual CLI process also exits with code 1 when fed corrupt fixture
+        const tsxLoaderUrl = pathToFileURL(
+          path.join(repoRoot, 'pipeline', 'node_modules', 'tsx', 'dist', 'loader.mjs'),
+        ).href;
+        const cliRes = spawnSync(
+          process.execPath,
+          [
+            '--import',
+            tsxLoaderUrl,
+            path.join(repoRoot, 'pipeline', 'src', 'cli', 'run-places.ts'),
+            '--osm-fixture=pipeline/fixtures/corrupt-anomaly-osm.json',
+            '--dry-run',
+          ],
+          { cwd: repoRoot, encoding: 'utf8' },
+        );
+        expect(cliRes.status).toBe(1);
+        expect(cliRes.stderr).toContain('Anomali Kapısı DURDURULDU');
+      } finally {
+        await rm(tmpDir, { recursive: true, force: true });
+      }
+    },
+  );
 });

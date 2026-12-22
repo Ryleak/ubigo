@@ -61,7 +61,6 @@ export const BILETINIAL_CONFIG: BiletinialConfig = {
     'world-cinezone',
     'cinemapink',
     'ankara-forum-cinema-pink',
-    'buyulu-fener',
     'ankara-kecioren-cinefora',
     'paribu-cineverse',
     'kavaklidere-sinemasi',
@@ -69,6 +68,9 @@ export const BILETINIAL_CONFIG: BiletinialConfig = {
     'kult-kavaklidere',
   ],
   venueNames: {
+    // Kendi sitesi okunabildiğinde bu iki salonun seansı oradan alınır (`dropBackedUpShowtimes`).
+    'buyulu-fener-kizilay-sinemasi': 'Büyülü Fener Kızılay Sineması',
+    'buyulu-fener-bahcelievler': 'Büyülü Fener Bahçelievler Sineması',
     'ankara-acity-cinevizyon': 'A City Cinevizyon',
     'bilkent-cinevizyon': 'Bilkent Center Cinevizyon',
     'ankara-optimum-avsar': 'Avşar Optimum',

@@ -2,7 +2,13 @@ import { access, mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { resolveCityConfig } from '../cities/registry.js';
 import type { CollectorResult } from '../collectors/base.js';
-import { createAllMovieCollectors } from '../collectors/movies/index.js';
+import {
+  createAllMovieCollectors,
+  dropBackedUpShowtimes,
+  homeMovieSources,
+} from '../collectors/movies/index.js';
+import { selectSource } from '../core/source-select.js';
+import { collectWithRetry, withTypicalCount } from '../core/source-watch.js';
 import { sourceQuarantineReason, type SourceRunMetric } from '../core/anomaly.js';
 import { PoliteHttpClient } from '../core/http.js';
 import { evaluateMovieAnomalyGate, type MovieAnomalyReport } from '../core/movie-anomaly.js';
@@ -22,6 +28,8 @@ export interface RunCinemaOptions {
   dryRun?: boolean;
   curatedOnly?: boolean;
   fixturesDir?: string;
+  /** `--sources=` seçimi; bkz. `selectSource`. */
+  sources?: string;
   tmdbApiKey?: string;
   httpClient?: PoliteHttpClient;
 }
@@ -116,6 +124,8 @@ export async function runCinemaPipeline(options: RunCinemaOptions): Promise<RunC
       ...(options.tmdbApiKey ? { tmdbApiKey: options.tmdbApiKey } : {}),
     });
     const http = options.httpClient ?? new PoliteHttpClient();
+    const homeSources = homeMovieSources();
+    const okSources = new Set<string>();
 
     for (const collector of collectors) {
       if (options.fixturesDir) {
@@ -124,10 +134,18 @@ export async function runCinemaPipeline(options: RunCinemaOptions): Promise<RunC
             ? fixturesMap.has('tmdb-now-playing')
             : fixturesMap.has(collector.name);
         if (!hasFixture) continue;
+      } else if (
+        !selectSource(
+          collector.name,
+          homeSources.has(collector.name) ? 'home' : undefined,
+          options.sources,
+        )
+      ) {
+        continue;
       }
 
       const prevMetaSrc = prevSourceByName.get(collector.name);
-      const res: CollectorResult<Movie> = await collector.collect({
+      const res: CollectorResult<Movie> = await collectWithRetry(collector, {
         city,
         now,
         http,
@@ -158,7 +176,9 @@ export async function runCinemaPipeline(options: RunCinemaOptions): Promise<RunC
           error: quarantine,
         });
       } else if (res.status === 'ok') {
-        const merged = dedupeMovies(workingMovies, res.items, nowIso);
+        okSources.add(res.source);
+        const items = dropBackedUpShowtimes(res.source, res.items, okSources);
+        const merged = dedupeMovies(workingMovies, items, nowIso);
         workingMovies = merged.movies;
         allConflicts.push(...merged.conflicts);
         mergedCount += merged.mergedCount;
@@ -244,7 +264,7 @@ export async function runCinemaPipeline(options: RunCinemaOptions): Promise<RunC
 
     const sourceMap = new Map(prevMeta.sources.map((s) => [s.name, s]));
     for (const u of sourceUpdates) {
-      sourceMap.set(u.name, u);
+      sourceMap.set(u.name, withTypicalCount(u, sourceMap.get(u.name)));
     }
     const nextMeta: CityMeta = {
       ...prevMeta,

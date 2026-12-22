@@ -82,7 +82,7 @@ export default function MapCard({ item, sameSpot, isFavorite, onToggleFavorite, 
           </a>
         )}
         <a
-          href={buildDirectionsLinks(item.geo, item.name).google}
+          href={buildDirectionsLinks(item.geo, item.name, item.address).google}
           target="_blank"
           rel="noopener noreferrer"
           class="inline-flex h-10 items-center rounded-xl border border-[var(--color-border)] px-4 text-sm font-medium text-[var(--color-ink)] hover:border-[var(--color-ink)]"

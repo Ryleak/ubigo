@@ -35,6 +35,8 @@ export interface MovieSourceConfig {
   readonly maxDetailPages?: number;
   /** Şehirde en az bir seansı olmayan filmleri atar (ulusal dağıtımcı sayfaları için). */
   readonly requireCityShowtimes?: boolean;
+  /** Bu kaynak okunamadığında aynı salonların seansını veren kaynak. */
+  readonly backup?: { readonly source: string; readonly cinemaIds: readonly string[] };
   /** Kaynağın özet metni saklansın mı? Telif nedeniyle varsayılan: hayır. */
   readonly keepOverview?: boolean;
 }
@@ -311,6 +313,10 @@ export const MOVIE_SOURCE_CONFIGS: readonly MovieSourceConfig[] = [
     expectedPeriodHours: 24,
     format: 'next-seances',
     requireCityShowtimes: true,
+    backup: {
+      source: 'biletinial-salonlar',
+      cinemaIds: ['buyulu-fener-sinemasi-kizilay', 'buyulu-fener-bahcelievler'],
+    },
   },
   {
     // Kült'ün kendi takvimi (robots: Allow /); biletinial /kino/ yolu kullanılmaz.

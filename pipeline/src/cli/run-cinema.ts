@@ -19,12 +19,14 @@ async function main(): Promise<void> {
   // Fixture ile çalışma yayın verisine asla yazmaz.
   const dryRun = args.includes('--dry-run') || args.some((a) => a.startsWith('--fixtures-dir='));
   const curatedOnly = args.includes('--curated-only');
+  const sources = getArgValue(args, '--sources=');
 
   const outcome = await runCinemaPipeline({
     rootDir,
     city,
     dryRun,
     curatedOnly,
+    ...(sources ? { sources } : {}),
     ...(nowArg ? { now: new Date(nowArg) } : {}),
     ...(fixturesDirArg ? { fixturesDir: path.resolve(rootDir, fixturesDirArg) } : {}),
   });

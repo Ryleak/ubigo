@@ -20,3 +20,9 @@ pipeline/review/community-issues.json
 pipeline/review/oneriler.json
 pipeline/review/oneriler.md
 pipeline/review/*.csv
+
+# Ev toplayıcısı klonunun işareti ve kilidi
+.ev-toplayici
+.ev-toplayici.lock/
+.ev-toplayici.log
+.ev-bin/

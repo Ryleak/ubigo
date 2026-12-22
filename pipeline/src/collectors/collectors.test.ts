@@ -22,6 +22,40 @@ const neighborhoods = NeighborhoodListSchema.parse(
 );
 
 describe('Collector Contract Tests (offline fixtures, zero network calls)', () => {
+  it('Overpass sunucularının hepsi doluysa bekleyip yeni turda dener', async () => {
+    const waits: number[] = [];
+    let calls = 0;
+    const http = new PoliteHttpClient({
+      minDelayMs: 0,
+      jitterMs: 0,
+      maxRetries: 0,
+      respectRobotsTxt: false,
+      fetchFn: async () => {
+        calls += 1;
+        return calls <= 2
+          ? new Response('dolu', { status: 504 })
+          : new Response('{"elements":[]}', { status: 200 });
+      },
+    });
+    const collect = (roundWaitsMs: readonly number[]) =>
+      createOsmOverpassCollector({
+        endpointUrl: 'https://overpass-api.de/api/interpreter',
+        fallbackUrls: ['https://maps.mail.ru/osm/tools/overpass/api/interpreter'],
+        query: 'deneme',
+        roundWaitsMs,
+        sleepFn: async (ms) => {
+          waits.push(ms);
+        },
+      }).collect({ city: 'ankara', now: new Date(), http, neighborhoods: [] });
+
+    expect((await collect([60_000])).status).toBe('ok');
+    expect(calls).toBe(3);
+    expect(waits).toEqual([60_000]);
+
+    calls = 0;
+    expect((await collect([])).status).toBe('error');
+  });
+
   it('OSM Overpass collector normalizes nodes/ways, detects disused venues, strips XSS, and rejects http/out-of-bounds', async () => {
     const fixture = JSON.parse(
       readFileSync(path.join(repoRoot, 'pipeline', 'fixtures', 'osm-overpass-ankara.json'), 'utf8'),
