@@ -78,6 +78,173 @@
     ]
   },
   {
+    "id": "sarikamis-destani-cso-ada-ankara-4d3289",
+    "city": "ankara",
+    "name": "Sarıkamış Destanı",
+    "slug": "sarikamis-destani-cso-ada-ankara-4d3289",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16066-2026-12-21",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16051/16066/sarikamis-destani",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-21T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-21T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16051/16066/sarikamis-destani"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16051/16066/sarikamis-destani",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "vuslatin-753-yilinda-sema-mukabelesi-cso-ada-ankara-269398",
+    "city": "ankara",
+    "name": "VUSLATIN 753. YILINDA Semâ Mukâbelesi",
+    "slug": "vuslatin-753-yilinda-sema-mukabelesi-cso-ada-ankara-269398",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16082-2026-12-21",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16067/16082/vuslatin-753.-yilinda-sem-muk-belesi",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-21T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-21T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16067/16082/vuslatin-753.-yilinda-sem-muk-belesi"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16067/16082/vuslatin-753.-yilinda-sem-muk-belesi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "son-oturum-if-performance-tepe-prime-3c35f8",
+    "city": "ankara",
+    "name": "Son Oturum",
+    "slug": "son-oturum-if-performance-tepe-prime-3c35f8",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4298",
+        "url": "https://www.ifperformance.com/etkinlik/1632/son-oturum/4298",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T01:09:03.275Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-21T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-21T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1632/son-oturum/4298"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Tepe Prime",
+      "placeId": "if-performance-hall-tepe-prime",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9086,
+        "lng": 32.7552
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1632/son-oturum/4298",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "parla-akun-sahnesi-7cb108",
     "city": "ankara",
     "name": "PARLA",
@@ -875,7 +1042,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-21T16:16:39.962Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -1332,7 +1499,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-21T16:16:39.962Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -2365,7 +2532,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-21T16:16:39.962Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -2488,7 +2655,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-21T16:16:39.962Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -2552,7 +2719,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-21T16:16:39.962Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -2606,7 +2773,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-21T16:16:39.962Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3951,7 +4118,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-21T16:16:39.962Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5407,7 +5574,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-21T16:16:39.962Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -5467,7 +5634,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-21T16:16:39.962Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6340,7 +6507,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-21T16:16:39.962Z",
+    "updatedAt": "2026-12-22T04:17:10.475Z",
     "status": "past",
     "tags": [
       "gece-acik",
