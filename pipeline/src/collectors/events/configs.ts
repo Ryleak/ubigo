@@ -198,6 +198,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   },
   {
     name: 'ifturquie',
+    network: 'home',
     tier: 1,
     // Ankara sayfası güncel etkinlikleri listeler; tarih ve mekân etkinlik sayfasından okunur.
     sourceUrl: 'https://www.ifturquie.org/ankara/',
@@ -236,18 +237,6 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
     allowedHosts: ['dansara.app'],
     ticketProviderLabel: 'Dansara',
     license: 'Schema.org JSON-LD (robots Allow /)',
-    rateLimitPerDay: 12,
-    minDelayMs: 1500,
-    defaultEventType: 'dans-gecesi',
-    expectedPeriodHours: 24,
-  },
-  {
-    name: 'mambo-dance',
-    tier: 2,
-    sourceUrl: 'https://mambo.dance/ankara/',
-    allowedHosts: ['mambo.dance'],
-    ticketProviderLabel: 'MAMBO Dance',
-    license: 'Schema.org JSON-LD',
     rateLimitPerDay: 12,
     minDelayMs: 1500,
     defaultEventType: 'dans-gecesi',

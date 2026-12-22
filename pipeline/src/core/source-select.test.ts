@@ -18,7 +18,14 @@ describe('selectSource', () => {
 
   it('GitHub sunucularını geri çeviren kaynaklar ev ağına ayrılmıştır', () => {
     const events = EVENT_SOURCE_CONFIGS.filter((c) => c.network === 'home').map((c) => c.name);
-    expect(events.sort()).toEqual(['abb-kultur', 'bubilet', 'csoada', 'dansara', 'ifperformance']);
+    expect(events.sort()).toEqual([
+      'abb-kultur',
+      'bubilet',
+      'csoada',
+      'dansara',
+      'ifperformance',
+      'ifturquie',
+    ]);
     expect([...homeMovieSources()].sort()).toEqual(['biletiva', 'cinemapink']);
   });
 });
