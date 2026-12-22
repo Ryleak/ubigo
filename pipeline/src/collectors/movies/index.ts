@@ -6,12 +6,18 @@ import { MOVIE_SOURCE_CONFIGS, type MovieSourceConfig } from './configs.js';
 import { createMovieHallCollector } from './halls.js';
 import { createTmdbCollector, type TmdbFixtureData, type TmdbMovieListResponse } from './tmdb.js';
 
+export * from './backup.js';
 export * from './biletinial.js';
 export * from './chains.js';
 export * from './configs.js';
 export * from './halls.js';
 export * from './parser.js';
 export * from './tmdb.js';
+
+/** Ev ağından okunan sinema kaynakları. */
+export function homeMovieSources(): ReadonlySet<string> {
+  return new Set(CHAIN_SOURCE_CONFIGS.filter((c) => c.network === 'home').map((c) => c.name));
+}
 
 export interface MovieCollectorBundleOptions {
   city?: string;

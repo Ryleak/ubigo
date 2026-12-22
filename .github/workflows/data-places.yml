@@ -22,11 +22,12 @@ jobs:
   collect:
     name: Collect Places (OSM) & Weather
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     permissions:
       contents: read
     outputs:
       sha: ${{ steps.checkout.outputs.commit }}
+      osm: ${{ steps.osm.outputs.status }}
     steps:
       - name: Harden Runner
         uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
@@ -63,6 +64,11 @@ jobs:
           UBIGO_ENABLE_FOURSQUARE: ${{ vars.UBIGO_ENABLE_FOURSQUARE }}
           FSQ_API_KEY: ${{ secrets.FSQ_API_KEY }}
         run: pnpm pipeline:places
+
+      - name: Record OpenStreetMap result
+        id: osm
+        run: |
+          echo "status=$(jq -r '.sources[] | select(.name == "osm-overpass") | .status' data/ankara/meta.json)" >> "$GITHUB_OUTPUT"
 
       - name: Update MET Norway weather forecast
         # Hava durumu alınamazsa asıl veri güncellemesi durmasın
@@ -172,6 +178,25 @@ jobs:
           # Akış çalışırken ana dala başka commit gelmişse üstüne taşı
           git pull --rebase --autostash origin main
           git push origin HEAD:main
+
+  osm-retry:
+    name: Mark Run Failed When OpenStreetMap Was Unreachable
+    # Öteki veri yayına girer; çalışma başarısız sayılır ki saat başı kontrol 6 saat sonra yeniden denesin
+    needs: [collect, commit]
+    if: needs.collect.outputs.osm == 'error'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions: {}
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Fail for an earlier retry
+        run: |
+          echo "::error::OpenStreetMap okunamadı; 6 saat sonra yeniden denenecek."
+          exit 1
 
   report-failure:
     name: Open Issue on Anomaly or Validation Failure

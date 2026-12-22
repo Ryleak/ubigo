@@ -799,7 +799,7 @@ export function buildPlaceBlockItem(
 ): PlanBlockItem {
   const startsAt = buildIstanbulIso(dateKey, startMin);
   const endsAt = buildIstanbulIso(dateKey, endMin);
-  const dirs = buildDirectionsLinks(place.geo, place.name);
+  const dirs = buildDirectionsLinks(place.geo, place.name, place.address);
   const profile = COMPANION_PROFILES[prefs.companion];
   const matchedBoost = profile.boostTags.find((t) => place.tags.includes(t));
 
@@ -856,6 +856,10 @@ export interface ScoredEventCandidate {
   neighborhoodLabel: string;
 }
 
+/** Bundan uzun etkinlik girip çıkılan türdendir; planda yalnız ziyaret süresi ayrılır. */
+const LONG_EVENT_MIN = 240;
+const LONG_EVENT_VISIT_MIN = 120;
+
 /** @internal */
 export function findEventCandidates(
   catalog: PlanCatalog,
@@ -879,7 +883,10 @@ export function findEventCandidates(
       const endMinRaw = session.endsAt
         ? getIsoMinutesRelativeToDate(session.endsAt, dateKey)
         : null;
-      const endMin = endMinRaw !== null && endMinRaw > startMin ? endMinRaw : startMin + 105;
+      const fullEndMin = endMinRaw !== null && endMinRaw > startMin ? endMinRaw : startMin + 105;
+      // Pazar, sergi, festival gibi gün boyu açık etkinlik bütün günü kaplamasın.
+      const endMin =
+        fullEndMin - startMin > LONG_EVENT_MIN ? startMin + LONG_EVENT_VISIT_MIN : fullEndMin;
 
       const geo = ev.venue.geo ?? nbContext.anchorGeo;
       const distKm = haversineKm(nbContext.anchorGeo, geo);
@@ -2305,7 +2312,7 @@ export function resolveShortlistEntries(
     if (item.kind === 'p') {
       const place = catalog.places.find((p) => p.slug === item.slug);
       if (!place) continue;
-      const dirs = buildDirectionsLinks(place.geo, place.name);
+      const dirs = buildDirectionsLinks(place.geo, place.name, place.address);
       out.push({
         kind: 'p',
         slug: place.slug,

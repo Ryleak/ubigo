@@ -752,7 +752,15 @@ export function buildMoviesFromCandidates(
       if (!parsedStart) continue;
       const startsAt = toIstanbulIso(parsedStart);
 
-      const ticketRes = resolveMovieUrl(s.ticketUrl ?? urlRes.url, ctx);
+      // Tanımadığımız ama düzgün https bilet sitesi seansı düşürmez: bağlantı filmin kendi
+      // sayfasına verilir (bilet düğmesi orada). Güvensiz ve yasaklı bağlantılar yine elenir.
+      const unknownTicketHost =
+        s.ticketUrl !== undefined &&
+        resolveMovieUrl(s.ticketUrl, ctx) === null &&
+        sanitizeHttpsUrl(s.ticketUrl) !== null;
+      const ticketRes = unknownTicketHost
+        ? urlRes
+        : resolveMovieUrl(s.ticketUrl ?? urlRes.url, ctx);
       if (!ticketRes || ticketRes.disallowed) {
         rejectedByCityOrUrl = true;
         warnings.push(

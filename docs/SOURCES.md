@@ -70,6 +70,8 @@ Teknik olarak temiz (`HTTP 200`, çoğu **Schema.org JSON-LD** yayınlıyor ve `
 | **Biletino** (`biletino.com`) | Bağımsız konser, atölye, parti | `robots`: yalnız hesap/arama yolları yasak; Ankara şehir sayfası 200 ama JSON-LD/SSR verisi yok | Collector yok (ayrıştırılabilir yapı yok); kürasyon + direkt link |
 | **etkinlik.io** (`etkinlik.io`) | Şehir etkinlik toplayıcısı | `robots: Allow /` (bilet yönlendirme yolları yasak); veriyi başka biletçilerden derliyor | Collector yok: birincil kaynak değil, ikincil toplayıcı; kaynak biletçiler tercih edilir |
 
+**Ev ağından okunanlar (2026-12-19):** CSO Ada, ABB Kültür Sanat, Bubilet, IF Performance, Dansara, Cinemapink ve Biletiva GitHub sunucularını geri çeviriyor, ev ağından aynı kimlikle okunuyor ([ADR 0009](adr/0009-ev-agindan-toplama.md)). Büyülü Fener 17 Aralık'tan beri kendinden imzalı sertifika sunuyor; sertifika denetimi kapatılmaz. O sürede Kızılay ve Bahçelievler seansları `biletinial-salonlar` kaynağından gelir. Overpass sunucuları doluysa akış aynı çalışmada üç tur dener, yine olmazsa 6 saat sonra yeniden başlar.
+
 **Sosyal medya keşif notu (2026-12-09):** Instagram ve TikTok elle gezilir, ad ve liste fikri alınır (ADR 0008); bilgi biletçinin/mekânın kendi sayfasından ya da OSM'den doğrulanır. Ankara kulüp gecelerinin önemli bir kısmı yukarıdaki BUGECE'de listeleniyor; Bubilet `/ankara` sayfası collector UA'sıyla 200 dönüyor ve RSC listesinden okunuyor; Biletinial şehir sayfası 404, mekân sayfaları JSON-LD veriyor ancak `startDate` değerleri seans saatiyle tutarsız (ör. 23:00) olduğundan collector'a alınmadı.
 
 ---

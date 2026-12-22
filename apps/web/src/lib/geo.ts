@@ -46,13 +46,36 @@ export interface DirectionsLinks {
   yandex: string;
 }
 
-/** Builds sanitized HTTPS directions links for Google, Apple, and Yandex Maps. */
-export function buildDirectionsLinks(geo: Geo, name: string): DirectionsLinks {
+const STREET_PATTERN =
+  /(?:^|[\s,])(?:cad|cd|caddesi|sok|sk|sokak|sokağı|bulv|blv|bulvar|bulvarı)(?=[\s.,/]|$)/iu;
+
+/**
+ * Google'da mekanı bulduran "ad, adres" metni. Adreste cadde/sokak yoksa `null`: yalnız ad ve
+ * ilçeyle Google benzer adlı başka bir yere götürebiliyor.
+ */
+function googlePlaceText(name: string, address: string | undefined): string | null {
+  return address && STREET_PATTERN.test(address) ? `${name}, ${address}` : null;
+}
+
+/** Mekanın Google sayfası (puan, yorum, fotoğraf); adres yoksa ad, konumun çevresinde aranır. */
+export function buildGooglePlaceUrl(geo: Geo, name: string, address?: string): string {
+  const text = googlePlaceText(name, address);
+  if (text) {
+    return `https://www.google.com/maps/search/?${new URLSearchParams({ api: '1', query: text }).toString()}`;
+  }
+  return `https://www.google.com/maps/search/${encodeURIComponent(name)}/@${geo.lat},${geo.lng},18z`;
+}
+
+/**
+ * Builds sanitized HTTPS directions links for Google, Apple, and Yandex Maps.
+ * `address` cadde/sokak içeriyorsa Google hedefi mekanın adıyla açılır, yoksa koordinatla.
+ */
+export function buildDirectionsLinks(geo: Geo, name: string, address?: string): DirectionsLinks {
   const coords = `${geo.lat},${geo.lng}`;
 
   const googleParams = new URLSearchParams({
     api: '1',
-    destination: coords,
+    destination: googlePlaceText(name, address) ?? coords,
   });
 
   const appleParams = new URLSearchParams({

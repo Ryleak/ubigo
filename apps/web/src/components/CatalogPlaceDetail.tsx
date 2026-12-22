@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import PlaceActions from './PlaceActions';
 import type { ExplorePlace, NeighborhoodItem } from '../lib/data';
-import { buildDirectionsLinks } from '../lib/geo';
+import { buildDirectionsLinks, buildGooglePlaceUrl } from '../lib/geo';
 import { CATEGORY_LABELS, MOOD_LABELS, formatPriceLevel } from '../lib/labels';
 import { loadCatalogShard, type CatalogManifest } from '../lib/place-catalog';
 
@@ -102,7 +102,7 @@ export default function CatalogPlaceDetail({
   }
 
   const { place } = state;
-  const directions = buildDirectionsLinks(place.geo, place.name);
+  const directions = buildDirectionsLinks(place.geo, place.name, place.address);
   const categoryLabel = CATEGORY_LABELS[place.category] ?? place.category;
   const osmUrl = place.osmId ? `https://www.openstreetmap.org/${place.osmId}` : undefined;
   const linkClass =
@@ -172,7 +172,15 @@ export default function CatalogPlaceDetail({
 
       <section aria-label="Yol tarifi ve bağlantılar" class="flex flex-wrap gap-2">
         <a href={directions.google} target="_blank" rel="noopener noreferrer" class={linkClass}>
-          Google Haritalar ↗
+          Google Haritalar Yol Tarifi ↗
+        </a>
+        <a
+          href={buildGooglePlaceUrl(place.geo, place.name, place.address)}
+          target="_blank"
+          rel="noopener noreferrer"
+          class={linkClass}
+        >
+          Google puanı ve yorumlar ↗
         </a>
         <a href={directions.apple} target="_blank" rel="noopener noreferrer" class={linkClass}>
           Apple Harita ↗

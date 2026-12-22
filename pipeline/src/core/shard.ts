@@ -43,6 +43,8 @@ export interface CitySourceMeta {
   status: 'ok' | 'not-modified' | 'skipped' | 'error';
   lastFetchedAt: string;
   itemCount: number;
+  /** Alışılmış kayıt sayısı; sessizce boşalan kaynağı yakalar (`source-watch.ts`). */
+  typicalItemCount?: number;
   etag?: string;
   lastModified?: string;
   error?: string;

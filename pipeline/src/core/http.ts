@@ -1,8 +1,9 @@
 import { sanitizeHttpsUrl } from '../sanitize.js';
+import { installIntermediateCerts } from './intermediate-certs.js';
 import { isPathAllowed, parseRobotsTxt, type ParsedRobotsTxt } from './robots.js';
 
 export const DEFAULT_USER_AGENT =
-  'UbigoBot/0.1 (+https://github.com/ubigo/ubigo; polite-open-data-collector)';
+  'UbigoBot/0.1 (+https://github.com/Ryleak/ubigo; polite-open-data-collector)';
 
 export class PoliteHttpError extends Error {
   readonly code:
@@ -123,6 +124,7 @@ export class PoliteHttpClient {
     this.dailyCapPerHost = Math.max(1, options.dailyCapPerHost ?? 250);
     this.respectRobotsTxt = options.respectRobotsTxt ?? true;
     this.allowedHosts = options.allowedHosts;
+    if (!options.fetchFn) installIntermediateCerts();
     this.fetchFn = options.fetchFn ?? fetch;
     this.sleepFn = options.sleepFn ?? defaultSleep;
     this.randomFn = options.randomFn ?? Math.random;
@@ -191,7 +193,11 @@ export class PoliteHttpClient {
         throw new PoliteHttpError('TIMEOUT', `İstek zaman aşımına uğradı (${timeoutMs} ms)`, url);
       }
       const message = err instanceof Error ? err.message : String(err);
-      throw new PoliteHttpError('NETWORK_ERROR', `Ağ hatası: ${message}`, url);
+      // `fetch failed` tek başına nedeni söylemez; asıl kod (sertifika, DNS, zaman aşımı) `cause`tadır.
+      const cause =
+        err instanceof Error ? (err.cause as { code?: unknown } | undefined) : undefined;
+      const code = typeof cause?.code === 'string' ? ` (${cause.code})` : '';
+      throw new PoliteHttpError('NETWORK_ERROR', `Ağ hatası: ${message}${code}`, url);
     } finally {
       clearTimeout(timer);
     }
@@ -219,6 +225,7 @@ export class PoliteHttpClient {
         const denyAll: ParsedRobotsTxt = {
           rules: [{ allow: false, pattern: '/' }],
           crawlDelayMs: null,
+          refusedStatus: res.status,
         };
         this.robotsCache.set(origin, denyAll);
         return denyAll;
@@ -267,6 +274,14 @@ export class PoliteHttpClient {
     if (checkRobots) {
       const robots = await this.getRobotsForOrigin(parsedUrl.origin, timeoutMs);
       crawlDelayMs = robots.crawlDelayMs;
+      if (robots.refusedStatus !== undefined) {
+        throw new PoliteHttpError(
+          'HTTP_ERROR',
+          `Sunucu bu ağdan erişimi reddetti (robots.txt HTTP ${robots.refusedStatus})`,
+          safeUrl,
+          robots.refusedStatus,
+        );
+      }
       const pathAndQuery = `${parsedUrl.pathname}${parsedUrl.search}`;
       if (!isPathAllowed(robots, pathAndQuery)) {
         throw new PoliteHttpError(

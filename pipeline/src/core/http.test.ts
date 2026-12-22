@@ -40,6 +40,36 @@ describe('PoliteHttpClient — User-Agent, robots, rate limit, retry & condition
     ).rejects.toMatchObject({ code: 'ROBOTS_DISALLOWED' });
   });
 
+  it('robots.txt 403 ise istek atmaz ve bunu robots yasağı değil erişim reddi olarak bildirir', async () => {
+    const asked: string[] = [];
+    const client = new PoliteHttpClient({
+      minDelayMs: 0,
+      fetchFn: async (input) => {
+        asked.push(String(input));
+        return makeResponse('', 403);
+      },
+    });
+    await expect(client.requestText('https://example.org/liste')).rejects.toMatchObject({
+      code: 'HTTP_ERROR',
+      status: 403,
+    });
+    expect(asked).toEqual(['https://example.org/robots.txt']);
+  });
+
+  it('ağ hatasında asıl nedeni yazar', async () => {
+    const client = new PoliteHttpClient({
+      minDelayMs: 0,
+      maxRetries: 0,
+      respectRobotsTxt: false,
+      fetchFn: async () => {
+        throw new TypeError('fetch failed', { cause: { code: 'DEPTH_ZERO_SELF_SIGNED_CERT' } });
+      },
+    });
+    await expect(client.requestText('https://example.org/')).rejects.toThrow(
+      'fetch failed (DEPTH_ZERO_SELF_SIGNED_CERT)',
+    );
+  });
+
   it('handles 304 Not Modified via ETag and enforces Retry-After / exponential backoff on 429', async () => {
     let attempt = 0;
     const sleeps: number[] = [];

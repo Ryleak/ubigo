@@ -30,6 +30,8 @@ export interface MapItem {
   name: string;
   kind: MapKind;
   geo: Geo;
+  /** Yol tarifi mekanın adıyla açılsın diye; bilinmiyorsa koordinat kullanılır. */
+  address?: string;
   /** Kartın üst satırı: tür, semt, uzaklık. */
   meta: string;
   note?: string;
@@ -60,6 +62,7 @@ export function placeToMapItem(
     name: place.name,
     kind: CATEGORY_KINDS[place.category] ?? 'gezi',
     geo: place.geo,
+    address: place.address,
     meta: [
       place.subcategories[0] ?? CATEGORY_LABELS[place.category] ?? place.category,
       place.neighborhoodLabel,

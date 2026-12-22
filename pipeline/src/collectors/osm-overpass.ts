@@ -27,8 +27,13 @@ import type { Collector, CollectorContext, CollectorResult } from './base.js';
 export const OVERPASS_API_URL = 'https://overpass-api.de/api/interpreter';
 export const OVERPASS_FALLBACK_URLS: readonly string[] = [
   'https://maps.mail.ru/osm/tools/overpass/api/interpreter',
+  'https://overpass.private.coffee/api/interpreter',
 ];
-const OVERPASS_ALLOWED_HOSTS = ['overpass-api.de', 'maps.mail.ru'];
+/** Sunucuların hepsi doluysa turlar arası bekleme; herkese açık Overpass sık sık dakikalarca doludur. */
+export const OVERPASS_ROUND_WAITS_MS: readonly number[] = [60_000, 180_000];
+/** Bu süreden sonra yeni tur başlamaz: akışın süre sınırına takılıp öteki veriyi de götürmesin. */
+const OVERPASS_ROUNDS_DEADLINE_MS = 18 * 60_000;
+const OVERPASS_ALLOWED_HOSTS = ['overpass-api.de', 'maps.mail.ru', 'overpass.private.coffee'];
 
 /** İl sınırı (Overpass `area`) tanımları; tanımsız şehirlerde sınır kutusu kullanılır. */
 export const OSM_CITY_AREAS: Record<string, { areaFilter: string; bounds: CityBounds }> = {
@@ -837,6 +842,8 @@ export interface OsmCollectorOptions {
   cityName?: string;
   fixtureData?: OverpassResponse;
   timeoutMs?: number;
+  roundWaitsMs?: readonly number[];
+  sleepFn?: (ms: number) => Promise<void>;
 }
 
 function resolveEndpoints(options: OsmCollectorOptions): string[] {
@@ -881,29 +888,40 @@ export function createOsmOverpassCollector(options: OsmCollectorOptions = {}): C
           ? [options.query]
           : OSM_QUERY_GROUPS.map((g) => buildOverpassQuery(bounds, g, areaFilter));
 
+        const roundWaits = options.roundWaitsMs ?? OVERPASS_ROUND_WAITS_MS;
+        const sleep =
+          options.sleepFn ?? ((ms: number) => new Promise<void>((done) => setTimeout(done, ms)));
+        const startedAt = Date.now();
+
         for (const query of queries) {
           let lastError = '';
           let ok = false;
-          for (const endpointUrl of endpoints) {
-            try {
-              const body = new URLSearchParams({ data: query }).toString();
-              const res = await ctx.http.requestJson<OverpassResponse>(endpointUrl, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-                body,
-                allowedHosts,
-                timeoutMs: options.timeoutMs ?? 240_000,
-              });
-              const list = res.data?.elements;
-              if (!Array.isArray(list)) {
-                throw new Error('Overpass yanıtında "elements" dizisi yok.');
+          for (let round = 0; round <= roundWaits.length && !ok; round += 1) {
+            if (round > 0) {
+              if (Date.now() - startedAt > OVERPASS_ROUNDS_DEADLINE_MS) break;
+              await sleep(roundWaits[round - 1] ?? 0);
+            }
+            for (const endpointUrl of endpoints) {
+              try {
+                const body = new URLSearchParams({ data: query }).toString();
+                const res = await ctx.http.requestJson<OverpassResponse>(endpointUrl, {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+                  body,
+                  allowedHosts,
+                  timeoutMs: options.timeoutMs ?? 240_000,
+                });
+                const list = res.data?.elements;
+                if (!Array.isArray(list)) {
+                  throw new Error('Overpass yanıtında "elements" dizisi yok.');
+                }
+                elements.push(...list);
+                ok = true;
+                break;
+              } catch (err: unknown) {
+                lastError = err instanceof Error ? err.message : String(err);
+                warnings.push(`Overpass uç noktası başarısız (${new URL(endpointUrl).hostname}).`);
               }
-              elements.push(...list);
-              ok = true;
-              break;
-            } catch (err: unknown) {
-              lastError = err instanceof Error ? err.message : String(err);
-              warnings.push(`Overpass uç noktası başarısız (${new URL(endpointUrl).hostname}).`);
             }
           }
           if (!ok) {

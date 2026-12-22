@@ -21,7 +21,12 @@ import {
 import { formatEventDateParts, formatPriceRange } from '../../../lib/events';
 import { freshHighlights } from '../../../lib/highlights';
 import { liveEvents, sessionCutoffMs } from '../../../lib/live';
-import { buildDirectionsLinks, formatDistance, haversineKm } from '../../../lib/geo';
+import {
+  buildDirectionsLinks,
+  buildGooglePlaceUrl,
+  formatDistance,
+  haversineKm,
+} from '../../../lib/geo';
 import { formatOpeningHoursTurkish } from '../../../lib/opening-hours';
 import { DRINK_LABELS, activeOffers, formatOfferDate, formatOfferPrice } from '../../../lib/offers';
 import { LANGUAGE_LABELS } from '../../../lib/movies';
@@ -51,7 +56,8 @@ const placeJsonLd = buildPlaceJsonLd(
   buildCanonicalUrl(siteOrigin, rawBase, `/${ogImagePath}`),
 );
 const categoryLabel = CATEGORY_LABELS[place.category] ?? place.category;
-const directions = buildDirectionsLinks(place.geo, place.name);
+const directions = buildDirectionsLinks(place.geo, place.name, place.address);
+const googlePlaceUrl = buildGooglePlaceUrl(place.geo, place.name, place.address);
 const isNew = place.badges.includes('yeni') || isPlaceNew(place.firstSeen);
 const reportUrl = buildReportFormUrl(`${place.name} (/ankara/mekan/${place.slug}/)`);
 const suggestUrl = getSuggestFormUrl();
@@ -190,6 +196,14 @@ const headlineBadges = place.badges
         >
           Google Haritalar Yol Tarifi ↗
         </a>
+        <a
+          href={googlePlaceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex h-12 items-center justify-center rounded-xl border border-[var(--color-border)] px-5 text-base font-semibold text-[var(--color-ink)] hover:border-[var(--color-ink)]"
+        >
+          Google puanı ve yorumlar ↗
+        </a>
         <PlaceActions
           client:load
           slug={place.slug}
@@ -243,14 +257,6 @@ const headlineBadges = place.badges
               class="text-[var(--color-accent-ink)] hover:underline"
             >
               Yandex Harita ↗
-            </a>
-            <a
-              href={place.links.googleMaps}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-[var(--color-accent-ink)] hover:underline"
-            >
-              Google’da Gör ↗
             </a>
           </dd>
         </div>

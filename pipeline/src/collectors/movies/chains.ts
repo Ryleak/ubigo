@@ -1,3 +1,4 @@
+import type { SourceNetwork } from '../../core/source-select.js';
 import { normalizeTurkish } from '../../core/text-tr.js';
 import type { CityCinemaHall, Movie } from '../../schemas/index.js';
 import type { Collector, CollectorContext, CollectorResult } from '../base.js';
@@ -35,6 +36,8 @@ export interface ChainSourceConfig {
   readonly halls: readonly ChainHallTarget[];
   /** Bugünden itibaren kaç günlük seans istenir (gün başına bir istek atan zincirler için). */
   readonly days: number;
+  /** `home`: bulut sunucularını geri çeviren kaynak, ev ağından okunur (ADR 0009). */
+  readonly network?: SourceNetwork;
 }
 
 export const CHAIN_SOURCE_CONFIGS: readonly ChainSourceConfig[] = [
@@ -99,6 +102,7 @@ export const CHAIN_SOURCE_CONFIGS: readonly ChainSourceConfig[] = [
   {
     // AngularJS sayfasının çağırdığı `/placeevents/{salon}/{YYYY-MM-DD}` JSON'u; robots.txt yok (404).
     name: 'cinemapink',
+    network: 'home',
     sourceUrl: 'https://www.cinemapinkbymaximum.com.tr/placeevents/',
     allowedHosts: ['cinemapinkbymaximum.com.tr'],
     license: 'Cinemapink kamuya açık salon seans JSON’u (olgusal alanlar)',
@@ -122,6 +126,7 @@ export const CHAIN_SOURCE_CONFIGS: readonly ChainSourceConfig[] = [
     // Cinemapink'in de altyapısı olan bilet sağlayıcısı; salon sayfasının çağırdığı
     // `/place/{salon}/{YYYY-MM-DD}?type=1` JSON'u. robots.txt `/place/` yolunu yasaklamaz.
     name: 'biletiva',
+    network: 'home',
     sourceUrl: 'https://www.biletiva.com/place/',
     allowedHosts: ['biletiva.com'],
     license: 'Biletiva kamuya açık salon seans JSON’u (olgusal alanlar)',
@@ -610,6 +615,7 @@ export function createChainCollector(
     async collect(ctx: CollectorContext): Promise<CollectorResult<Movie>> {
       const fetchedAt = ctx.now.toISOString();
       const warnings: string[] = [];
+      let lastError = '';
       const bodies = new Map<string, string>();
 
       for (const url of chainRequestUrls(config, ctx.now)) {
@@ -628,9 +634,8 @@ export function createChainCollector(
           });
           if (res.data) bodies.set(url, res.data);
         } catch (err: unknown) {
-          warnings.push(
-            `[${config.name}] ${url} alınamadı: ${err instanceof Error ? err.message : String(err)}`,
-          );
+          lastError = err instanceof Error ? err.message : String(err);
+          warnings.push(`[${config.name}] ${url} alınamadı: ${lastError}`);
         }
       }
 
@@ -643,7 +648,7 @@ export function createChainCollector(
           rawCount: 0,
           skippedCount: 0,
           warnings,
-          error: `${config.name}: hiçbir seans yanıtı alınamadı.`,
+          error: `${config.name}: hiçbir seans yanıtı alınamadı. ${lastError}`.trim(),
         };
       }
 

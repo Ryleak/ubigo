@@ -11,6 +11,8 @@ import {
   partitionEventsForArchive,
   splitWithdrawnEvents,
 } from '../core/event-archive.js';
+import { selectSource } from '../core/source-select.js';
+import { collectWithRetry, withTypicalCount } from '../core/source-watch.js';
 import { EventTypeOverridesSchema, NO_OVERRIDES, reclassifyEvent } from '../core/event-classify.js';
 import { dedupeEvents } from '../core/event-dedupe.js';
 import { PoliteHttpClient } from '../core/http.js';
@@ -30,6 +32,8 @@ export interface RunEventsOptions {
   dryRun?: boolean;
   curatedOnly?: boolean;
   fixturesDir?: string;
+  /** `--sources=` seçimi; bkz. `selectSource`. */
+  sources?: string;
   httpClient?: PoliteHttpClient;
 }
 
@@ -146,10 +150,15 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
 
     for (const collector of collectors) {
       // When fixturesDir is explicitly provided, only run collectors with a matching fixture
-      if (options.fixturesDir && !fixturesMap.has(collector.name)) continue;
+      if (options.fixturesDir) {
+        if (!fixturesMap.has(collector.name)) continue;
+      } else {
+        const network = EVENT_SOURCE_CONFIGS.find((c) => c.name === collector.name)?.network;
+        if (!selectSource(collector.name, network, options.sources)) continue;
+      }
 
       const prevMetaSrc = prevSourceByName.get(collector.name);
-      const res: CollectorResult<UbigoEvent> = await collector.collect({
+      const res: CollectorResult<UbigoEvent> = await collectWithRetry(collector, {
         city,
         now,
         http,
@@ -280,7 +289,7 @@ export async function runEventsPipeline(options: RunEventsOptions): Promise<RunE
       EVENT_SOURCE_CONFIGS.filter((c) => c.disabled).map((c) => c.name),
     );
     for (const u of sourceUpdates) {
-      sourceMap.set(u.name, u);
+      sourceMap.set(u.name, withTypicalCount(u, sourceMap.get(u.name)));
     }
     const nextMeta: CityMeta = {
       ...prevMeta,
