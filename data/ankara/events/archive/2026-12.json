@@ -134,6 +134,53 @@
     ]
   },
   {
+    "id": "muze-konseri-cumhuriyet-muzesi-848c59",
+    "city": "ankara",
+    "name": "MÜZE KONSERİ",
+    "slug": "muze-konseri-cumhuriyet-muzesi-848c59",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-muze-konseri-2245-2026-12-22",
+        "url": "https://biletinial.com/opera-bale/9-ekim-konseri-ankara-dob",
+        "fetchedAt": "2026-12-22T04:17:10.475Z"
+      }
+    ],
+    "firstSeen": "2026-12-14T23:30:04.455Z",
+    "lastSeen": "2026-12-22T04:17:10.475Z",
+    "updatedAt": "2026-12-22T11:20:15.816Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-22T14:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-22T14:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T04:17:10.475Z"
+      }
+    ],
+    "venue": {
+      "name": "CUMHURİYET MÜZESİ",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/9-ekim-konseri-ankara-dob",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "sarikamis-destani-cso-ada-ankara-4d3289",
     "city": "ankara",
     "name": "Sarıkamış Destanı",
@@ -1098,7 +1145,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "updatedAt": "2026-12-22T11:20:15.816Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -1555,7 +1602,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "updatedAt": "2026-12-22T11:20:15.816Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -2588,7 +2635,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "updatedAt": "2026-12-22T11:20:15.816Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -2711,7 +2758,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "updatedAt": "2026-12-22T11:20:15.816Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -2775,7 +2822,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "updatedAt": "2026-12-22T11:20:15.816Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -2829,7 +2876,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "updatedAt": "2026-12-22T11:20:15.816Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -4174,7 +4221,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "updatedAt": "2026-12-22T11:20:15.816Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5630,7 +5677,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "updatedAt": "2026-12-22T11:20:15.816Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -5690,7 +5737,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "updatedAt": "2026-12-22T11:20:15.816Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6563,7 +6610,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T06:18:31.109Z",
+    "updatedAt": "2026-12-22T11:20:15.816Z",
     "status": "past",
     "tags": [
       "gece-acik",
