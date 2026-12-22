@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "reason": "venue-mismatch-same-minute",
+    "similarity": 0.9,
+    "existingId": "yilbasi-partisi-if-performance-hall-tunus-f0d31a",
+    "existingName": "Yılbaşı Partisi",
+    "incomingName": "Yılbaşı Partisi - New Year Party",
+    "incomingSources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26380",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yilbasi-partisi-new-year-party",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "detectedAt": "2026-12-22T17:20:14.253Z"
+  },
+  {
+    "reason": "venue-mismatch-same-minute",
+    "similarity": 0.889,
+    "existingId": "yilbasi-partisi-tepe-prime-if-performance-tepe-prime-f8d0f7",
+    "existingName": "Yılbaşı Partisi - Tepe Prime",
+    "incomingName": "Yılbaşı Partisi - New Year Party",
+    "incomingSources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26380",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yilbasi-partisi-new-year-party",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "detectedAt": "2026-12-22T17:20:14.253Z"
+  }
+]
