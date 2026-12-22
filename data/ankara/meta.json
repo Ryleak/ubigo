@@ -1,14 +1,14 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-22T19:46:04.329Z",
+  "updatedAt": "2026-12-22T19:49:42.621Z",
   "counts": {
     "places": 5105,
     "activities": 265,
     "totalVenues": 5370,
     "hiddenGems": 78,
     "events": 381,
-    "movies": 76,
+    "movies": 78,
     "routes": 34,
     "daytrips": 91,
     "sights": 1827,
@@ -111,34 +111,38 @@
       "name": "tmdb",
       "status": "skipped",
       "lastFetchedAt": "2026-12-08T06:50:00.000Z",
-      "itemCount": 9
+      "itemCount": 9,
+      "typicalItemCount": 9
     },
     {
       "name": "baskasinema",
-      "status": "error",
-      "lastFetchedAt": "2026-12-20T11:11:31.182Z",
-      "itemCount": 0,
-      "error": "Kayıtların 12/26 kadarı doğrulamadan geçmedi; kaynak karantinada."
+      "status": "ok",
+      "lastFetchedAt": "2026-12-22T19:49:42.621Z",
+      "itemCount": 2,
+      "typicalItemCount": 2
     },
     {
       "name": "buyulu-fener",
       "status": "error",
       "lastFetchedAt": "2026-12-14T05:30:05.053Z",
       "itemCount": 14,
-      "error": "Ağ hatası: fetch failed"
+      "error": "Ağ hatası: fetch failed (DEPTH_ZERO_SELF_SIGNED_CERT)",
+      "typicalItemCount": 14
     },
     {
       "name": "kult-kizilirmak",
       "status": "ok",
-      "lastFetchedAt": "2026-12-21T16:27:10.472Z",
-      "itemCount": 18
+      "lastFetchedAt": "2026-12-22T19:49:42.621Z",
+      "itemCount": 17,
+      "typicalItemCount": 17
     },
     {
       "name": "paribu-cineverse",
       "status": "ok",
-      "lastFetchedAt": "2026-12-21T16:27:10.472Z",
+      "lastFetchedAt": "2026-12-22T19:49:42.621Z",
       "itemCount": 17,
-      "lastModified": "Mon, 21 Dec 2026 16:26:30 GMT"
+      "lastModified": "Tue, 22 Dec 2026 19:40:52 GMT",
+      "typicalItemCount": 17
     },
     {
       "name": "cinemapink",
@@ -157,20 +161,23 @@
     {
       "name": "paribu-salonlar",
       "status": "ok",
-      "lastFetchedAt": "2026-12-21T16:27:10.472Z",
-      "itemCount": 14
+      "lastFetchedAt": "2026-12-22T19:49:42.621Z",
+      "itemCount": 14,
+      "typicalItemCount": 14
     },
     {
       "name": "worldcinezone",
       "status": "ok",
-      "lastFetchedAt": "2026-12-21T16:27:10.472Z",
-      "itemCount": 3
+      "lastFetchedAt": "2026-12-22T19:49:42.621Z",
+      "itemCount": 3,
+      "typicalItemCount": 3
     },
     {
       "name": "cinefora",
       "status": "ok",
-      "lastFetchedAt": "2026-12-21T16:27:10.472Z",
-      "itemCount": 3
+      "lastFetchedAt": "2026-12-22T19:49:42.621Z",
+      "itemCount": 3,
+      "typicalItemCount": 3
     },
     {
       "name": "cermodern-sergi",
@@ -232,8 +239,9 @@
     {
       "name": "biletinial-salonlar",
       "status": "ok",
-      "lastFetchedAt": "2026-12-21T16:27:10.472Z",
-      "itemCount": 7
+      "lastFetchedAt": "2026-12-22T19:49:42.621Z",
+      "itemCount": 14,
+      "typicalItemCount": 14
     },
     {
       "name": "uniteankara",
