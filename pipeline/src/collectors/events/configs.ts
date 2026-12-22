@@ -198,6 +198,7 @@ export const EVENT_SOURCE_CONFIGS: readonly EventSourceConfig[] = [
   },
   {
     name: 'ifturquie',
+    network: 'home',
     tier: 1,
     // Ankara sayfası güncel etkinlikleri listeler; tarih ve mekân etkinlik sayfasından okunur.
     sourceUrl: 'https://www.ifturquie.org/ankara/',

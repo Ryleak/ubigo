@@ -55,7 +55,7 @@ Veri akışları `data-main` kuyruğunda sırayla yazar.
 
 Kaynak koruması (`pipeline/src/core/source-watch.ts`): geçici hatada kaynak aynı çalışmada bir kez daha okunur; hata vermeden boşalan kaynak ve süresi dolacak sertifika sağlık denetiminde uyarı olur. Bozulan kaynağın eldeki verisi silinmez.
 
-GitHub sunucularını geri çeviren 7 kaynak (`network: 'home'`) evdeki PC'den günde üç kez okunur: `scripts/ev/` (Windows `kur.ps1`, macOS `kur.sh`; [docs/adr/0009](docs/adr/0009-ev-agindan-toplama.md)).
+GitHub sunucularını geri çeviren 8 kaynak (`network: 'home'`) evdeki PC'den günde üç kez okunur: `scripts/ev/` (Windows `kur.ps1`, macOS `kur.sh`; [docs/adr/0009](docs/adr/0009-ev-agindan-toplama.md)).
 
 ## Alınan kararlar
 - **K1 Barındırma:** GitHub Pages (GitHub Actions ile deploy). `<meta>` CSP + Trusted Types + CI güvenlik kapıları.
