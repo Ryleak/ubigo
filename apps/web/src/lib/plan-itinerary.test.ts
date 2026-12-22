@@ -238,6 +238,35 @@ describe('Plan Yap: tam gün ve hafta sonu', () => {
     expect(wa).toContain(plan.days?.[1]?.dateLabel ?? '-');
   });
 
+  it('an all-day market does not swallow the day or its dinner', () => {
+    const sample = ankaraEvents[0];
+    if (!sample) throw new Error('etkinlik verisi boş');
+    const market = {
+      ...sample,
+      slug: 'test-pazari',
+      status: 'active' as const,
+      isFree: true,
+      sessions: [
+        {
+          startsAt: '2026-12-09T12:00:00+03:00',
+          endsAt: '2026-12-09T20:00:00+03:00',
+          soldOut: false,
+        },
+      ],
+    };
+    const plan = buildPlan(
+      { ...catalog, events: [market] },
+      { ...FULL_DAY, interest: 'etkinlik' },
+      TEST_NOW,
+    );
+    const visit = plan.blocks.find((b) => b.slotId === 'etkinlik');
+    expect(visit?.selected.slug).toBe('test-pazari');
+    expect((visit?.selected.endMin ?? 0) - (visit?.selected.startMin ?? 0)).toBe(120);
+    expect(plan.blocks.some((b) => b.slotId === 'aksam')).toBe(true);
+    expect(plan.blocks.length).toBeGreaterThanOrEqual(5);
+    assertChronological(plan);
+  });
+
   it('resolves weekend dates and picks a distinct, data-rich Sunday neighborhood', () => {
     expect(resolveWeekendDateKeys(new Date('2026-12-08T10:00:00+03:00'))).toEqual([
       '2026-12-12',
