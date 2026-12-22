@@ -56,6 +56,172 @@
     ]
   },
   {
+    "id": "trofe-virane-sanri-if-performance-hall-tunus-4378cd",
+    "city": "ankara",
+    "name": "Trofe, Virane, Sanrı",
+    "slug": "trofe-virane-sanri-if-performance-hall-tunus-4378cd",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4275",
+        "url": "https://www.ifperformance.com/etkinlik/1622/trofe-virane-sanri/4275",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-22T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-22T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1622/trofe-virane-sanri/4275"
+        ],
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1622/trofe-virane-sanri/4275",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "varoluscu-sihirbaz-route-8a9790",
+    "city": "ankara",
+    "name": "Varoluşçu Sihirbaz",
+    "slug": "varoluscu-sihirbaz-route-8a9790",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26412",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/varoluscu-sihirbaz",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-22T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-22T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "venue": {
+      "name": "Route",
+      "placeId": "route-8ec63e",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.902929,
+        "lng": 32.860215
+      }
+    },
+    "isFree": false,
+    "priceMin": 825,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/varoluscu-sihirbaz",
+        "priceMin": 825,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "okan-cabalar-cankaya-sahne-99eb31",
+    "city": "ankara",
+    "name": "Okan Cabalar",
+    "slug": "okan-cabalar-cankaya-sahne-99eb31",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-2183",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/okan-cabalar",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-22T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-22T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "venue": {
+      "name": "Çankaya Sahne",
+      "placeId": "cankaya-sahne-63ed66",
+      "district": "Çankaya",
+      "neighborhood": "ayranci",
+      "geo": {
+        "lat": 39.901224,
+        "lng": 32.85762
+      }
+    },
+    "isFree": false,
+    "priceMin": 1000,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/okan-cabalar",
+        "priceMin": 1000,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "gun-eksilmesin-penceremden-oda-tiyatrosu-sahnesi-811d73",
     "city": "ankara",
     "name": "GÜN EKSİLMESİN PENCEREMDEN",
@@ -1255,7 +1421,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -1712,7 +1878,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -2745,7 +2911,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -2868,7 +3034,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -2932,7 +3098,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -2986,7 +3152,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -4331,7 +4497,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5787,7 +5953,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -5847,7 +6013,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6720,7 +6886,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-22T19:39:52.551Z",
     "status": "past",
     "tags": [
       "gece-acik",
