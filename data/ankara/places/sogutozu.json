@@ -1,5 +1,133 @@
 [
   {
+    "id": "fish-and-fish-sogutozu",
+    "city": "ankara",
+    "name": "Fish and Fish",
+    "slug": "fish-and-fish-sogutozu",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:fish-and-fish-sogutozu",
+        "url": "https://www.openstreetmap.org/?mlat=39.91287&mlon=32.768",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DWRJ6u-glEd:fish-and-fish-sogutozu",
+        "url": "https://www.instagram.com/p/DWRJ6u-glEd/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık"
+    ],
+    "summary": "Balık. Öne çıkanlar: balık çeşitleri.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "2124. Cadde No:16/C, Yaşam İş Merkezi, Mustafa Kemal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.91287,
+      "lng": 32.768
+    },
+    "priceLevel": 2,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fish%20and%20Fish%202124.%20Cadde%20No%3A16%2FC%2C%20Ya%C5%9Fam%20%C4%B0%C5%9F%20Merkezi%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Balık çeşitleri"
+      ],
+      "why": "Maidan çevresinde geniş menülü balıkçı.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DWRJ6u-glEd/",
+      "date": "2026-03-24"
+    }
+  },
+  {
+    "id": "kita-mu-ankara-a6d2fb",
+    "city": "ankara",
+    "name": "KITA MU",
+    "slug": "kita-mu-ankara-a6d2fb",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14061810003",
+        "url": "https://www.openstreetmap.org/node/14061810003",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DguIzGkDFAR:kita-mu-ankara-a6d2fb",
+        "url": "https://www.instagram.com/p/DguIzGkDFAR/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "gece-acik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Balık & Deniz Ürünleri",
+      "Modern Mutfak"
+    ],
+    "summary": "Balık & Deniz Ürünleri ve modern mutfak. Öne çıkanlar: deniz lezzetleri.",
+    "district": "Çankaya",
+    "neighborhood": "sogutozu",
+    "neighborhoodLabel": "Söğütözü",
+    "address": "Dumlupınar Bulvarı No:274/7A-71, Mahall Ankara, Mustafa Kemal Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.908003,
+      "lng": 32.753104
+    },
+    "priceLevel": 4,
+    "openingHours": "Mo-Su 12:00-01:00",
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=KITA%20MU%20Dumlup%C4%B1nar%20Bulvar%C4%B1%20No%3A274%2F7A-71%2C%20Mahall%20Ankara%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "website": "https://www.instagram.com/kitamu.ankara/"
+    },
+    "highlights": {
+      "dishes": [
+        "Deniz lezzetleri"
+      ],
+      "why": "Mahall’de paylaşmalık deniz ürünleriyle özel akşam yemeği için.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DguIzGkDFAR/",
+      "date": "2026-12-09"
+    }
+  },
+  {
     "id": "kupeli-meyhane-maidan",
     "city": "ankara",
     "name": "Küpeli Meyhane",
@@ -14,7 +142,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -80,7 +208,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -115,134 +243,6 @@
     }
   },
   {
-    "id": "fish-and-fish-sogutozu",
-    "city": "ankara",
-    "name": "Fish and Fish",
-    "slug": "fish-and-fish-sogutozu",
-    "sources": [
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:fish-and-fish-sogutozu",
-        "url": "https://www.openstreetmap.org/?mlat=39.91287&mlon=32.768",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DWRJ6u-glEd:fish-and-fish-sogutozu",
-        "url": "https://www.instagram.com/p/DWRJ6u-glEd/",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T15:00:00Z",
-    "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "tek-basina"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Balık"
-    ],
-    "summary": "Balık. Öne çıkanlar: balık çeşitleri.",
-    "district": "Çankaya",
-    "neighborhood": "sogutozu",
-    "neighborhoodLabel": "Söğütözü",
-    "address": "2124. Cadde No:16/C, Yaşam İş Merkezi, Mustafa Kemal Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.91287,
-      "lng": 32.768
-    },
-    "priceLevel": 2,
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Fish%20and%20Fish%202124.%20Cadde%20No%3A16%2FC%2C%20Ya%C5%9Fam%20%C4%B0%C5%9F%20Merkezi%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
-    },
-    "highlights": {
-      "dishes": [
-        "Balık çeşitleri"
-      ],
-      "why": "Maidan çevresinde geniş menülü balıkçı.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DWRJ6u-glEd/",
-      "date": "2026-03-24"
-    }
-  },
-  {
-    "id": "kita-mu-ankara-a6d2fb",
-    "city": "ankara",
-    "name": "KITA MU",
-    "slug": "kita-mu-ankara-a6d2fb",
-    "sources": [
-      {
-        "source": "osm-overpass",
-        "externalId": "node/14061810003",
-        "url": "https://www.openstreetmap.org/node/14061810003",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DguIzGkDFAR:kita-mu-ankara-a6d2fb",
-        "url": "https://www.instagram.com/p/DguIzGkDFAR/",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "gece-acik",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Balık & Deniz Ürünleri",
-      "Modern Mutfak"
-    ],
-    "summary": "Balık & Deniz Ürünleri ve modern mutfak. Öne çıkanlar: deniz lezzetleri.",
-    "district": "Çankaya",
-    "neighborhood": "sogutozu",
-    "neighborhoodLabel": "Söğütözü",
-    "address": "Dumlupınar Bulvarı No:274/7A-71, Mahall Ankara, Mustafa Kemal Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.908003,
-      "lng": 32.753104
-    },
-    "priceLevel": 4,
-    "openingHours": "Mo-Su 12:00-01:00",
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=KITA%20MU%20Dumlup%C4%B1nar%20Bulvar%C4%B1%20No%3A274%2F7A-71%2C%20Mahall%20Ankara%2C%20Mustafa%20Kemal%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
-      "website": "https://www.instagram.com/kitamu.ankara/"
-    },
-    "highlights": {
-      "dishes": [
-        "Deniz lezzetleri"
-      ],
-      "why": "Mahall’de paylaşmalık deniz ürünleriyle özel akşam yemeği için.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DguIzGkDFAR/",
-      "date": "2026-12-09"
-    }
-  },
-  {
     "id": "afitap-muhur-sogutozu",
     "city": "ankara",
     "name": "Afitap Mühür Söğütözü",
@@ -263,7 +263,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -328,7 +328,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -389,7 +389,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -450,7 +450,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "bahce-teras"
@@ -509,12 +509,12 @@
         "source": "osm-overpass",
         "externalId": "node/4678974450",
         "url": "https://www.openstreetmap.org/node/4678974450",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -565,12 +565,12 @@
         "source": "osm-overpass",
         "externalId": "node/4678974486",
         "url": "https://www.openstreetmap.org/node/4678974486",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -626,7 +626,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "date-uygun"
@@ -690,7 +690,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [],
     "verified": true,

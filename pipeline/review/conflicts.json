@@ -16,6 +16,942 @@
         "fetchedAt": "2026-12-10T10:00:00Z"
       }
     ],
-    "detectedAt": "2026-12-17T01:05:46.957Z"
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "proximity-ambiguous",
+    "similarity": 0.84,
+    "distanceMeters": 36,
+    "existingId": "tunus-plak-kahve-evi",
+    "existingName": "Tunus Plak & Kahve",
+    "existingCategory": "kahve",
+    "incomingName": "Tunus Islak Hamburger Tunalı",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:tunus-islak-hamburger-tunali",
+        "url": "https://www.openstreetmap.org/?mlat=39.90864&mlon=32.85845",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "isl:tunus-islak-hamburger-tunali",
+        "url": "https://yemek.com/ankarada-en-iyi-islak-hamburger-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "proximity-ambiguous",
+    "similarity": 0.73,
+    "distanceMeters": 45,
+    "existingId": "un-sausage-club-aziziye",
+    "existingName": "Un Sausage Club",
+    "existingCategory": "yemek",
+    "incomingName": "UN Bakery & Breakfast Club Ayrancı",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:un-bakery-breakfast-club-ayranci",
+        "url": "https://www.openstreetmap.org/?mlat=39.89597&mlon=32.85552",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "oka:un-bakery-breakfast-club-ayranci",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "proximity-ambiguous",
+    "similarity": 0.809,
+    "distanceMeters": 29,
+    "existingId": "urfali-hayrag-in-yeri-kizilay",
+    "existingName": "Urfalı Hayrağ’ın Yeri",
+    "existingCategory": "yemek",
+    "incomingName": "Urfalı Ciğerci Müslüm",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:urfali-cigerci-muslum-kizilay",
+        "url": "https://www.openstreetmap.org/?mlat=39.9226&mlon=32.857",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "ifk:urfali-cigerci-muslum-kizilay",
+        "url": "https://yemek.com/kizilay-iftar-mekanlari/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "proximity-ambiguous",
+    "similarity": 0.728,
+    "distanceMeters": 9,
+    "existingId": "bogazici-lokantasi-ulus",
+    "existingName": "Boğaziçi Lokantası",
+    "existingCategory": "yemek",
+    "incomingName": "Börekçi Hüseyin Usta",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:borekci-huseyin-usta-ulus",
+        "url": "https://www.openstreetmap.org/?mlat=39.93787&mlon=32.85921",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "yemek-rehberi",
+        "externalId": "sub:borekci-huseyin-usta-ulus",
+        "url": "https://yemek.com/ankarada-su-boregi-nerede-yenir/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "proximity-ambiguous",
+    "similarity": 0.762,
+    "distanceMeters": 13,
+    "existingId": "hal-lokantasi-esat",
+    "existingName": "Hal Lokantası",
+    "existingCategory": "yemek",
+    "incomingName": "Halden Bistro",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "michelin",
+        "externalId": "halden-bistro",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/halden-bistro",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "proximity-ambiguous",
+    "similarity": 0.721,
+    "distanceMeters": 13,
+    "existingId": "saniye-gastro-esat",
+    "existingName": "Saniye Gastro",
+    "existingCategory": "yemek",
+    "incomingName": "Halden Bistro",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "michelin",
+        "externalId": "halden-bistro",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/halden-bistro",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 0.878,
+    "distanceMeters": 0,
+    "existingId": "sogutalti-cafe-kahvalti-golbasi",
+    "existingName": "Söğütaltı Cafe & Kahvaltı",
+    "existingCategory": "yemek",
+    "incomingName": "Söğütaltı",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13746046301",
+        "url": "https://www.openstreetmap.org/node/13746046301",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "palet-oran",
+    "existingName": "Palet",
+    "existingCategory": "kahve",
+    "incomingName": "Palet",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4627699748",
+        "url": "https://www.openstreetmap.org/node/4627699748",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 0.836,
+    "distanceMeters": 0,
+    "existingId": "liva-pastanesi-cayyolu",
+    "existingName": "Liva Pastanesi Ümitköy",
+    "existingCategory": "yemek",
+    "incomingName": "Liva",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/2387214815",
+        "url": "https://www.openstreetmap.org/node/2387214815",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 27,
+    "existingId": "kafeterya-76eb4c",
+    "existingName": "Kafeterya",
+    "existingCategory": "kahve",
+    "incomingName": "Kafeterya",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/308826436",
+        "url": "https://www.openstreetmap.org/node/308826436",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "bakalim-nolcak-dikmen",
+    "existingName": "Bakalım N’olcak",
+    "existingCategory": "kahve",
+    "incomingName": "Bakalım N'olcak",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/11203819569",
+        "url": "https://www.openstreetmap.org/node/11203819569",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 0.844,
+    "distanceMeters": 0,
+    "existingId": "muse-2a7bf3",
+    "existingName": "Muse Local Artisan",
+    "existingCategory": "yemek",
+    "incomingName": "Muse",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4886017500",
+        "url": "https://www.openstreetmap.org/node/4886017500",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "gelidonya-feneri-cankaya-yildiz",
+    "existingName": "Gelidonya Feneri",
+    "existingCategory": "gece-hayati",
+    "incomingName": "Gelidonya Feneri",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/247618858",
+        "url": "https://www.openstreetmap.org/node/247618858",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 1,
+    "existingId": "pazar-bakery-aziziye",
+    "existingName": "Pazar Bakery",
+    "existingCategory": "kahve",
+    "incomingName": "Pazar Bakery",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14335895031",
+        "url": "https://www.openstreetmap.org/node/14335895031",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "kalender-zebra-ayranci",
+    "existingName": "Kalender Zebra",
+    "existingCategory": "gece-hayati",
+    "incomingName": "Kalender Zebra",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12942427410",
+        "url": "https://www.openstreetmap.org/node/12942427410",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "amarillo-gop-filistin",
+    "existingName": "Amarillo",
+    "existingCategory": "gece-hayati",
+    "incomingName": "Amarillo",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/122487904",
+        "url": "https://www.openstreetmap.org/node/122487904",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "cafemiz-gop",
+    "existingName": "Cafemiz",
+    "existingCategory": "yemek",
+    "incomingName": "Cafemiz",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/310402861",
+        "url": "https://www.openstreetmap.org/node/310402861",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "bosco-b1ee8c",
+    "existingName": "Bosco",
+    "existingCategory": "yemek",
+    "incomingName": "bosco",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12402616196",
+        "url": "https://www.openstreetmap.org/node/12402616196",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "gaga-manjero-gop-filistin",
+    "existingName": "Gaga Manjero",
+    "existingCategory": "gece-hayati",
+    "incomingName": "Gaga Manjero",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/321719294",
+        "url": "https://www.openstreetmap.org/node/321719294",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "deli-yengec-gop-filistin",
+    "existingName": "Deli Yengeç",
+    "existingCategory": "gece-hayati",
+    "incomingName": "Deli Yengeç",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4619031443",
+        "url": "https://www.openstreetmap.org/node/4619031443",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "bake-joy-6eac4f",
+    "existingName": "Bake & Joy",
+    "existingCategory": "yemek",
+    "incomingName": "Bake & Joy",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/10166304371",
+        "url": "https://www.openstreetmap.org/node/10166304371",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 18,
+    "existingId": "cafe-des-cafes-tunali",
+    "existingName": "Cafe des Cafes",
+    "existingCategory": "yemek",
+    "incomingName": "Cafe des Cafes",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/93807636",
+        "url": "https://www.openstreetmap.org/node/93807636",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 0.942,
+    "distanceMeters": 0,
+    "existingId": "bolulu-hasan-usta-tunali-tunali-kavaklidere",
+    "existingName": "Bolulu Hasan Usta Tunalı",
+    "existingCategory": "yemek",
+    "incomingName": "Bolulu Hasan Usta",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/247208555",
+        "url": "https://www.openstreetmap.org/node/247208555",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "leman-kultur-tunali-kavaklidere",
+    "existingName": "Leman Kültür",
+    "existingCategory": "gece-hayati",
+    "incomingName": "Leman Kültür",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4617561933",
+        "url": "https://www.openstreetmap.org/node/4617561933",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 0.877,
+    "distanceMeters": 0,
+    "existingId": "ayvaz-ege-den-tunali-kavaklidere",
+    "existingName": "Ayvaz Ege’den",
+    "existingCategory": "gece-hayati",
+    "incomingName": "Ayvaz",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4626474032",
+        "url": "https://www.openstreetmap.org/node/4626474032",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "varuna-gezgin-tunali-kavaklidere",
+    "existingName": "Varuna Gezgin",
+    "existingCategory": "gece-hayati",
+    "incomingName": "Varuna Gezgin",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4773890221",
+        "url": "https://www.openstreetmap.org/node/4773890221",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "klas-pastanesi-12268f",
+    "existingName": "Klas Pastanesi",
+    "existingCategory": "yemek",
+    "incomingName": "Klas Pastanesi",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/3921715771",
+        "url": "https://www.openstreetmap.org/node/3921715771",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 0.863,
+    "distanceMeters": 0,
+    "existingId": "d-dose-367877",
+    "existingName": "D-Dose Bahçelievler",
+    "existingCategory": "yemek",
+    "incomingName": "D-DOSE",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12556364810",
+        "url": "https://www.openstreetmap.org/node/12556364810",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 1,
+    "existingId": "tabu-cafe-bahcelievler",
+    "existingName": "Tabu Cafe",
+    "existingCategory": "aktivite",
+    "incomingName": "Tabu Cafe",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12556377168",
+        "url": "https://www.openstreetmap.org/node/12556377168",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "damla-pastanesi-0985d4",
+    "existingName": "Damla Pastanesi",
+    "existingCategory": "yemek",
+    "incomingName": "Damla Pastanesi",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12985062922",
+        "url": "https://www.openstreetmap.org/node/12985062922",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "net-piknik-kizilay",
+    "existingName": "Net Piknik",
+    "existingCategory": "gece-hayati",
+    "incomingName": "Net Piknik",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4119001400",
+        "url": "https://www.openstreetmap.org/node/4119001400",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 0.936,
+    "distanceMeters": 0,
+    "existingId": "bolulu-hasan-usta-bd7e1a",
+    "existingName": "Bolulu Hasan Usta Kızılay",
+    "existingCategory": "yemek",
+    "incomingName": "Bolulu Hasan Usta",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/4621720933",
+        "url": "https://www.openstreetmap.org/node/4621720933",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "proximity-ambiguous",
+    "similarity": 0.732,
+    "distanceMeters": 19,
+    "existingId": "yalikent-night-club-2588ac",
+    "existingName": "Yalıkent Night Club",
+    "existingCategory": "gece-hayati",
+    "incomingName": "Anatolia Show Night Club",
+    "incomingCategory": "gece-hayati",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14506028437",
+        "url": "https://www.openstreetmap.org/node/14506028437",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "proximity-ambiguous",
+    "similarity": 0.764,
+    "distanceMeters": 14,
+    "existingId": "karadeniz-pastanesi-1b6b6f",
+    "existingName": "Karadeniz Pastanesi",
+    "existingCategory": "yemek",
+    "incomingName": "Lavinya Pastaneleri",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14506022122",
+        "url": "https://www.openstreetmap.org/node/14506022122",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 26,
+    "existingId": "sakli-bahce-81fdde",
+    "existingName": "Saklı Bahçe",
+    "existingCategory": "gezilecek",
+    "incomingName": "Saklı Bahçe",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/14460450748",
+        "url": "https://www.openstreetmap.org/node/14460450748",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "sehit-emniyet-amiri-yalcin-dizdaroglu-parki-tesisi-1ba5a6",
+    "existingName": "Şehit Emniyet Amiri Yalçın Dizdaroğlu Parkı Tesisi",
+    "existingCategory": "gezilecek",
+    "incomingName": "Şehit Emniyet Amiri Yalçın Dizdaroğlu Parkı Tesisi",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "way/1349751723",
+        "url": "https://www.openstreetmap.org/way/1349751723",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "olsun-varsin-meyhane",
+    "existingName": "Olsun Varsın",
+    "existingCategory": "gece-hayati",
+    "incomingName": "Olsun Varsın",
+    "incomingCategory": "yemek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "way/1124681953",
+        "url": "https://www.openstreetmap.org/way/1124681953",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 27,
+    "existingId": "kafeterya-76eb4c",
+    "existingName": "Kafeterya",
+    "existingCategory": "yemek",
+    "incomingName": "Kafeterya",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "way/229130850",
+        "url": "https://www.openstreetmap.org/way/229130850",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "buta-baku-batikent",
+    "existingName": "Buta Bakü",
+    "existingCategory": "yemek",
+    "incomingName": "Buta Bakü",
+    "incomingCategory": "kahve",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "way/429586467",
+        "url": "https://www.openstreetmap.org/way/429586467",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "tarihi-karacabey-hamami-8d49d7",
+    "existingName": "Tarihi Karacabey Hamamı",
+    "existingCategory": "gezilecek",
+    "incomingName": "Tarihi Karacabey Hamamı",
+    "incomingCategory": "aktivite",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/309903670",
+        "url": "https://www.openstreetmap.org/node/309903670",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 0.893,
+    "distanceMeters": 22,
+    "existingId": "cemre-spor-merkezi-d502c0",
+    "existingName": "Cemre Parkı",
+    "existingCategory": "gezilecek",
+    "incomingName": "Cemre Spor Merkezi",
+    "incomingCategory": "aktivite",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "way/525709643",
+        "url": "https://www.openstreetmap.org/way/525709643",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "sehit-emniyet-amiri-yalcin-dizdaroglu-parki-tesisi-1ba5a6",
+    "existingName": "Şehit Emniyet Amiri Yalçın Dizdaroğlu Parkı Tesisi",
+    "existingCategory": "yemek",
+    "incomingName": "Şehit Emniyet Amiri Yalçın Dizdaroğlu Parkı Tesisi",
+    "incomingCategory": "gezilecek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12486311293",
+        "url": "https://www.openstreetmap.org/node/12486311293",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 0,
+    "existingId": "siyah-beyaz-ayranci",
+    "existingName": "Siyah Beyaz",
+    "existingCategory": "gece-hayati",
+    "incomingName": "Siyah Beyaz",
+    "incomingCategory": "gezilecek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/13415264304",
+        "url": "https://www.openstreetmap.org/node/13415264304",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 0.893,
+    "distanceMeters": 22,
+    "existingId": "cemre-spor-merkezi-d502c0",
+    "existingName": "Cemre Spor Merkezi",
+    "existingCategory": "aktivite",
+    "incomingName": "Cemre Parkı",
+    "incomingCategory": "gezilecek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "way/783889019",
+        "url": "https://www.openstreetmap.org/way/783889019",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 99,
+    "existingId": "cermodern-ankara",
+    "existingName": "CerModern",
+    "existingCategory": "etkinlik",
+    "incomingName": "CerModern",
+    "incomingCategory": "gezilecek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "way/435399786",
+        "url": "https://www.openstreetmap.org/way/435399786",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 289,
+    "existingId": "cso-ada-ankara",
+    "existingName": "CSO Ada Ankara",
+    "existingCategory": "etkinlik",
+    "incomingName": "CSO Ada Ankara",
+    "incomingCategory": "gezilecek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "way/879793992",
+        "url": "https://www.openstreetmap.org/way/879793992",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 26,
+    "existingId": "ceritoglu-konagi-hamamonu",
+    "existingName": "Ceritoğlu Konağı",
+    "existingCategory": "yemek",
+    "incomingName": "Ceritoğlu Konağı",
+    "incomingCategory": "gezilecek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "way/871099142",
+        "url": "https://www.openstreetmap.org/way/871099142",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
+  },
+  {
+    "reason": "category-mismatch",
+    "similarity": 1,
+    "distanceMeters": 26,
+    "existingId": "sakli-bahce-81fdde",
+    "existingName": "Saklı Bahçe",
+    "existingCategory": "kahve",
+    "incomingName": "Saklı Bahçe",
+    "incomingCategory": "gezilecek",
+    "incomingSources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "way/1395812254",
+        "url": "https://www.openstreetmap.org/way/1395812254",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "detectedAt": "2026-12-23T14:23:41.578Z"
   }
 ]

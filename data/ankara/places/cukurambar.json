@@ -32,7 +32,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -55,10 +55,9 @@
       "lng": 32.8079
     },
     "priceLevel": 4,
-    "score": 84,
+    "score": 97,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {},
     "links": {
@@ -108,7 +107,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -133,10 +132,9 @@
       "lng": 32.80969
     },
     "priceLevel": 2,
-    "score": 84,
+    "score": 97,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
     "features": {},
     "links": {
@@ -164,7 +162,7 @@
         "source": "osm-overpass",
         "externalId": "node/12921944762",
         "url": "https://www.openstreetmap.org/node/12921944762",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       },
       {
         "source": "yemek-rehberi",
@@ -174,8 +172,8 @@
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -217,6 +215,65 @@
     }
   },
   {
+    "id": "ozikizler-kunefe-cukurambar",
+    "city": "ankara",
+    "name": "Özikizler Künefe",
+    "slug": "ozikizler-kunefe-cukurambar",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-katmer#ozikizler-kunefe-cukurambar",
+        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Katmer",
+      "Künefe"
+    ],
+    "summary": "Çukurambar’da fondülü simit katmeriyle bilinen künefeci.",
+    "district": "Çankaya",
+    "neighborhood": "cukurambar",
+    "neighborhoodLabel": "Çukurambar",
+    "address": "Ufuk Üniversitesi Caddesi No:11, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90677,
+      "lng": 32.80719
+    },
+    "priceLevel": 2,
+    "score": 83,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zikizler%20K%C3%BCnefe%20%C3%87ukurambar%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Künefe",
+        "Katmer",
+        "Baklava"
+      ],
+      "why": "Künefeyi dondurmayla kapatmak için; reklamsız “son dönem” listesinde.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DeWXORCKkNi/",
+      "date": "2026-10-11"
+    }
+  },
+  {
     "id": "okuz-cukurambar",
     "city": "ankara",
     "name": "Öküz",
@@ -226,7 +283,7 @@
         "source": "osm-overpass",
         "externalId": "node/14006845901",
         "url": "https://www.openstreetmap.org/node/14006845901",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       },
       {
         "source": "gece-rehberi",
@@ -236,8 +293,8 @@
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -293,7 +350,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -350,7 +407,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -412,7 +469,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -476,7 +533,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -540,7 +597,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -602,7 +659,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "gece-acik"
@@ -666,7 +723,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -727,7 +784,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "gece-acik"
@@ -790,7 +847,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -849,7 +906,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -910,7 +967,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -973,7 +1030,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -1007,65 +1064,6 @@
       "sourceName": "Türkiye Gazetesi",
       "sourceUrl": "https://www.turkiyegazetesi.com.tr/yasam/mehmet-sef-ev-sahipligi-yapti-baskentin-lezzet-haritasi-ortaya-cikti-1818918",
       "date": "2026-09-27"
-    }
-  },
-  {
-    "id": "ozikizler-kunefe-cukurambar",
-    "city": "ankara",
-    "name": "Özikizler Künefe",
-    "slug": "ozikizler-kunefe-cukurambar",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-katmer#ozikizler-kunefe-cukurambar",
-        "url": "https://yemek.com/ankarada-en-iyi-katmer-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Katmer",
-      "Künefe"
-    ],
-    "summary": "Çukurambar’da fondülü simit katmeriyle bilinen künefeci.",
-    "district": "Çankaya",
-    "neighborhood": "cukurambar",
-    "neighborhoodLabel": "Çukurambar",
-    "address": "Ufuk Üniversitesi Caddesi No:11, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90677,
-      "lng": 32.80719
-    },
-    "priceLevel": 2,
-    "score": 74,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C3%96zikizler%20K%C3%BCnefe%20%C3%87ukurambar%20Ankara"
-    },
-    "highlights": {
-      "dishes": [
-        "Künefe",
-        "Katmer",
-        "Baklava"
-      ],
-      "why": "Künefeyi dondurmayla kapatmak için; reklamsız “son dönem” listesinde.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DeWXORCKkNi/",
-      "date": "2026-10-11"
     }
   }
 ]

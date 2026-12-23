@@ -1,5 +1,79 @@
 [
   {
+    "id": "fistikcioglu-sini-emek",
+    "city": "ankara",
+    "name": "Fıstıkçıoğlu Sini",
+    "slug": "fistikcioglu-sini-emek",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "fistikciogluankara",
+        "url": "https://www.instagram.com/fistikciogluankara/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DJCZK-NIkhd:fistikcioglu-sini-emek",
+        "url": "https://www.instagram.com/p/DJCZK-NIkhd/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DH_bWGeoSAP:fistikcioglu-sini-emek",
+        "url": "https://www.instagram.com/p/DH_bWGeoSAP/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:fistikcioglu-sini-emek",
+        "url": "https://www.openstreetmap.org/?mlat=39.9275&mlon=32.8189",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "misafir-icin",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Baklava"
+    ],
+    "summary": "Tatlıları Gaziantep’ten gelen sini baklavacısı.",
+    "district": "Çankaya",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Bişkek Caddesi No:4/B, Emek, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9275,
+      "lng": 32.8189
+    },
+    "priceLevel": 3,
+    "score": 97,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=F%C4%B1st%C4%B1k%C3%A7%C4%B1o%C4%9Flu%20Sini%20Bi%C5%9Fkek%20Caddesi%20No%3A4%2FB%2C%20Emek%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/fistikciogluankara/"
+    },
+    "highlights": {
+      "dishes": [
+        "Sini baklava"
+      ],
+      "why": "Tatlıları Gaziantep’ten geliyor; misafirliğe tepsiyle almak için.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/fistikciogluankara/",
+      "date": "2026-12-16"
+    }
+  },
+  {
     "id": "taka-balik-sogutozu",
     "city": "ankara",
     "name": "Taka Balık",
@@ -14,7 +88,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -58,6 +132,332 @@
     }
   },
   {
+    "id": "ozlem-pide-restoran-37dc89",
+    "city": "ankara",
+    "name": "Özlem Pide Restoran",
+    "slug": "ozlem-pide-restoran-37dc89",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/8338590165",
+        "url": "https://www.openstreetmap.org/node/8338590165",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Db8iSlvMkES:ozlem-pide-restoran-37dc89",
+        "url": "https://www.instagram.com/p/Db8iSlvMkES/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide",
+      "Türk Mutfağı"
+    ],
+    "summary": "Emek’te pidesiyle önerilen mahalle lokantası.",
+    "district": "Çankaya",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Emek, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.923164,
+      "lng": 32.805722
+    },
+    "priceLevel": 2,
+    "score": 94,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.923164,32.805722"
+    },
+    "highlights": {
+      "dishes": [
+        "Pide"
+      ],
+      "why": "Reklamsız “20 mekân” listelerinin pide tercihi.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgxfXwOtjvs/",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "id": "liman-kitap-kafe-emek",
+    "city": "ankara",
+    "name": "Liman Kitap Kafe",
+    "slug": "liman-kitap-kafe-emek",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "nomax#liman-kitap-kafe-emek",
+        "url": "https://nomax.app/ankara/cafes/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/7272936085",
+        "url": "https://www.openstreetmap.org/node/7272936085",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/7272936085",
+        "url": "https://www.openstreetmap.org/node/7272936085",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "sessiz-calisma",
+      "tek-basina",
+      "gizli-cevher",
+      "alkolsuz",
+      "yagmurlu-gun",
+      "gece-acik",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kitap Kafe"
+    ],
+    "summary": "Balgat’ta kitapevi ile kafeyi birleştiren, gece yarısına kadar açık sakin bir mekan.",
+    "district": "Çankaya",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Ufuk Üniversitesi Caddesi No:8, Kızılırmak Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.90938,
+      "lng": 32.81043
+    },
+    "priceLevel": 1,
+    "openingHours": "Mo-Su 09:00-00:00",
+    "score": 93,
+    "badges": [
+      "gizli-cevher",
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false,
+      "lateNight": true,
+      "wifi": true,
+      "workFriendly": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Liman%20Kitap%20Kafe%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%20Ankara",
+      "website": "https://www.limankitap.com/"
+    }
+  },
+  {
+    "id": "giyma-kebap-3964e4",
+    "city": "ankara",
+    "name": "Gıyma Kebap",
+    "slug": "giyma-kebap-3964e4",
+    "sources": [
+      {
+        "source": "osm-overpass",
+        "externalId": "node/10712115308",
+        "url": "https://www.openstreetmap.org/node/10712115308",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DgfrIzUCETk:giyma-kebap-3964e4",
+        "url": "https://www.instagram.com/p/DgfrIzUCETk/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap",
+      "Lahmacun"
+    ],
+    "summary": "Kebap ve lahmacun. Öne çıkanlar: baba kebap (300 g), adana lahmacun, kuzu şişli alinazik.",
+    "district": "Çankaya",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Bişkek Caddesi No:129, Emek Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.922479,
+      "lng": 32.817742
+    },
+    "priceLevel": 2,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C4%B1yma%20Kebap%20Bi%C5%9Fkek%20Caddesi%20No%3A129%2C%20Emek%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Baba kebap (300 g)",
+        "Adana lahmacun",
+        "Kuzu şişli alinazik"
+      ],
+      "why": "Doymayanlar için üç yüz gramlık “baba kebap”.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgfrIzUCETk/",
+      "date": "2026-12-03"
+    }
+  },
+  {
+    "id": "korykos-mersin-tantuni-emek",
+    "city": "ankara",
+    "name": "Korykos Mersin Tantuni",
+    "slug": "korykos-mersin-tantuni-emek",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:korykos-mersin-tantuni-emek",
+        "url": "https://www.openstreetmap.org/?mlat=39.93392&mlon=32.83336",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DgQSkXuoi25:korykos-mersin-tantuni-emek",
+        "url": "https://www.instagram.com/p/DgQSkXuoi25/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Tantuni",
+      "Dürüm",
+      "Gece Açık"
+    ],
+    "summary": "Tantuni ve dürüm. Öne çıkanlar: yoğurtlu tantuni, et dürüm.",
+    "district": "Çankaya",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Dögol Caddesi No:25/A, Mebusevleri Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.93392,
+      "lng": 32.83336
+    },
+    "priceLevel": 2,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Korykos%20Mersin%20Tantuni%20D%C3%B6gol%20Caddesi%20No%3A25%2FA%2C%20Mebusevleri%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Yoğurtlu tantuni",
+        "Et dürüm"
+      ],
+      "why": "2004’ten beri tantunici; gece 04.00’e kadar açık.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DgQSkXuoi25/",
+      "date": "2026-11-27"
+    }
+  },
+  {
+    "id": "un-festa-emek",
+    "city": "ankara",
+    "name": "Un Festa",
+    "slug": "un-festa-emek",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:un-festa-emek",
+        "url": "https://www.openstreetmap.org/?mlat=39.92421&mlon=32.81874",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DY2Lxc6ioOP:un-festa-emek",
+        "url": "https://www.instagram.com/p/DY2Lxc6ioOP/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Fırın",
+      "Kruvasan",
+      "Börek"
+    ],
+    "summary": "Fırın ve kruvasan. Öne çıkanlar: danish, su böreği, pastırmalı ekmek.",
+    "district": "Çankaya",
+    "neighborhood": "emek",
+    "neighborhoodLabel": "Emek",
+    "address": "Bişkek Caddesi No:145/A, Emek Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92421,
+      "lng": 32.81874
+    },
+    "priceLevel": 2,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Un%20Festa%20Bi%C5%9Fkek%20Caddesi%20No%3A145%2FA%2C%20Emek%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Danish",
+        "Su böreği",
+        "Pastırmalı ekmek"
+      ],
+      "why": "Fransız hamur işiyle su böreği aynı tezgâhta.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DY2Lxc6ioOP/",
+      "date": "2026-05-27"
+    }
+  },
+  {
     "id": "luigia-pizzeria-gop",
     "city": "ankara",
     "name": "MOZZ.",
@@ -78,7 +478,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -127,407 +527,6 @@
     }
   },
   {
-    "id": "fistikcioglu-sini-emek",
-    "city": "ankara",
-    "name": "Fıstıkçıoğlu Sini",
-    "slug": "fistikcioglu-sini-emek",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "fistikciogluankara",
-        "url": "https://www.instagram.com/fistikciogluankara/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DJCZK-NIkhd:fistikcioglu-sini-emek",
-        "url": "https://www.instagram.com/p/DJCZK-NIkhd/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DH_bWGeoSAP:fistikcioglu-sini-emek",
-        "url": "https://www.instagram.com/p/DH_bWGeoSAP/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:fistikcioglu-sini-emek",
-        "url": "https://www.openstreetmap.org/?mlat=39.9275&mlon=32.8189",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "misafir-icin",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Baklava"
-    ],
-    "summary": "Tatlıları Gaziantep’ten gelen sini baklavacısı.",
-    "district": "Çankaya",
-    "neighborhood": "emek",
-    "neighborhoodLabel": "Emek",
-    "address": "Bişkek Caddesi No:4/B, Emek, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9275,
-      "lng": 32.8189
-    },
-    "priceLevel": 3,
-    "score": 84,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=F%C4%B1st%C4%B1k%C3%A7%C4%B1o%C4%9Flu%20Sini%20Bi%C5%9Fkek%20Caddesi%20No%3A4%2FB%2C%20Emek%2C%20%C3%87ankaya%2FAnkara",
-      "instagram": "https://www.instagram.com/fistikciogluankara/"
-    },
-    "highlights": {
-      "dishes": [
-        "Sini baklava"
-      ],
-      "why": "Tatlıları Gaziantep’ten geliyor; misafirliğe tepsiyle almak için.",
-      "sourceName": "İşletme profili",
-      "sourceUrl": "https://www.instagram.com/fistikciogluankara/",
-      "date": "2026-12-16"
-    }
-  },
-  {
-    "id": "ozlem-pide-restoran-37dc89",
-    "city": "ankara",
-    "name": "Özlem Pide Restoran",
-    "slug": "ozlem-pide-restoran-37dc89",
-    "sources": [
-      {
-        "source": "osm-overpass",
-        "externalId": "node/8338590165",
-        "url": "https://www.openstreetmap.org/node/8338590165",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "Db8iSlvMkES:ozlem-pide-restoran-37dc89",
-        "url": "https://www.instagram.com/p/Db8iSlvMkES/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Pide",
-      "Türk Mutfağı"
-    ],
-    "summary": "Emek’te pidesiyle önerilen mahalle lokantası.",
-    "district": "Çankaya",
-    "neighborhood": "emek",
-    "neighborhoodLabel": "Emek",
-    "address": "Emek, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.923164,
-      "lng": 32.805722
-    },
-    "priceLevel": 2,
-    "score": 82,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=39.923164,32.805722"
-    },
-    "highlights": {
-      "dishes": [
-        "Pide"
-      ],
-      "why": "Reklamsız “20 mekân” listelerinin pide tercihi.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DgxfXwOtjvs/",
-      "date": "2026-12-10"
-    }
-  },
-  {
-    "id": "giyma-kebap-3964e4",
-    "city": "ankara",
-    "name": "Gıyma Kebap",
-    "slug": "giyma-kebap-3964e4",
-    "sources": [
-      {
-        "source": "osm-overpass",
-        "externalId": "node/10712115308",
-        "url": "https://www.openstreetmap.org/node/10712115308",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DgfrIzUCETk:giyma-kebap-3964e4",
-        "url": "https://www.instagram.com/p/DgfrIzUCETk/",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kebap",
-      "Lahmacun"
-    ],
-    "summary": "Kebap ve lahmacun. Öne çıkanlar: baba kebap (300 g), adana lahmacun, kuzu şişli alinazik.",
-    "district": "Çankaya",
-    "neighborhood": "emek",
-    "neighborhoodLabel": "Emek",
-    "address": "Bişkek Caddesi No:129, Emek Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.922479,
-      "lng": 32.817742
-    },
-    "priceLevel": 2,
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=G%C4%B1yma%20Kebap%20Bi%C5%9Fkek%20Caddesi%20No%3A129%2C%20Emek%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
-    },
-    "highlights": {
-      "dishes": [
-        "Baba kebap (300 g)",
-        "Adana lahmacun",
-        "Kuzu şişli alinazik"
-      ],
-      "why": "Doymayanlar için üç yüz gramlık “baba kebap”.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DgfrIzUCETk/",
-      "date": "2026-12-03"
-    }
-  },
-  {
-    "id": "korykos-mersin-tantuni-emek",
-    "city": "ankara",
-    "name": "Korykos Mersin Tantuni",
-    "slug": "korykos-mersin-tantuni-emek",
-    "sources": [
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:korykos-mersin-tantuni-emek",
-        "url": "https://www.openstreetmap.org/?mlat=39.93392&mlon=32.83336",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DgQSkXuoi25:korykos-mersin-tantuni-emek",
-        "url": "https://www.instagram.com/p/DgQSkXuoi25/",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T15:00:00Z",
-    "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Tantuni",
-      "Dürüm",
-      "Gece Açık"
-    ],
-    "summary": "Tantuni ve dürüm. Öne çıkanlar: yoğurtlu tantuni, et dürüm.",
-    "district": "Çankaya",
-    "neighborhood": "emek",
-    "neighborhoodLabel": "Emek",
-    "address": "Dögol Caddesi No:25/A, Mebusevleri Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.93392,
-      "lng": 32.83336
-    },
-    "priceLevel": 2,
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Korykos%20Mersin%20Tantuni%20D%C3%B6gol%20Caddesi%20No%3A25%2FA%2C%20Mebusevleri%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
-    },
-    "highlights": {
-      "dishes": [
-        "Yoğurtlu tantuni",
-        "Et dürüm"
-      ],
-      "why": "2004’ten beri tantunici; gece 04.00’e kadar açık.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DgQSkXuoi25/",
-      "date": "2026-11-27"
-    }
-  },
-  {
-    "id": "liman-kitap-kafe-emek",
-    "city": "ankara",
-    "name": "Liman Kitap Kafe",
-    "slug": "liman-kitap-kafe-emek",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "nomax#liman-kitap-kafe-emek",
-        "url": "https://nomax.app/ankara/cafes/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/7272936085",
-        "url": "https://www.openstreetmap.org/node/7272936085",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/7272936085",
-        "url": "https://www.openstreetmap.org/node/7272936085",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "sessiz-calisma",
-      "tek-basina",
-      "gizli-cevher",
-      "alkolsuz",
-      "yagmurlu-gun",
-      "gece-acik",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kitap Kafe"
-    ],
-    "summary": "Balgat’ta kitapevi ile kafeyi birleştiren, gece yarısına kadar açık sakin bir mekan.",
-    "district": "Çankaya",
-    "neighborhood": "emek",
-    "neighborhoodLabel": "Emek",
-    "address": "Ufuk Üniversitesi Caddesi No:8, Kızılırmak Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90938,
-      "lng": 32.81043
-    },
-    "priceLevel": 1,
-    "openingHours": "Mo-Su 09:00-00:00",
-    "score": 80,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false,
-      "lateNight": true,
-      "wifi": true,
-      "workFriendly": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Liman%20Kitap%20Kafe%20K%C4%B1z%C4%B1l%C4%B1rmak%20Mahallesi%20Ankara",
-      "website": "https://www.limankitap.com/"
-    }
-  },
-  {
-    "id": "un-festa-emek",
-    "city": "ankara",
-    "name": "Un Festa",
-    "slug": "un-festa-emek",
-    "sources": [
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:un-festa-emek",
-        "url": "https://www.openstreetmap.org/?mlat=39.92421&mlon=32.81874",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DY2Lxc6ioOP:un-festa-emek",
-        "url": "https://www.instagram.com/p/DY2Lxc6ioOP/",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T15:00:00Z",
-    "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "tek-basina"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Fırın",
-      "Kruvasan",
-      "Börek"
-    ],
-    "summary": "Fırın ve kruvasan. Öne çıkanlar: danish, su böreği, pastırmalı ekmek.",
-    "district": "Çankaya",
-    "neighborhood": "emek",
-    "neighborhoodLabel": "Emek",
-    "address": "Bişkek Caddesi No:145/A, Emek Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92421,
-      "lng": 32.81874
-    },
-    "priceLevel": 2,
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Un%20Festa%20Bi%C5%9Fkek%20Caddesi%20No%3A145%2FA%2C%20Emek%20Mahallesi%2C%20%C3%87ankaya%2FAnkara"
-    },
-    "highlights": {
-      "dishes": [
-        "Danish",
-        "Su böreği",
-        "Pastırmalı ekmek"
-      ],
-      "why": "Fransız hamur işiyle su böreği aynı tezgâhta.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DY2Lxc6ioOP/",
-      "date": "2026-05-27"
-    }
-  },
-  {
     "id": "ankara-pastasi-emek",
     "city": "ankara",
     "name": "Ankara Pastası",
@@ -548,7 +547,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -611,7 +610,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -674,7 +673,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -730,12 +729,12 @@
         "source": "osm-overpass",
         "externalId": "node/6478010543",
         "url": "https://www.openstreetmap.org/node/6478010543",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -791,7 +790,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -854,7 +853,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "tek-basina"

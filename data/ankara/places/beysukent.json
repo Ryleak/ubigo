@@ -1,5 +1,420 @@
 [
   {
+    "id": "isler-baklava-beytepe",
+    "city": "ankara",
+    "name": "İşler Baklava",
+    "slug": "isler-baklava-beytepe",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "islerbaklava",
+        "url": "https://www.instagram.com/islerbaklava/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DJCZK-NIkhd:isler-baklava-beytepe",
+        "url": "https://www.instagram.com/p/DJCZK-NIkhd/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Dbx9iVnMa1q:isler-baklava-beytepe",
+        "url": "https://www.instagram.com/p/Dbx9iVnMa1q/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DL5CmTXtmhB:isler-baklava-beytepe",
+        "url": "https://www.instagram.com/p/DL5CmTXtmhB/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:isler-baklava-beytepe",
+        "url": "https://www.openstreetmap.org/?mlat=39.8611&mlon=32.71188",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "misafir-icin",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Baklava",
+      "Tatlı"
+    ],
+    "summary": "Şerbeti ve hamuru azaltılmış, hafif baklavasıyla biliniyor.",
+    "district": "Çankaya",
+    "neighborhood": "beysukent",
+    "neighborhoodLabel": "Beysukent",
+    "address": "Kanuni Sultan Süleyman Bulvarı No:1/K, Beytepe, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8611,
+      "lng": 32.71188
+    },
+    "priceLevel": 3,
+    "score": 99,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0%C5%9Fler%20Baklava%20Kanuni%20Sultan%20S%C3%BCleyman%20Bulvar%C4%B1%20No%3A1%2FK%2C%20Beytepe%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/islerbaklava/"
+    },
+    "highlights": {
+      "dishes": [
+        "Baklava"
+      ],
+      "why": "Reklamsız “en iyi 15 tatlı” listesinde baklavanın tek temsilcisi.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/Dbx9iVnMa1q/",
+      "date": "2026-08-08"
+    }
+  },
+  {
+    "id": "bala-bakehouse-angora",
+    "city": "ankara",
+    "name": "Bala Bakehouse",
+    "slug": "bala-bakehouse-angora",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "balabakehouse",
+        "url": "https://www.instagram.com/balabakehouse/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "Dbx9iVnMa1q:bala-bakehouse-angora",
+        "url": "https://www.instagram.com/p/Dbx9iVnMa1q/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:bala-bakehouse-angora",
+        "url": "https://www.openstreetmap.org/?mlat=39.89558&mlon=32.70546",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "bahce-teras"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Fırın",
+      "Kahvaltı",
+      "Tatlı"
+    ],
+    "summary": "Kendi bahçesinden malzemeyle kahvaltı, fırın ürünleri ve San Sebastian.",
+    "district": "Çankaya",
+    "neighborhood": "beysukent",
+    "neighborhoodLabel": "Beysukent",
+    "address": "1950. Sokak No:15, Mutlukent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89558,
+      "lng": 32.70546
+    },
+    "priceLevel": 3,
+    "score": 95,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bala%20Bakehouse%201950.%20Sokak%20No%3A15%2C%20Mutlukent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/balabakehouse/"
+    },
+    "highlights": {
+      "dishes": [
+        "English Breakfast",
+        "Tiramisu Polka",
+        "Fıstıklı roll",
+        "Buzlu reyhan çayı"
+      ],
+      "why": "Kahvaltıyla tatlıyı aynı masada birleştiren ferah bir fırın.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "velo-bowl-coffee-beytepe",
+    "city": "ankara",
+    "name": "Velo Bowl & Coffee",
+    "slug": "velo-bowl-coffee-beytepe",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "velobowlcoffee",
+        "url": "https://www.instagram.com/velobowlcoffee/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DL5CmTXtmhB:velo-bowl-coffee-beytepe",
+        "url": "https://www.instagram.com/p/DL5CmTXtmhB/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:velo-bowl-coffee-beytepe",
+        "url": "https://www.openstreetmap.org/?mlat=39.86493&mlon=32.70289",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Sağlıklı Kase",
+      "Kahve"
+    ],
+    "summary": "Spor sonrası için protein ağırlıklı kaseler, sandviç ve kahve.",
+    "district": "Çankaya",
+    "neighborhood": "beysukent",
+    "neighborhoodLabel": "Beysukent",
+    "address": "Beyler Caddesi No:136/2, Beytepe, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.86493,
+      "lng": 32.70289
+    },
+    "priceLevel": 2,
+    "score": 95,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Velo%20Bowl%20%26%20Coffee%20Beyler%20Caddesi%20No%3A136%2F2%2C%20Beytepe%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/velobowlcoffee/"
+    },
+    "highlights": {
+      "dishes": [
+        "Sağlıklı kase",
+        "Tavada yumurta",
+        "Sandviç"
+      ],
+      "why": "Spor öncesi ya da sonrası hafif öğün ve kahve için.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/velobowlcoffee/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "atiye-beysupark",
+    "city": "ankara",
+    "name": "Atiye",
+    "slug": "atiye-beysupark",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "atiye.ankara",
+        "url": "https://www.instagram.com/atiye.ankara/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-bina",
+        "externalId": "konum:atiye-beysupark",
+        "url": "https://www.openstreetmap.org/?mlat=39.88001&mlon=32.70609",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "alkollu",
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Meyhane"
+    ],
+    "summary": "Beysupark’ta doksanlar havasında meyhane. Akşam altıdan sonra açık.",
+    "district": "Çankaya",
+    "neighborhood": "beysukent",
+    "neighborhoodLabel": "Beysukent",
+    "address": "Beysupark Yaşam Merkezi No:209/9, Çayyolu, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88001,
+      "lng": 32.70609
+    },
+    "priceLevel": 3,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Atiye%20Beysupark%20Ya%C5%9Fam%20Merkezi%20No%3A209%2F9%2C%20%C3%87ayyolu%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/atiye.ankara/"
+    },
+    "highlights": {
+      "dishes": [
+        "Çıtır karides",
+        "Dana kol",
+        "Levrek"
+      ],
+      "why": "90’lar müziğiyle fix menülü meyhane gecesi; otoparkı rahat.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/Dgr-36TuRzs/",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "vinus-wine-house-angora",
+    "city": "ankara",
+    "name": "Vinus Wine House",
+    "slug": "vinus-wine-house-angora",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "vinuswinehouse",
+        "url": "https://www.instagram.com/vinuswinehouse/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:vinus-wine-house-angora",
+        "url": "https://www.openstreetmap.org/?mlat=39.89183&mlon=32.7234",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "romantik",
+      "alkollu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "gece-hayati",
+    "subcategories": [
+      "Şarap Evi"
+    ],
+    "summary": "Angora’da şarap evi; sakin bir akşam buluşması için.",
+    "district": "Çankaya",
+    "neighborhood": "beysukent",
+    "neighborhoodLabel": "Beysukent",
+    "address": "Angora Bulvarı No:30, Mutlukent Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89183,
+      "lng": 32.7234
+    },
+    "priceLevel": 3,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vinus%20Wine%20House%20Angora%20Bulvar%C4%B1%20No%3A30%2C%20Mutlukent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/vinuswinehouse/"
+    },
+    "highlights": {
+      "dishes": [
+        "Şarap",
+        "Pizza"
+      ],
+      "why": "Şömine, dışarıda ateş çukuru ve akustik müzik; özel akşamlara uygun.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DXo4Yv4CCqb/",
+      "date": "2026-04-27"
+    }
+  },
+  {
+    "id": "sehir-kebapcisi-beysukent",
+    "city": "ankara",
+    "name": "Şehir Kebapçısı",
+    "slug": "sehir-kebapcisi-beysukent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kebap#sehir-kebapcisi-beysukent",
+        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-kebap#sehir-kebapcisi-beysukent",
+        "url": "https://eksisozluk.com/ankaradaki-en-iyi-kebapci--5309154",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap"
+    ],
+    "summary": "Klasik kebapları modern sunumla buluşturan, forumlarda da adı geçen kebapçı.",
+    "district": "Çankaya",
+    "neighborhood": "beysukent",
+    "neighborhoodLabel": "Beysukent",
+    "address": "2079. Sokak No:2, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9098,
+      "lng": 32.7433
+    },
+    "priceLevel": 3,
+    "score": 90,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C5%9Eehir%20Kebap%C3%A7%C4%B1s%C4%B1%20Beysukent%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kebap"
+      ],
+      "why": "Beysukent çevresinde şehir içine inmeden kebap yemek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
+    }
+  },
+  {
     "id": "beysukent-butik-kruvasan",
     "city": "ankara",
     "name": "Beysukent Artizan Fırın & Kruvasan",
@@ -14,7 +429,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "closed",
     "tags": [
       "date-uygun",
@@ -67,7 +482,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "closed",
     "tags": [
       "sessiz-calisma",
@@ -105,300 +520,6 @@
     }
   },
   {
-    "id": "isler-baklava-beytepe",
-    "city": "ankara",
-    "name": "İşler Baklava",
-    "slug": "isler-baklava-beytepe",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "islerbaklava",
-        "url": "https://www.instagram.com/islerbaklava/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DJCZK-NIkhd:isler-baklava-beytepe",
-        "url": "https://www.instagram.com/p/DJCZK-NIkhd/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "Dbx9iVnMa1q:isler-baklava-beytepe",
-        "url": "https://www.instagram.com/p/Dbx9iVnMa1q/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DL5CmTXtmhB:isler-baklava-beytepe",
-        "url": "https://www.instagram.com/p/DL5CmTXtmhB/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:isler-baklava-beytepe",
-        "url": "https://www.openstreetmap.org/?mlat=39.8611&mlon=32.71188",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "misafir-icin",
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Baklava",
-      "Tatlı"
-    ],
-    "summary": "Şerbeti ve hamuru azaltılmış, hafif baklavasıyla biliniyor.",
-    "district": "Çankaya",
-    "neighborhood": "beysukent",
-    "neighborhoodLabel": "Beysukent",
-    "address": "Kanuni Sultan Süleyman Bulvarı No:1/K, Beytepe, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.8611,
-      "lng": 32.71188
-    },
-    "priceLevel": 3,
-    "score": 86,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0%C5%9Fler%20Baklava%20Kanuni%20Sultan%20S%C3%BCleyman%20Bulvar%C4%B1%20No%3A1%2FK%2C%20Beytepe%2C%20%C3%87ankaya%2FAnkara",
-      "instagram": "https://www.instagram.com/islerbaklava/"
-    },
-    "highlights": {
-      "dishes": [
-        "Baklava"
-      ],
-      "why": "Reklamsız “en iyi 15 tatlı” listesinde baklavanın tek temsilcisi.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/Dbx9iVnMa1q/",
-      "date": "2026-08-08"
-    }
-  },
-  {
-    "id": "bala-bakehouse-angora",
-    "city": "ankara",
-    "name": "Bala Bakehouse",
-    "slug": "bala-bakehouse-angora",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "balabakehouse",
-        "url": "https://www.instagram.com/balabakehouse/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "Dbx9iVnMa1q:bala-bakehouse-angora",
-        "url": "https://www.instagram.com/p/Dbx9iVnMa1q/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:bala-bakehouse-angora",
-        "url": "https://www.openstreetmap.org/?mlat=39.89558&mlon=32.70546",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "bahce-teras"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Fırın",
-      "Kahvaltı",
-      "Tatlı"
-    ],
-    "summary": "Kendi bahçesinden malzemeyle kahvaltı, fırın ürünleri ve San Sebastian.",
-    "district": "Çankaya",
-    "neighborhood": "beysukent",
-    "neighborhoodLabel": "Beysukent",
-    "address": "1950. Sokak No:15, Mutlukent Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89558,
-      "lng": 32.70546
-    },
-    "priceLevel": 3,
-    "score": 82,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bala%20Bakehouse%201950.%20Sokak%20No%3A15%2C%20Mutlukent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
-      "instagram": "https://www.instagram.com/balabakehouse/"
-    },
-    "highlights": {
-      "dishes": [
-        "English Breakfast",
-        "Tiramisu Polka",
-        "Fıstıklı roll",
-        "Buzlu reyhan çayı"
-      ],
-      "why": "Kahvaltıyla tatlıyı aynı masada birleştiren ferah bir fırın.",
-      "sourceName": "Oggusto",
-      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvalticilari",
-      "date": "2026-11-18"
-    }
-  },
-  {
-    "id": "velo-bowl-coffee-beytepe",
-    "city": "ankara",
-    "name": "Velo Bowl & Coffee",
-    "slug": "velo-bowl-coffee-beytepe",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "velobowlcoffee",
-        "url": "https://www.instagram.com/velobowlcoffee/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DL5CmTXtmhB:velo-bowl-coffee-beytepe",
-        "url": "https://www.instagram.com/p/DL5CmTXtmhB/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:velo-bowl-coffee-beytepe",
-        "url": "https://www.openstreetmap.org/?mlat=39.86493&mlon=32.70289",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "tek-basina"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Sağlıklı Kase",
-      "Kahve"
-    ],
-    "summary": "Spor sonrası için protein ağırlıklı kaseler, sandviç ve kahve.",
-    "district": "Çankaya",
-    "neighborhood": "beysukent",
-    "neighborhoodLabel": "Beysukent",
-    "address": "Beyler Caddesi No:136/2, Beytepe, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.86493,
-      "lng": 32.70289
-    },
-    "priceLevel": 2,
-    "score": 82,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Velo%20Bowl%20%26%20Coffee%20Beyler%20Caddesi%20No%3A136%2F2%2C%20Beytepe%2C%20%C3%87ankaya%2FAnkara",
-      "instagram": "https://www.instagram.com/velobowlcoffee/"
-    },
-    "highlights": {
-      "dishes": [
-        "Sağlıklı kase",
-        "Tavada yumurta",
-        "Sandviç"
-      ],
-      "why": "Spor öncesi ya da sonrası hafif öğün ve kahve için.",
-      "sourceName": "İşletme profili",
-      "sourceUrl": "https://www.instagram.com/velobowlcoffee/",
-      "date": "2026-12-16"
-    }
-  },
-  {
-    "id": "atiye-beysupark",
-    "city": "ankara",
-    "name": "Atiye",
-    "slug": "atiye-beysupark",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "atiye.ankara",
-        "url": "https://www.instagram.com/atiye.ankara/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-bina",
-        "externalId": "konum:atiye-beysupark",
-        "url": "https://www.openstreetmap.org/?mlat=39.88001&mlon=32.70609",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "alkollu",
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Meyhane"
-    ],
-    "summary": "Beysupark’ta doksanlar havasında meyhane. Akşam altıdan sonra açık.",
-    "district": "Çankaya",
-    "neighborhood": "beysukent",
-    "neighborhoodLabel": "Beysukent",
-    "address": "Beysupark Yaşam Merkezi No:209/9, Çayyolu, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.88001,
-      "lng": 32.70609
-    },
-    "priceLevel": 3,
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Atiye%20Beysupark%20Ya%C5%9Fam%20Merkezi%20No%3A209%2F9%2C%20%C3%87ayyolu%2C%20%C3%87ankaya%2FAnkara",
-      "instagram": "https://www.instagram.com/atiye.ankara/"
-    },
-    "highlights": {
-      "dishes": [
-        "Çıtır karides",
-        "Dana kol",
-        "Levrek"
-      ],
-      "why": "90’lar müziğiyle fix menülü meyhane gecesi; otoparkı rahat.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/Dgr-36TuRzs/",
-      "date": "2026-12-08"
-    }
-  },
-  {
     "id": "mio-coffee",
     "city": "ankara",
     "name": "Mio Coffee",
@@ -419,7 +540,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "sessiz-calisma"
@@ -463,71 +584,6 @@
     }
   },
   {
-    "id": "vinus-wine-house-angora",
-    "city": "ankara",
-    "name": "Vinus Wine House",
-    "slug": "vinus-wine-house-angora",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "vinuswinehouse",
-        "url": "https://www.instagram.com/vinuswinehouse/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:vinus-wine-house-angora",
-        "url": "https://www.openstreetmap.org/?mlat=39.89183&mlon=32.7234",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "romantik",
-      "alkollu"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "gece-hayati",
-    "subcategories": [
-      "Şarap Evi"
-    ],
-    "summary": "Angora’da şarap evi; sakin bir akşam buluşması için.",
-    "district": "Çankaya",
-    "neighborhood": "beysukent",
-    "neighborhoodLabel": "Beysukent",
-    "address": "Angora Bulvarı No:30, Mutlukent Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89183,
-      "lng": 32.7234
-    },
-    "priceLevel": 3,
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vinus%20Wine%20House%20Angora%20Bulvar%C4%B1%20No%3A30%2C%20Mutlukent%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
-      "instagram": "https://www.instagram.com/vinuswinehouse/"
-    },
-    "highlights": {
-      "dishes": [
-        "Şarap",
-        "Pizza"
-      ],
-      "why": "Şömine, dışarıda ateş çukuru ve akustik müzik; özel akşamlara uygun.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DXo4Yv4CCqb/",
-      "date": "2026-04-27"
-    }
-  },
-  {
     "id": "afitap-meyhane-beytepe-beysukent",
     "city": "ankara",
     "name": "Afitap Meyhane Beytepe",
@@ -548,7 +604,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -613,7 +669,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -675,7 +731,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -716,67 +772,6 @@
       "sourceName": "Oggusto",
       "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-kahvecileri",
       "date": "2026-10-15"
-    }
-  },
-  {
-    "id": "sehir-kebapcisi-beysukent",
-    "city": "ankara",
-    "name": "Şehir Kebapçısı",
-    "slug": "sehir-kebapcisi-beysukent",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kebap#sehir-kebapcisi-beysukent",
-        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-kebap#sehir-kebapcisi-beysukent",
-        "url": "https://eksisozluk.com/ankaradaki-en-iyi-kebapci--5309154",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "misafir-icin"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kebap"
-    ],
-    "summary": "Klasik kebapları modern sunumla buluşturan, forumlarda da adı geçen kebapçı.",
-    "district": "Çankaya",
-    "neighborhood": "beysukent",
-    "neighborhoodLabel": "Beysukent",
-    "address": "2079. Sokak No:2, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9098,
-      "lng": 32.7433
-    },
-    "priceLevel": 3,
-    "score": 78,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C5%9Eehir%20Kebap%C3%A7%C4%B1s%C4%B1%20Beysukent%20Ankara"
-    },
-    "highlights": {
-      "dishes": [
-        "Kebap"
-      ],
-      "why": "Beysukent çevresinde şehir içine inmeden kebap yemek için.",
-      "sourceName": "yemek.com",
-      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
-      "date": "2026-02-05"
     }
   }
 ]

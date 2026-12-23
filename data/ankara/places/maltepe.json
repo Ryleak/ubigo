@@ -26,7 +26,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -91,7 +91,7 @@
         "source": "osm-overpass",
         "externalId": "node/12985062922",
         "url": "https://www.openstreetmap.org/node/12985062922",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       },
       {
         "source": "instagram-listesi",
@@ -101,8 +101,8 @@
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -126,7 +126,7 @@
       "lng": 32.842112
     },
     "priceLevel": 2,
-    "score": 82,
+    "score": 94,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -157,12 +157,12 @@
         "source": "osm-overpass",
         "externalId": "node/9695697217",
         "url": "https://www.openstreetmap.org/node/9695697217",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -188,7 +188,7 @@
       "lng": 32.84271
     },
     "priceLevel": 1,
-    "score": 80,
+    "score": 93,
     "badges": [
       "gizli-cevher",
       "topluluk-onerisi"
@@ -210,6 +210,69 @@
     }
   },
   {
+    "id": "yazar-aspava-maltepe",
+    "city": "ankara",
+    "name": "Yazar Aspava",
+    "slug": "yazar-aspava-maltepe",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:yazar-aspava-maltepe",
+        "url": "https://www.openstreetmap.org/?mlat=39.93041&mlon=32.8425",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DVB4h2yAqca:yazar-aspava-maltepe",
+        "url": "https://www.instagram.com/p/DVB4h2yAqca/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "tek-basina"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Aspava",
+      "Döner"
+    ],
+    "summary": "Aspava ve döner. Öne çıkanlar: döner dürüm, aspava ikramları.",
+    "district": "Çankaya",
+    "neighborhood": "maltepe",
+    "neighborhoodLabel": "Maltepe",
+    "address": "Gazi Mustafa Kemal Bulvarı No:73, Maltepe, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.93041,
+      "lng": 32.8425
+    },
+    "priceLevel": 2,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yazar%20Aspava%20Gazi%20Mustafa%20Kemal%20Bulvar%C4%B1%20No%3A73%2C%20Maltepe%2C%20%C3%87ankaya%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Döner dürüm",
+        "Aspava ikramları"
+      ],
+      "why": "Maltepe’de ikramlı aspava dürümü.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DVB4h2yAqca/",
+      "date": "2026-02-21"
+    }
+  },
+  {
     "id": "hill-151-altinel",
     "city": "ankara",
     "name": "Hill 151 (Altınel Ankara)",
@@ -224,7 +287,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -249,7 +312,7 @@
       "lng": 32.83847
     },
     "priceLevel": 3,
-    "score": 80,
+    "score": 89,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -262,66 +325,125 @@
     }
   },
   {
-    "id": "yazar-aspava-maltepe",
+    "id": "ayazaga-corbacisi-maltepe",
     "city": "ankara",
-    "name": "Yazar Aspava",
-    "slug": "yazar-aspava-maltepe",
+    "name": "Ayazağa Çorbacısı",
+    "slug": "ayazaga-corbacisi-maltepe",
     "sources": [
       {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:yazar-aspava-maltepe",
-        "url": "https://www.openstreetmap.org/?mlat=39.93041&mlon=32.8425",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DVB4h2yAqca:yazar-aspava-maltepe",
-        "url": "https://www.instagram.com/p/DVB4h2yAqca/",
-        "fetchedAt": "2026-12-16T15:00:00Z"
+        "source": "blog-listesi",
+        "externalId": "y-corba#ayazaga-corbacisi-maltepe",
+        "url": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-16T15:00:00Z",
-    "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
-      "tek-basina"
+      "gece-acik",
+      "ekonomik",
+      "alkolsuz"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Aspava",
-      "Döner"
+      "Çorba",
+      "Kelle Paça"
     ],
-    "summary": "Aspava ve döner. Öne çıkanlar: döner dürüm, aspava ikramları.",
+    "summary": "Maltepe’de kelle paçadan yayla çorbasına geniş çorba yelpazesi.",
     "district": "Çankaya",
     "neighborhood": "maltepe",
     "neighborhoodLabel": "Maltepe",
-    "address": "Gazi Mustafa Kemal Bulvarı No:73, Maltepe, Çankaya/Ankara",
+    "address": "Gençlik Caddesi No:95, Çankaya/Ankara",
     "geo": {
-      "lat": 39.93041,
-      "lng": 32.8425
+      "lat": 39.92491,
+      "lng": 32.84189
     },
-    "priceLevel": 2,
-    "score": 80,
+    "priceLevel": 1,
+    "score": 83,
     "badges": [
-      "topluluk-onerisi",
-      "yeni"
+      "topluluk-onerisi"
     ],
-    "features": {},
+    "features": {
+      "alcohol": false,
+      "lateNight": true
+    },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Yazar%20Aspava%20Gazi%20Mustafa%20Kemal%20Bulvar%C4%B1%20No%3A73%2C%20Maltepe%2C%20%C3%87ankaya%2FAnkara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayaza%C4%9Fa%20%C3%87orbac%C4%B1s%C4%B1%20Maltepe%20Ankara"
     },
     "highlights": {
       "dishes": [
-        "Döner dürüm",
-        "Aspava ikramları"
+        "İşkembe",
+        "Kelle paça",
+        "Yayla çorbası"
       ],
-      "why": "Maltepe’de ikramlı aspava dürümü.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DVB4h2yAqca/",
-      "date": "2026-02-21"
+      "why": "24 saat açık ve çeşidi bol; sakatat yemeyene de çorba var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "kokorecci-haci-anittepe-maltepe",
+    "city": "ankara",
+    "name": "Kokoreççi Hacı Anıttepe",
+    "slug": "kokorecci-haci-anittepe-maltepe",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kokorec#kokorecci-haci-anittepe-maltepe",
+        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "ekonomik",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kokoreç"
+    ],
+    "summary": "Anıttepe’de kokoreç listelerinin başında anılan, gece de açık kokoreççi.",
+    "district": "Çankaya",
+    "neighborhood": "maltepe",
+    "neighborhoodLabel": "Maltepe",
+    "address": "Gençlik Caddesi No:101, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.92831,
+      "lng": 32.83967
+    },
+    "priceLevel": 1,
+    "score": 83,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false,
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kokore%C3%A7%C3%A7i%20Hac%C4%B1%20An%C4%B1ttepe%20Maltepe%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "İri kıyım fırın kokoreç",
+        "İnce kıyım ızgara kokoreç"
+      ],
+      "why": "Aynı tezgâhta iki farklı usulü karşılaştırabiliyorsunuz.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
     }
   },
   {
@@ -345,7 +467,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -384,128 +506,6 @@
       "sourceName": "yemek.com",
       "sourceUrl": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
       "date": "2026-10-27"
-    }
-  },
-  {
-    "id": "ayazaga-corbacisi-maltepe",
-    "city": "ankara",
-    "name": "Ayazağa Çorbacısı",
-    "slug": "ayazaga-corbacisi-maltepe",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-corba#ayazaga-corbacisi-maltepe",
-        "url": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "gece-acik",
-      "ekonomik",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Çorba",
-      "Kelle Paça"
-    ],
-    "summary": "Maltepe’de kelle paçadan yayla çorbasına geniş çorba yelpazesi.",
-    "district": "Çankaya",
-    "neighborhood": "maltepe",
-    "neighborhoodLabel": "Maltepe",
-    "address": "Gençlik Caddesi No:95, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92491,
-      "lng": 32.84189
-    },
-    "priceLevel": 1,
-    "score": 74,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ayaza%C4%9Fa%20%C3%87orbac%C4%B1s%C4%B1%20Maltepe%20Ankara"
-    },
-    "highlights": {
-      "dishes": [
-        "İşkembe",
-        "Kelle paça",
-        "Yayla çorbası"
-      ],
-      "why": "24 saat açık ve çeşidi bol; sakatat yemeyene de çorba var.",
-      "sourceName": "yemek.com",
-      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-corbacilari/",
-      "date": "2026-11-23"
-    }
-  },
-  {
-    "id": "kokorecci-haci-anittepe-maltepe",
-    "city": "ankara",
-    "name": "Kokoreççi Hacı Anıttepe",
-    "slug": "kokorecci-haci-anittepe-maltepe",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kokorec#kokorecci-haci-anittepe-maltepe",
-        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "gece-acik",
-      "ekonomik",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kokoreç"
-    ],
-    "summary": "Anıttepe’de kokoreç listelerinin başında anılan, gece de açık kokoreççi.",
-    "district": "Çankaya",
-    "neighborhood": "maltepe",
-    "neighborhoodLabel": "Maltepe",
-    "address": "Gençlik Caddesi No:101, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.92831,
-      "lng": 32.83967
-    },
-    "priceLevel": 1,
-    "score": 74,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false,
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kokore%C3%A7%C3%A7i%20Hac%C4%B1%20An%C4%B1ttepe%20Maltepe%20Ankara"
-    },
-    "highlights": {
-      "dishes": [
-        "İri kıyım fırın kokoreç",
-        "İnce kıyım ızgara kokoreç"
-      ],
-      "why": "Aynı tezgâhta iki farklı usulü karşılaştırabiliyorsunuz.",
-      "sourceName": "yemek.com",
-      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
-      "date": "2026-11-23"
     }
   }
 ]

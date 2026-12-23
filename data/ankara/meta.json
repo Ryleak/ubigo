@@ -1,18 +1,18 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-23T06:44:42.131Z",
+  "updatedAt": "2026-12-23T14:27:31.385Z",
   "counts": {
-    "places": 5105,
-    "activities": 265,
-    "totalVenues": 5370,
+    "places": 5154,
+    "activities": 270,
+    "totalVenues": 5424,
     "hiddenGems": 78,
     "events": 380,
     "movies": 78,
     "routes": 34,
     "daytrips": 91,
-    "sights": 1827,
-    "catalog": 4640
+    "sights": 1832,
+    "catalog": 4694
   },
   "sources": [
     {
@@ -153,10 +153,9 @@
     },
     {
       "name": "osm-overpass",
-      "status": "error",
-      "lastFetchedAt": "2026-12-10T07:47:50.502Z",
-      "itemCount": 4984,
-      "error": "HTTP 504 yanıtı alındı: https://maps.mail.ru/osm/tools/overpass/api/interpreter"
+      "status": "ok",
+      "lastFetchedAt": "2026-12-23T14:23:41.578Z",
+      "itemCount": 5036
     },
     {
       "name": "paribu-salonlar",
@@ -261,7 +260,7 @@
     {
       "name": "met-norway",
       "status": "ok",
-      "lastFetchedAt": "2026-12-23T06:41:10.735Z",
+      "lastFetchedAt": "2026-12-23T14:27:31.385Z",
       "itemCount": 200
     }
   ]

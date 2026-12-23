@@ -1,13 +1,13 @@
 {
-  "version": "1vyraos",
-  "generatedAt": "2026-12-23T06:44:42.607Z",
-  "total": 5370,
+  "version": "1h7qnow",
+  "generatedAt": "2026-12-23T14:23:41.578Z",
+  "total": 5424,
   "featuredTotal": 730,
   "shards": [
     {
       "file": "aktivite-1.json",
       "category": "aktivite",
-      "count": 252,
+      "count": 257,
       "neighborhoods": [
         "ayranci",
         "tunus-bestekar",
@@ -59,12 +59,12 @@
         "haymana",
         "kizilcahamam"
       ],
-      "gzipBytes": 13923
+      "gzipBytes": 14169
     },
     {
       "file": "gece-hayati-1.json",
       "category": "gece-hayati",
-      "count": 93,
+      "count": 97,
       "neighborhoods": [
         "ayranci",
         "tunali-kavaklidere",
@@ -79,6 +79,7 @@
         "golbasi",
         "sihhiye",
         "anittepe",
+        "cebeci",
         "emek",
         "cukurambar",
         "odtu",
@@ -87,12 +88,12 @@
         "kecioren",
         "eryaman"
       ],
-      "gzipBytes": 4976
+      "gzipBytes": 5202
     },
     {
       "file": "gezilecek-1.json",
       "category": "gezilecek",
-      "count": 1494,
+      "count": 1499,
       "neighborhoods": [
         "ayranci",
         "tunali-kavaklidere",
@@ -136,7 +137,7 @@
         "elvankent",
         "baglica"
       ],
-      "gzipBytes": 65906
+      "gzipBytes": 66165
     },
     {
       "file": "gezilecek-2.json",
@@ -167,7 +168,7 @@
     {
       "file": "kahve-1.json",
       "category": "kahve",
-      "count": 741,
+      "count": 746,
       "neighborhoods": [
         "ayranci",
         "tunali-kavaklidere",
@@ -218,7 +219,7 @@
         "polatli",
         "haymana"
       ],
-      "gzipBytes": 32263
+      "gzipBytes": 32490
     },
     {
       "file": "sinema-1.json",
@@ -234,7 +235,7 @@
     {
       "file": "yemek-1.json",
       "category": "yemek",
-      "count": 1496,
+      "count": 1396,
       "neighborhoods": [
         "ayranci",
         "tunali-kavaklidere",
@@ -273,16 +274,16 @@
         "mamak",
         "yenimahalle",
         "demetevler",
-        "ostim",
-        "eryaman"
+        "ostim"
       ],
-      "gzipBytes": 64660
+      "gzipBytes": 60567
     },
     {
       "file": "yemek-2.json",
       "category": "yemek",
-      "count": 270,
+      "count": 405,
       "neighborhoods": [
+        "eryaman",
         "elvankent",
         "baglica",
         "sincan",
@@ -299,64 +300,64 @@
         "serefli-kochisar",
         "camlidere"
       ],
-      "gzipBytes": 11844
+      "gzipBytes": 17086
     }
   ],
   "countsByCategory": {
-    "gezilecek": 1799,
+    "gece-hayati": 171,
+    "yemek": 2317,
+    "gezilecek": 1804,
     "etkinlik": 2,
-    "gece-hayati": 167,
-    "yemek": 2282,
+    "kahve": 831,
     "sinema": 29,
-    "aktivite": 265,
-    "kahve": 826
+    "aktivite": 270
   },
   "countsByNeighborhood": {
-    "bahcelievler": 185,
-    "ulus": 113,
     "tunus-bestekar": 89,
-    "maltepe": 50,
-    "kizilay": 221,
-    "tunali-kavaklidere": 132,
-    "hamamonu": 74,
-    "ayranci": 135,
-    "emek": 39,
-    "gop-filistin": 103,
-    "mamak": 76,
-    "incek": 61,
-    "golbasi": 189,
+    "ulus": 113,
     "dikmen": 90,
-    "cayyolu-umitkoy": 146,
-    "anittepe": 93,
-    "balgat": 71,
-    "etimesgut": 142,
-    "oran": 107,
-    "sogutozu": 64,
-    "konutkent": 77,
-    "cankaya-yildiz": 143,
-    "bilkent": 84,
-    "beysukent": 38,
-    "yuzuncuyil": 116,
-    "yasamkent": 188,
+    "bahcelievler": 185,
+    "ayranci": 135,
+    "hamamonu": 93,
+    "beysukent": 39,
     "kecioren": 211,
+    "kizilay": 221,
     "ostim": 79,
+    "incek": 61,
+    "cayyolu-umitkoy": 146,
+    "cankaya-yildiz": 143,
+    "tunali-kavaklidere": 132,
+    "yuzuncuyil": 116,
     "cukurambar": 48,
     "etlik": 105,
+    "emek": 43,
+    "gop-filistin": 103,
+    "golbasi": 190,
     "aydinlikevler": 58,
-    "cebeci": 101,
-    "yenimahalle": 214,
-    "batikent": 192,
+    "cebeci": 122,
+    "balgat": 71,
+    "maltepe": 52,
+    "yenimahalle": 215,
+    "yasamkent": 188,
+    "batikent": 193,
+    "anittepe": 93,
     "sihhiye": 33,
-    "elvankent": 235,
     "siteler": 82,
-    "eryaman": 314,
-    "sincan": 165,
-    "polatli": 53,
+    "mamak": 76,
+    "elvankent": 235,
+    "eryaman": 318,
+    "etimesgut": 142,
     "odtu": 121,
-    "akyurt": 32,
+    "sogutozu": 64,
+    "sincan": 165,
     "baglica": 123,
     "pursaklar": 74,
     "demetevler": 143,
+    "konutkent": 77,
+    "oran": 107,
+    "bilkent": 84,
+    "polatli": 53,
+    "akyurt": 32,
     "kahramankazan": 27,
     "nallihan": 19,
     "gudul": 9,

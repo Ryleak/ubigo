@@ -1,5 +1,100 @@
 [
   {
+    "id": "bogazici-lokantasi-ulus",
+    "city": "ankara",
+    "name": "Boğaziçi Lokantası",
+    "slug": "bogazici-lokantasi-ulus",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-lok#bogazici-lokantasi-ulus",
+        "url": "https://eksisozluk.com/ankaranin-lokantalari--1505715",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-lezzet#bogazici-lokantasi-ulus",
+        "url": "https://yemek.com/ankara-lezzetleri/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "o-rest#bogazici-lokantasi-ulus",
+        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/12057076369",
+        "url": "https://www.openstreetmap.org/node/12057076369",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/12057076369",
+        "url": "https://www.openstreetmap.org/node/12057076369",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      },
+      {
+        "source": "michelin",
+        "externalId": "bogazici-lokantas%C4%B1",
+        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/bogazici-lokantas%C4%B1",
+        "fetchedAt": "2026-12-15T20:28:38Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "misafir-icin",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Esnaf Lokantası",
+      "Ankara Tava"
+    ],
+    "summary": "Ulus’un köklü lokantası; Ankara tava, kuzu haşlama ve tencere yemekleri için forumların ilk andığı adreslerden.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Denizciler Caddesi No:1/A, Hacı Bayram Mahallesi, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93783,
+      "lng": 32.85912
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Su 07:00-21:00",
+    "score": 100,
+    "badges": [
+      "michelin",
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bo%C4%9Fazi%C3%A7i%20Lokantas%C4%B1%20Denizciler%20Caddesi%20No%3A1%2FA%2C%20Hac%C4%B1%20Bayram%20Mahallesi%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
+      "website": "https://bogazicilokantasi.com.tr/"
+    },
+    "highlights": {
+      "dishes": [
+        "Ankara tava",
+        "Kuzu incik",
+        "Kâğıt kebabı"
+      ],
+      "why": "1956’dan beri aynı aile işletiyor; Ankara tavayı ilk kez yiyecekler için şehrin en bilinen adresi.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
+    }
+  },
+  {
     "id": "anadolu-medeniyetleri-muzesi",
     "city": "ankara",
     "name": "Anadolu Medeniyetleri Müzesi",
@@ -15,12 +110,12 @@
         "source": "osm-overpass",
         "externalId": "way/363095473",
         "url": "https://www.openstreetmap.org/way/363095473",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -71,12 +166,12 @@
         "source": "osm-overpass",
         "externalId": "way/879793992",
         "url": "https://www.openstreetmap.org/way/879793992",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -114,55 +209,30 @@
     }
   },
   {
-    "id": "bogazici-lokantasi-ulus",
+    "id": "koc-cag-kebap-ulus",
     "city": "ankara",
-    "name": "Boğaziçi Lokantası",
-    "slug": "bogazici-lokantasi-ulus",
+    "name": "Koç Cağ Kebap",
+    "slug": "koc-cag-kebap-ulus",
     "sources": [
       {
-        "source": "forum-eksisozluk",
-        "externalId": "e-lok#bogazici-lokantasi-ulus",
-        "url": "https://eksisozluk.com/ankaranin-lokantalari--1505715",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
         "source": "blog-listesi",
-        "externalId": "y-lezzet#bogazici-lokantasi-ulus",
-        "url": "https://yemek.com/ankara-lezzetleri/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
+        "externalId": "y-kebap#koc-cag-kebap-ulus",
+        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
       },
       {
-        "source": "blog-listesi",
-        "externalId": "o-rest#bogazici-lokantasi-ulus",
-        "url": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/12057076369",
-        "url": "https://www.openstreetmap.org/node/12057076369",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/12057076369",
-        "url": "https://www.openstreetmap.org/node/12057076369",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      },
-      {
-        "source": "michelin",
-        "externalId": "bogazici-lokantas%C4%B1",
-        "url": "https://guide.michelin.com/tr/tr/ankara-region/ankara_2810904/restaurant/bogazici-lokantas%C4%B1",
-        "fetchedAt": "2026-12-15T20:28:38Z"
+        "source": "haber-listesi",
+        "externalId": "mg-kebap",
+        "url": "https://www.milligazete.com.tr/ankaradaki-en-iyi-10-kebapci",
+        "fetchedAt": "2026-12-09T15:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
-      "aile-dostu",
-      "misafir-icin",
+      "gizli-cevher",
       "alkolsuz",
       "grup-uygun"
     ],
@@ -170,42 +240,108 @@
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Esnaf Lokantası",
-      "Ankara Tava"
+      "Cağ Kebabı",
+      "Kebap"
     ],
-    "summary": "Ulus’un köklü lokantası; Ankara tava, kuzu haşlama ve tencere yemekleri için forumların ilk andığı adreslerden.",
+    "summary": "Ulus tarafında odun ateşinde yatay şişte pişen cağ kebabını Ankara’da yaşatan mekan.",
     "district": "Altındağ",
     "neighborhood": "ulus",
     "neighborhoodLabel": "Ulus",
-    "address": "Denizciler Caddesi No:1/A, Hacı Bayram Mahallesi, Altındağ/Ankara",
+    "address": "Demir Caddesi No:72, Altındağ/Ankara",
     "geo": {
-      "lat": 39.93783,
-      "lng": 32.85912
+      "lat": 39.94895,
+      "lng": 32.85411
     },
     "priceLevel": 2,
-    "openingHours": "Mo-Su 07:00-21:00",
     "score": 96,
     "badges": [
-      "michelin",
+      "gizli-cevher",
       "topluluk-onerisi"
     ],
     "features": {
       "alcohol": false
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bo%C4%9Fazi%C3%A7i%20Lokantas%C4%B1%20Denizciler%20Caddesi%20No%3A1%2FA%2C%20Hac%C4%B1%20Bayram%20Mahallesi%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
-      "website": "https://bogazicilokantasi.com.tr/"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ko%C3%A7%20Ca%C4%9F%20Kebap%20Ulus%20Ankara"
     },
     "highlights": {
       "dishes": [
-        "Ankara tava",
-        "Kuzu incik",
-        "Kâğıt kebabı"
+        "Cağ kebabı"
       ],
-      "why": "1956’dan beri aynı aile işletiyor; Ankara tavayı ilk kez yiyecekler için şehrin en bilinen adresi.",
-      "sourceName": "Oggusto",
-      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
-      "date": "2026-11-18"
+      "why": "Ulus’ta cağ kebabı denince rehberlere giren adres.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
+    }
+  },
+  {
+    "id": "azim-besiktas-donercisi-ulus",
+    "city": "ankara",
+    "name": "Azim Beşiktaş Dönercisi",
+    "slug": "azim-besiktas-donercisi-ulus",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "besiktasdonercisi",
+        "url": "https://www.instagram.com/besiktasdonercisi/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DJ1c544smOo:azim-besiktas-donercisi-ulus",
+        "url": "https://www.instagram.com/p/DJ1c544smOo/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:azim-besiktas-donercisi-ulus",
+        "url": "https://www.openstreetmap.org/?mlat=39.93997&mlon=32.85678",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner",
+      "Sokak Lezzeti"
+    ],
+    "summary": "1952’den beri Ulus’ta döner kesen köklü esnaf dönercisi.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Şehit Teğmen Kalmaz Caddesi, Hacı Bayram Mahallesi, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93997,
+      "lng": 32.85678
+    },
+    "priceLevel": 1,
+    "score": 95,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Azim%20Be%C5%9Fikta%C5%9F%20D%C3%B6nercisi%20%C5%9Eehit%20Te%C4%9Fmen%20Kalmaz%20Caddesi%2C%20Hac%C4%B1%20Bayram%20Mahallesi%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
+      "instagram": "https://www.instagram.com/besiktasdonercisi/"
+    },
+    "highlights": {
+      "dishes": [
+        "Döner"
+      ],
+      "why": "Ulus çarşısının içinde, gezerken uğranacak esnaf dönercisi.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/en-iyi-donerciler/",
+      "date": "2026-11-24"
     }
   },
   {
@@ -224,12 +360,12 @@
         "source": "osm-overpass",
         "externalId": "way/435399786",
         "url": "https://www.openstreetmap.org/way/435399786",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -282,12 +418,12 @@
         "source": "osm-overpass",
         "externalId": "way/871035195",
         "url": "https://www.openstreetmap.org/way/871035195",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -326,6 +462,79 @@
     }
   },
   {
+    "id": "gaziantep-ornek-pide-1976",
+    "city": "ankara",
+    "name": "Gaziantep Örnek Pide 1976",
+    "slug": "gaziantep-ornek-pide-1976",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "gaziantep.ornekpide1976",
+        "url": "https://www.instagram.com/gaziantep.ornekpide1976/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DM22-tyo4lq:gaziantep-ornek-pide-1976",
+        "url": "https://www.instagram.com/p/DM22-tyo4lq/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:gaziantep-ornek-pide-1976",
+        "url": "https://www.openstreetmap.org/?mlat=39.95676&mlon=32.87688",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "gizli-cevher",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide",
+      "Kebap",
+      "Lahmacun"
+    ],
+    "summary": "1976’dan beri Örnek Mahallesi’nde Antep usulü pide ve patlıcan kebabı.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Faik Suat Caddesi No:25/H, Örnek Mahallesi, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.95676,
+      "lng": 32.87688
+    },
+    "priceLevel": 2,
+    "score": 95,
+    "badges": [
+      "topluluk-onerisi",
+      "gizli-cevher"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziantep%20%C3%96rnek%20Pide%201976%20Faik%20Suat%20Caddesi%20No%3A25%2FH%2C%20%C3%96rnek%20Mahallesi%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
+      "instagram": "https://www.instagram.com/gaziantep.ornekpide1976/"
+    },
+    "highlights": {
+      "dishes": [
+        "Pide",
+        "Kebap"
+      ],
+      "why": "1976’dan beri Örnek Mahallesi’nde; Mustafa Kemal’de de şubesi var.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/gaziantep.ornekpide1976/",
+      "date": "2026-12-16"
+    }
+  },
+  {
     "id": "devlet-resim-heykel-muzesi",
     "city": "ankara",
     "name": "Ankara Devlet Resim ve Heykel Müzesi",
@@ -341,12 +550,12 @@
         "source": "osm-overpass",
         "externalId": "way/318274938",
         "url": "https://www.openstreetmap.org/way/318274938",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -398,7 +607,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -449,7 +658,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -500,17 +709,18 @@
         "source": "osm-overpass",
         "externalId": "way/1267247153",
         "url": "https://www.openstreetmap.org/way/1267247153",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "misafir-icin",
       "aile-dostu",
-      "alkolsuz"
+      "alkolsuz",
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "place",
@@ -549,6 +759,197 @@
     }
   },
   {
+    "id": "hisar-kasri-kale",
+    "city": "ankara",
+    "name": "Hisar Kasrı",
+    "slug": "hisar-kasri-kale",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "hisarkasri",
+        "url": "https://www.instagram.com/hisarkasri/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:hisar-kasri-kale",
+        "url": "https://www.openstreetmap.org/?mlat=39.94005&mlon=32.86355",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "manzarali",
+      "aile-dostu",
+      "bahce-teras",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kafe",
+      "Serpme Kahvaltı",
+      "Manzaralı Restoran"
+    ],
+    "summary": "Kale eteğinde şehir manzaralı kafe; kahvaltı da var.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Kapıdağı Yokuşu Sokak No:17, Hisar Parkı içi, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.94005,
+      "lng": 32.86355
+    },
+    "priceLevel": 2,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hisar%20Kasr%C4%B1%20Kap%C4%B1da%C4%9F%C4%B1%20Yoku%C5%9Fu%20Sokak%20No%3A17%2C%20Hisar%20Park%C4%B1%20i%C3%A7i%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
+      "instagram": "https://www.instagram.com/hisarkasri/"
+    },
+    "highlights": {
+      "dishes": [
+        "Serpme kahvaltı"
+      ],
+      "why": "Hisar Parkı’nın içinde, kale manzarasıyla; gece yarısına kadar açık.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/hisarkasri/",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "iskitler-gece-donercisi-ulus",
+    "city": "ankara",
+    "name": "İskitler Gece Dönercisi",
+    "slug": "iskitler-gece-donercisi-ulus",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:iskitler-gece-donercisi-ulus",
+        "url": "https://www.openstreetmap.org/?mlat=39.955&mlon=32.8425",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DYKYcBvCQxr:iskitler-gece-donercisi-ulus",
+        "url": "https://www.instagram.com/p/DYKYcBvCQxr/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "gece-acik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner",
+      "Gece Açık"
+    ],
+    "summary": "Döner. Öne çıkanlar: yaprak döner.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Turgut Özal 2 Bulvarı No:55, İskitler, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.955,
+      "lng": 32.8425
+    },
+    "priceLevel": 2,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0skitler%20Gece%20D%C3%B6nercisi%20Turgut%20%C3%96zal%202%20Bulvar%C4%B1%20No%3A55%2C%20%C4%B0skitler%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Yaprak döner"
+      ],
+      "why": "Yalnız dana eti ve kuyruk yağı; gece acıkanlara.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DYKYcBvCQxr/",
+      "date": "2026-05-10"
+    }
+  },
+  {
+    "id": "kadir-usta-adiyaman-cig-kofte-ulus",
+    "city": "ankara",
+    "name": "Kadir Usta Adıyaman Çiğ Köfte",
+    "slug": "kadir-usta-adiyaman-cig-kofte-ulus",
+    "sources": [
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:kadir-usta-adiyaman-cig-kofte-ulus",
+        "url": "https://www.openstreetmap.org/?mlat=39.94221&mlon=32.85454",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DXRrFw9AkCx:kadir-usta-adiyaman-cig-kofte-ulus",
+        "url": "https://www.instagram.com/p/DXRrFw9AkCx/",
+        "fetchedAt": "2026-12-16T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T15:00:00Z",
+    "lastSeen": "2026-12-16T15:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Çiğ Köfte",
+      "Gece Açık"
+    ],
+    "summary": "Çiğ Köfte. Öne çıkanlar: adıyaman çiğ köftesi.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Çankırı Caddesi No:58/B, Ulus, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.94221,
+      "lng": 32.85454
+    },
+    "priceLevel": 1,
+    "score": 92,
+    "badges": [
+      "topluluk-onerisi",
+      "yeni"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kadir%20Usta%20Ad%C4%B1yaman%20%C3%87i%C4%9F%20K%C3%B6fte%20%C3%87ank%C4%B1r%C4%B1%20Caddesi%20No%3A58%2FB%2C%20Ulus%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
+    },
+    "highlights": {
+      "dishes": [
+        "Adıyaman çiğ köftesi"
+      ],
+      "why": "Akşam 17.00’de açılıp sabah 08.00’e kadar çalışıyor.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DXRrFw9AkCx/",
+      "date": "2026-04-18"
+    }
+  },
+  {
     "id": "kale-washington-restoran",
     "city": "ankara",
     "name": "Kaleiçi Tarihi Konak Restoran",
@@ -563,7 +964,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "closed",
     "tags": [
       "romantik",
@@ -618,12 +1019,12 @@
         "source": "osm-overpass",
         "externalId": "way/469691342",
         "url": "https://www.openstreetmap.org/way/469691342",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -673,7 +1074,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -712,6 +1113,85 @@
     }
   },
   {
+    "id": "uludag-kebapcisi-ulus",
+    "city": "ankara",
+    "name": "Uludağ Kebapçısı",
+    "slug": "uludag-kebapcisi-ulus",
+    "sources": [
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-yemek#uludag-kebapcisi-ulus",
+        "url": "https://eksisozluk.com/ankaranin-en-iyi-yemek-mekanlari--2963033",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kebap#uludag-kebapcisi-ulus",
+        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap",
+        "externalId": "node/824237315",
+        "url": "https://www.openstreetmap.org/node/824237315",
+        "fetchedAt": "2026-12-09T09:00:00Z"
+      },
+      {
+        "source": "osm-overpass",
+        "externalId": "node/824237315",
+        "url": "https://www.openstreetmap.org/node/824237315",
+        "fetchedAt": "2026-12-23T14:23:41.578Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T02:28:08.660Z",
+    "lastSeen": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "misafir-icin",
+      "alkolsuz",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İskender",
+      "Kebap"
+    ],
+    "summary": "1950’lerden beri Ulus’ta tereyağlı iskenderiyle anılan tarihi kebapçı.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Denizciler Caddesi, Hacı Bayram Mahallesi, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.93449,
+      "lng": 32.85723
+    },
+    "priceLevel": 3,
+    "score": 91,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Uluda%C4%9F%20Kebap%C3%A7%C4%B1s%C4%B1%20Hac%C4%B1%20Bayram%20Mahallesi%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "İskender",
+        "Kebap"
+      ],
+      "why": "1956’dan beri aynı caddede; eski Ankara’nın kebapçısını görmek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
+    }
+  },
+  {
     "id": "kale-manzarali-teras-kahve",
     "city": "ankara",
     "name": "Kale Burcu Manzara Kafe",
@@ -726,7 +1206,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "closed",
     "tags": [
       "manzarali",
@@ -785,7 +1265,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -820,458 +1300,6 @@
     }
   },
   {
-    "id": "bozoglu-pide-ulus",
-    "city": "ankara",
-    "name": "Bozoğlu Pide",
-    "slug": "bozoglu-pide-ulus",
-    "sources": [
-      {
-        "source": "ubigo-curated",
-        "externalId": "bozoglu-pide-ulus",
-        "url": "https://www.google.com/maps/search/?api=1&query=Bozo%C4%9Flu%20Pide%20Ulus%20Ankara",
-        "fetchedAt": "2026-12-07T17:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "closed",
-    "tags": [
-      "ekonomik",
-      "grup-uygun",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Pide",
-      "Karadeniz Pidesi"
-    ],
-    "summary": "Kavurmalı ve tereyağlı kapalı Karadeniz pidesinde Ulus’un saklı ustası.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Posta Cad. Ulus, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.9402,
-      "lng": 32.8561
-    },
-    "priceLevel": 2,
-    "openingHours": "Mo-Sa 11:00-20:30",
-    "score": 87,
-    "badges": [
-      "gizli-cevher"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bozo%C4%9Flu%20Pide%20Ulus%20Ankara"
-    }
-  },
-  {
-    "id": "koc-cag-kebap-ulus",
-    "city": "ankara",
-    "name": "Koç Cağ Kebap",
-    "slug": "koc-cag-kebap-ulus",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kebap#koc-cag-kebap-ulus",
-        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "haber-listesi",
-        "externalId": "mg-kebap",
-        "url": "https://www.milligazete.com.tr/ankaradaki-en-iyi-10-kebapci",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "gizli-cevher",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Cağ Kebabı",
-      "Kebap"
-    ],
-    "summary": "Ulus tarafında odun ateşinde yatay şişte pişen cağ kebabını Ankara’da yaşatan mekan.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Demir Caddesi No:72, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.94895,
-      "lng": 32.85411
-    },
-    "priceLevel": 2,
-    "score": 84,
-    "badges": [
-      "gizli-cevher",
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Ko%C3%A7%20Ca%C4%9F%20Kebap%20Ulus%20Ankara"
-    },
-    "highlights": {
-      "dishes": [
-        "Cağ kebabı"
-      ],
-      "why": "Ulus’ta cağ kebabı denince rehberlere giren adres.",
-      "sourceName": "yemek.com",
-      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
-      "date": "2026-02-05"
-    }
-  },
-  {
-    "id": "azim-besiktas-donercisi-ulus",
-    "city": "ankara",
-    "name": "Azim Beşiktaş Dönercisi",
-    "slug": "azim-besiktas-donercisi-ulus",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "besiktasdonercisi",
-        "url": "https://www.instagram.com/besiktasdonercisi/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DJ1c544smOo:azim-besiktas-donercisi-ulus",
-        "url": "https://www.instagram.com/p/DJ1c544smOo/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:azim-besiktas-donercisi-ulus",
-        "url": "https://www.openstreetmap.org/?mlat=39.93997&mlon=32.85678",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "tek-basina",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Döner",
-      "Sokak Lezzeti"
-    ],
-    "summary": "1952’den beri Ulus’ta döner kesen köklü esnaf dönercisi.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Şehit Teğmen Kalmaz Caddesi, Hacı Bayram Mahallesi, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.93997,
-      "lng": 32.85678
-    },
-    "priceLevel": 1,
-    "score": 82,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Azim%20Be%C5%9Fikta%C5%9F%20D%C3%B6nercisi%20%C5%9Eehit%20Te%C4%9Fmen%20Kalmaz%20Caddesi%2C%20Hac%C4%B1%20Bayram%20Mahallesi%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
-      "instagram": "https://www.instagram.com/besiktasdonercisi/"
-    },
-    "highlights": {
-      "dishes": [
-        "Döner"
-      ],
-      "why": "Ulus çarşısının içinde, gezerken uğranacak esnaf dönercisi.",
-      "sourceName": "yemek.com",
-      "sourceUrl": "https://yemek.com/en-iyi-donerciler/",
-      "date": "2026-11-24"
-    }
-  },
-  {
-    "id": "gaziantep-ornek-pide-1976",
-    "city": "ankara",
-    "name": "Gaziantep Örnek Pide 1976",
-    "slug": "gaziantep-ornek-pide-1976",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "gaziantep.ornekpide1976",
-        "url": "https://www.instagram.com/gaziantep.ornekpide1976/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DM22-tyo4lq:gaziantep-ornek-pide-1976",
-        "url": "https://www.instagram.com/p/DM22-tyo4lq/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:gaziantep-ornek-pide-1976",
-        "url": "https://www.openstreetmap.org/?mlat=39.95676&mlon=32.87688",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "gizli-cevher",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Pide",
-      "Kebap",
-      "Lahmacun"
-    ],
-    "summary": "1976’dan beri Örnek Mahallesi’nde Antep usulü pide ve patlıcan kebabı.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Faik Suat Caddesi No:25/H, Örnek Mahallesi, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.95676,
-      "lng": 32.87688
-    },
-    "priceLevel": 2,
-    "score": 82,
-    "badges": [
-      "topluluk-onerisi",
-      "gizli-cevher",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Gaziantep%20%C3%96rnek%20Pide%201976%20Faik%20Suat%20Caddesi%20No%3A25%2FH%2C%20%C3%96rnek%20Mahallesi%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
-      "instagram": "https://www.instagram.com/gaziantep.ornekpide1976/"
-    },
-    "highlights": {
-      "dishes": [
-        "Pide",
-        "Kebap"
-      ],
-      "why": "1976’dan beri Örnek Mahallesi’nde; Mustafa Kemal’de de şubesi var.",
-      "sourceName": "İşletme profili",
-      "sourceUrl": "https://www.instagram.com/gaziantep.ornekpide1976/",
-      "date": "2026-12-16"
-    }
-  },
-  {
-    "id": "hisar-kasri-kale",
-    "city": "ankara",
-    "name": "Hisar Kasrı",
-    "slug": "hisar-kasri-kale",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "hisarkasri",
-        "url": "https://www.instagram.com/hisarkasri/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:hisar-kasri-kale",
-        "url": "https://www.openstreetmap.org/?mlat=39.94005&mlon=32.86355",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "manzarali",
-      "aile-dostu",
-      "bahce-teras",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kafe",
-      "Serpme Kahvaltı",
-      "Manzaralı Restoran"
-    ],
-    "summary": "Kale eteğinde şehir manzaralı kafe; kahvaltı da var.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Kapıdağı Yokuşu Sokak No:17, Hisar Parkı içi, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.94005,
-      "lng": 32.86355
-    },
-    "priceLevel": 2,
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hisar%20Kasr%C4%B1%20Kap%C4%B1da%C4%9F%C4%B1%20Yoku%C5%9Fu%20Sokak%20No%3A17%2C%20Hisar%20Park%C4%B1%20i%C3%A7i%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
-      "instagram": "https://www.instagram.com/hisarkasri/"
-    },
-    "highlights": {
-      "dishes": [
-        "Serpme kahvaltı"
-      ],
-      "why": "Hisar Parkı’nın içinde, kale manzarasıyla; gece yarısına kadar açık.",
-      "sourceName": "İşletme profili",
-      "sourceUrl": "https://www.instagram.com/hisarkasri/",
-      "date": "2026-12-16"
-    }
-  },
-  {
-    "id": "iskitler-gece-donercisi-ulus",
-    "city": "ankara",
-    "name": "İskitler Gece Dönercisi",
-    "slug": "iskitler-gece-donercisi-ulus",
-    "sources": [
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:iskitler-gece-donercisi-ulus",
-        "url": "https://www.openstreetmap.org/?mlat=39.955&mlon=32.8425",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DYKYcBvCQxr:iskitler-gece-donercisi-ulus",
-        "url": "https://www.instagram.com/p/DYKYcBvCQxr/",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T15:00:00Z",
-    "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "gece-acik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Döner",
-      "Gece Açık"
-    ],
-    "summary": "Döner. Öne çıkanlar: yaprak döner.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Turgut Özal 2 Bulvarı No:55, İskitler, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.955,
-      "lng": 32.8425
-    },
-    "priceLevel": 2,
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C4%B0skitler%20Gece%20D%C3%B6nercisi%20Turgut%20%C3%96zal%202%20Bulvar%C4%B1%20No%3A55%2C%20%C4%B0skitler%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
-    },
-    "highlights": {
-      "dishes": [
-        "Yaprak döner"
-      ],
-      "why": "Yalnız dana eti ve kuyruk yağı; gece acıkanlara.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DYKYcBvCQxr/",
-      "date": "2026-05-10"
-    }
-  },
-  {
-    "id": "kadir-usta-adiyaman-cig-kofte-ulus",
-    "city": "ankara",
-    "name": "Kadir Usta Adıyaman Çiğ Köfte",
-    "slug": "kadir-usta-adiyaman-cig-kofte-ulus",
-    "sources": [
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:kadir-usta-adiyaman-cig-kofte-ulus",
-        "url": "https://www.openstreetmap.org/?mlat=39.94221&mlon=32.85454",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DXRrFw9AkCx:kadir-usta-adiyaman-cig-kofte-ulus",
-        "url": "https://www.instagram.com/p/DXRrFw9AkCx/",
-        "fetchedAt": "2026-12-16T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T15:00:00Z",
-    "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "gece-acik",
-      "ekonomik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Çiğ Köfte",
-      "Gece Açık"
-    ],
-    "summary": "Çiğ Köfte. Öne çıkanlar: adıyaman çiğ köftesi.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Çankırı Caddesi No:58/B, Ulus, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.94221,
-      "lng": 32.85454
-    },
-    "priceLevel": 1,
-    "score": 80,
-    "badges": [
-      "topluluk-onerisi",
-      "yeni"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kadir%20Usta%20Ad%C4%B1yaman%20%C3%87i%C4%9F%20K%C3%B6fte%20%C3%87ank%C4%B1r%C4%B1%20Caddesi%20No%3A58%2FB%2C%20Ulus%2C%20Alt%C4%B1nda%C4%9F%2FAnkara"
-    },
-    "highlights": {
-      "dishes": [
-        "Adıyaman çiğ köftesi"
-      ],
-      "why": "Akşam 17.00’de açılıp sabah 08.00’e kadar çalışıyor.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DXRrFw9AkCx/",
-      "date": "2026-04-18"
-    }
-  },
-  {
     "id": "kokorecci-atilla-ulus",
     "city": "ankara",
     "name": "Kokoreççi Atilla",
@@ -1286,7 +1314,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -1309,7 +1337,7 @@
       "lng": 32.84737
     },
     "priceLevel": 1,
-    "score": 80,
+    "score": 89,
     "badges": [
       "gizli-cevher",
       "topluluk-onerisi"
@@ -1345,7 +1373,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -1367,7 +1395,7 @@
       "lng": 32.85978
     },
     "priceLevel": 2,
-    "score": 80,
+    "score": 89,
     "badges": [
       "gizli-cevher",
       "topluluk-onerisi"
@@ -1387,6 +1415,55 @@
       "sourceName": "yemek.com",
       "sourceUrl": "https://yemek.com/ankaranin-iyi-tatlicilari/",
       "date": "2026-10-22"
+    }
+  },
+  {
+    "id": "bozoglu-pide-ulus",
+    "city": "ankara",
+    "name": "Bozoğlu Pide",
+    "slug": "bozoglu-pide-ulus",
+    "sources": [
+      {
+        "source": "ubigo-curated",
+        "externalId": "bozoglu-pide-ulus",
+        "url": "https://www.google.com/maps/search/?api=1&query=Bozo%C4%9Flu%20Pide%20Ulus%20Ankara",
+        "fetchedAt": "2026-12-07T17:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-07T17:00:00Z",
+    "lastSeen": "2026-12-07T17:00:00Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "status": "closed",
+    "tags": [
+      "ekonomik",
+      "grup-uygun",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Pide",
+      "Karadeniz Pidesi"
+    ],
+    "summary": "Kavurmalı ve tereyağlı kapalı Karadeniz pidesinde Ulus’un saklı ustası.",
+    "district": "Altındağ",
+    "neighborhood": "ulus",
+    "neighborhoodLabel": "Ulus",
+    "address": "Posta Cad. Ulus, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9402,
+      "lng": 32.8561
+    },
+    "priceLevel": 2,
+    "openingHours": "Mo-Sa 11:00-20:30",
+    "score": 87,
+    "badges": [
+      "gizli-cevher"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Bozo%C4%9Flu%20Pide%20Ulus%20Ankara"
     }
   },
   {
@@ -1410,7 +1487,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1473,7 +1550,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "gece-acik"
@@ -1535,7 +1612,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -1598,7 +1675,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -1661,7 +1738,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -1723,7 +1800,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1784,7 +1861,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -1848,7 +1925,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -1911,7 +1988,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1971,7 +2048,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -2015,85 +2092,6 @@
     }
   },
   {
-    "id": "uludag-kebapcisi-ulus",
-    "city": "ankara",
-    "name": "Uludağ Kebapçısı",
-    "slug": "uludag-kebapcisi-ulus",
-    "sources": [
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-yemek#uludag-kebapcisi-ulus",
-        "url": "https://eksisozluk.com/ankaranin-en-iyi-yemek-mekanlari--2963033",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kebap#uludag-kebapcisi-ulus",
-        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap",
-        "externalId": "node/824237315",
-        "url": "https://www.openstreetmap.org/node/824237315",
-        "fetchedAt": "2026-12-09T09:00:00Z"
-      },
-      {
-        "source": "osm-overpass",
-        "externalId": "node/824237315",
-        "url": "https://www.openstreetmap.org/node/824237315",
-        "fetchedAt": "2026-12-10T07:47:50.502Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-10T07:47:50.502Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "misafir-icin",
-      "alkolsuz",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "İskender",
-      "Kebap"
-    ],
-    "summary": "1950’lerden beri Ulus’ta tereyağlı iskenderiyle anılan tarihi kebapçı.",
-    "district": "Altındağ",
-    "neighborhood": "ulus",
-    "neighborhoodLabel": "Ulus",
-    "address": "Denizciler Caddesi, Hacı Bayram Mahallesi, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.93449,
-      "lng": 32.85723
-    },
-    "priceLevel": 3,
-    "score": 78,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Uluda%C4%9F%20Kebap%C3%A7%C4%B1s%C4%B1%20Hac%C4%B1%20Bayram%20Mahallesi%20Ankara"
-    },
-    "highlights": {
-      "dishes": [
-        "İskender",
-        "Kebap"
-      ],
-      "why": "1956’dan beri aynı caddede; eski Ankara’nın kebapçısını görmek için.",
-      "sourceName": "yemek.com",
-      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
-      "date": "2026-02-05"
-    }
-  },
-  {
     "id": "ustunel-koftecisi-ulus",
     "city": "ankara",
     "name": "Üstünel Köftecisi",
@@ -2114,7 +2112,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -2174,7 +2172,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-19T11:48:36.651Z",
+    "updatedAt": "2026-12-23T14:23:41.578Z",
     "status": "active",
     "tags": [
       "ekonomik"
