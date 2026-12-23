@@ -1,5 +1,564 @@
 [
   {
+    "id": "anaf-xmas-tour-soldout-performance-hall-ankara-6d6f72",
+    "city": "ankara",
+    "name": "ANAF XMAS TOUR",
+    "slug": "anaf-xmas-tour-soldout-performance-hall-ankara-6d6f72",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-24743",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/anaf-xmas-tour",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-23T18:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-23T18:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "venue": {
+      "name": "SoldOut Performance Hall Ankara",
+      "placeId": "soldout-performance-hall-ankara",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9066,
+        "lng": 32.8591
+      }
+    },
+    "isFree": false,
+    "priceMin": 750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/anaf-xmas-tour",
+        "priceMin": 750,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "juke-box-pop-korosu-if-performance-tepe-prime-992c4a",
+    "city": "ankara",
+    "name": "Juke Box Pop Korosu",
+    "slug": "juke-box-pop-korosu-if-performance-tepe-prime-992c4a",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4209",
+        "url": "https://www.ifperformance.com/etkinlik/1231/juke-box-pop-korosu/4209",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-23T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-23T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1231/juke-box-pop-korosu/4209"
+        ],
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Tepe Prime",
+      "placeId": "if-performance-hall-tepe-prime",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9086,
+        "lng": 32.7552
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1231/juke-box-pop-korosu/4209",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "emre-nalbantoglu-if-performance-hall-tunus-e26469",
+    "city": "ankara",
+    "name": "Emre Nalbantoğlu",
+    "slug": "emre-nalbantoglu-if-performance-hall-tunus-e26469",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4180",
+        "url": "https://www.ifperformance.com/etkinlik/126/emre-nalbantoglu/4180",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-23T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-23T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/126/emre-nalbantoglu/4180"
+        ],
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/126/emre-nalbantoglu/4180",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "buray-konseri-congresium-ankara-73e7de",
+    "city": "ankara",
+    "name": "Buray Konseri",
+    "slug": "buray-konseri-congresium-ankara-73e7de",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-6515",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/buray",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T11:20:15.816Z",
+    "lastSeen": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-23T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-23T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 2500,
+    "priceMax": 2500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/buray",
+        "priceMin": 2500,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sefiller-etimesgut-ckm-sahnesi-6dd6c5",
+    "city": "ankara",
+    "name": "SEFİLLER",
+    "slug": "sefiller-etimesgut-ckm-sahnesi-6dd6c5",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-a7100261",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+        "fetchedAt": "2026-12-22T04:17:10.475Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-2d529609",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+        "fetchedAt": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Victor Hugo’nun çağlar ve coğrafyalar aşan eseri, Sefiller . 18. yüzyıl Fransa’sından, insanın evrensel hikayesine uzanan; adaletin ve sevginin, acının ve umudun, dünün ve bugünün hikayesi. Şöyle diyor Hugo: “Bir ermiş olmak istisnadır, dürüst bir insan olmak",
+    "startsAt": "2026-12-23T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-22T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/sefiller"
+        ],
+        "lastSeen": "2026-12-22T04:17:10.475Z"
+      },
+      {
+        "startsAt": "2026-12-23T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/sefiller"
+        ],
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "venue": {
+      "name": "ETİMESGUT CKM SAHNESİ",
+      "district": "Etimesgut",
+      "neighborhood": "etimesgut",
+      "geo": {
+        "lat": 39.9462,
+        "lng": 32.6815
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cso-sanatcilariyla-bankkart-mavi-salon-konserleri-violog-quartet-bach-tan-walton-8cea93",
+    "city": "ankara",
+    "name": "CSO Sanatçılarıyla Bankkart Mavi Salon Konserleri - VIOLOG QUARTET Bach’tan Walton’a Dört Viyola",
+    "slug": "cso-sanatcilariyla-bankkart-mavi-salon-konserleri-violog-quartet-bach-tan-walton-8cea93",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16101-2026-12-16",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16086/16101/cso-sanatcilariyla-bankkart-mavi-salon-konserleri-violog-quartet-bach-tan-walton-a-dort-viyola",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "source": "csoada",
+        "externalId": "csoada-16097-2026-12-23",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16082/16097/cso-sanatcilariyla-bankkart-mavi-salon-konserleri-trio-ism-haydn-sostakovic-jalbert",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-23T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16086/16101/cso-sanatcilariyla-bankkart-mavi-salon-konserleri-violog-quartet-bach-tan-walton-a-dort-viyola"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2026-12-23T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16082/16097/cso-sanatcilariyla-bankkart-mavi-salon-konserleri-trio-ism-haydn-sostakovic-jalbert"
+        ],
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16082/16097/cso-sanatcilariyla-bankkart-mavi-salon-konserleri-trio-ism-haydn-sostakovic-jalbert",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "hepyek-cso-ada-ankara-ziraat-bankasi-ana-salon-a4f90a",
+    "city": "ankara",
+    "name": "HEPYEK",
+    "slug": "hepyek-cso-ada-ankara-ziraat-bankasi-ana-salon-a4f90a",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-465ed314",
+        "url": "https://devtiyatro.gov.tr/oyunlar/hepyek",
+        "fetchedAt": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "source": "csoada",
+        "externalId": "csoada-16056-2026-12-23",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16041/16056/hepyek-istanbul-dt",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun",
+      "canli-muzik",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "İstiklal Caddesi’nde gecenin karanlığında yürümekte olan bir kadın; düşüncelerinden, dertlerinden, yalnızlığından koparılırsa ne olur? Giderek tekinsizleşen, tekinsizleştikçe bizden uzaklaşan bu caddede tekinsiz bir yabancı tarafından? Yakın görülenlerin uzak,",
+    "startsAt": "2026-12-23T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-23T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/hepyek",
+          "https://csoadaankara.gov.tr/tr/event/detail/16041/16056/hepyek",
+          "https://csoadaankara.gov.tr/tr/event/detail/16041/16056/hepyek-istanbul-dt"
+        ],
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO ADA ANKARA ZİRAAT BANKASI ANA SALON",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/hepyek",
+        "soldOut": false
+      },
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16041/16056/hepyek",
+        "soldOut": false
+      },
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16041/16056/hepyek-istanbul-dt",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "carmen-opera-sahnesi-1a6936",
+    "city": "ankara",
+    "name": "CARMEN",
+    "slug": "carmen-opera-sahnesi-1a6936",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-carmen-1356-2026-12-23",
+        "url": "https://biletinial.com/opera-bale/carmen-ankara-dob",
+        "fetchedAt": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "firstSeen": "2026-12-15T17:04:19.146Z",
+    "lastSeen": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "startsAt": "2026-12-23T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-23T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "venue": {
+      "name": "OPERA SAHNESİ",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9369,
+        "lng": 32.8535
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/carmen-ankara-dob",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sihirli-ayna-kucuk-tiyatro-85173e",
+    "city": "ankara",
+    "name": "SİHİRLİ AYNA",
+    "slug": "sihirli-ayna-kucuk-tiyatro-85173e",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-bd0401b7",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sihirli-ayna",
+        "fetchedAt": "2026-12-22T04:17:10.475Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-9fbc1b45",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sihirli-ayna",
+        "fetchedAt": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "19. yy. hikayelerinden olan “Gerçek ve Yalan” öyküsü, çocuklar için uyarlanmış bir dans tiyatrosuyla sahneye taşınmıştır. Gerçek ve arkadaşları mutlu ve huzurlu bir şekilde kendi düzenlerinde yaşarken bir gün Yalan ortaya çıkar ve göstermeye çalıştığı sahte ki",
+    "startsAt": "2026-12-23T11:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-22T11:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/sihirli-ayna"
+        ],
+        "lastSeen": "2026-12-22T04:17:10.475Z"
+      },
+      {
+        "startsAt": "2026-12-23T11:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/sihirli-ayna"
+        ],
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "venue": {
+      "name": "KÜÇÜK TİYATRO",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9399,
+        "lng": 32.8548
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sihirli-ayna",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "discomisco-if-performance-hall-tunus-123c8a",
     "city": "ankara",
     "name": "DiscoMisco",
@@ -1477,7 +2036,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -1934,7 +2493,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -2967,7 +3526,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -3090,7 +3649,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -3154,7 +3713,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -3208,7 +3767,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -4553,7 +5112,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -6009,7 +6568,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6069,7 +6628,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6942,7 +7501,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T20:13:24.347Z",
     "status": "past",
     "tags": [
       "gece-acik",
