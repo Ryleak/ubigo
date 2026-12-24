@@ -1,5 +1,460 @@
 [
   {
+    "id": "gecmise-donus-90-s-00-s-if-performance-hall-tunus-b53495",
+    "city": "ankara",
+    "name": "Geçmişe Dönüş 90’S & 00’S",
+    "slug": "gecmise-donus-90-s-00-s-if-performance-hall-tunus-b53495",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4364",
+        "url": "https://www.ifperformance.com/etkinlik/18/gecmise-donus-90-s-00-s/4364",
+        "fetchedAt": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T06:18:31.109Z",
+    "lastSeen": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
+    "status": "past",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-24T23:59:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/18/gecmise-donus-90-s-00-s/4364"
+        ],
+        "lastSeen": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/18/gecmise-donus-90-s-00-s/4364",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "bulutsuzluk-ozlemi-if-performance-hall-tunus-a2fdb3",
+    "city": "ankara",
+    "name": "Bulutsuzluk Özlemi",
+    "slug": "bulutsuzluk-ozlemi-if-performance-hall-tunus-a2fdb3",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4234",
+        "url": "https://www.ifperformance.com/etkinlik/824/bulutsuzluk-ozlemi/4234",
+        "fetchedAt": "2026-12-24T17:20:12.636Z"
+      },
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-14562",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/bulutsuzluk-ozlemi-",
+        "fetchedAt": "2026-12-24T05:20:13.152Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-24T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/824/bulutsuzluk-ozlemi/4234"
+        ],
+        "lastSeen": "2026-12-24T17:20:12.636Z"
+      },
+      {
+        "startsAt": "2026-12-24T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T05:20:13.152Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "priceMin": 899,
+    "priceMax": 899,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/824/bulutsuzluk-ozlemi/4234",
+        "soldOut": false
+      },
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/bulutsuzluk-ozlemi-",
+        "priceMin": 899,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "end-of-2026-vamos-party-if-performance-tepe-prime-867b52",
+    "city": "ankara",
+    "name": "End Of 2026 Vamos Party",
+    "slug": "end-of-2026-vamos-party-if-performance-tepe-prime-867b52",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4297",
+        "url": "https://www.ifperformance.com/etkinlik/1631/end-of-2026-vamos-party/4297",
+        "fetchedAt": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
+    "status": "past",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-24T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1631/end-of-2026-vamos-party/4297"
+        ],
+        "lastSeen": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Tepe Prime",
+      "placeId": "if-performance-hall-tepe-prime",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9086,
+        "lng": 32.7552
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1631/end-of-2026-vamos-party/4297",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "mert-demir-congresium-ankara-7bee15",
+    "city": "ankara",
+    "name": "Mert Demir",
+    "slug": "mert-demir-congresium-ankara-7bee15",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-6022",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/mert-demir-",
+        "fetchedAt": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-24T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 1200,
+    "priceMax": 1200,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/mert-demir-",
+        "priceMin": 1200,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "boru-cevap-ali-bicim-mesut-can-tomay-meb-sura-salonu-949943",
+    "city": "ankara",
+    "name": "BORU & CEVAP - Ali Biçim & Mesut Can Tomay",
+    "slug": "boru-cevap-ali-bicim-mesut-can-tomay-meb-sura-salonu-949943",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-21299",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/boru-cevap-ali-bicim-mesut-can-tomay",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-10T01:09:03.275Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-24T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      }
+    ],
+    "venue": {
+      "name": "MEB Şura Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9311,
+        "lng": 32.8258
+      }
+    },
+    "isFree": false,
+    "priceMin": 1300,
+    "priceMax": 1300,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/boru-cevap-ali-bicim-mesut-can-tomay",
+        "priceMin": 1300,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "gokhan-turkmen-yenimahalle-nazim-hikmet-kultur-merkezi-genco-erkal-sahnesi-d22dfa",
+    "city": "ankara",
+    "name": "Gökhan Türkmen",
+    "slug": "gokhan-turkmen-yenimahalle-nazim-hikmet-kultur-merkezi-genco-erkal-sahnesi-d22dfa",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-219",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/gokhan-turkmen-konseri",
+        "fetchedAt": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-24T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "venue": {
+      "name": "Yenimahalle Nazım Hikmet Kültür Merkezi-Genco Erkal Sahnesi",
+      "district": "Yenimahalle",
+      "neighborhood": "batikent",
+      "geo": {
+        "lat": 39.9634,
+        "lng": 32.7931
+      }
+    },
+    "isFree": false,
+    "priceMin": 3000,
+    "priceMax": 3000,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/gokhan-turkmen-konseri",
+        "priceMin": 3000,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "english-standup-comedy-night-christmas-special-hall-ev-ankara-22130a",
+    "city": "ankara",
+    "name": "English Standup Comedy Night: Christmas Special",
+    "slug": "english-standup-comedy-night-christmas-special-hall-ev-ankara-22130a",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27152",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/english-standup-comedy-night-christmas-special",
+        "fetchedAt": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T11:20:32.568Z",
+    "lastSeen": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-24T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "venue": {
+      "name": "Hall EV.ankara",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 340,
+    "priceMax": 340,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/english-standup-comedy-night-christmas-special",
+        "priceMin": 340,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "lafazans-acik-mikrofon-berlin-cafe-bar-66b7f1",
+    "city": "ankara",
+    "name": "Lafazans Açık Mikrofon",
+    "slug": "lafazans-acik-mikrofon-berlin-cafe-bar-66b7f1",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-9392",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/lafazans-acik-mikrofon-",
+        "fetchedAt": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T17:20:12.636Z",
+    "lastSeen": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-24T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "venue": {
+      "name": "Berlin Cafe & Bar",
+      "placeId": "berlin-cafe-bar-286dcf",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.916232,
+        "lng": 32.858401
+      }
+    },
+    "isFree": false,
+    "priceMin": 120,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/lafazans-acik-mikrofon-",
+        "priceMin": 120,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "lena-leyla-ve-digerleri-ataturk-sanat-merkezi-ca0127",
     "city": "ankara",
     "name": "LENA, LEYLA VE DİĞERLERİ",
@@ -2543,7 +2998,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3000,7 +3455,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -4033,7 +4488,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -4156,7 +4611,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -4220,7 +4675,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -4274,7 +4729,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -5619,7 +6074,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -7075,7 +7530,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -7135,7 +7590,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -8008,7 +8463,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-24T21:34:26.320Z",
     "status": "past",
     "tags": [
       "gece-acik",
