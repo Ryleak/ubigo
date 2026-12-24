@@ -8,3 +8,5 @@ allowBuilds:
 # Yalnız derlemede kullanılan dolaylı bağımlılık: GHSA-2xp8-p559-r942, GHSA-4x64-245j-54h4, GHSA-9j36-46c5-8qff
 overrides:
   css-what: ^8.1.0
+  # GHSA-42h4-gpjh-8xhf, GHSA-67qx-9g9r-35qr (yüksek) ve dört orta düzey bulgu
+  domutils: ^4.1.0
