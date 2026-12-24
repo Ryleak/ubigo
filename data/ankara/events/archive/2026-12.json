@@ -1,5 +1,61 @@
 [
   {
+    "id": "surup-if-performance-hall-tunus-25f5de",
+    "city": "ankara",
+    "name": "Şurup",
+    "slug": "surup-if-performance-hall-tunus-25f5de",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4363",
+        "url": "https://www.ifperformance.com/etkinlik/1207/surup/4363",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T06:18:31.109Z",
+    "lastSeen": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-24T05:20:13.152Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-23T23:59:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-23T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1207/surup/4363"
+        ],
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1207/surup/4363",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "anaf-xmas-tour-soldout-performance-hall-ankara-6d6f72",
     "city": "ankara",
     "name": "ANAF XMAS TOUR",
@@ -2036,7 +2092,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "updatedAt": "2026-12-24T05:20:13.152Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -2493,7 +2549,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "updatedAt": "2026-12-24T05:20:13.152Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -3526,7 +3582,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "updatedAt": "2026-12-24T05:20:13.152Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -3649,7 +3705,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "updatedAt": "2026-12-24T05:20:13.152Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -3713,7 +3769,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "updatedAt": "2026-12-24T05:20:13.152Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -3767,7 +3823,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "updatedAt": "2026-12-24T05:20:13.152Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -5112,7 +5168,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "updatedAt": "2026-12-24T05:20:13.152Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -6568,7 +6624,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "updatedAt": "2026-12-24T05:20:13.152Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6628,7 +6684,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "updatedAt": "2026-12-24T05:20:13.152Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -7501,7 +7557,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-23T20:13:24.347Z",
+    "updatedAt": "2026-12-24T05:20:13.152Z",
     "status": "past",
     "tags": [
       "gece-acik",
