@@ -716,152 +716,6 @@
     ]
   },
   {
-    "id": "kuzey-masali-kis-festivali-congresium-ankara-7ce7f1",
-    "city": "ankara",
-    "name": "Kuzey Masalı Kış Festivali",
-    "slug": "kuzey-masali-kis-festivali-congresium-ankara-7ce7f1",
-    "sources": [
-      {
-        "source": "bubilet",
-        "externalId": "bubilet-27539",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/kuzey-masali-kis-festivali",
-        "fetchedAt": "2026-12-24T05:20:13.152Z"
-      }
-    ],
-    "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-24T05:20:13.152Z",
-    "updatedAt": "2026-12-24T05:20:13.152Z",
-    "status": "active",
-    "tags": [],
-    "verified": false,
-    "kind": "event",
-    "eventType": "festival",
-    "startsAt": "2026-12-24T08:00:00+00:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-22T08:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-22T17:20:14.253Z"
-      },
-      {
-        "startsAt": "2026-12-23T08:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-22T17:20:14.253Z"
-      },
-      {
-        "startsAt": "2026-12-24T08:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-24T05:20:13.152Z"
-      },
-      {
-        "startsAt": "2026-12-25T08:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-24T05:20:13.152Z"
-      },
-      {
-        "startsAt": "2026-12-26T08:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-24T05:20:13.152Z"
-      },
-      {
-        "startsAt": "2026-12-27T08:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-24T05:20:13.152Z"
-      }
-    ],
-    "venue": {
-      "name": "Congresium Ankara",
-      "district": "Çankaya",
-      "neighborhood": "balgat",
-      "geo": {
-        "lat": 39.9102,
-        "lng": 32.8091
-      }
-    },
-    "isFree": false,
-    "priceMin": 650,
-    "priceMax": 650,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Bubilet",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/kuzey-masali-kis-festivali",
-        "priceMin": 650,
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "hayal-dukkani-kucuk-tiyatro-e8f605",
-    "city": "ankara",
-    "name": "HAYAL DÜKKANI",
-    "slug": "hayal-dukkani-kucuk-tiyatro-e8f605",
-    "sources": [
-      {
-        "source": "devtiyatro",
-        "externalId": "devtiyatro-9951a2a5",
-        "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
-        "fetchedAt": "2026-12-24T07:53:50.541Z"
-      },
-      {
-        "source": "devtiyatro",
-        "externalId": "devtiyatro-8ea09888",
-        "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
-        "fetchedAt": "2026-12-24T07:53:50.541Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-24T07:53:50.541Z",
-    "updatedAt": "2026-12-24T07:53:50.541Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "grup-uygun",
-      "yagmurlu-gun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "tiyatro",
-    "summary": "Mevlana İdris’in “Hayal Dükkanı” adlı çocuk kitabından yola çıkılarak çalışılan bu eserde, iki zaman yolcusunun maceraları anlatılmaktadır. Oyunun hedef kitlesi dört yaş ve üstü çocuklar olduğu için süreçte bedensel anlatım ve sözsüz oyun fikri üzerinde durulm",
-    "startsAt": "2026-12-24T11:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-24T11:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani"
-        ],
-        "lastSeen": "2026-12-24T07:53:50.541Z"
-      },
-      {
-        "startsAt": "2026-12-25T11:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani"
-        ],
-        "lastSeen": "2026-12-24T07:53:50.541Z"
-      }
-    ],
-    "venue": {
-      "name": "KÜÇÜK TİYATRO",
-      "district": "Altındağ",
-      "neighborhood": "ulus",
-      "geo": {
-        "lat": 39.9399,
-        "lng": 32.8548
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Devlet Tiyatroları",
-        "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
-        "soldOut": false
-      }
-    ]
-  },
-  {
     "id": "unite-aralik-market-2026",
     "city": "ankara",
     "name": "UNITE Aralık Market",
@@ -3498,6 +3352,152 @@
       {
         "provider": "Duyuru",
         "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kuzey-masali-kis-festivali-congresium-ankara-7ce7f1",
+    "city": "ankara",
+    "name": "Kuzey Masalı Kış Festivali",
+    "slug": "kuzey-masali-kis-festivali-congresium-ankara-7ce7f1",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27539",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/kuzey-masali-kis-festivali",
+        "fetchedAt": "2026-12-24T05:20:13.152Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T06:18:31.109Z",
+    "lastSeen": "2026-12-24T05:20:13.152Z",
+    "updatedAt": "2026-12-24T05:20:13.152Z",
+    "status": "active",
+    "tags": [],
+    "verified": false,
+    "kind": "event",
+    "eventType": "festival",
+    "startsAt": "2026-12-25T08:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-22T08:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "startsAt": "2026-12-23T08:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "startsAt": "2026-12-24T08:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T05:20:13.152Z"
+      },
+      {
+        "startsAt": "2026-12-25T08:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T05:20:13.152Z"
+      },
+      {
+        "startsAt": "2026-12-26T08:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T05:20:13.152Z"
+      },
+      {
+        "startsAt": "2026-12-27T08:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T05:20:13.152Z"
+      }
+    ],
+    "venue": {
+      "name": "Congresium Ankara",
+      "district": "Çankaya",
+      "neighborhood": "balgat",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8091
+      }
+    },
+    "isFree": false,
+    "priceMin": 650,
+    "priceMax": 650,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/kuzey-masali-kis-festivali",
+        "priceMin": 650,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "hayal-dukkani-kucuk-tiyatro-e8f605",
+    "city": "ankara",
+    "name": "HAYAL DÜKKANI",
+    "slug": "hayal-dukkani-kucuk-tiyatro-e8f605",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-9951a2a5",
+        "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
+        "fetchedAt": "2026-12-24T07:53:50.541Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-8ea09888",
+        "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
+        "fetchedAt": "2026-12-24T07:53:50.541Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-24T07:53:50.541Z",
+    "updatedAt": "2026-12-24T07:53:50.541Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Mevlana İdris’in “Hayal Dükkanı” adlı çocuk kitabından yola çıkılarak çalışılan bu eserde, iki zaman yolcusunun maceraları anlatılmaktadır. Oyunun hedef kitlesi dört yaş ve üstü çocuklar olduğu için süreçte bedensel anlatım ve sözsüz oyun fikri üzerinde durulm",
+    "startsAt": "2026-12-25T11:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T11:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani"
+        ],
+        "lastSeen": "2026-12-24T07:53:50.541Z"
+      },
+      {
+        "startsAt": "2026-12-25T11:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani"
+        ],
+        "lastSeen": "2026-12-24T07:53:50.541Z"
+      }
+    ],
+    "venue": {
+      "name": "KÜÇÜK TİYATRO",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9399,
+        "lng": 32.8548
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
         "soldOut": false
       }
     ]
