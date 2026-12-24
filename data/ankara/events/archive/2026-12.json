@@ -1,5 +1,456 @@
 [
   {
+    "id": "lena-leyla-ve-digerleri-ataturk-sanat-merkezi-ca0127",
+    "city": "ankara",
+    "name": "LENA, LEYLA VE DİĞERLERİ",
+    "slug": "lena-leyla-ve-digerleri-ataturk-sanat-merkezi-ca0127",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-f76a65f6",
+        "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+        "fetchedAt": "2026-12-22T04:17:10.475Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-cee17f09",
+        "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+        "fetchedAt": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-22702e1b",
+        "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+        "fetchedAt": "2026-12-24T07:53:50.541Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-24T07:53:50.541Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Giyindim Üst üste Bir ben vardı içimde Matruşka bebekler gibi… Bir bedenin içine kaç ruh, kaç dünya sığar? Kaç kadın içinde yaşadığı kimlik karmaşasını sağlıkla atlatır? Yaşadığımız coğrafyanın etkin baskılarını göz önünde bulundurduğumuzda; hayır demekle diye",
+    "startsAt": "2026-12-24T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-22T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri"
+        ],
+        "lastSeen": "2026-12-22T04:17:10.475Z"
+      },
+      {
+        "startsAt": "2026-12-23T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri"
+        ],
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-24T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri"
+        ],
+        "lastSeen": "2026-12-24T07:53:50.541Z"
+      }
+    ],
+    "venue": {
+      "name": "Atatürk Sanat Merkezi",
+      "placeId": "ataturk-sanat-merkezi-7c9d51",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.908664,
+        "lng": 32.766953
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "findikkiran-ataturk-sanat-merkezi-d7b862",
+    "city": "ankara",
+    "name": "FINDIKKIRAN",
+    "slug": "findikkiran-ataturk-sanat-merkezi-d7b862",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-findikkiran-114-2026-12-17",
+        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
+        "fetchedAt": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "source": "operabale",
+        "externalId": "dob-findikkiran-114-2026-12-19",
+        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
+        "fetchedAt": "2026-12-19T06:59:13.015Z"
+      },
+      {
+        "source": "operabale",
+        "externalId": "dob-findikkiran-114-2026-12-21",
+        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
+        "fetchedAt": "2026-12-21T16:16:39.962Z"
+      },
+      {
+        "source": "operabale",
+        "externalId": "dob-findikkiran-114-2026-12-24",
+        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
+        "fetchedAt": "2026-12-24T07:53:50.541Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-24T07:53:50.541Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "startsAt": "2026-12-24T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-17T07:46:43.525Z"
+      },
+      {
+        "startsAt": "2026-12-19T13:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-19T06:59:13.015Z"
+      },
+      {
+        "startsAt": "2026-12-21T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-21T16:16:39.962Z"
+      },
+      {
+        "startsAt": "2026-12-24T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T07:53:50.541Z"
+      }
+    ],
+    "venue": {
+      "name": "Atatürk Sanat Merkezi",
+      "placeId": "ataturk-sanat-merkezi-7c9d51",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.908664,
+        "lng": 32.766953
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/findikkiran-adob",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "gise-cso-ada-ankara-mavi-salon-270352",
+    "city": "ankara",
+    "name": "GİŞE",
+    "slug": "gise-cso-ada-ankara-mavi-salon-270352",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-62c273f8",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gise",
+        "fetchedAt": "2026-12-24T07:53:50.541Z"
+      },
+      {
+        "source": "csoada",
+        "externalId": "csoada-16052-2026-12-24",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16037/16052/gise-ankara-dt",
+        "fetchedAt": "2026-12-24T11:20:32.568Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Oyunda, çağdaş yaşamın yalnızlığı ve monotonluğu ile düş dünyalarında bir arayış içinde olan insanlar var. Duyarlılığını yitirmiş diyaloglar, insan ilişkilerinin kopukluğunu ve kimliksizliklerini gözler önüne seriyor. Bu absürt hikâyede, tren saatini sormak iç",
+    "startsAt": "2026-12-24T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/gise",
+          "https://csoadaankara.gov.tr/tr/event/detail/16037/16052/gise-ankara-dt"
+        ],
+        "lastSeen": "2026-12-24T11:20:32.568Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO ADA ANKARA MAVİ SALON",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/gise",
+        "soldOut": false
+      },
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16037/16052/gise-ankara-dt",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "devlet-coksesli-korosu-orkestra-akademik-baskent-denizbank-konserleri-dona-nobis-49cbe9",
+    "city": "ankara",
+    "name": "Devlet Çoksesli Korosu & Orkestra Akademik Başkent DenizBank Konserleri \"Dona Nobis Pacem\"",
+    "slug": "devlet-coksesli-korosu-orkestra-akademik-baskent-denizbank-konserleri-dona-nobis-49cbe9",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16140-2026-12-24",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16125/16140/devlet-coksesli-korosu-orkestra-akademik-baskent-denizbank-konserleri-dona-nobis-pacem",
+        "fetchedAt": "2026-12-24T11:20:32.568Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-24T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16125/16140/devlet-coksesli-korosu-orkestra-akademik-baskent-denizbank-konserleri-dona-nobis-pacem"
+        ],
+        "lastSeen": "2026-12-24T11:20:32.568Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16125/16140/devlet-coksesli-korosu-orkestra-akademik-baskent-denizbank-konserleri-dona-nobis-pacem",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yedi-renk-anadolu-yeni-yil-konseri-kultur-ve-sanat-merkezi-a372d8",
+    "city": "ankara",
+    "name": "Yedi Renk Anadolu Yeni Yıl Konseri",
+    "slug": "yedi-renk-anadolu-yeni-yil-konseri-kultur-ve-sanat-merkezi-a372d8",
+    "sources": [
+      {
+        "source": "abb-kultur",
+        "externalId": "abb-yedi-renk-anadolu-yeni-yil-konseri",
+        "url": "https://kultursanat.ankara.bel.tr/event/yedi-renk-anadolu-yeni-yil-konseri",
+        "fetchedAt": "2026-12-24T11:20:32.568Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T11:20:15.816Z",
+    "lastSeen": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "status": "past",
+    "tags": [
+      "ekonomik",
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-24T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://kultursanat.ankara.bel.tr/event/yedi-renk-anadolu-yeni-yil-konseri"
+        ],
+        "lastSeen": "2026-12-24T11:20:32.568Z"
+      }
+    ],
+    "venue": {
+      "name": "Kültür ve Sanat Merkezi",
+      "district": "Ankara"
+    },
+    "isFree": true,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "ABB Kültür Sanat",
+        "url": "https://kultursanat.ankara.bel.tr/event/yedi-renk-anadolu-yeni-yil-konseri",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ali-poyrazoglu-singir-singir-beyoglu-tiyatro-oyunu-ankara-sanat-tiyatrosu-3e63b2",
+    "city": "ankara",
+    "name": "Ali Poyrazoğlu \"Şıngır Şıngır Beyoğlu\" Tiyatro Oyunu",
+    "slug": "ali-poyrazoglu-singir-singir-beyoglu-tiyatro-oyunu-ankara-sanat-tiyatrosu-3e63b2",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-305",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/singir-singir-beyoglu-oyunu",
+        "fetchedAt": "2026-12-24T11:20:32.568Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T11:20:32.568Z",
+    "lastSeen": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2026-12-24T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T11:20:32.568Z"
+      }
+    ],
+    "venue": {
+      "name": "Ankara Sanat Tiyatrosu",
+      "placeId": "ankara-sanat-tiyatrosu-ddb86d",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.923966,
+        "lng": 32.85362
+      }
+    },
+    "isFree": false,
+    "priceMin": 1370,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/singir-singir-beyoglu-oyunu",
+        "priceMin": 1370,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kulluoba-da-bir-veda-rituelinden-bugunun-sofrasina-esikteki-ekmek-erimtan-arkeol-6df6ba",
+    "city": "ankara",
+    "name": "Küllüoba'da Bir Veda Ritüelinden Bugünün Sofrasına: Eşikteki Ekmek",
+    "slug": "kulluoba-da-bir-veda-rituelinden-bugunun-sofrasina-esikteki-ekmek-erimtan-arkeol-6df6ba",
+    "sources": [
+      {
+        "source": "erimtan",
+        "externalId": "erimtan-kulluobada-bir-veda-rituelinden-bugunun-sofrasina-esikteki-ekmek-2026-12-24",
+        "url": "https://erimtanmuseum.org/tr/kulluobada-bir-veda-rituelinden-bugunun-sofrasina-esikteki-ekmek",
+        "fetchedAt": "2026-12-24T07:53:50.541Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T19:09:27.176Z",
+    "lastSeen": "2026-12-24T07:53:50.541Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "soylesi",
+    "startsAt": "2026-12-24T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T15:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://erimtanmuseum.org/tr/kulluobada-bir-veda-rituelinden-bugunun-sofrasina-esikteki-ekmek"
+        ],
+        "lastSeen": "2026-12-24T07:53:50.541Z"
+      }
+    ],
+    "venue": {
+      "name": "Erimtan Arkeoloji ve Sanat Müzesi",
+      "district": "Altındağ",
+      "neighborhood": "ulus"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Erimtan Müzesi",
+        "url": "https://erimtanmuseum.org/tr/kulluobada-bir-veda-rituelinden-bugunun-sofrasina-esikteki-ekmek",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "surup-if-performance-hall-tunus-25f5de",
     "city": "ankara",
     "name": "Şurup",
@@ -2092,7 +2543,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -2549,7 +3000,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -3582,7 +4033,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -3705,7 +4156,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -3769,7 +4220,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -3823,7 +4274,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -5168,7 +5619,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -6624,7 +7075,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6684,7 +7135,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -7557,7 +8008,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-24T17:20:12.636Z",
     "status": "past",
     "tags": [
       "gece-acik",
