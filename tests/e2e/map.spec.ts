@@ -113,6 +113,10 @@ test('yakınlaştıkça adlar tıklamadan açılır, seçilen yerin kartı adlar
 
   await page.locator('[data-map-pin]').first().dispatchEvent('click');
   await expect(page.getByRole('link', { name: 'Mekan Detayı' })).toBeVisible();
+  await expect(page.getByRole('link', { name: /Google’da Aç/ })).toHaveAttribute(
+    'href',
+    /^https:\/\/www\.google\.com\/maps\/search\//,
+  );
   await page.waitForTimeout(900);
   expect(await collisions(page)).toEqual([]);
 });

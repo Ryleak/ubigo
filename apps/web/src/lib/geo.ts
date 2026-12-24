@@ -47,7 +47,7 @@ export interface DirectionsLinks {
 }
 
 const STREET_PATTERN =
-  /(?:^|[\s,])(?:cad|cd|caddesi|sok|sk|sokak|sokağı|bulv|blv|bulvar|bulvarı)(?=[\s.,/]|$)/iu;
+  /(?:^|[\s,])(?:cad|cd|cadde|caddesi|sok|sk|sokak|sokağı|bulv|blv|bulvar|bulvarı)(?=[\s.,/]|$)/iu;
 
 /**
  * Google'da mekanı bulduran "ad, adres" metni. Adreste cadde/sokak yoksa `null`: yalnız ad ve

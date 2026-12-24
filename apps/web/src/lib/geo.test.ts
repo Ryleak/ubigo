@@ -54,6 +54,7 @@ describe('haversineKm & geo utilities', () => {
       'Biso Cafe, 336. Sokak No:10/A, Çankaya/Ankara',
     );
     expect(destination('Akdeniz Cad. Çankaya/Ankara')).toContain('Biso Cafe');
+    expect(destination('435. Cadde, Birlik Mahallesi, Çankaya/Ankara')).toContain('Biso Cafe');
     expect(destination('Etimesgut, Etimesgut/Ankara')).toBe('39.8978,32.8548');
     // "Sokullu", "Çağdaş Sk" gibi adlarda yalnız tam sözcük sayılır.
     expect(destination('Sokullu, Çankaya/Ankara')).toBe('39.8978,32.8548');

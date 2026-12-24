@@ -1,4 +1,4 @@
-import { buildDirectionsLinks } from '../lib/geo';
+import { buildDirectionsLinks, buildGooglePlaceUrl } from '../lib/geo';
 import type { MapItem } from '../lib/map-items';
 
 interface Props {
@@ -72,7 +72,7 @@ export default function MapCard({ item, sameSpot, isFavorite, onToggleFavorite, 
         </div>
       )}
 
-      <div class="mt-3 flex gap-2">
+      <div class="mt-3 flex flex-wrap gap-2">
         {item.href && (
           <a
             href={item.href}
@@ -88,6 +88,14 @@ export default function MapCard({ item, sameSpot, isFavorite, onToggleFavorite, 
           class="inline-flex h-10 items-center rounded-xl border border-[var(--color-border)] px-4 text-sm font-medium text-[var(--color-ink)] hover:border-[var(--color-ink)]"
         >
           Yol Tarifi ↗
+        </a>
+        <a
+          href={buildGooglePlaceUrl(item.geo, item.name, item.address)}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex h-10 items-center rounded-xl border border-[var(--color-border)] px-4 text-sm font-medium text-[var(--color-ink)] hover:border-[var(--color-ink)]"
+        >
+          Google’da Aç ↗
         </a>
         {onToggleFavorite && (
           <button
