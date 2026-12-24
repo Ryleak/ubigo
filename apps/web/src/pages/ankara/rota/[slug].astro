@@ -52,19 +52,25 @@ const legs = buildRouteMapsLegs(route.stops, route.mode);
 const stayTotalMin = estimateRouteStayMin(route.stops);
 const budgetSummary = summarizeRouteBudget(route.stops);
 const validPlaceSlugs = new Set(ankaraPlaces.map((p) => p.slug));
+const addressBySlug = new Map(ankaraPlaces.map((p) => [p.slug, p.address]));
+const stopAddress = (placeId?: string) => (placeId ? addressBySlug.get(placeId) : undefined);
 
-const mapItems: MapItem[] = route.stops.map((stop) => ({
-  id: `durak-${stop.order}`,
-  name: stop.name,
-  kind: 'gezi',
-  geo: stop.geo,
-  meta: `${stop.order}. durak · ~${stop.stayMin} dk`,
-  note: stop.tip,
-  order: stop.order,
-  ...(stop.placeId && validPlaceSlugs.has(stop.placeId)
-    ? { href: `${base}/ankara/mekan/${stop.placeId}/` }
-    : {}),
-}));
+const mapItems: MapItem[] = route.stops.map((stop) => {
+  const address = stopAddress(stop.placeId);
+  return {
+    id: `durak-${stop.order}`,
+    name: stop.name,
+    kind: 'gezi',
+    geo: stop.geo,
+    meta: `${stop.order}. durak · ~${stop.stayMin} dk`,
+    note: stop.tip,
+    order: stop.order,
+    ...(stop.placeId && validPlaceSlugs.has(stop.placeId)
+      ? { href: `${base}/ankara/mekan/${stop.placeId}/` }
+      : {}),
+    ...(address ? { address } : {}),
+  };
+});
 
 const suggestUrl = getSuggestFormUrl();
 const reportUrl = buildReportFormUrl(`${route.name} (/ankara/rota/${route.slug}/)`);
@@ -162,7 +168,7 @@ const otherRoutes = ankaraRoutes.filter((r) => r.slug !== route.slug).slice(0, 2
       <ol class="space-y-4">
         {route.stops.map((stop) => {
           const hasPlacePage = Boolean(stop.placeId && validPlaceSlugs.has(stop.placeId));
-          const stopDirs = buildDirectionsLinks(stop.geo, stop.name);
+          const stopDirs = buildDirectionsLinks(stop.geo, stop.name, stopAddress(stop.placeId));
           const appleUrl = buildApplePlaceUrl(stop.geo, stop.name);
 
           return (
