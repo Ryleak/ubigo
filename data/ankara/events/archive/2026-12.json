@@ -1,5 +1,395 @@
 [
   {
+    "id": "popstop-if-performance-hall-tunus-9db22a",
+    "city": "ankara",
+    "name": "PopStop",
+    "slug": "popstop-if-performance-hall-tunus-9db22a",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4367",
+        "url": "https://www.ifperformance.com/etkinlik/1592/pop-stop/4367",
+        "fetchedAt": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T05:20:13.152Z",
+    "lastSeen": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "status": "past",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-25T23:59:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1592/pop-stop/4367"
+        ],
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1592/pop-stop/4367",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "christmas-party-avalon-avalon-ankara-95bb4a",
+    "city": "ankara",
+    "name": "CHRISTMAS PARTY @AVALON",
+    "slug": "christmas-party-avalon-avalon-ankara-95bb4a",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26894",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/christmas-party-avalon",
+        "fetchedAt": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T05:20:13.152Z",
+    "lastSeen": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-25T19:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T19:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "venue": {
+      "name": "Avalon Ankara",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 1100,
+    "priceMax": 1100,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/christmas-party-avalon",
+        "priceMin": 1100,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "red-noel-if-performance-hall-tunus-43613f",
+    "city": "ankara",
+    "name": "Red Noel",
+    "slug": "red-noel-if-performance-hall-tunus-43613f",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4262",
+        "url": "https://www.ifperformance.com/etkinlik/1617/red-noel/4262",
+        "fetchedAt": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "status": "past",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-25T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1617/red-noel/4262"
+        ],
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1617/red-noel/4262",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "la-milonga-shine-shine-dans-studyosu-533e12",
+    "city": "ankara",
+    "name": "La Milonga Shine",
+    "slug": "la-milonga-shine-shine-dans-studyosu-533e12",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-997deaec",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "fetchedAt": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T06:18:31.109Z",
+    "lastSeen": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Her Cuma Shine Dans Stüdyosu'nda milonga; DJ haftadan haftaya değişir.",
+    "startsAt": "2026-12-25T21:00:00+03:00",
+    "endsAt": "2026-12-26T01:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T21:00:00+03:00",
+        "endsAt": "2026-12-26T01:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://dansara.app/dans-gecesi/ankara"
+        ],
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "venue": {
+      "name": "Shine Dans Stüdyosu",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9079987,
+        "lng": 32.8582857
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ahiyan-konseri-ankara-milyon-event-hall-ddbfab",
+    "city": "ankara",
+    "name": "Ahiyan Konseri",
+    "slug": "ahiyan-konseri-ankara-milyon-event-hall-ddbfab",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-928",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ahiyan-konseri",
+        "fetchedAt": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T06:18:31.109Z",
+    "lastSeen": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-25T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T05:20:13.122Z"
+      },
+      {
+        "startsAt": "2026-12-25T19:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "venue": {
+      "name": "Ankara Milyon Event Hall",
+      "placeId": "milyon-performance-hall-ankara",
+      "district": "Çankaya",
+      "neighborhood": "anittepe",
+      "geo": {
+        "lat": 39.927746,
+        "lng": 32.826675
+      }
+    },
+    "isFree": false,
+    "priceMin": 1100,
+    "priceMax": 1100,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ahiyan-konseri",
+        "priceMin": 1100,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ezginin-gunlugu-kulup-mujgan-1a8e8b",
+    "city": "ankara",
+    "name": "Ezginin Günlüğü",
+    "slug": "ezginin-gunlugu-kulup-mujgan-1a8e8b",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26184",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ezginin-gunlugu-",
+        "fetchedAt": "2026-12-24T11:20:32.568Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T05:20:13.152Z",
+    "lastSeen": "2026-12-24T11:20:32.568Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-25T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T11:20:32.568Z"
+      }
+    ],
+    "venue": {
+      "name": "Kulüp Müjgan",
+      "placeId": "mujgan-bestekar",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.90964,
+        "lng": 32.8586
+      }
+    },
+    "isFree": false,
+    "priceMin": 820,
+    "priceMax": 820,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ezginin-gunlugu-",
+        "priceMin": 820,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "genz-pop-christmas-red-noel-if-performance-hall-ankara-tunus-07cdc0",
+    "city": "ankara",
+    "name": "GENZ Pop Christmas @Red Noel",
+    "slug": "genz-pop-christmas-red-noel-if-performance-hall-ankara-tunus-07cdc0",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26870",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/red-noel",
+        "fetchedAt": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-25T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Ankara(Tunus)",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "priceMin": 400,
+    "priceMax": 400,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/red-noel",
+        "priceMin": 400,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "cumhurbaskanligi-senfoni-orkestrasi-konserleri-brahms-ismet-inonu-nun-anisina-cs-d797b4",
     "city": "ankara",
     "name": "Cumhurbaşkanlığı Senfoni Orkestrası Konserleri - BRAHMS İsmet İnönü’nün Anısına",
@@ -467,6 +857,121 @@
     ]
   },
   {
+    "id": "bilkent-lagom-quartet-yilbasi-2026-12-25",
+    "city": "ankara",
+    "name": "Yeni Yıl Konseri: Lagom Quartet — Bilkent Müzik Günleri XI",
+    "slug": "bilkent-lagom-quartet-yilbasi-2026-12-25",
+    "sources": [
+      {
+        "source": "bilkent-ticket",
+        "externalId": "3626",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3626",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-09T12:00:00Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "misafir-icin",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "summary": "Yaylı dörtlüsü formatında yeni yıl temalı oda müziği akşamı.",
+    "startsAt": "2026-12-25T20:00:00+03:00",
+    "endsAt": "2026-12-25T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T20:00:00+03:00",
+        "endsAt": "2026-12-25T22:00:00+03:00",
+        "hall": "Ana Salon",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "Bilkent Konser Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bilkent",
+      "geo": {
+        "lat": 39.8682,
+        "lng": 32.7488
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bilkent Bilet",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3626",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "the-next-chapter-yeni-sezon-partisi-salsa-ankara-295c52",
+    "city": "ankara",
+    "name": "The Next Chapter Yeni Sezon Partisi",
+    "slug": "the-next-chapter-yeni-sezon-partisi-salsa-ankara-295c52",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-a0a1c29c",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "fetchedAt": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:39:40.417Z",
+    "lastSeen": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Salsa Ankara'da yeni sezon başlangıç partisi. Etkinlik Ankara'da yapılıyor.",
+    "startsAt": "2026-12-25T20:00:00+03:00",
+    "endsAt": "2026-12-26T00:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T20:00:00+03:00",
+        "endsAt": "2026-12-26T00:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://dansara.app/dans-gecesi/ankara"
+        ],
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "venue": {
+      "name": "Salsa Ankara",
+      "placeId": "salsa-ankara-cuma-dans-gecesi",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.92842,
+        "lng": 32.826554
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "hayal-dukkani-kucuk-tiyatro-e8f605",
     "city": "ankara",
     "name": "HAYAL DÜKKANI",
@@ -532,6 +1037,65 @@
       {
         "provider": "Devlet Tiyatroları",
         "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "pasa-konagina-kac-talip-sigar-cermodern-476bbb",
+    "city": "ankara",
+    "name": "Paşa Konağına Kaç Talip Sığar?",
+    "slug": "pasa-konagina-kac-talip-sigar-cermodern-476bbb",
+    "sources": [
+      {
+        "source": "cermodern",
+        "externalId": "cermodern-pasa-konagina-kac-talip-sigar",
+        "url": "https://www.cermodern.org/pasa-konagina-kac-talip-sigar",
+        "fetchedAt": "2026-12-25T09:32:01.662Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-25T09:32:01.662Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2026-12-25T00:00:00+03:00",
+    "endsAt": "2026-12-25T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T00:00:00+03:00",
+        "endsAt": "2026-12-25T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.cermodern.org/pasa-konagina-kac-talip-sigar"
+        ],
+        "lastSeen": "2026-12-25T09:32:01.662Z"
+      }
+    ],
+    "venue": {
+      "name": "CerModern",
+      "placeId": "cermodern-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9329,
+        "lng": 32.8492
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CerModern",
+        "url": "https://www.cermodern.org/pasa-konagina-kac-talip-sigar",
         "soldOut": false
       }
     ]
@@ -3535,7 +4099,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3992,7 +4556,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5025,7 +5589,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -5148,7 +5712,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -5212,7 +5776,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -5266,7 +5830,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6611,7 +7175,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -8067,7 +8631,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -8127,7 +8691,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -9000,7 +9564,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T22:12:40.266Z",
     "status": "past",
     "tags": [
       "gece-acik",
