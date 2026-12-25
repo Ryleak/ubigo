@@ -1,5 +1,75 @@
 [
   {
+    "id": "hayal-dukkani-kucuk-tiyatro-e8f605",
+    "city": "ankara",
+    "name": "HAYAL DÜKKANI",
+    "slug": "hayal-dukkani-kucuk-tiyatro-e8f605",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-9951a2a5",
+        "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
+        "fetchedAt": "2026-12-24T07:53:50.541Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-8ea09888",
+        "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
+        "fetchedAt": "2026-12-24T21:34:26.320Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-24T21:34:26.320Z",
+    "updatedAt": "2026-12-25T09:32:01.662Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Mevlana İdris’in “Hayal Dükkanı” adlı çocuk kitabından yola çıkılarak çalışılan bu eserde, iki zaman yolcusunun maceraları anlatılmaktadır. Oyunun hedef kitlesi dört yaş ve üstü çocuklar olduğu için süreçte bedensel anlatım ve sözsüz oyun fikri üzerinde durulm",
+    "startsAt": "2026-12-25T11:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T11:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani"
+        ],
+        "lastSeen": "2026-12-24T07:53:50.541Z"
+      },
+      {
+        "startsAt": "2026-12-25T11:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani"
+        ],
+        "lastSeen": "2026-12-24T21:34:26.320Z"
+      }
+    ],
+    "venue": {
+      "name": "KÜÇÜK TİYATRO",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9399,
+        "lng": 32.8548
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "gecmise-donus-90-s-00-s-if-performance-hall-tunus-b53495",
     "city": "ankara",
     "name": "Geçmişe Dönüş 90’S & 00’S",
@@ -2998,7 +3068,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T09:32:01.662Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3455,7 +3525,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T09:32:01.662Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -4488,7 +4558,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T09:32:01.662Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -4611,7 +4681,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T09:32:01.662Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -4675,7 +4745,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T09:32:01.662Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -4729,7 +4799,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T09:32:01.662Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6074,7 +6144,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T09:32:01.662Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -7530,7 +7600,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T09:32:01.662Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -7590,7 +7660,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T09:32:01.662Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -8463,7 +8533,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T09:32:01.662Z",
     "status": "past",
     "tags": [
       "gece-acik",
