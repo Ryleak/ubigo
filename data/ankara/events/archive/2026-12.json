@@ -1,5 +1,472 @@
 [
   {
+    "id": "cumhurbaskanligi-senfoni-orkestrasi-konserleri-brahms-ismet-inonu-nun-anisina-cs-d797b4",
+    "city": "ankara",
+    "name": "Cumhurbaşkanlığı Senfoni Orkestrası Konserleri - BRAHMS İsmet İnönü’nün Anısına",
+    "slug": "cumhurbaskanligi-senfoni-orkestrasi-konserleri-brahms-ismet-inonu-nun-anisina-cs-d797b4",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16098-2026-12-18",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16083/16098/cumhurbaskanligi-senfoni-orkestrasi-konserleri-brahms-ismet-inonu-nun-anisina",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "source": "csoada",
+        "externalId": "csoada-16130-2026-12-24",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16115/16130/cumhurbaskanligi-senfoni-orkestrasi-denizbank-konserleri-yeni-yil-ozel-konseri",
+        "fetchedAt": "2026-12-24T11:20:32.568Z"
+      },
+      {
+        "source": "csoada",
+        "externalId": "csoada-16131-2026-12-25",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16116/16131/cumhurbaskanligi-senfoni-orkestrasi-denizbank-konserleri-yeni-yil-ozel-konseri",
+        "fetchedAt": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-25T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16083/16098/cumhurbaskanligi-senfoni-orkestrasi-konserleri-brahms-ismet-inonu-nun-anisina"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2026-12-24T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16115/16130/cumhurbaskanligi-senfoni-orkestrasi-denizbank-konserleri-yeni-yil-ozel-konseri"
+        ],
+        "lastSeen": "2026-12-24T11:20:32.568Z"
+      },
+      {
+        "startsAt": "2026-12-25T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16116/16131/cumhurbaskanligi-senfoni-orkestrasi-denizbank-konserleri-yeni-yil-ozel-konseri"
+        ],
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16116/16131/cumhurbaskanligi-senfoni-orkestrasi-denizbank-konserleri-yeni-yil-ozel-konseri",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ask-ozunden-erol-parlak-ozel-konseri-cso-ada-ankara-258b21",
+    "city": "ankara",
+    "name": "Aşk Özünden “Erol Parlak Özel Konseri“",
+    "slug": "ask-ozunden-erol-parlak-ozel-konseri-cso-ada-ankara-258b21",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16073-2026-12-25",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16058/16073/ask-ozunden-erol-parlak-ozel-konseri",
+        "fetchedAt": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-25T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16058/16073/ask-ozunden-erol-parlak-ozel-konseri"
+        ],
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16058/16073/ask-ozunden-erol-parlak-ozel-konseri",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "new-year-s-concert-lagom-quartet-bilkent-music-days-xi-bilkent-concert-hall-fda5f5",
+    "city": "ankara",
+    "name": "New Year's Concert - LAGOM QUARTET - Bilkent Music Days XI",
+    "slug": "new-year-s-concert-lagom-quartet-bilkent-music-days-xi-bilkent-concert-hall-fda5f5",
+    "sources": [
+      {
+        "source": "bilkent-ticket",
+        "externalId": "bilet-3626",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3626",
+        "fetchedAt": "2026-12-25T09:32:01.662Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-25T09:32:01.662Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-25T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://ticket.bilkent.edu.tr/bilet/3626"
+        ],
+        "lastSeen": "2026-12-25T09:32:01.662Z"
+      }
+    ],
+    "venue": {
+      "name": "Bilkent Concert Hall",
+      "district": "Çankaya",
+      "neighborhood": "bilkent",
+      "geo": {
+        "lat": 39.8682,
+        "lng": 32.7488
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bilkent Bilet",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3626",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kadin-aski-ve-hayat-cso-ada-ankara-73d53e",
+    "city": "ankara",
+    "name": "Kadın Aşkı ve Hayat",
+    "slug": "kadin-aski-ve-hayat-cso-ada-ankara-73d53e",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16107-2026-12-25",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16092/16107/kadin-aski-ve-hayat-ankara-dob",
+        "fetchedAt": "2026-12-25T11:20:14.481Z"
+      },
+      {
+        "source": "operabale",
+        "externalId": "dob-kadin-aski-ve-hayat-3105-2026-12-25",
+        "url": "https://biletinial.com/opera-bale/kadin-aski-ve-hayat-ankara-dob",
+        "fetchedAt": "2026-12-25T09:32:01.662Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:41:22.541Z",
+    "lastSeen": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "startsAt": "2026-12-25T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16092/16107/kadin-aski-ve-hayat-ankara-dob"
+        ],
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16092/16107/kadin-aski-ve-hayat-ankara-dob",
+        "soldOut": false
+      },
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/kadin-aski-ve-hayat-ankara-dob",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "mdt-gangster-ataturk-sanat-merkezi-f72cec",
+    "city": "ankara",
+    "name": "MDT GANGSTER",
+    "slug": "mdt-gangster-ataturk-sanat-merkezi-f72cec",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-mdt-gangster-2262-2026-12-25",
+        "url": "https://biletinial.com/opera-bale/gangster-adob",
+        "fetchedAt": "2026-12-25T09:32:01.662Z"
+      }
+    ],
+    "firstSeen": "2026-12-17T19:21:20.386Z",
+    "lastSeen": "2026-12-25T09:32:01.662Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "startsAt": "2026-12-25T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T09:32:01.662Z"
+      }
+    ],
+    "venue": {
+      "name": "Atatürk Sanat Merkezi",
+      "placeId": "ataturk-sanat-merkezi-7c9d51",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.908664,
+        "lng": 32.766953
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/gangster-adob",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "seb-i-arus-kultur-ve-sanat-merkezi-9d01bc",
+    "city": "ankara",
+    "name": "Şeb-i Arus",
+    "slug": "seb-i-arus-kultur-ve-sanat-merkezi-9d01bc",
+    "sources": [
+      {
+        "source": "abb-kultur",
+        "externalId": "abb-seb-i-arus",
+        "url": "https://kultursanat.ankara.bel.tr/event/seb-i-arus",
+        "fetchedAt": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T06:18:31.109Z",
+    "lastSeen": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "status": "past",
+    "tags": [
+      "ekonomik",
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-25T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://kultursanat.ankara.bel.tr/event/seb-i-arus"
+        ],
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "venue": {
+      "name": "Kültür ve Sanat Merkezi",
+      "district": "Ankara"
+    },
+    "isFree": true,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "ABB Kültür Sanat",
+        "url": "https://kultursanat.ankara.bel.tr/event/seb-i-arus",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "feast-of-swords-a-yule-celebration-the-rasa-cafe-277fc9",
+    "city": "ankara",
+    "name": "Feast of Swords: A Yule Celebration",
+    "slug": "feast-of-swords-a-yule-celebration-the-rasa-cafe-277fc9",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26403",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/feast-of-swords-a-yule-celebration",
+        "fetchedAt": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-25T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "venue": {
+      "name": "The Rasa Cafe",
+      "placeId": "rasa-brasserie-cumartesi-dans",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9049,
+        "lng": 32.8622
+      }
+    },
+    "isFree": false,
+    "priceMin": 1500,
+    "priceMax": 1500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/feast-of-swords-a-yule-celebration",
+        "priceMin": 1500,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "denthouse-last-dance-before-the-new-year-capo-garden-fff20f",
+    "city": "ankara",
+    "name": "DENTHOUSE — Last Dance Before the New Year",
+    "slug": "denthouse-last-dance-before-the-new-year-capo-garden-fff20f",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27322",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/denthouse-last-dance-before-the-new-year",
+        "fetchedAt": "2026-12-25T05:20:13.122Z"
+      }
+    ],
+    "firstSeen": "2026-12-25T05:20:13.122Z",
+    "lastSeen": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-25T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T05:20:13.122Z"
+      }
+    ],
+    "venue": {
+      "name": "Capo Garden",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/denthouse-last-dance-before-the-new-year",
+        "priceMin": 750,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "hayal-dukkani-kucuk-tiyatro-e8f605",
     "city": "ankara",
     "name": "HAYAL DÜKKANI",
@@ -3068,7 +3535,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3525,7 +3992,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -4558,7 +5025,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -4681,7 +5148,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -4745,7 +5212,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -4799,7 +5266,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6144,7 +6611,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -7600,7 +8067,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -7660,7 +8127,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -8533,7 +9000,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
     "status": "past",
     "tags": [
       "gece-acik",

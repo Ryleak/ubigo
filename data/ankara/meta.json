@@ -1,14 +1,14 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-25T11:21:14.253Z",
+  "updatedAt": "2026-12-25T17:23:45.517Z",
   "counts": {
     "places": 5154,
     "activities": 270,
     "totalVenues": 5424,
     "hiddenGems": 78,
-    "events": 437,
-    "movies": 73,
+    "events": 435,
+    "movies": 66,
     "routes": 34,
     "daytrips": 91,
     "sights": 1832,
@@ -38,15 +38,16 @@
     {
       "name": "csoada",
       "status": "ok",
-      "lastFetchedAt": "2026-12-25T11:20:14.481Z",
-      "itemCount": 69,
-      "typicalItemCount": 69
+      "lastFetchedAt": "2026-12-25T17:20:13.493Z",
+      "itemCount": 66,
+      "typicalItemCount": 66
     },
     {
       "name": "abb-kultur",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-25T11:20:14.481Z",
       "itemCount": 3,
+      "error": "İstek zaman aşımına uğradı (15000 ms)",
       "typicalItemCount": 3
     },
     {
@@ -66,7 +67,7 @@
     {
       "name": "ifturquie",
       "status": "ok",
-      "lastFetchedAt": "2026-12-25T11:20:14.481Z",
+      "lastFetchedAt": "2026-12-25T17:20:13.493Z",
       "itemCount": 4,
       "lastModified": "Fri, 18 Dec 2026 14:05:40 GMT",
       "typicalItemCount": 4
@@ -74,7 +75,7 @@
     {
       "name": "dansara",
       "status": "ok",
-      "lastFetchedAt": "2026-12-25T11:20:14.481Z",
+      "lastFetchedAt": "2026-12-25T17:20:13.493Z",
       "itemCount": 6,
       "typicalItemCount": 6
     },
@@ -96,9 +97,9 @@
     {
       "name": "bubilet",
       "status": "ok",
-      "lastFetchedAt": "2026-12-25T11:20:14.481Z",
-      "itemCount": 107,
-      "typicalItemCount": 107
+      "lastFetchedAt": "2026-12-25T17:20:13.493Z",
+      "itemCount": 112,
+      "typicalItemCount": 112
     },
     {
       "name": "biletmio",
@@ -147,7 +148,7 @@
     {
       "name": "cinemapink",
       "status": "ok",
-      "lastFetchedAt": "2026-12-25T11:21:14.253Z",
+      "lastFetchedAt": "2026-12-25T17:23:45.517Z",
       "itemCount": 4,
       "typicalItemCount": 4
     },
@@ -196,7 +197,7 @@
     {
       "name": "ifperformance",
       "status": "ok",
-      "lastFetchedAt": "2026-12-25T11:20:14.481Z",
+      "lastFetchedAt": "2026-12-25T17:20:13.493Z",
       "itemCount": 71,
       "typicalItemCount": 71
     },
@@ -231,9 +232,9 @@
     {
       "name": "biletiva",
       "status": "ok",
-      "lastFetchedAt": "2026-12-25T11:21:14.253Z",
+      "lastFetchedAt": "2026-12-25T17:23:45.517Z",
       "itemCount": 7,
-      "typicalItemCount": 10
+      "typicalItemCount": 9
     },
     {
       "name": "biletinial-salonlar",
