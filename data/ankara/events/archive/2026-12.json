@@ -1,5 +1,116 @@
 [
   {
+    "id": "yuzyuzeyken-konusuruz-jolly-joker-ankara-a43b5a",
+    "city": "ankara",
+    "name": "Yüzyüzeyken Konuşuruz",
+    "slug": "yuzyuzeyken-konusuruz-jolly-joker-ankara-a43b5a",
+    "sources": [
+      {
+        "source": "jollyjoker",
+        "externalId": "jollyjoker-QH25Z-2026-12-26",
+        "url": "https://ankara.jollyjoker.com.tr/etkinlik/QH25Z/yuzyuzeyken-konusuruz/2026-12-26",
+        "fetchedAt": "2026-12-26T09:06:46.642Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-26T22:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T22:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://ankara.jollyjoker.com.tr/etkinlik/QH25Z/yuzyuzeyken-konusuruz/2026-12-26"
+        ],
+        "lastSeen": "2026-12-26T09:06:46.642Z"
+      }
+    ],
+    "venue": {
+      "name": "Jolly Joker Ankara",
+      "placeId": "jolly-joker-ankara",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.9146,
+        "lng": 32.8562
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Jolly Joker",
+        "url": "https://ankara.jollyjoker.com.tr/etkinlik/QH25Z/yuzyuzeyken-konusuruz/2026-12-26",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ekran-suresi-quiz-night-manja-coffee-eatery-c79056",
+    "city": "ankara",
+    "name": "Ekran Süresi Quiz Night",
+    "slug": "ekran-suresi-quiz-night-manja-coffee-eatery-c79056",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27340",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ekran-suresi-quiz-night-",
+        "fetchedAt": "2026-12-26T05:20:13.486Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T05:20:13.152Z",
+    "lastSeen": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-26T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T05:20:13.486Z"
+      }
+    ],
+    "venue": {
+      "name": "Manja Coffee & Eatery",
+      "placeId": "manja-coffee-eatery-9ea570",
+      "district": "Çankaya",
+      "neighborhood": "cukurambar",
+      "geo": {
+        "lat": 39.909362,
+        "lng": 32.804487
+      }
+    },
+    "isFree": false,
+    "priceMin": 230,
+    "priceMax": 230,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ekran-suresi-quiz-night-",
+        "priceMin": 230,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "ayaz-ata-goklerin-kanatlari-cso-ada-ankara-1e308a",
     "city": "ankara",
     "name": "Ayaz Ata – Göklerin Kanatları",
@@ -2488,7 +2599,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5715,7 +5826,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6172,7 +6283,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -7205,7 +7316,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -7328,7 +7439,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -7392,7 +7503,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -7446,7 +7557,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -8791,7 +8902,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -10247,7 +10358,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -10307,7 +10418,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -11180,7 +11291,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T20:29:06.502Z",
     "status": "past",
     "tags": [
       "gece-acik",
