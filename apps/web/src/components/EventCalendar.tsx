@@ -219,22 +219,24 @@ export default function EventCalendar({
                   disabled={!enabled(day)}
                   tabIndex={day.dateKey === tabStop ? 0 : -1}
                   onClick={() => onSelect(day.dateKey)}
-                  class={`flex h-20 w-14 shrink-0 flex-col items-center justify-center rounded-xl border transition-colors ${
+                  class={`flex h-16 w-13 shrink-0 flex-col items-center justify-center rounded-xl border transition-colors ${
                     active
                       ? 'border-[var(--color-ink)] bg-[var(--color-ink)] text-[var(--color-canvas)]'
                       : 'border-transparent text-[var(--color-ink)] enabled:hover:border-[var(--color-ink)] disabled:opacity-40'
                   }`}
                 >
                   <span
-                    class={`text-xs ${
+                    class={`text-[11px] leading-tight ${
                       active ? '' : day.isWeekend ? 'font-semibold' : 'text-[var(--color-muted)]'
                     }`}
                   >
                     {day.isToday ? 'Bugün' : day.weekdayShort}
                   </span>
-                  <span class="text-xl leading-tight font-semibold">{day.dayNum}</span>
+                  <span class="text-lg leading-tight font-semibold">{day.dayNum}</span>
                   <span class="sr-only"> {m.name}, </span>
-                  <span class={`h-4 text-xs ${active ? '' : 'text-[var(--color-muted)]'}`}>
+                  <span
+                    class={`h-3.5 text-[11px] leading-tight ${active ? '' : 'text-[var(--color-muted)]'}`}
+                  >
                     {day.count > 0 ? day.count : ''}
                     <span class="sr-only">{day.count > 0 ? ` ${noun}` : `${noun} yok`}</span>
                   </span>

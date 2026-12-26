@@ -59,7 +59,9 @@ export interface SearchableFields {
   summary: string;
   tags: string[];
   tagLabels?: string[];
+  categoryLabel?: string;
   address?: string;
+  extra?: string;
 }
 
 interface NormalizedIndex {
@@ -70,6 +72,71 @@ interface NormalizedIndex {
   summary: string;
 }
 
+/**
+ * Türkçe/İngilizce eş anlamlı ve sık yazım hatası grupları.
+ * "cafe" -> "kafe"/"kahve", "worksop"/"workshop" -> "atölye", "çalışma"/"laptop" -> "ders"/"sessiz".
+ */
+const SYNONYM_GROUPS: readonly (readonly string[])[] = [
+  ['cafe', 'kafe', 'coffee', 'kahve', 'kahveci', 'roastery', 'espresso'],
+  ['workshop', 'worksop', 'workshoplar', 'atolye', 'atolyeler', 'seramik', 'comlek', 'kurs'],
+  [
+    'calisma',
+    'calismak',
+    'calisilacak',
+    'calismalik',
+    'ders',
+    'laptop',
+    'wifi',
+    'coworking',
+    'sessiz',
+  ],
+  ['bar', 'pub', 'bira', 'kokteyl', 'cocktail'],
+  ['meyhane', 'fasil', 'meze', 'raki'],
+  ['yemek', 'restoran', 'restaurant', 'lokanta'],
+  ['kahvalti', 'brunch', 'serpme'],
+  ['tatli', 'pastane', 'pasta', 'dessert', 'cheesecake', 'baklava'],
+  ['sinema', 'film', 'movie', 'vizyon'],
+  ['tiyatro', 'oyun', 'sahne', 'temsil'],
+  ['konser', 'muzik', 'caz', 'jazz', 'rock'],
+  ['standup', 'komedi', 'gosteri'],
+  ['sergi', 'galeri', 'muze', 'sanat'],
+  ['date', 'bulusma', 'romantik', 'sevgili'],
+  ['bahce', 'teras', 'avlu'],
+  ['ucuz', 'ekonomik', 'uygun'],
+  ['kacis', 'escape'],
+  ['kutu', 'board', 'frp'],
+  ['gece', 'kulup', 'club', 'parti', 'dans'],
+  ['kitap', 'kitapci', 'sahaf'],
+];
+
+const SYNONYM_MAP = new Map<string, readonly string[]>();
+for (const group of SYNONYM_GROUPS) {
+  for (const word of group) {
+    SYNONYM_MAP.set(word, group);
+  }
+}
+
+const TR_SUFFIX_RE = /(?:leri|lari|ler|lar|ci|cu|si|su|yi|yu|de|da|te|ta|li|lu)$/;
+
+/** Sorgu kelimesini eş anlamlıları ve Türkçe gövdesiyle genişletir; ilk öğe daima orijinal kelimedir. */
+export function expandTokenSynonyms(token: string): readonly string[] {
+  const exact = SYNONYM_MAP.get(token);
+  if (exact) {
+    return [token, ...exact.filter((w) => w !== token)];
+  }
+  if (token.length >= 6) {
+    const stem = token.replace(TR_SUFFIX_RE, '');
+    if (stem.length >= 3 && stem !== token) {
+      const stemGroup = SYNONYM_MAP.get(stem);
+      if (stemGroup) {
+        return [token, stem, ...stemGroup.filter((w) => w !== token && w !== stem)];
+      }
+      return [token, stem];
+    }
+  }
+  return [token];
+}
+
 const indexCache = new WeakMap<SearchableFields, NormalizedIndex>();
 
 function getNormalizedIndex(item: SearchableFields): NormalizedIndex {
@@ -78,12 +145,12 @@ function getNormalizedIndex(item: SearchableFields): NormalizedIndex {
 
   const built: NormalizedIndex = {
     name: normalizeTurkish(item.name),
-    subcategories: normalizeTurkish(item.subcategories.join(' ')),
+    subcategories: normalizeTurkish(`${item.subcategories.join(' ')} ${item.categoryLabel ?? ''}`),
     location: normalizeTurkish(
       `${item.neighborhoodLabel} ${item.neighborhood} ${item.district} ${item.address ?? ''}`,
     ),
     tags: normalizeTurkish(`${item.tags.join(' ')} ${(item.tagLabels ?? []).join(' ')}`),
-    summary: normalizeTurkish(item.summary),
+    summary: normalizeTurkish(`${item.summary} ${item.extra ?? ''}`),
   };
   indexCache.set(item, built);
   return built;
@@ -99,8 +166,19 @@ function scoreFieldMatch(field: string, token: string, weight: number): number {
   return field.includes(token) ? weight : 0;
 }
 
+function scoreIndexForSingleTerm(idx: NormalizedIndex, term: string): number {
+  return (
+    scoreFieldMatch(idx.name, term, 10) +
+    scoreFieldMatch(idx.subcategories, term, 8) +
+    scoreFieldMatch(idx.location, term, 6) +
+    scoreFieldMatch(idx.tags, term, 5) +
+    scoreFieldMatch(idx.summary, term, 3)
+  );
+}
+
 /**
  * Scores a place against normalized query tokens using AND semantics across all tokens.
+ * Supports Turkish/English synonyms (e.g. cafe ↔ kafe/kahve, workshop ↔ atölye, çalışma ↔ ders/sessiz).
  * Returns 0 if any token fails to match.
  */
 export function scoreSearchMatch(item: SearchableFields, tokens: string[]): number {
@@ -109,27 +187,30 @@ export function scoreSearchMatch(item: SearchableFields, tokens: string[]): numb
   let total = 0;
 
   for (const token of tokens) {
-    const tokenScore =
-      scoreFieldMatch(idx.name, token, 10) +
-      scoreFieldMatch(idx.subcategories, token, 8) +
-      scoreFieldMatch(idx.location, token, 6) +
-      scoreFieldMatch(idx.tags, token, 5) +
-      scoreFieldMatch(idx.summary, token, 3);
+    const direct = scoreIndexForSingleTerm(idx, token);
+    let best = direct;
+    if (best === 0) {
+      const variants = expandTokenSynonyms(token);
+      for (let i = 1; i < variants.length; i += 1) {
+        const alt = scoreIndexForSingleTerm(idx, variants[i] ?? '') * 0.85;
+        if (alt > best) best = alt;
+      }
+    }
 
-    if (tokenScore === 0) return 0;
-    total += tokenScore;
+    if (best === 0) return 0;
+    total += best;
   }
 
   return total;
 }
 
 /**
- * Basit liste araması: tüm sorgu kelimeleri verilen alanların birleşiminde geçmeli
+ * Basit liste araması: tüm sorgu kelimeleri (ya da eş anlamlıları) verilen alanların birleşiminde geçmeli
  * (Türkçe harf ve büyük/küçük harf duyarsız). Boş sorgu her kaydı geçirir.
  */
 export function matchesQuery(query: string, fields: readonly (string | undefined)[]): boolean {
   const tokens = tokenizeQuery(query);
   if (tokens.length === 0) return true;
   const hay = normalizeTurkish(fields.filter(Boolean).join(' '));
-  return tokens.every((t) => hay.includes(t));
+  return tokens.every((t) => expandTokenSynonyms(t).some((variant) => hay.includes(variant)));
 }

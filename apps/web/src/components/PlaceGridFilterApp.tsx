@@ -16,6 +16,7 @@ import {
 import { BADGE_LABELS, CATEGORY_LABELS, formatPriceLevel } from '../lib/labels';
 import { placeToMapItem } from '../lib/map-items';
 import { formatFixMenuFrom } from '../lib/offers';
+import { searchableForPlace } from '../lib/places-filter';
 import { scoreSearchMatch, tokenizeQuery } from '../lib/search';
 import { matchesNeighborhood, parseNeighborhoodParam } from '../lib/semt';
 
@@ -185,7 +186,7 @@ export default function PlaceGridFilterApp({
       .filter((place) => {
         if (!matchesNeighborhood(neighborhood, place.neighborhood)) return false;
         if (tokens.length > 0) {
-          const s = scoreSearchMatch(place, tokens);
+          const s = scoreSearchMatch(searchableForPlace(place), tokens);
           if (s === 0) return false;
           searchScore.set(place, s);
         }

@@ -1,9 +1,15 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import QuickSearchBar from '../../components/QuickSearchBar';
-import { ankaraEvents, ankaraNeighborhoods } from '../../lib/data';
-import { EVENT_TYPE_LABELS, formatEventDateParts, formatPriceRange } from '../../lib/events';
-import { FEATURED_GUIDES } from '../../lib/guides';
+import { ankaraEvents, ankaraMeta, ankaraNeighborhoods } from '../../lib/data';
+import {
+  EVENT_TYPE_LABELS,
+  formatCardSessionTimesTr,
+  formatEventDateParts,
+  formatPriceRange,
+  getIstanbulDateKey,
+} from '../../lib/events';
+import { FEATURED_GUIDES, toGuideCard } from '../../lib/guides';
 import { sessionCutoffMs } from '../../lib/live';
 import { buildCanonicalUrl, buildWebsiteJsonLd } from '../../lib/seo';
 import { getSuggestFormUrl } from '../../lib/site';
@@ -18,119 +24,234 @@ const websiteJsonLd = buildWebsiteJsonLd(
   buildCanonicalUrl(siteOrigin, rawBase, '/og/ankara.png'),
 );
 
-// Arama kısayolları: yemek ve kahve kendi sayfasına, gece Keşfet kategorisine gider
+// En sık aranan günlük ihtiyaçlar: tek dokunuşla doğru liste açılır
 const shortcuts = [
   { label: 'Yemek', href: `${base}/ankara/yemek/` },
   { label: 'Kahve', href: `${base}/ankara/yemek/?tur=kahve` },
+  { label: 'Çalışma Kafesi', href: `${base}/ankara/yemek/?tur=kahve&mutfak=calisma` },
+  { label: 'Workshop', href: `${base}/ankara/etkinlik/?tur=atolye` },
   { label: 'Gece', href: `${base}/ankara/kesfet/?kategori=gece-hayati` },
+  { label: 'Bugün Etkinlik', href: `${base}/ankara/etkinlik/?zaman=today` },
 ];
 
-// Menüyü açmayanlar da her bölümü görsün: mobil 3x3, masaüstü tek sıra
-const sections = [
+// 4 ana sütun: neyin nerede olduğu tek bakışta belli olsun
+const pillars = [
   {
     label: 'Yemek & Kahve',
-    path: 'yemek',
+    desc: 'Seçme restoranlar, kafeler ve ders çalışma yerleri',
+    href: `${base}/ankara/yemek/`,
     icon: 'M7 3v7a2.5 2.5 0 0 1-5 0V3M4.5 3v18M19 14V3c-3 1-4.5 4-4.5 7.5V14zM19 14v7',
   },
-  { label: 'Keşfet', path: 'kesfet', icon: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM20 20l-4-4' },
-  { label: 'Etkinlik', path: 'etkinlik', icon: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4' },
   {
-    label: 'Sinema',
-    path: 'sinema',
-    icon: 'M4 5h16v14H4zM8 5v14M16 5v14M4 9.5h4M4 14.5h4M16 9.5h4M16 14.5h4',
-  },
-  {
-    label: 'Aktiviteler',
-    path: 'aktivite',
-    icon: 'M5 5h14v14H5zM9 9h.01M15 9h.01M12 12h.01M9 15h.01M15 15h.01',
+    label: 'Etkinlik & Atölye',
+    desc: 'Konser, tiyatro, stand-up ve bugünkü workshoplar',
+    href: `${base}/ankara/etkinlik/`,
+    icon: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4',
   },
   {
     label: 'Plan yap',
-    path: 'plan',
+    desc: 'Kiminle ve nerede? Saniyeler içinde akşam planı',
+    href: `${base}/ankara/plan/`,
     icon: 'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7L12 3Z',
   },
   {
-    label: 'Rotalar',
-    path: 'rotalar',
-    icon: 'M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM8 17h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6',
+    label: 'Keşfet & Harita',
+    desc: `${ankaraMeta.counts.totalVenues.toLocaleString('tr-TR')} mekanı semt ve haritayla süz`,
+    href: `${base}/ankara/kesfet/`,
+    icon: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM20 20l-4-4',
   },
-  {
-    label: 'Gezilecek',
-    path: 'gezilecek',
-    icon: 'M4 20h16M4 9l8-5 8 5zM6 9v8M10 9v8M14 9v8M18 9v8M5 17h14',
-  },
-  { label: 'Günübirlik', path: 'gunubirlik', icon: 'M3 19 9.5 7l4 7.2L15.5 11 21 19z' },
-].map((x) => ({ ...x, href: `${base}/ankara/${x.path}/` }));
+];
 
-// Tüm seanslar basılır; saati geçenleri alttaki betik tarayıcıda eler
-// Saatsiz, süren sergiler "yaklaşan" sayılmaz; onlar Etkinlik sayfasında tarih aralığıyla görünür.
+// İkincil bölümler: kalabalık yaratmadan tek tıkta ulaşılır
+const secondarySections = [
+  { label: 'Sinema', href: `${base}/ankara/sinema/` },
+  { label: 'Aktiviteler', href: `${base}/ankara/aktivite/` },
+  { label: 'Hazır Rotalar', href: `${base}/ankara/rotalar/` },
+  { label: 'Gezilecek Yerler', href: `${base}/ankara/gezilecek/` },
+  { label: 'Günübirlik', href: `${base}/ankara/gunubirlik/` },
+  { label: 'Gizli Cevherler', href: `${base}/ankara/gizli-cevherler/` },
+];
+
+const buildNow = new Date();
+const featuredGuideCards = FEATURED_GUIDES.map((g) => toGuideCard(g, buildNow));
+
+// Tüm seanslar basılır; saati geçenleri alttaki betik tarayıcıda eler.
+// Aynı günde birden çok seansı olan etkinlikte günün saatleri birlikte gösterilir.
 const sessions = ankaraEvents
   .filter((ev) => !ev.allDay)
-  .flatMap((ev) => ev.sessions.map((s) => ({ ev, startsAt: s.startsAt, endsAt: s.endsAt })))
+  .flatMap((ev) => {
+    const byDay = new Map<string, typeof ev.sessions>();
+    for (const s of ev.sessions) {
+      const k = getIstanbulDateKey(s.startsAt);
+      byDay.set(k, [...(byDay.get(k) ?? []), s]);
+    }
+    return ev.sessions.map((s) => {
+      const dayList = (byDay.get(getIstanbulDateKey(s.startsAt)) ?? [s])
+        .filter((x) => Date.parse(x.startsAt) >= Date.parse(s.startsAt))
+        .sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt));
+      return {
+        ev,
+        startsAt: s.startsAt,
+        endsAt: s.endsAt,
+        cardTimes: formatCardSessionTimesTr(dayList),
+      };
+    });
+  })
   .sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt));
 ---
 
 <BaseLayout
   title="Ankara’da Ne Yapılır? Etkinlik, Mekan ve Gezi Rehberi — Ubigo"
-  description="Ankara’da bugün ne yapsak? Etkinlikler, konserler, date mekanları, kafeler, gezilecek yerler, aktiviteler, sinema ve hazır rotalar. Reklamsız, üyeliksiz."
+  description="Ankara’da bugün ne yapsak? Etkinlikler, workshoplar, konserler, çalışma kafeleri, restoranlar, gezilecek yerler, sinema ve hazır rotalar. Reklamsız, üyeliksiz."
   canonicalPath="/ankara/"
   ogImage="og/ankara.png"
   jsonLd={websiteJsonLd}
   activeNav="ana"
 >
-  <div class="grid gap-8 pt-2 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-center lg:gap-x-16 lg:gap-y-10 lg:py-8">
-    <section aria-labelledby="ana-baslik" class="min-w-0">
-      <h1
-        id="ana-baslik"
-        class="max-w-[12ch] text-[2.75rem] leading-[0.98] font-bold tracking-[-0.03em] sm:text-7xl"
-      >
-        Ankara’da bugün ne yapsak?
-      </h1>
+  <div class="space-y-10 sm:space-y-12">
+    {/* Hero: Sol arama & kısayollar, sağ yaklaşan canlı etkinlikler */}
+    <div class="grid gap-8 pt-1 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:items-start lg:gap-x-14 lg:pt-4">
+      <section aria-labelledby="ana-baslik" class="min-w-0">
+        <p class="text-sm font-medium text-[var(--color-muted)]">
+          Ankara · Reklamsız, üyeliksiz, her gün güncel
+        </p>
+        <h1
+          id="ana-baslik"
+          class="mt-2 max-w-[12ch] text-[2.5rem] leading-[1.02] font-bold tracking-[-0.03em] sm:text-6xl"
+        >
+          Ankara’da bugün ne yapsak?
+        </h1>
 
-      <div class="mt-6 sm:mt-8">
-        <QuickSearchBar client:load neighborhoods={ankaraNeighborhoods} base={base} />
-      </div>
+        <div class="mt-5 sm:mt-6">
+          <QuickSearchBar client:load neighborhoods={ankaraNeighborhoods} base={base} />
+        </div>
 
-      <nav aria-label="Arama kısayolları" class="mt-4 flex flex-wrap gap-2">
-        {shortcuts.map((item) => (
-          <a
-            href={item.href}
-            class="inline-flex h-11 items-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] px-5 text-sm font-medium hover:border-[var(--color-ink)]"
-          >
-            {item.label}
-          </a>
-        ))}
-      </nav>
-    </section>
+        <nav aria-label="Arama kısayolları" class="mt-4 flex flex-wrap gap-2">
+          {shortcuts.map((item) => (
+            <a
+              href={item.href}
+              class="inline-flex h-10 items-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] px-4 text-sm font-medium transition-colors hover:border-[var(--color-ink)]"
+            >
+              {item.label}
+            </a>
+          ))}
+        </nav>
+      </section>
 
-    <nav aria-label="Bölümler" class="min-w-0 lg:col-span-2 lg:row-start-2">
-      <ul class="grid grid-cols-3 gap-2 lg:grid-cols-9">
-        {sections.map((item) => (
+      {sessions.length > 0 && (
+        <section
+          aria-labelledby="etkinlik-baslik"
+          class="min-w-0 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 sm:p-5"
+        >
+          <div class="flex items-center justify-between gap-4">
+            <h2 id="etkinlik-baslik" class="text-lg font-semibold tracking-tight sm:text-xl">
+              Yaklaşan etkinlikler
+            </h2>
+            <a
+              href={`${base}/ankara/etkinlik/`}
+              class="shrink-0 py-1.5 text-sm font-medium text-[var(--color-accent-ink)] underline-offset-4 hover:underline"
+            >
+              Tümünü gör
+            </a>
+          </div>
+          <ul class="mt-1 divide-y divide-[var(--color-border)]">
+            {sessions.map(({ ev, startsAt, endsAt, cardTimes }) => {
+              const d = formatEventDateParts(startsAt, ev.allDay);
+              return (
+                <li data-event={ev.slug} data-until={sessionCutoffMs(startsAt, endsAt)} hidden>
+                  <a href={`${base}/ankara/etkinlik/${ev.slug}/`} class="group flex gap-3.5 py-3">
+                    <span class="flex h-13 w-12 shrink-0 flex-col items-center justify-center rounded-xl bg-[var(--color-accent-soft)] text-[var(--color-accent-ink)]">
+                      <span class="text-xl leading-none font-bold">{d.day}</span>
+                      <span class="mt-0.5 text-xs font-medium">{d.month}</span>
+                    </span>
+                    <span class="min-w-0 flex-1">
+                      <span class="flex items-center gap-1.5 text-xs text-[var(--color-muted)]">
+                        <span class="shrink-0 font-semibold text-[var(--color-ink)] tabular-nums">
+                          {cardTimes.short || d.time || 'Gün boyu'}
+                          {cardTimes.extraCount > 0 && (
+                            <span class="font-medium text-[var(--color-accent-ink)]">
+                              {' '}
+                              +{cardTimes.extraCount}
+                            </span>
+                          )}
+                        </span>
+                        <span aria-hidden="true" class="shrink-0">
+                          ·
+                        </span>
+                        <span class="min-w-0 truncate">
+                          {d.weekday}, {EVENT_TYPE_LABELS[ev.eventType] ?? ev.eventType}
+                        </span>
+                      </span>
+                      <span class="mt-0.5 block truncate font-semibold group-hover:underline">
+                        {ev.name}
+                      </span>
+                      <span class="block truncate text-sm text-[var(--color-muted)]">
+                        {ev.venue.name} · {formatPriceRange(ev)}
+                      </span>
+                    </span>
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+          <p id="etkinlik-bos" class="py-4 text-sm text-[var(--color-muted)]" hidden>
+            Yaklaşan etkinlik kalmadı.
+          </p>
+        </section>
+      )}
+    </div>
+
+    {/* 4 net ana bölüm + ikincil şerit */}
+    <nav aria-label="Bölümler" class="space-y-3">
+      <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {pillars.map((item) => (
           <li>
             <a
               href={item.href}
-              class="flex h-[5.5rem] flex-col items-center justify-center gap-2 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] px-1 text-center text-sm font-medium transition-colors hover:border-[var(--color-ink)]"
+              class="group flex h-full items-start gap-3.5 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 transition-colors hover:border-[var(--color-ink)]"
             >
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                class="h-6 w-6 text-[var(--color-accent)]"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d={item.icon} />
-              </svg>
-              <span>{item.label}</span>
+              <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--color-accent-soft)] text-[var(--color-accent)]">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  class="h-5 w-5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d={item.icon} />
+                </svg>
+              </span>
+              <span class="min-w-0">
+                <span class="block text-base font-semibold text-[var(--color-ink)] group-hover:underline">
+                  {item.label}
+                </span>
+                <span class="mt-0.5 block text-sm leading-snug text-[var(--color-muted)]">
+                  {item.desc}
+                </span>
+              </span>
             </a>
           </li>
         ))}
       </ul>
+
+      <div class="flex flex-wrap items-center gap-2 pt-1">
+        <span class="text-xs font-medium text-[var(--color-muted)]">Diğer bölümler:</span>
+        {secondarySections.map((item) => (
+          <a
+            href={item.href}
+            class="inline-flex h-10 items-center rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-3.5 text-sm font-medium text-[var(--color-ink)] transition-colors hover:border-[var(--color-ink)]"
+          >
+            {item.label}
+          </a>
+        ))}
+      </div>
     </nav>
 
-    <section aria-labelledby="rehber-baslik" class="min-w-0 lg:col-span-2 lg:row-start-3">
+    {/* Öne çıkan rehberler */}
+    <section aria-labelledby="rehber-baslik">
       <div class="flex items-center justify-between gap-4">
         <h2 id="rehber-baslik" class="text-xl font-semibold tracking-tight">
           Ankara rehberi
@@ -142,93 +263,75 @@ const sessions = ankaraEvents
           Tümünü gör
         </a>
       </div>
-      <ul class="mt-2 grid grid-cols-2 gap-2 lg:grid-cols-3">
-        {FEATURED_GUIDES.map((guide) => (
+      <ul class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {featuredGuideCards.map((guide) => (
           <li>
             <a
               href={`${base}/ankara/rehber/${guide.slug}/`}
-              class="flex h-full min-h-16 items-center rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-3 leading-snug font-semibold transition-colors hover:border-[var(--color-ink)]"
+              class="flex h-full flex-col justify-between rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 transition-colors hover:border-[var(--color-ink)]"
             >
-              {guide.title}
+              <span class="text-xs text-[var(--color-muted)]">{guide.meta}</span>
+              <span class="mt-1 text-base leading-snug font-semibold text-[var(--color-ink)]">
+                {guide.title}
+              </span>
             </a>
           </li>
         ))}
       </ul>
     </section>
 
-    {sessions.length > 0 && (
-      <section
-        aria-labelledby="etkinlik-baslik"
-        class="min-w-0 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 sm:p-5"
-      >
-        <div class="flex items-center justify-between gap-4">
-          <h2 id="etkinlik-baslik" class="text-xl font-semibold tracking-tight">
-            Yaklaşan etkinlikler
-          </h2>
-          <a
-            href={`${base}/ankara/etkinlik/`}
-            class="shrink-0 py-2 text-sm font-medium text-[var(--color-accent-ink)] underline-offset-4 hover:underline"
-          >
-            Tümünü gör
-          </a>
-        </div>
-        <ul class="mt-1 divide-y divide-[var(--color-border)]">
-          {sessions.map(({ ev, startsAt, endsAt }) => {
-            const d = formatEventDateParts(startsAt, ev.allDay);
-            return (
-              <li data-event={ev.slug} data-until={sessionCutoffMs(startsAt, endsAt)} hidden>
-                <a href={`${base}/ankara/etkinlik/${ev.slug}/`} class="group flex gap-4 py-3.5">
-                  <span class="flex h-14 w-12 shrink-0 flex-col items-center justify-center rounded-xl bg-[var(--color-accent-soft)] text-[var(--color-accent-ink)]">
-                    <span class="text-2xl leading-none font-semibold">{d.day}</span>
-                    <span class="text-xs font-medium">{d.month}</span>
-                  </span>
-                  <span class="min-w-0 flex-1">
-                    <span class="block truncate text-xs text-[var(--color-muted)]">
-                      {d.weekday} {d.time || 'Gün boyu'},{' '}
-                      {EVENT_TYPE_LABELS[ev.eventType] ?? ev.eventType}
-                    </span>
-                    <span class="block truncate font-semibold group-hover:underline">
-                      {ev.name}
-                    </span>
-                    <span class="block truncate text-sm text-[var(--color-muted)]">
-                      {ev.venue.name} · {formatPriceRange(ev)}
-                    </span>
-                  </span>
-                </a>
-              </li>
-            );
-          })}
-        </ul>
-        <p id="etkinlik-bos" class="py-4 text-sm text-[var(--color-muted)]" hidden>
-          Yaklaşan etkinlik kalmadı.
-        </p>
-      </section>
-    )}
-  </div>
-
-  {suggestFormUrl && (
+    {/* Değer önerisi + öneri çağrısı */}
     <section
       aria-labelledby="oneri-baslik"
-      class="mt-10 flex flex-col gap-4 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-5 sm:flex-row sm:items-center sm:justify-between"
+      class="rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface-alt)] p-5 sm:p-6"
     >
-      <div>
-        <h2 id="oneri-baslik" class="text-lg font-semibold">
-          Bildiğin bir yer mi var?
-        </h2>
-        <p class="mt-1 text-sm text-[var(--color-muted)]">
-          Mekan, etkinlik ya da rota öner; kontrol edip ekleyelim.
-        </p>
+      <div class="grid gap-6 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <div>
+            <p class="text-sm font-semibold text-[var(--color-ink)]">Her gün güncel</p>
+            <p class="mt-1 text-xs leading-relaxed text-[var(--color-muted)]">
+              Devlet Tiyatroları, CSO Ada, sinema salonları ve bilet kaynakları düzenli yenilenir.
+            </p>
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-[var(--color-ink)]">Reklamsız ve üyeliksiz</p>
+            <p class="mt-1 text-xs leading-relaxed text-[var(--color-muted)]">
+              Giriş duvarı veya popup yok; bilet, harita ve takvim tek tıkla doğrudan açılır.
+            </p>
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-[var(--color-ink)]">Ankara’ya özel seçkiler</p>
+            <p class="mt-1 text-xs leading-relaxed text-[var(--color-muted)]">
+              Çalışma kafelerinden gizli cevherlere, semt semt doğrulanmış mekan listeleri.
+            </p>
+          </div>
+        </div>
+
+        {suggestFormUrl && (
+          <div class="flex flex-col gap-3 border-t border-[var(--color-border)] pt-4 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-6">
+            <div>
+              <h2 id="oneri-baslik" class="text-base font-semibold text-[var(--color-ink)]">
+                Bildiğin bir yer mi var?
+              </h2>
+              <p class="mt-0.5 text-sm text-[var(--color-muted)]">
+                Mekan, atölye, etkinlik ya da rota öner; kontrol edip ekleyelim.
+              </p>
+            </div>
+            <div>
+              <a
+                href={suggestFormUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex h-11 items-center justify-center rounded-xl bg-[var(--color-accent)] px-5 text-sm font-semibold text-[var(--color-on-accent)] transition-colors hover:bg-[var(--color-accent-hover)]"
+              >
+                Öneri gönder ↗
+              </a>
+            </div>
+          </div>
+        )}
       </div>
-      <a
-        href={suggestFormUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex h-11 shrink-0 items-center justify-center rounded-xl bg-[var(--color-accent)] px-5 text-sm font-semibold text-[var(--color-on-accent)] hover:bg-[var(--color-accent-hover)]"
-      >
-        Öneri gönder ↗
-      </a>
     </section>
-  )}
+  </div>
 
   <script>
     import { onEveryMinute } from '../../lib/live';

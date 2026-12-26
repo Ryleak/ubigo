@@ -4,10 +4,12 @@ import PageHeader from '../../../components/PageHeader.astro';
 import PlaceGridFilterApp, { type FilterGroupOption } from '../../../components/PlaceGridFilterApp';
 import {
   ankaraCatalogManifest,
+  ankaraEvents,
   ankaraNeighborhoods,
   ankaraPlaces,
   toExplorePlace,
 } from '../../../lib/data';
+import { liveEvents } from '../../../lib/live';
 import { slimManifest } from '../../../lib/place-catalog';
 import { getSuggestFormUrl } from '../../../lib/site';
 
@@ -20,12 +22,20 @@ const totalCount = Math.max(
   activities.length,
   ankaraCatalogManifest.countsByCategory['aktivite'] ?? 0,
 );
+const upcomingWorkshops = liveEvents(ankaraEvents, new Date()).filter(
+  (ev) => ev.eventType === 'atolye',
+).length;
 
 // Sayılar istemcide (katalog yüklendikçe) hesaplanır; boş gruplar gizlenir.
 const options: FilterGroupOption[] = [
   {
+    key: 'atolye-sanat',
+    label: 'Seramik & Atölye',
+    keywords: ['seramik', 'çömlek', 'atölye', 'workshop', 'dans'],
+  },
+  {
     key: 'kutu-vr',
-    label: 'Kutu Oyunu, VR & Oyun Salonu',
+    label: 'Kutu Oyunu & VR',
     keywords: ['kutu oyunu', 'frp', 'vr', 'sanal', 'simülasyon', 'oyun salonu'],
   },
   {
@@ -35,27 +45,27 @@ const options: FilterGroupOption[] = [
   },
   {
     key: 'bowling-karting',
-    label: 'Bowling, Bilardo & Karting',
+    label: 'Bowling & Karting',
     keywords: ['bowling', 'bilardo', 'go-kart', 'karting'],
   },
   {
-    key: 'aile-eglence',
-    label: 'Lunapark, Hayvanat Bahçesi & Trambolin',
-    keywords: ['lunapark', 'tema park', 'hayvanat', 'akvaryum', 'trambolin', 'mini golf'],
-  },
-  {
     key: 'tirmanis-buz-doga',
-    label: 'Tırmanış, Buz Pateni, Binicilik & Golf',
+    label: 'Tırmanış, Buz Pateni & Doğa',
     keywords: ['tırmanış', 'buz pateni', 'paten', 'kano', 'bisiklet', 'binicilik', 'golf'],
   },
   {
+    key: 'aile-eglence',
+    label: 'Lunapark & Hayvanat Bahçesi',
+    keywords: ['lunapark', 'tema park', 'hayvanat', 'akvaryum', 'trambolin', 'mini golf'],
+  },
+  {
     key: 'su-havuz',
-    label: 'Havuz, Su Parkı & Hamam',
+    label: 'Havuz & Hamam',
     keywords: ['havuz', 'su parkı', 'hamam', 'sauna'],
   },
   {
     key: 'spor',
-    label: 'Spor Salonu & Spor Merkezi',
+    label: 'Spor Salonu',
     keywords: [
       'spor salonu',
       'spor merkezi',
@@ -69,11 +79,6 @@ const options: FilterGroupOption[] = [
       'basketbol',
       'voleybol',
     ],
-  },
-  {
-    key: 'atolye-sanat',
-    label: 'Seramik, Dans & Atölyeler',
-    keywords: ['seramik', 'çömlek', 'atölye', 'dans'],
   },
 ].map((o) => ({ ...o, count: 0 }));
 
@@ -104,6 +109,26 @@ const suggestUrl = getSuggestFormUrl();
       )}
     </PageHeader>
 
+    {upcomingWorkshops > 0 && (
+      <aside class="flex flex-col justify-between gap-3 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface-alt)] p-4 sm:flex-row sm:items-center">
+        <div>
+          <p class="text-sm font-semibold text-[var(--color-ink)]">
+            Tarihli workshop ve atölyeler ({upcomingWorkshops})
+          </p>
+          <p class="mt-0.5 text-sm text-[var(--color-muted)]">
+            Seramik, resim, çikolata ve el sanatları atölyelerini saatleriyle etkinlik takviminde
+            gör.
+          </p>
+        </div>
+        <a
+          href={`${base}/ankara/etkinlik/?tur=atolye`}
+          class="inline-flex h-10 shrink-0 items-center justify-center rounded-xl bg-[var(--color-ink)] px-4 text-sm font-medium text-[var(--color-canvas)]"
+        >
+          Atölyeleri gör
+        </a>
+      </aside>
+    )}
+
     <PlaceGridFilterApp
       client:load
       places={activities}
@@ -114,7 +139,7 @@ const suggestUrl = getSuggestFormUrl();
       catalogManifest={catalogManifest}
       catalogCategories={['aktivite']}
       neighborhoods={ankaraNeighborhoods}
-      searchPlaceholder="Kutu oyunu, bowling, atölye ya da semt ara"
+      searchPlaceholder="Workshop, kutu oyunu, bowling, atölye ya da semt ara"
     />
   </div>
 </BaseLayout>

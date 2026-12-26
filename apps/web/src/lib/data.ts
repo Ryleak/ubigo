@@ -171,6 +171,8 @@ export interface ExplorePlace {
   dishes?: string[];
   /** Neden gitmeli; varsa kartta özetin yerine yazılır. */
   why?: string;
+  /** Bilgisayar/ders çalışmaya uygunluk (arama ve filtreler için). */
+  workFriendly?: boolean;
 }
 
 export interface RouteStopItem {
@@ -561,6 +563,7 @@ export function toExplorePlace(place: PlaceItem): ExplorePlace {
     ...(fixMenuFrom === undefined ? {} : { fixMenuFrom }),
     ...(highlights ? { why: highlights.why } : {}),
     ...(highlights?.dishes.length ? { dishes: highlights.dishes } : {}),
+    ...(place.features?.workFriendly ? { workFriendly: true } : {}),
     firstSeen: place.firstSeen,
     googleMaps: place.links.googleMaps,
   };

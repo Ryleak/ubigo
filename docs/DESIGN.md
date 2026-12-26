@@ -68,7 +68,7 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 
 ### Izgara ve şeritler
 - Liste ızgarası: mobil 1 sütun, `sm:` 2, `lg:` 3.
-- Ana sayfa: solda başlık, arama ve kısayollar (Yemek, Kahve, Gece); sağda yaklaşan 4 etkinlik. Altta (mobilde aramadan hemen sonra) 9 bölümün simgeli kutucukları: mobil 3x3, masaüstü tek sıra; onun altında öne çıkan 6 rehber. Açıklama metni ve şerit eklenmez.
+- Ana sayfa: solda başlık, anlık birleşik arama (mekan, kafe, etkinlik/atölye, rehber, sinema, rota) ve 6 günlük kısayol (Yemek, Kahve, Çalışma Kafesi, Workshop, Gece, Bugün Etkinlik); sağda yaklaşan 4 canlı etkinlik. Altta 4 açıklayıcı ana bölüm kartı ve ikincil bölümler şeridi; onun altında öne çıkan 6 rehber ve sade değer önerisi + öneri çağrısı.
 - Yatay şerit (`components/FestivalRail.astro`): az sayıda ayrıntılı kart için; mobilde kart %85 genişlik ve parmakla kaydırma, `sm:` üstü 22rem ve ‹ › düğmeleri. Kendiliğinden kaymaz.
 - Takvim şeridi (`components/EventCalendar.tsx`): etkinlik listesinin hemen üstünde, bugünden son etkinliğe kadar tek sıra gün. Telefonda parmakla, masaüstünde fareyle sürükleyerek ya da ‹ › ile kayar; alt satıra sarmaz. Ay adına basınca o aya gider; etkinliği olmayan gün soluktur. Çerçeve ve dolgu yalnız seçili gündedir; bugün yalnız "Bugün" yazısıyla belli olur.
 - Sayfa genişliği `max-w-6xl`; içerik sola hizalı.
@@ -101,7 +101,7 @@ Bağlantı ve buton metninin sonuna `→` eklenmez; dış bağlantıda `↗` kal
 
 ### Gezinme
 - Mobil alt menü: Keşfet, Yemek, Etkinlik, Plan, Aktiviteler. Favoriler üst çubuktaki kalptedir.
-- Üst menü (`lg:` üstü): tüm bölümler açıkta, "Daha fazla" yok; sonda "Öneri ↗". Gizli cevherler üst menüde değil, Keşfet başlığının altında ve mobil menüdedir. Mobilde alt menüde olmayanlar "Menü" açılırında. Mobilde üst menü yerine **alt menü** (5 simgeli sekme, `safe-area` boşluklu).
+- Üst menü (`lg:` üstü): 5 ana bölüm (Yemek & Kahve, Etkinlik, Keşfet, Plan Yap, Rehber) + "Diğer" açılırı (Aktiviteler, Sinema, Rotalar, Gezilecek, Günübirlik, Gizli Cevherler) + "Öneri ↗". Mobilde gruplu "Menü" açılırı ve 5 sekmeli alt menü (`safe-area` boşluklu).
 - Uzun listelerde numaralı sayfalama (`components/Pagination.tsx`, sayfa başı 12, `?s=` URL'de).
 
 ## 4. Hareket ve erişilebilirlik

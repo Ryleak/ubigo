@@ -1,4 +1,4 @@
-import { normalizeTurkish, tokenizeQuery } from './search';
+import { expandTokenSynonyms, normalizeTurkish, tokenizeQuery } from './search';
 
 export interface GuideCard {
   slug: string;
@@ -18,9 +18,14 @@ const STOP_WORDS = new Set(
   ),
 );
 
-/** Çekim ekini yoklar: "meyhaneleri" sorgusu "meyhane" yazısını bulur. */
+/** Çekim ekini ve eş anlamlıları yoklar: "cafeler" -> "kafe", "worksop" -> "atölye". */
 function matchesToken(hay: string, token: string): boolean {
-  return hay.includes(token) || (token.length > 8 && hay.includes(token.slice(0, -4)));
+  if (hay.includes(token) || (token.length > 8 && hay.includes(token.slice(0, -4)))) return true;
+  const variants = expandTokenSynonyms(token);
+  for (let i = 1; i < variants.length; i += 1) {
+    if (hay.includes(variants[i] ?? '')) return true;
+  }
+  return false;
 }
 
 /** Tüm sözcükleri geçen rehberler; başlıkta geçen öne gelir. */

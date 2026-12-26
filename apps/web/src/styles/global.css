@@ -92,6 +92,10 @@ html {
   outline-offset: 2px;
 }
 
+.search-inner-input:focus-visible {
+  outline: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

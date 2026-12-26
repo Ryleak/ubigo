@@ -10,11 +10,11 @@ import {
   eventDays,
   eventTypeIds,
   filterAndSortEvents,
+  formatCardSessionTimesTr,
   formatEventCountdownTr,
   formatEventDateParts,
   formatEventUntilTr,
   formatPriceRange,
-  formatSessionTimesTr,
   getIstanbulDateKey,
   isEventNew,
   isNightEvent,
@@ -265,13 +265,15 @@ export default function EventsApp({
     neighborhood !== 'tumu' ||
     query.trim().length > 0;
 
+  const [showAllTypes, setShowAllTypes] = useState(false);
+
   return (
-    <div class="space-y-6">
+    <div class="space-y-4">
       {/* Arama + semt + konum */}
       <section aria-label="Etkinlik arama" class="flex flex-col gap-2 sm:flex-row">
         <div class="relative flex-1">
           <label for="etkinlik-ara" class="sr-only">
-            Etkinlik, sanatçı veya mekan ara
+            Etkinlik, atölye, sanatçı veya mekan ara
           </label>
           <svg
             aria-hidden="true"
@@ -289,7 +291,7 @@ export default function EventsApp({
             type="search"
             value={query}
             onInput={(e) => setQuery((e.target as HTMLInputElement).value)}
-            placeholder="Etkinlik, sanatçı ya da mekan ara"
+            placeholder="Etkinlik, workshop, sanatçı ya da mekan ara"
             class="h-12 w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] pr-3.5 pl-10 text-[var(--color-ink)] placeholder:text-[var(--color-muted)] focus:border-[var(--color-ink)] focus:outline-none"
           />
         </div>
@@ -323,15 +325,51 @@ export default function EventsApp({
           </button>
         </div>
       </section>
-      {gpsStatus && <p class="-mt-3 text-sm text-[var(--color-muted)]">{gpsStatus}</p>}
+      {gpsStatus && <p class="-mt-2 text-sm text-[var(--color-muted)]">{gpsStatus}</p>}
 
-      {/* Filtreler, hemen altında listenin takvimi */}
+      {/* Filtreler: önce ne zaman, sonra ne tür */}
       <section aria-label="Etkinlik filtreleri" class="space-y-3">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <FilterRail label="Hızlı tarih seçimi">
+            {(
+              [
+                { id: 'all', label: 'Tüm tarihler', aria: 'Tüm tarihler' },
+                { id: 'today', label: 'Bugün', aria: 'Bugün' },
+                { id: 'tonight', label: 'Bu akşam', aria: 'Bu akşam (18:00+)' },
+                { id: 'tomorrow', label: 'Yarın', aria: 'Yarın' },
+                { id: 'weekend', label: 'Hafta sonu', aria: 'Bu hafta sonu' },
+              ] as const
+            ).map((pill) => (
+              <FilterChip
+                key={pill.id}
+                active={timeWindow === pill.id}
+                ariaLabel={pill.aria}
+                onClick={() =>
+                  setTimeWindow(timeWindow === pill.id && pill.id !== 'all' ? 'all' : pill.id)
+                }
+              >
+                {pill.label}
+              </FilterChip>
+            ))}
+          </FilterRail>
+        </div>
+
+        <EventCalendar
+          days={calendarDays}
+          selected={selectedDays}
+          onSelect={(key) =>
+            setTimeWindow(selectedDays.size === 1 && selectedDays.has(key) ? 'all' : `day:${key}`)
+          }
+        />
+
         <FilterRail label="Etkinlik türü">
           <FilterChip active={pickedTypes.length === 0} onClick={() => setEventType('tumu')}>
             Tüm türler
           </FilterChip>
-          {typeCounts.map((t) => (
+          {(showAllTypes
+            ? typeCounts
+            : typeCounts.filter((t, i) => i < 6 || pickedTypes.includes(t.id))
+          ).map((t) => (
             <FilterChip
               key={t.id}
               active={pickedTypes.includes(t.id)}
@@ -341,6 +379,15 @@ export default function EventsApp({
               {t.label}
             </FilterChip>
           ))}
+          {!showAllTypes && typeCounts.length > 6 && (
+            <button
+              type="button"
+              onClick={() => setShowAllTypes(true)}
+              class="inline-flex h-10 shrink-0 items-center rounded-full border border-dashed border-[var(--color-border)] px-3.5 text-sm font-medium whitespace-nowrap text-[var(--color-muted)] hover:border-[var(--color-ink)] hover:text-[var(--color-ink)]"
+            >
+              +{typeCounts.length - 6} tür daha
+            </button>
+          )}
         </FilterRail>
 
         <FilterPanel
@@ -374,37 +421,6 @@ export default function EventsApp({
             </FilterChip>
           </div>
         </FilterPanel>
-
-        <FilterRail label="Hızlı tarih seçimi">
-          {(
-            [
-              { id: 'all', label: 'Tüm tarihler', aria: 'Tüm tarihler' },
-              { id: 'today', label: 'Bugün', aria: 'Bugün' },
-              { id: 'tonight', label: 'Bu akşam', aria: 'Bu akşam (18:00+)' },
-              { id: 'tomorrow', label: 'Yarın', aria: 'Yarın' },
-              { id: 'weekend', label: 'Hafta sonu', aria: 'Bu hafta sonu' },
-            ] as const
-          ).map((pill) => (
-            <FilterChip
-              key={pill.id}
-              active={timeWindow === pill.id}
-              ariaLabel={pill.aria}
-              onClick={() =>
-                setTimeWindow(timeWindow === pill.id && pill.id !== 'all' ? 'all' : pill.id)
-              }
-            >
-              {pill.label}
-            </FilterChip>
-          ))}
-        </FilterRail>
-
-        <EventCalendar
-          days={calendarDays}
-          selected={selectedDays}
-          onSelect={(key) =>
-            setTimeWindow(selectedDays.size === 1 && selectedDays.has(key) ? 'all' : `day:${key}`)
-          }
-        />
 
         <ResultBar
           count={results.length}
@@ -456,6 +472,7 @@ export default function EventsApp({
                 displayDayKey ? `${displayDayKey}T12:00:00+03:00` : ev.startsAt,
                 ev.allDay,
               );
+              const cardTimes = formatCardSessionTimesTr(ev.sessions);
               const primaryTicket = ev.tickets[0];
               const cardKey = `${ev.id}-${getIstanbulDateKey(ev.startsAt)}`;
               const calItem = {
@@ -482,14 +499,38 @@ export default function EventsApp({
                       <span class="mt-0.5 text-xs font-medium">{dp.month}</span>
                     </div>
                     <div class="min-w-0 flex-1">
-                      <p class="truncate text-sm text-[var(--color-muted)]">
-                        {ev.allDay
-                          ? formatEventUntilTr(ev.endsAt)
-                          : `${dp.weekday} ${formatSessionTimesTr(ev.sessions)}`}
-                        , {EVENT_TYPE_LABELS[ev.eventType]}
-                        {countdown ? (
-                          <span class="text-[var(--color-accent-ink)]"> · {countdown}</span>
-                        ) : null}
+                      <p
+                        class="flex items-center gap-1.5 text-sm text-[var(--color-muted)]"
+                        title={
+                          !ev.allDay && cardTimes.extraCount > 0
+                            ? `Seans saatleri: ${cardTimes.full}`
+                            : undefined
+                        }
+                      >
+                        {ev.allDay ? (
+                          <span class="shrink-0 font-medium text-[var(--color-ink)]">Gün boyu</span>
+                        ) : (
+                          <span class="shrink-0 font-semibold text-[var(--color-ink)] tabular-nums">
+                            {cardTimes.short}
+                            {cardTimes.extraCount > 0 && (
+                              <span class="font-medium text-[var(--color-accent-ink)]">
+                                {' '}
+                                +{cardTimes.extraCount}
+                              </span>
+                            )}
+                          </span>
+                        )}
+                        <span aria-hidden="true" class="shrink-0">
+                          ·
+                        </span>
+                        <span class="min-w-0 truncate">
+                          {ev.allDay
+                            ? `${formatEventUntilTr(ev.endsAt)}, ${EVENT_TYPE_LABELS[ev.eventType]}`
+                            : `${dp.weekday}, ${EVENT_TYPE_LABELS[ev.eventType]}`}
+                          {countdown ? (
+                            <span class="text-[var(--color-accent-ink)]"> · {countdown}</span>
+                          ) : null}
+                        </span>
                       </p>
                       <h3 class="mt-0.5 line-clamp-2 min-h-[3.375rem] text-lg leading-snug font-semibold text-[var(--color-ink)]">
                         <a

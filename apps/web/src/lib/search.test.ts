@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { normalizeTurkish, scoreSearchMatch, tokenizeQuery } from './search';
+import {
+  expandTokenSynonyms,
+  matchesQuery,
+  normalizeTurkish,
+  scoreSearchMatch,
+  tokenizeQuery,
+} from './search';
 
 describe('Turkish search normalization', () => {
   it('folds all Turkish diacritics and dotted/dotless I consistently', () => {
@@ -74,5 +80,41 @@ describe('Turkish search normalization', () => {
     expect(scoreSearchMatch(titleMatch, tokens)).toBeGreaterThan(
       scoreSearchMatch(summaryMatch, tokens),
     );
+  });
+
+  it('expands Turkish/English synonyms for cafe, workshop/worksop, and study queries', () => {
+    expect(expandTokenSynonyms('cafe')).toContain('kahve');
+    expect(expandTokenSynonyms('worksop')).toContain('atolye');
+    expect(expandTokenSynonyms('laptop')).toContain('calisma');
+
+    const studyCafe = {
+      name: 'Kakule Kahve',
+      subcategories: ['3. Dalga Kahve', 'Ders Çalışma'],
+      categoryLabel: 'Kahve & Çalışma',
+      neighborhoodLabel: 'Bahçelievler',
+      neighborhood: 'bahcelievler',
+      district: 'Çankaya',
+      summary: 'Sakin kahveci.',
+      tags: ['sessiz-calisma'],
+      tagLabels: ['Sessiz çalışma'],
+    };
+
+    expect(scoreSearchMatch(studyCafe, tokenizeQuery('cafe'))).toBeGreaterThan(0);
+    expect(scoreSearchMatch(studyCafe, tokenizeQuery('calisma cafe'))).toBeGreaterThan(0);
+    expect(scoreSearchMatch(studyCafe, tokenizeQuery('laptop'))).toBeGreaterThan(0);
+
+    const ceramicStudio = {
+      name: 'Ayrancı Seramik Atölyesi',
+      subcategories: ['Seramik Atölyesi'],
+      categoryLabel: 'Aktivite',
+      neighborhoodLabel: 'Ayrancı',
+      neighborhood: 'ayranci',
+      district: 'Çankaya',
+      summary: 'Hafta sonu çömlek ve seramik deneyimi.',
+      tags: [],
+    };
+    expect(scoreSearchMatch(ceramicStudio, tokenizeQuery('workshop'))).toBeGreaterThan(0);
+    expect(scoreSearchMatch(ceramicStudio, tokenizeQuery('worksop'))).toBeGreaterThan(0);
+    expect(matchesQuery('worksop', ['Çikolata Atölyesi', 'Atölye'])).toBe(true);
   });
 });

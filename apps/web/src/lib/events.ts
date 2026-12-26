@@ -1,5 +1,5 @@
 import { haversineKm, type Geo } from './geo';
-import { normalizeTurkish, tokenizeQuery } from './search';
+import { expandTokenSynonyms, normalizeTurkish, tokenizeQuery } from './search';
 import { matchesNeighborhood } from './semt';
 
 export type EventType =
@@ -494,9 +494,40 @@ export function eventDays(ev: EventItem, timeWindow: TimeWindowFilter, now: Date
 
 /** Günün seans saatleri: "15:00 ve 20:00". */
 export function formatSessionTimesTr(sessions: readonly EventSession[]): string {
-  const times = [...new Set(sessions.map((s) => getIstanbulTimeLabel(s.startsAt)))];
+  const times = [...new Set(sessions.map((s) => getIstanbulTimeLabel(s.startsAt)).filter(Boolean))];
   const last = times.pop() ?? '';
   return times.length > 0 ? `${times.join(', ')} ve ${last}` : last;
+}
+
+export interface CardSessionTimes {
+  /** Kartta her zaman görünür kalan kısa saat dizisi (en fazla 2 saat; kalanı extraCount). */
+  short: string;
+  /** İpucu/ekran okuyucu için o günkü tüm saatler. */
+  full: string;
+  /** Kısa gösterime sığmayan ek seans sayısı (3+ seanslı günlerde > 0). */
+  extraCount: number;
+}
+
+/**
+ * Kartta çoklu seans saatlerinin kesilmesini önler:
+ * 1 seans -> "20:00", 2 seans -> "14:00 · 16:00", 6 seans -> "12:00 · 14:00" + extraCount: 4.
+ */
+export function formatCardSessionTimesTr(sessions: readonly EventSession[]): CardSessionTimes {
+  const times = [...new Set(sessions.map((s) => getIstanbulTimeLabel(s.startsAt)).filter(Boolean))];
+  if (times.length === 0) return { short: '', full: '', extraCount: 0 };
+  if (times.length === 1) return { short: times[0] ?? '', full: times[0] ?? '', extraCount: 0 };
+  if (times.length === 2) {
+    return {
+      short: `${times[0]} · ${times[1]}`,
+      full: `${times[0]}, ${times[1]}`,
+      extraCount: 0,
+    };
+  }
+  return {
+    short: `${times[0]} · ${times[1]}`,
+    full: times.join(', '),
+    extraCount: times.length - 2,
+  };
 }
 
 /** Seçili zaman penceresinin takvimde işaretlenecek günleri. */
@@ -542,8 +573,10 @@ function allDayDisplayKey(
 }
 
 function sortMs(r: EventWithDistance): number {
+  // Gün boyu süren sergi/pazarlar aynı günün saatli etkinliklerinden sonra gelir;
+  // böylece "Bugün" görünümünde saatli etkinlikler her zaman en üstte listelenir.
   return r.displayDayKey
-    ? Date.parse(`${r.displayDayKey}T00:00:00+03:00`)
+    ? Date.parse(`${r.displayDayKey}T23:59:59+03:00`)
     : Date.parse(r.event.startsAt);
 }
 
@@ -566,7 +599,9 @@ export function filterAndSortEvents(
       const hay = normalizeTurkish(
         `${ev.name} ${ev.summary ?? ''} ${ev.venue.name} ${ev.venue.district} ${EVENT_TYPE_LABELS[ev.eventType]} ${ev.tags.join(' ')}`,
       );
-      if (!tokens.every((t) => hay.includes(t))) continue;
+      if (!tokens.every((t) => expandTokenSynonyms(t).some((variant) => hay.includes(variant)))) {
+        continue;
+      }
     }
 
     const distanceKm = userGeo && ev.venue.geo ? haversineKm(userGeo, ev.venue.geo) : undefined;

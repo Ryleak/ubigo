@@ -12,6 +12,11 @@ import { usePlaceCatalog } from '../lib/use-place-catalog';
 import { BADGE_LABELS, CATEGORY_LABELS, MOOD_LABELS, formatPriceLevel } from '../lib/labels';
 import { readFavorites, toggleFavorite } from '../lib/favorites';
 import { formatDistance, type Geo } from '../lib/geo';
+import {
+  loadGlobalSearchIndex,
+  searchGlobalIndex,
+  type GlobalSearchEntry,
+} from '../lib/global-search';
 import { resultToMapItem } from '../lib/map-items';
 import { clampPage, parsePageParam, totalPages } from '../lib/pagination';
 import { joinNeighborhoods, matchesNeighborhood, neighborhoodSlugs } from '../lib/semt';
@@ -43,6 +48,8 @@ export interface ExploreAppProps {
 const PAGE_SIZE = 12;
 /** Gece hayatı seçilince kategori sırasının altında görünen süzgeçler. */
 const NIGHT_TAGS = ['fix-menu', 'canli-muzik', 'dans'] as const;
+/** Kahve seçilince kategori sırasının altında görünen süzgeçler. */
+const COFFEE_TAGS = ['sessiz-calisma', 'bahce-teras', 'tek-basina'] as const;
 
 export default function ExploreApp({
   places: featuredPlaces,
@@ -108,6 +115,7 @@ export default function ExploreApp({
   const [favorites, setFavorites] = useState<string[]>([]);
   const [pickedSlug, setPickedSlug] = useState<string | null>(null);
   const [page, setPage] = useState(1);
+  const [globalIndex, setGlobalIndex] = useState<GlobalSearchEntry[] | null>(null);
 
   const spotlightRef = useRef<HTMLElement | null>(null);
   const listTopRef = useRef<HTMLDivElement | null>(null);
@@ -176,6 +184,33 @@ export default function ExploreApp({
 
   // Yeni katalog parçaları gelince arama indeksini boşta önceden kur.
   useEffect(() => warmPlaceSearchIndex(places), [places]);
+
+  // Kullanıcı arama yaparken etkinlik/atölye ve rehber eşleşmelerini de gösterebilmek için
+  // hafif çapraz arama dizinini tembel yükle.
+  useEffect(() => {
+    if (!hydrated || filters.query.trim().length < 2 || globalIndex !== null) return;
+    let cancelled = false;
+    void loadGlobalSearchIndex(base, city).then((items) => {
+      if (!cancelled) setGlobalIndex(items);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [hydrated, filters.query, globalIndex, base, city]);
+
+  const crossSectionHints = useMemo(() => {
+    const q = filters.query.trim();
+    if (!globalIndex || q.length < 2) return null;
+    const groups = searchGlobalIndex(globalIndex, q, { limitPerGroup: 2 });
+    const eventsGroup = groups.find((g) => g.kind === 'e');
+    const guidesGroup = groups.find((g) => g.kind === 'g');
+    if (!eventsGroup && !guidesGroup) return null;
+    return {
+      query: q,
+      eventsCount: eventsGroup?.total ?? 0,
+      topGuide: guidesGroup?.items[0] ?? null,
+    };
+  }, [globalIndex, filters.query]);
 
   const results = useMemo(
     () => filterAndSortPlaces(places, filters, refLocation, now),
@@ -405,7 +440,7 @@ export default function ExploreApp({
                 const value = (e.currentTarget as HTMLInputElement).value.slice(0, 80);
                 updateFilters((prev) => ({ ...prev, query: value }));
               }}
-              placeholder="Mekan, lezzet veya özellik ara"
+              placeholder="Kafe, çalışma, workshop, lezzet ya da semt ara"
               class="h-12 w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] pr-3.5 pl-10 text-base text-[var(--color-ink)] placeholder:text-[var(--color-muted)] focus:border-[var(--color-ink)] focus:outline-none"
             />
           </div>
@@ -483,6 +518,32 @@ export default function ExploreApp({
             </FilterChip>
           ))}
         </FilterRail>
+        {filters.category === 'kahve' && (
+          <div class="mt-2">
+            <FilterRail label="Kahve ve çalışma türü">
+              {COFFEE_TAGS.map((tag) => (
+                <FilterChip
+                  key={tag}
+                  active={filters.tags.includes(tag)}
+                  onClick={() => handleToggleMoodTag(tag)}
+                >
+                  {MOOD_LABELS[tag] ?? tag}
+                </FilterChip>
+              ))}
+              <FilterChip
+                active={filters.subcategory === 'Kitap Kafe'}
+                onClick={() =>
+                  updateFilters((p) => ({
+                    ...p,
+                    subcategory: p.subcategory === 'Kitap Kafe' ? '' : 'Kitap Kafe',
+                  }))
+                }
+              >
+                Kitap Kafe
+              </FilterChip>
+            </FilterRail>
+          </div>
+        )}
         {filters.category === 'gece-hayati' && (
           <div class="mt-2">
             <FilterRail label="Gece hayatı türü">
@@ -663,6 +724,32 @@ export default function ExploreApp({
             </button>
           </div>
         </section>
+      )}
+
+      {/* Çapraz arama yönlendirmesi: etkinlik/workshop ya da rehber eşleşmesi varsa */}
+      {crossSectionHints && (
+        <aside
+          aria-label="İlgili etkinlik ve rehberler"
+          class="flex flex-wrap items-center gap-2 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface-alt)] px-4 py-3 text-sm"
+        >
+          <span class="text-[var(--color-muted)]">Diğer bölümlerde:</span>
+          {crossSectionHints.eventsCount > 0 && (
+            <a
+              href={`${base}/${city}/etkinlik/?q=${encodeURIComponent(crossSectionHints.query)}`}
+              class="inline-flex min-h-9 items-center rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-3 text-sm font-medium text-[var(--color-accent-ink)] hover:border-[var(--color-ink)]"
+            >
+              Etkinlik &amp; Atölyelerde {crossSectionHints.eventsCount} sonuç
+            </a>
+          )}
+          {crossSectionHints.topGuide && (
+            <a
+              href={crossSectionHints.topGuide.href}
+              class="inline-flex min-h-9 items-center rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] px-3 text-sm font-medium text-[var(--color-ink)] hover:border-[var(--color-ink)]"
+            >
+              Rehber: {crossSectionHints.topGuide.title}
+            </a>
+          )}
+        </aside>
       )}
 
       {/* Liste ya da harita */}

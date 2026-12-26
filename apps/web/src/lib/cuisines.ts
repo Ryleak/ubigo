@@ -91,7 +91,7 @@ export const kindsFor = (kind: FoodKind): readonly Cuisine[] =>
   kind === 'kahve' ? COFFEE_KINDS : CUISINES;
 
 type KindFields = Pick<ExplorePlace, 'subcategories'> &
-  Partial<Pick<ExplorePlace, 'category' | 'tags'>>;
+  Partial<Pick<ExplorePlace, 'category' | 'tags' | 'workFriendly'>>;
 const cache = new WeakMap<object, readonly string[]>();
 
 export function cuisinesOf(place: KindFields): readonly string[] {
@@ -102,7 +102,8 @@ export function cuisinesOf(place: KindFields): readonly string[] {
       .filter(
         (c) =>
           subs.some((s) => c.match.test(s)) ||
-          (c.tag !== undefined && place.tags?.includes(c.tag) === true),
+          (c.tag !== undefined && place.tags?.includes(c.tag) === true) ||
+          (c.id === 'calisma' && place.workFriendly === true),
       )
       .map((c) => c.id);
     cache.set(place, ids);

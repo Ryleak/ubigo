@@ -329,11 +329,11 @@ export const GUIDES: GuideDef[] = [
 export const POPULAR_GUIDES = GUIDES.filter((g) => g.popular);
 /** Ana sayfada öne çıkanlar; sıra görünüm sırasıdır. */
 const FEATURED_SLUGS = [
-  'gece-hayati',
-  'fix-menu-fiyatlari',
   'bu-hafta-sonu-ankara-etkinlikleri',
+  'ders-calisma-kafeleri',
   'date-mekanlari',
-  'canli-muzik-mekanlari',
+  'ankara-sergi-ve-atolyeler',
+  'gece-hayati',
   'kahvalti-mekanlari',
 ];
 export const FEATURED_GUIDES = FEATURED_SLUGS.flatMap((s) => GUIDES.filter((g) => g.slug === s));

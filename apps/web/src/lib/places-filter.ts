@@ -110,19 +110,26 @@ export function resolveReferenceLocation(
 // Arama alanları yer başına bir kez kurulur; `scoreSearchMatch` normalize indeksi aynı nesne
 // üzerinden önbellekler (her tuş vuruşunda binlerce kayıt yeniden normalize edilmez).
 const searchableCache = new WeakMap<ExplorePlace, SearchableFields>();
-function searchableFor(place: ExplorePlace): SearchableFields {
+export function searchableForPlace(place: ExplorePlace): SearchableFields {
   let item = searchableCache.get(place);
   if (!item) {
+    const extraParts = [
+      place.why ?? '',
+      place.dishes ? place.dishes.join(' ') : '',
+      place.workFriendly ? 'calisma ders laptop wifi sessiz' : '',
+    ].filter(Boolean);
     item = {
       name: place.name,
       subcategories: place.subcategories,
+      categoryLabel: CATEGORY_LABELS[place.category] ?? place.category,
       neighborhoodLabel: place.neighborhoodLabel,
       neighborhood: place.neighborhood,
       district: place.district,
-      summary: place.dishes ? `${place.summary} ${place.dishes.join(' ')}` : place.summary,
+      summary: place.summary,
       tags: place.tags,
       tagLabels: place.tags.map((t) => MOOD_LABELS[t] ?? t),
       address: place.address,
+      ...(extraParts.length > 0 ? { extra: extraParts.join(' ') } : {}),
     };
     searchableCache.set(place, item);
   }
@@ -181,7 +188,7 @@ export function filterAndSortPlaces(
     }
 
     // Ucuz eleme önce: arama eşleşmesi mesafe ve açık-saat hesabından önce yapılır.
-    const searchScore = tokens.length > 0 ? scoreSearchMatch(searchableFor(place), tokens) : 1;
+    const searchScore = tokens.length > 0 ? scoreSearchMatch(searchableForPlace(place), tokens) : 1;
     if (tokens.length > 0 && searchScore === 0) continue;
 
     const distanceKm = haversineKm(refLocation.geo, place.geo);
@@ -369,7 +376,7 @@ export function warmPlaceSearchIndex(places: readonly ExplorePlace[], chunk = 40
     const end = Math.min(places.length, i + chunk);
     for (; i < end; i += 1) {
       const place = places[i];
-      if (place) scoreSearchMatch(searchableFor(place), ['\u0000']);
+      if (place) scoreSearchMatch(searchableForPlace(place), ['\u0000']);
     }
     if (i < places.length) schedule(step);
   };

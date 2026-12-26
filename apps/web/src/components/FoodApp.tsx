@@ -54,7 +54,7 @@ const TEXT = {
     allOf: 'yemek yerlerine',
   },
   kahve: {
-    placeholder: 'Kahveci ya da kafe ara',
+    placeholder: 'Kahveci, kafe ya da çalışma yeri ara',
     types: 'Kahve türü',
     noun: 'kahveci ve kafe',
     nounPlural: 'kahveciler ve kafeler',
@@ -93,6 +93,7 @@ export default function FoodApp({
   const [bounds, setBounds] = useState<MapBounds | null>(null);
 
   const [favorites, setFavorites] = useState<string[]>([]);
+  const [showAllCuisines, setShowAllCuisines] = useState(false);
   const [hydrated, setHydrated] = useState(false);
   const [now, setNow] = useState<Date>(() => new Date('2026-12-08T12:00:00+03:00'));
 
@@ -332,6 +333,7 @@ export default function FoodApp({
     setKind(next);
     setCuisines([]);
     setMichelin(false);
+    setShowAllCuisines(false);
   }
 
   function toggleCuisine(id: string) {
@@ -361,48 +363,37 @@ export default function FoodApp({
         : 'text-[var(--color-muted)] hover:text-[var(--color-ink)]'
     }`;
 
+  const availableCuisines = kindsFor(kind).filter(
+    (c) => cuisineCounts.has(c.id) || cuisines.includes(c.id),
+  );
+  const visibleCuisines = showAllCuisines
+    ? availableCuisines
+    : availableCuisines.filter((c, i) => i < 5 || cuisines.includes(c.id));
+  const hiddenCuisineCount = availableCuisines.length - visibleCuisines.length;
+
   return (
-    <div class="space-y-5">
-      <div
-        role="group"
-        aria-label="Yemek mi kahve mi"
-        class="inline-flex h-12 w-full rounded-full border border-[var(--color-border)] p-0.5 sm:w-auto"
-      >
-        {KINDS.map((k) => (
-          <button
-            key={k.id}
-            type="button"
-            aria-pressed={kind === k.id}
-            onClick={() => switchKind(k.id)}
-            class={`${segment(kind === k.id)} flex-1 sm:min-w-32`}
+    <div class="space-y-4">
+      {/* Yemek/Kahve sekmesi + arama + semt + yakınımdakiler tek blokta */}
+      <section aria-label="Yemek yeri arama" class="space-y-2.5">
+        <div class="flex flex-col gap-2 lg:flex-row lg:items-center">
+          <div
+            role="group"
+            aria-label="Yemek mi kahve mi"
+            class="inline-flex h-12 w-full shrink-0 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-1 lg:w-auto"
           >
-            {k.label}
-          </button>
-        ))}
-      </div>
-
-      <nav aria-labelledby="en-iyiler-baslik">
-        <h2 id="en-iyiler-baslik" class="text-base font-semibold">
-          Ankara’nın en iyileri
-        </h2>
-        <ul class="rail rail-fade -mx-4 gap-x-5 gap-y-0 px-4 sm:mx-0 sm:px-0">
-          {rankings
-            .filter((l) => l.kind === kind)
-            .map((l) => (
-              <li key={l.slug} class="shrink-0">
-                <a
-                  href={`${base}/${city}/rehber/${l.slug}/`}
-                  class="inline-flex min-h-11 items-center text-sm font-medium whitespace-nowrap text-[var(--color-accent-ink)] underline-offset-4 hover:underline"
-                >
-                  {l.label}
-                </a>
-              </li>
+            {KINDS.map((k) => (
+              <button
+                key={k.id}
+                type="button"
+                aria-pressed={kind === k.id}
+                onClick={() => switchKind(k.id)}
+                class={`${segment(kind === k.id)} flex-1 rounded-lg lg:min-w-24`}
+              >
+                {k.label}
+              </button>
             ))}
-        </ul>
-      </nav>
+          </div>
 
-      <section aria-label="Yemek yeri arama" class="space-y-2">
-        <div class="flex flex-col gap-2 lg:flex-row">
           <div class="relative flex-1" role="search">
             <label for="yemek-ara" class="sr-only">
               {kind === 'kahve' ? 'Kahveci ara' : 'Yemek ya da yer adı ara'}
@@ -427,6 +418,7 @@ export default function FoodApp({
               class="h-12 w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] pr-3.5 pl-10 text-base text-[var(--color-ink)] placeholder:text-[var(--color-muted)] focus:border-[var(--color-ink)] focus:outline-none"
             />
           </div>
+
           <div class="flex gap-2">
             <NeighborhoodMultiSelect
               id="yemek-semt"
@@ -437,7 +429,7 @@ export default function FoodApp({
                 setNeighborhood(value);
               }}
               counts={neighborhoodCounts}
-              class="min-w-0 flex-1 lg:w-56 lg:flex-none"
+              class="min-w-0 flex-1 lg:w-52 lg:flex-none"
             />
             <button
               type="button"
@@ -456,26 +448,60 @@ export default function FoodApp({
         )}
       </section>
 
-      <section aria-label="Yemek filtreleri" class="space-y-3">
+      {/* En iyi listeleri: hem mobilde hem masaüstünde tek satır, kalabalık yaratmaz */}
+      <nav
+        aria-labelledby="en-iyiler-baslik"
+        class="flex items-center gap-3 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
+        <h2
+          id="en-iyiler-baslik"
+          class="shrink-0 text-xs font-semibold whitespace-nowrap text-[var(--color-muted)]"
+        >
+          Ankara’nın en iyileri:
+        </h2>
+        <ul class="flex shrink-0 items-center gap-x-4">
+          {rankings
+            .filter((l) => l.kind === kind)
+            .map((l) => (
+              <li key={l.slug} class="shrink-0">
+                <a
+                  href={`${base}/${city}/rehber/${l.slug}/`}
+                  class="inline-flex min-h-10 items-center text-sm font-medium whitespace-nowrap text-[var(--color-accent-ink)] underline-offset-4 hover:underline"
+                >
+                  {l.label}
+                </a>
+              </li>
+            ))}
+        </ul>
+      </nav>
+
+      <section aria-label="Yemek filtreleri" class="space-y-2.5">
         <FilterRail label={text.types}>
           <FilterChip active={cuisines.length === 0} onClick={() => setCuisines([])}>
             Hepsi
           </FilterChip>
-          {kindsFor(kind)
-            .filter((c) => cuisineCounts.has(c.id) || cuisines.includes(c.id))
-            .map((c) => (
-              <FilterChip
-                key={c.id}
-                active={cuisines.includes(c.id)}
-                count={cuisineCounts.get(c.id) ?? 0}
-                onClick={() => toggleCuisine(c.id)}
-              >
-                {c.label}
-              </FilterChip>
-            ))}
+          {visibleCuisines.map((c) => (
+            <FilterChip
+              key={c.id}
+              active={cuisines.includes(c.id)}
+              count={cuisineCounts.get(c.id) ?? 0}
+              onClick={() => toggleCuisine(c.id)}
+            >
+              {c.label}
+            </FilterChip>
+          ))}
+          {hiddenCuisineCount > 0 && (
+            <button
+              type="button"
+              onClick={() => setShowAllCuisines(true)}
+              class="inline-flex h-10 shrink-0 items-center rounded-full border border-dashed border-[var(--color-border)] px-3.5 text-sm font-medium whitespace-nowrap text-[var(--color-muted)] hover:border-[var(--color-ink)] hover:text-[var(--color-ink)]"
+            >
+              +{hiddenCuisineCount} tür daha
+            </button>
+          )}
         </FilterRail>
 
-        <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
           <FilterRail label="Hızlı seçimler">
             <FilterChip active={openNow} onClick={() => setOpenNow((v) => !v)}>
               Şimdi açık
@@ -516,11 +542,11 @@ export default function FoodApp({
             <ViewToggle view={view} onChange={setView} />
           </div>
         </div>
-        <p class="text-sm text-[var(--color-muted)] lg:text-right">
-          {showAll
-            ? `Kayıtlı bütün ${text.nounPlural}. Elle seçtiklerimiz için Önerilenler’e geç.`
-            : 'Elle seçtiğimiz, adı ve adresi bir kaynaktan doğrulanmış yerler.'}
-        </p>
+        {!showAll && (
+          <p class="text-sm text-[var(--color-muted)] lg:text-right">
+            Elle seçtiğimiz, adı ve adresi bir kaynaktan doğrulanmış yerler.
+          </p>
+        )}
       </section>
 
       {view === 'harita' && (

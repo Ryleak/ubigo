@@ -18,7 +18,12 @@ import {
   type PlaceFeatures,
   type PlaceItem,
 } from '../../../lib/data';
-import { formatEventDateParts, formatPriceRange } from '../../../lib/events';
+import {
+  formatCardSessionTimesTr,
+  formatEventDateParts,
+  formatPriceRange,
+  getIstanbulDateKey,
+} from '../../../lib/events';
 import { freshHighlights } from '../../../lib/highlights';
 import { liveEvents, sessionCutoffMs } from '../../../lib/live';
 import {
@@ -91,6 +96,14 @@ const highlights = freshHighlights(place.highlights);
 const venueEvents = liveEvents(getEventsForVenue(place.id), new Date());
 const venueEventRows: VenueEventRow[] = venueEvents.map((ev) => {
   const d = formatEventDateParts(ev.startsAt, ev.allDay);
+  const firstDayKey = getIstanbulDateKey(ev.startsAt);
+  const sameDaySessions = ev.sessions.filter((s) => getIstanbulDateKey(s.startsAt) === firstDayKey);
+  const dayTimes = formatCardSessionTimesTr(sameDaySessions);
+  const timeText = ev.allDay
+    ? 'Gün boyu'
+    : dayTimes.extraCount > 0
+      ? `${dayTimes.short} (+${dayTimes.extraCount})`
+      : dayTimes.short || d.time || 'Gün boyu';
   const last = ev.sessions[ev.sessions.length - 1];
   const ticketUrl = ev.tickets[0]?.url;
   return {
@@ -99,7 +112,7 @@ const venueEventRows: VenueEventRow[] = venueEvents.map((ev) => {
     href: `${base}/ankara/etkinlik/${ev.slug}/`,
     day: String(d.day),
     month: d.month,
-    meta: `${d.weekday} ${d.time || 'Gün boyu'}, ${formatPriceRange(ev)}`,
+    meta: `${d.weekday} ${timeText}, ${formatPriceRange(ev)}`,
     ...(ev.allDay
       ? {}
       : { cutoffMs: sessionCutoffMs(last?.startsAt ?? ev.startsAt, last?.endsAt) }),

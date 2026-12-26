@@ -5,6 +5,7 @@ import {
   buildDayStrip,
   calendarDayCount,
   filterAndSortEvents,
+  formatCardSessionTimesTr,
   formatEventDateRangeTr,
   formatEventUntilTr,
   formatPriceRange,
@@ -266,5 +267,89 @@ describe('çoklu tür seçimi', () => {
     expect(toggleEventType('tumu', 'parti')).toBe('parti');
     expect(toggleEventType('parti', 'konser')).toBe('parti,konser');
     expect(toggleEventType('parti', 'parti')).toBe('tumu');
+  });
+});
+
+describe('çoklu seans saat gösterimi ve gün boyu sıralaması', () => {
+  it('aynı gün saatli etkinlikleri gün boyu süren sergilerden önce sıralar', () => {
+    const now = new Date('2026-12-26T10:00:00+03:00');
+    const sergi = makeEvent('sergi-1', '2026-12-01T00:00:00+03:00', {
+      eventType: 'sergi',
+      allDay: true,
+      endsAt: '2026-12-31T23:59:00+03:00',
+      sessions: [{ startsAt: '2026-12-01T00:00:00+03:00', endsAt: '2026-12-31T23:59:00+03:00' }],
+    });
+    const workshop = makeEvent('atolye-1', '2026-12-26T14:00:00+03:00', {
+      name: 'Seramik Atölyesi',
+      eventType: 'atolye',
+      sessions: [
+        { startsAt: '2026-12-26T12:00:00+03:00' },
+        { startsAt: '2026-12-26T14:00:00+03:00' },
+        { startsAt: '2026-12-26T16:00:00+03:00' },
+        { startsAt: '2026-12-26T18:00:00+03:00' },
+      ],
+    });
+    const list = filterAndSortEvents(
+      [sergi, workshop],
+      {
+        timeWindow: 'today',
+        eventType: 'tumu',
+        freeOnly: false,
+        newlyAnnouncedOnly: false,
+        neighborhood: 'tumu',
+        query: '',
+        sort: 'date',
+      },
+      null,
+      now,
+    );
+    expect(list.map((r) => r.event.id)).toEqual(['atolye-1', 'sergi-1']);
+
+    // "worksop" araması Atölye etkinliğini eşleştirir
+    const ws = filterAndSortEvents(
+      [sergi, workshop],
+      {
+        timeWindow: 'today',
+        eventType: 'tumu',
+        freeOnly: false,
+        newlyAnnouncedOnly: false,
+        neighborhood: 'tumu',
+        query: 'worksop',
+        sort: 'date',
+      },
+      null,
+      now,
+    );
+    expect(ws.map((r) => r.event.id)).toEqual(['atolye-1']);
+  });
+
+  it('formatCardSessionTimesTr çoklu seansları kesilmeden özetler', () => {
+    expect(formatCardSessionTimesTr([{ startsAt: '2026-12-26T20:00:00+03:00' }])).toEqual({
+      short: '20:00',
+      full: '20:00',
+      extraCount: 0,
+    });
+    expect(
+      formatCardSessionTimesTr([
+        { startsAt: '2026-12-26T14:00:00+03:00' },
+        { startsAt: '2026-12-26T16:00:00+03:00' },
+      ]),
+    ).toEqual({
+      short: '14:00 · 16:00',
+      full: '14:00, 16:00',
+      extraCount: 0,
+    });
+    expect(
+      formatCardSessionTimesTr([
+        { startsAt: '2026-12-26T12:00:00+03:00' },
+        { startsAt: '2026-12-26T14:00:00+03:00' },
+        { startsAt: '2026-12-26T16:00:00+03:00' },
+        { startsAt: '2026-12-26T18:00:00+03:00' },
+      ]),
+    ).toEqual({
+      short: '12:00 · 14:00',
+      full: '12:00, 14:00, 16:00, 18:00',
+      extraCount: 2,
+    });
   });
 });
