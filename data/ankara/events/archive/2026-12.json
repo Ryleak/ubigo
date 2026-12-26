@@ -1,5 +1,55 @@
 [
   {
+    "id": "visnelik-christmas-market-odtu-md-visnelik-e92ccb",
+    "city": "ankara",
+    "name": "Vişnelik Christmas Market",
+    "slug": "visnelik-christmas-market-odtu-md-visnelik-e92ccb",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-16487",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/visnelik-christmas-market",
+        "fetchedAt": "2026-12-26T05:20:13.486Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T09:06:46.642Z",
+    "status": "past",
+    "tags": [
+      "ekonomik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "festival",
+    "startsAt": "2026-12-26T06:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T06:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T05:20:13.486Z"
+      }
+    ],
+    "venue": {
+      "name": "ODTÜ MD Vişnelik",
+      "district": "Çankaya",
+      "neighborhood": "odtu",
+      "geo": {
+        "lat": 39.891,
+        "lng": 32.779
+      }
+    },
+    "isFree": true,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/visnelik-christmas-market",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "popstop-if-performance-hall-tunus-9db22a",
     "city": "ankara",
     "name": "PopStop",
@@ -928,7 +978,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T09:06:46.642Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -4155,7 +4205,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T09:06:46.642Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -4612,7 +4662,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T09:06:46.642Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5645,7 +5695,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T09:06:46.642Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -5768,7 +5818,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T09:06:46.642Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -5832,7 +5882,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T09:06:46.642Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -5886,7 +5936,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T09:06:46.642Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -7231,7 +7281,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T09:06:46.642Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -8687,7 +8737,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T09:06:46.642Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -8747,7 +8797,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T09:06:46.642Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -9620,7 +9670,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-26T09:06:46.642Z",
     "status": "past",
     "tags": [
       "gece-acik",
