@@ -56,6 +56,63 @@
     ]
   },
   {
+    "id": "christmas-market-terrace-pixel-ankara-0cf384",
+    "city": "ankara",
+    "name": "CHRISTMAS MARKET @terrace",
+    "slug": "christmas-market-terrace-pixel-ankara-0cf384",
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "christmas-market-terrace-12-25-26--4273a5ba",
+        "url": "https://bugece.co/tr/event/christmas-market-terrace-12-25-26--4273a5ba",
+        "fetchedAt": "2026-12-25T22:12:40.266Z"
+      }
+    ],
+    "firstSeen": "2026-12-18T20:49:47.292Z",
+    "lastSeen": "2026-12-25T22:12:40.266Z",
+    "updatedAt": "2026-12-26T05:20:13.486Z",
+    "status": "past",
+    "tags": [],
+    "verified": false,
+    "kind": "event",
+    "eventType": "festival",
+    "startsAt": "2026-12-25T20:00:00.000Z",
+    "endsAt": "2026-12-26T02:00:00.000Z",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T20:00:00.000Z",
+        "endsAt": "2026-12-26T02:00:00.000Z",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://bugece.co/tr/event/christmas-market-terrace-12-25-26--4273a5ba"
+        ],
+        "lastSeen": "2026-12-25T22:12:40.266Z"
+      }
+    ],
+    "venue": {
+      "name": "Pixel Ankara",
+      "placeId": "pixel-ankara-teras-club",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9061408,
+        "lng": 32.8570323
+      }
+    },
+    "isFree": false,
+    "priceMin": 400,
+    "priceMax": 400,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/christmas-market-terrace-12-25-26--4273a5ba",
+        "priceMin": 400,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "christmas-party-avalon-avalon-ankara-95bb4a",
     "city": "ankara",
     "name": "CHRISTMAS PARTY @AVALON",
@@ -871,7 +928,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "updatedAt": "2026-12-26T05:20:13.486Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -889,8 +946,7 @@
         "startsAt": "2026-12-25T20:00:00+03:00",
         "endsAt": "2026-12-25T22:00:00+03:00",
         "hall": "Ana Salon",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -4099,7 +4155,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "updatedAt": "2026-12-26T05:20:13.486Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -4556,7 +4612,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "updatedAt": "2026-12-26T05:20:13.486Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5589,7 +5645,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "updatedAt": "2026-12-26T05:20:13.486Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -5712,7 +5768,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "updatedAt": "2026-12-26T05:20:13.486Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -5776,7 +5832,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "updatedAt": "2026-12-26T05:20:13.486Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -5830,7 +5886,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "updatedAt": "2026-12-26T05:20:13.486Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -7175,7 +7231,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "updatedAt": "2026-12-26T05:20:13.486Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -8631,7 +8687,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "updatedAt": "2026-12-26T05:20:13.486Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -8691,7 +8747,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "updatedAt": "2026-12-26T05:20:13.486Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -9564,7 +9620,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-25T22:12:40.266Z",
+    "updatedAt": "2026-12-26T05:20:13.486Z",
     "status": "past",
     "tags": [
       "gece-acik",
