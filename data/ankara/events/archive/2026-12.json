@@ -1,5 +1,176 @@
 [
   {
+    "id": "kugu-golu-muzikali-cermodern-81a130",
+    "city": "ankara",
+    "name": "Kuğu Gölü Müzikali",
+    "slug": "kugu-golu-muzikali-cermodern-81a130",
+    "sources": [
+      {
+        "source": "cermodern",
+        "externalId": "cermodern-kugu-golu-muzikali",
+        "url": "https://www.cermodern.org/kugu-golu-muzikali",
+        "fetchedAt": "2026-12-26T09:06:46.642Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2026-12-26T14:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T14:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.cermodern.org/kugu-golu-muzikali"
+        ],
+        "lastSeen": "2026-12-26T09:06:46.642Z"
+      }
+    ],
+    "venue": {
+      "name": "CerModern",
+      "placeId": "cermodern-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9329,
+        "lng": 32.8492
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CerModern",
+        "url": "https://www.cermodern.org/kugu-golu-muzikali",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yasam-dongusu-kucuk-tiyatro-88b072",
+    "city": "ankara",
+    "name": "YAŞAM DÖNGÜSÜ",
+    "slug": "yasam-dongusu-kucuk-tiyatro-88b072",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-0b07284d",
+        "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
+        "fetchedAt": "2026-12-26T09:06:46.642Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Her şey başka bir yerden bir ışıltıya dönmek için başlıyor ve yine her şey aynı sebeple bitiyor. Yaşam Döngüsü, erken çocukluk dönemine yönelik, zamanın dairesel hareketlerle geçişini anlatan görsel ve duyusal bir gösteridir. Bu hayati ritmi anlamak, çocukları",
+    "startsAt": "2026-12-26T13:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T13:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu"
+        ],
+        "lastSeen": "2026-12-26T09:06:46.642Z"
+      }
+    ],
+    "venue": {
+      "name": "KÜÇÜK TİYATRO",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9399,
+        "lng": 32.8548
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "moda-uzerine-yeniden-dusunmek-elif-ece-simer-unite-ortak-mekan-08abb8",
+    "city": "ankara",
+    "name": "Moda Üzerine Yeniden Düşünmek — Elif Ece Simer",
+    "slug": "moda-uzerine-yeniden-dusunmek-elif-ece-simer-unite-ortak-mekan-08abb8",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-moda-uzerine-yeniden-dusunmek-elif-ece-simer",
+        "url": "https://uniteankara.com/etkinlik/moda-uzerine-yeniden-dusunmek-elif-ece-simer/",
+        "fetchedAt": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-26T12:45:00+03:00",
+    "endsAt": "2026-12-26T14:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T12:45:00+03:00",
+        "endsAt": "2026-12-26T14:30:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-21T06:22:05.141Z"
+      },
+      {
+        "startsAt": "2026-12-26T14:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/moda-uzerine-yeniden-dusunmek-elif-ece-simer/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "visnelik-christmas-market-odtu-md-visnelik-e92ccb",
     "city": "ankara",
     "name": "Vişnelik Christmas Market",
@@ -978,7 +1149,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -4205,7 +4376,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -4662,7 +4833,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5695,7 +5866,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -5818,7 +5989,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -5882,7 +6053,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -5936,7 +6107,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -7281,7 +7452,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -8737,7 +8908,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -8797,7 +8968,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -9670,7 +9841,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T09:06:46.642Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
     "status": "past",
     "tags": [
       "gece-acik",

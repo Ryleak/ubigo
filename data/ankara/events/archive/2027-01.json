@@ -1,5 +1,116 @@
 [
   {
+    "id": "samida-hane-cso-ada-ankara-bda771",
+    "city": "ankara",
+    "name": "Samida - “Hane”",
+    "slug": "samida-hane-cso-ada-ankara-bda771",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16125-2027-01-30",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16110/16125/samida-hane",
+        "fetchedAt": "2026-12-22T06:18:31.109Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-22T06:18:31.109Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
+    "status": "stale",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2027-01-30T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-30T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16110/16125/samida-hane"
+        ],
+        "lastSeen": "2026-12-22T06:18:31.109Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16110/16125/samida-hane",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ezginin-gunlugu-cso-ada-ankara-2cbb44",
+    "city": "ankara",
+    "name": "Ezginin Günlüğü",
+    "slug": "ezginin-gunlugu-cso-ada-ankara-2cbb44",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16148-2027-01-24",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16133/16148/ezginin-gunlugu",
+        "fetchedAt": "2026-12-22T06:18:31.109Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-22T06:18:31.109Z",
+    "updatedAt": "2026-12-26T11:20:19.871Z",
+    "status": "stale",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2027-01-24T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-24T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16133/16148/ezginin-gunlugu"
+        ],
+        "lastSeen": "2026-12-22T06:18:31.109Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16133/16148/ezginin-gunlugu",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "adel-seni-secti-sinasi-sahnesi-1b0bf4",
     "city": "ankara",
     "name": "ADEL SENİ SEÇTİ",
