@@ -1,5 +1,190 @@
 [
   {
+    "id": "killoki-anarky-tour-2-soldout-performance-hall-ankara-827434",
+    "city": "ankara",
+    "name": "KILLOKI ANARKY TOUR 2",
+    "slug": "killoki-anarky-tour-2-soldout-performance-hall-ankara-827434",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26044",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/killoki-anarky-tour-2",
+        "fetchedAt": "2026-12-24T05:20:13.152Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T05:20:13.152Z",
+    "lastSeen": "2026-12-24T05:20:13.152Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-27T19:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-27T19:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T05:20:13.152Z"
+      }
+    ],
+    "venue": {
+      "name": "SoldOut Performance Hall Ankara",
+      "placeId": "soldout-performance-hall-ankara",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9066,
+        "lng": 32.8591
+      }
+    },
+    "isFree": false,
+    "priceMin": 650,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/killoki-anarky-tour-2",
+        "priceMin": 650,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kiz-kiza-erken-yilbasi-if-performance-hall-tunus-acf03e",
+    "city": "ankara",
+    "name": "Kız Kıza: Erken Yılbaşı",
+    "slug": "kiz-kiza-erken-yilbasi-if-performance-hall-tunus-acf03e",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4261",
+        "url": "https://www.ifperformance.com/etkinlik/1616/kiz-kiza-erken-yilbasi/4261",
+        "fetchedAt": "2026-12-27T17:20:19.561Z"
+      },
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26333",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/kiz-kiza-erken-yilbasi",
+        "fetchedAt": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "status": "past",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-27T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-27T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T17:20:12.636Z"
+      },
+      {
+        "startsAt": "2026-12-27T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1616/kiz-kiza-erken-yilbasi/4261"
+        ],
+        "lastSeen": "2026-12-27T17:20:19.561Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "priceMin": 350,
+    "priceMax": 350,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1616/kiz-kiza-erken-yilbasi/4261",
+        "soldOut": false
+      },
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/kiz-kiza-erken-yilbasi",
+        "priceMin": 350,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "haysev-yeni-yil-partisi-if-performance-tepe-prime-9ed447",
+    "city": "ankara",
+    "name": "Haysev Yeni Yıl Partisi",
+    "slug": "haysev-yeni-yil-partisi-if-performance-tepe-prime-9ed447",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4291",
+        "url": "https://www.ifperformance.com/etkinlik/1627/haysev-yeni-yil-partisi/4291",
+        "fetchedAt": "2026-12-27T17:20:19.561Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "status": "past",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-27T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-27T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1627/haysev-yeni-yil-partisi/4291"
+        ],
+        "lastSeen": "2026-12-27T17:20:19.561Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Tepe Prime",
+      "placeId": "if-performance-hall-tepe-prime",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9086,
+        "lng": 32.7552
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1627/haysev-yeni-yil-partisi/4291",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "siyahli-kadin-bir-hayalet-oyunu-buyuk-tiyatro-599fae",
     "city": "ankara",
     "name": "SİYAHLI KADIN (BİR HAYALET OYUNU)",
@@ -1009,7 +1194,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3654,7 +3839,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -6881,7 +7066,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -7338,7 +7523,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -8371,7 +8556,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -8494,7 +8679,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -8558,7 +8743,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -8612,7 +8797,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -8986,6 +9171,230 @@
       {
         "provider": "ABB Kültür Sanat",
         "url": "https://kultursanat.ankara.bel.tr/event/alaturka-bir-gece",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kuzey-masali-kis-festivali-2026",
+    "city": "ankara",
+    "name": "Kuzey Masalı Kış Festivali",
+    "slug": "kuzey-masali-kis-festivali-2026",
+    "sources": [
+      {
+        "source": "kuzeymasaliankara",
+        "externalId": "bilet",
+        "url": "https://kuzeymasaliankara.com/bilet",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-09T12:00:00Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "status": "past",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Congresium’da on gün süren kış festivali: buz pateni pisti, ahşap evlerden kış çarşısı, çocuk alanları ve sahne gösterileri.",
+    "startsAt": "2026-12-18T11:00:00+03:00",
+    "endsAt": "2026-12-27T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T11:00:00+03:00",
+        "endsAt": "2026-12-18T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-19T11:00:00+03:00",
+        "endsAt": "2026-12-19T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-20T11:00:00+03:00",
+        "endsAt": "2026-12-20T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-21T11:00:00+03:00",
+        "endsAt": "2026-12-21T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-22T11:00:00+03:00",
+        "endsAt": "2026-12-22T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-23T11:00:00+03:00",
+        "endsAt": "2026-12-23T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-24T11:00:00+03:00",
+        "endsAt": "2026-12-24T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-25T11:00:00+03:00",
+        "endsAt": "2026-12-25T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-26T11:00:00+03:00",
+        "endsAt": "2026-12-26T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-27T11:00:00+03:00",
+        "endsAt": "2026-12-27T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "ATO Congresium",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9095,
+        "lng": 32.7865
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Kuzey Masalı",
+        "url": "https://kuzeymasaliankara.com/bilet",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ankara-kis-festivali-2026",
+    "city": "ankara",
+    "name": "Ankara Kış Festivali",
+    "slug": "ankara-kis-festivali-2026",
+    "sources": [
+      {
+        "source": "ankarakisfestivali",
+        "externalId": "ankara-kis-festivali-2026",
+        "url": "https://ankarakisfestivali.com/",
+        "fetchedAt": "2026-12-27T19:10:52.103Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "status": "past",
+    "tags": [
+      "aile-dostu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Bilkent Center’da on gün kış festivali; her akşam 20.00’de konser var (Hey Douglas, Ozan Doğulu, Kadebostany ve diğerleri). 5 yaş ve altı ücretsiz.",
+    "startsAt": "2026-12-18T11:00:00+03:00",
+    "endsAt": "2026-12-27T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T11:00:00+03:00",
+        "endsAt": "2026-12-18T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-19T11:00:00+03:00",
+        "endsAt": "2026-12-19T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-20T11:00:00+03:00",
+        "endsAt": "2026-12-20T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-21T11:00:00+03:00",
+        "endsAt": "2026-12-21T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-22T11:00:00+03:00",
+        "endsAt": "2026-12-22T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-23T11:00:00+03:00",
+        "endsAt": "2026-12-23T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-24T11:00:00+03:00",
+        "endsAt": "2026-12-24T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-25T11:00:00+03:00",
+        "endsAt": "2026-12-25T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-26T11:00:00+03:00",
+        "endsAt": "2026-12-26T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-27T11:00:00+03:00",
+        "endsAt": "2026-12-27T22:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "Bilkent Center",
+      "district": "Çankaya",
+      "neighborhood": "bilkent",
+      "geo": {
+        "lat": 39.883997,
+        "lng": 32.758533
+      }
+    },
+    "isFree": false,
+    "priceMin": 750,
+    "priceMax": 750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Ankara Kış Festivali",
+        "url": "https://bilet.ankarakisfestivali.com/",
+        "soldOut": false
+      },
+      {
+        "provider": "Ankara Kış Festivali",
+        "url": "https://ankarakisfestivali.com/",
         "soldOut": false
       }
     ]
@@ -9957,7 +10366,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -11413,7 +11822,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -11473,7 +11882,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -12346,7 +12755,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "updatedAt": "2026-12-27T19:10:52.103Z",
     "status": "past",
     "tags": [
       "gece-acik",
