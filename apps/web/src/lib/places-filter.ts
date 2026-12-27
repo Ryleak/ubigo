@@ -2,7 +2,12 @@ import type { ExplorePlace, NeighborhoodItem } from './data';
 import { BADGE_LABELS, CATEGORY_LABELS, MOOD_LABELS, isPlaceNew } from './labels';
 import { ANKARA_CENTER, haversineKm, type Geo } from './geo';
 import { isPlaceOpenNow, type OpenStatus } from './opening-hours';
-import { normalizeTurkish, scoreSearchMatch, tokenizeQuery, type SearchableFields } from './search';
+import {
+  normalizeTurkish,
+  parseNaturalQuery,
+  scoreSearchMatch,
+  type SearchableFields,
+} from './search';
 import { matchesNeighborhood, neighborhoodSlugs, parseNeighborhoodParam } from './semt';
 
 export type SortMode = 'akilli' | 'mesafe' | 'yeni';
@@ -153,7 +158,7 @@ export function filterAndSortPlaces(
   refLocation: ReferenceLocation,
   now: Date = new Date(),
 ): FilteredPlaceResult[] {
-  const tokens = tokenizeQuery(filters.query);
+  const { tokens } = parseNaturalQuery(filters.query);
   const results: FilteredPlaceResult[] = [];
 
   for (const place of places) {

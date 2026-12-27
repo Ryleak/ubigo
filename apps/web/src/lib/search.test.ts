@@ -3,6 +3,7 @@ import {
   expandTokenSynonyms,
   matchesQuery,
   normalizeTurkish,
+  parseNaturalQuery,
   scoreSearchMatch,
   tokenizeQuery,
 } from './search';
@@ -116,5 +117,14 @@ describe('Turkish search normalization', () => {
     expect(scoreSearchMatch(ceramicStudio, tokenizeQuery('workshop'))).toBeGreaterThan(0);
     expect(scoreSearchMatch(ceramicStudio, tokenizeQuery('worksop'))).toBeGreaterThan(0);
     expect(matchesQuery('worksop', ['Çikolata Atölyesi', 'Atölye'])).toBe(true);
+
+    // Doğal zamanlı ve yazım hatalı sorgular ("yarın brunc istiyorum", "cofee", "konsre")
+    const parsed = parseNaturalQuery('yarın brunc istiyorum');
+    expect(parsed.timeIntent).toBe('tomorrow');
+    expect(parsed.tokens).toEqual(['brunc']);
+    expect(expandTokenSynonyms('brunc')).toContain('kahvalti');
+    expect(expandTokenSynonyms('cofee')).toContain('kahve');
+    expect(expandTokenSynonyms('konsre')).toContain('konser');
+    expect(matchesQuery('yarın brunc istiyorum', ['Serpme Kahvaltı', 'Bahçelievler'])).toBe(true);
   });
 });

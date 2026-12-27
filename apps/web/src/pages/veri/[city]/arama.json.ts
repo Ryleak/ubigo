@@ -1,6 +1,6 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { getCityBundle, getEnabledCities } from '../../../lib/data';
-import { EVENT_TYPE_LABELS, formatEventDateParts } from '../../../lib/events';
+import { EVENT_TYPE_LABELS, formatEventDateParts, getIstanbulDateKey } from '../../../lib/events';
 import type { RawSearchTuple } from '../../../lib/global-search';
 import { GUIDES, toGuideCard } from '../../../lib/guides';
 import { CATEGORY_LABELS, MOOD_LABELS } from '../../../lib/labels';
@@ -44,7 +44,13 @@ export const GET: APIRoute = ({ params }) => {
       .filter(Boolean)
       .join(' ')
       .slice(0, 220);
-    rows.push(['e', ev.slug, ev.name, meta, kw, ev.venue.neighborhood ?? '']);
+    const activeDays = ev.allDay
+      ? ['*']
+      : [...new Set(ev.sessions.map((s) => getIstanbulDateKey(s.startsAt)).filter(Boolean))].slice(
+          0,
+          14,
+        );
+    rows.push(['e', ev.slug, ev.name, meta, kw, ev.venue.neighborhood ?? '', activeDays]);
   }
 
   // 3. Kürasyon / öne çıkan mekanlar (kafeler, çalışma mekanları, restoranlar, aktiviteler…)

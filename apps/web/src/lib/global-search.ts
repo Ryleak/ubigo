@@ -1,10 +1,16 @@
-import { expandTokenSynonyms, normalizeTurkish, tokenizeQuery } from './search';
+import { timeWindowDateKeys } from './events';
+import {
+  expandTokenSynonyms,
+  normalizeTurkish,
+  parseNaturalQuery,
+  type NaturalTimeIntent,
+} from './search';
 
 /**
  * Tek arama dizini kaydı (sıkıştırılmış dizi biçimi: /veri/<şehir>/arama.json).
  * Türler:
  * - g: Rehber      ['g', slug, title, meta, keywords]
- * - e: Etkinlik    ['e', slug, title, meta, keywords, neighborhood]
+ * - e: Etkinlik    ['e', slug, title, meta, keywords, neighborhood, days?]
  * - p: Mekan/Kafe  ['p', slug, title, meta, keywords, neighborhood]
  * - m: Sinema      ['m', slug, title, meta, keywords]
  * - r: Rota        ['r', slug, title, meta, keywords]
@@ -18,6 +24,7 @@ export type RawSearchTuple = [
   meta: string,
   keywords: string,
   neighborhood?: string,
+  days?: string[],
 ];
 
 export interface GlobalSearchEntry {
@@ -27,6 +34,7 @@ export interface GlobalSearchEntry {
   meta: string;
   href: string;
   neighborhood?: string;
+  days?: string[];
   /** Önceden normalize edilmiş arama alanları. */
   normTitle: string;
   normAll: string;
@@ -40,6 +48,7 @@ export interface GlobalSearchGroup {
 }
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const DAY_RE = /^(?:\*|\d{4}-\d{2}-\d{2})$/;
 const VALID_KINDS = new Set<GlobalSearchKind>(['g', 'e', 'p', 'm', 'r']);
 
 export const GLOBAL_GROUP_LABELS: Record<GlobalSearchKind, string> = {
@@ -83,6 +92,9 @@ export function decodeGlobalSearchIndex(
     const meta = typeof row[3] === 'string' ? row[3].slice(0, 140) : '';
     const keywords = typeof row[4] === 'string' ? row[4].slice(0, 260) : '';
     const neighborhood = typeof row[5] === 'string' ? row[5].slice(0, 80) : undefined;
+    const days = Array.isArray(row[6])
+      ? row[6].filter((d): d is string => typeof d === 'string' && DAY_RE.test(d)).slice(0, 14)
+      : undefined;
     if (!VALID_KINDS.has(kind) || !SLUG_RE.test(slug) || !title) continue;
     const normTitle = normalizeTurkish(title);
     const normAll = normalizeTurkish(`${title} ${meta} ${keywords}`);
@@ -93,6 +105,7 @@ export function decodeGlobalSearchIndex(
       meta,
       href: entryHref(base, city, kind, slug),
       ...(neighborhood ? { neighborhood } : {}),
+      ...(days && days.length > 0 ? { days } : {}),
       normTitle,
       normAll,
     });
@@ -124,25 +137,49 @@ function scoreEntry(entry: GlobalSearchEntry, tokens: readonly string[]): number
   return total;
 }
 
+function matchesTimeDays(
+  entry: GlobalSearchEntry,
+  timeIntent: NaturalTimeIntent | null,
+  wantedDays: ReadonlySet<string>,
+): boolean {
+  if (!timeIntent || entry.kind !== 'e' || !entry.days || entry.days.length === 0) return true;
+  if (entry.days.includes('*')) return timeIntent !== 'tonight';
+  return entry.days.some((d) => wantedDays.has(d));
+}
+
 /**
  * Tek sorguyu tüm türler (rehber, etkinlik/atölye, mekan/kafe, sinema, rota) içinde arar.
- * Semt seçiliyse mekan ve etkinliklerde o semti öne alır / süzer.
+ * "yarın brunc", "bu akşam konser" gibi doğal zamanlı sorguları da anlar.
  */
 export function searchGlobalIndex(
   entries: readonly GlobalSearchEntry[],
   query: string,
-  options: { neighborhood?: string; limitPerGroup?: number } = {},
+  options: { neighborhood?: string; limitPerGroup?: number; now?: Date } = {},
 ): GlobalSearchGroup[] {
-  const tokens = tokenizeQuery(query);
-  if (tokens.length === 0) return [];
+  const { tokens, timeIntent } = parseNaturalQuery(query);
+  if (tokens.length === 0 && !timeIntent) return [];
   const limitPerGroup = options.limitPerGroup ?? 4;
   const nb = options.neighborhood && options.neighborhood !== 'tumu' ? options.neighborhood : '';
+  const wantedDays = timeIntent
+    ? timeWindowDateKeys(timeIntent, options.now ?? new Date())
+    : new Set<string>();
 
   const buckets = new Map<GlobalSearchKind, Array<{ entry: GlobalSearchEntry; score: number }>>();
   for (const entry of entries) {
     if (nb && (entry.kind === 'p' || entry.kind === 'e') && entry.neighborhood !== nb) {
       continue;
     }
+    if (!matchesTimeDays(entry, timeIntent, wantedDays)) continue;
+
+    // Yalnız zaman sözcüğü yazıldıysa ("yarın", "bugün") o günün etkinliklerini göster
+    if (tokens.length === 0) {
+      if (entry.kind !== 'e') continue;
+      const list = buckets.get('e') ?? [];
+      list.push({ entry, score: 1 });
+      buckets.set('e', list);
+      continue;
+    }
+
     const score = scoreEntry(entry, tokens);
     if (score === 0) continue;
     const list = buckets.get(entry.kind) ?? [];

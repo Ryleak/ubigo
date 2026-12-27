@@ -1,4 +1,4 @@
-import { expandTokenSynonyms, normalizeTurkish, tokenizeQuery } from './search';
+import { expandTokenSynonyms, normalizeTurkish, parseNaturalQuery } from './search';
 
 export interface GuideCard {
   slug: string;
@@ -30,7 +30,8 @@ function matchesToken(hay: string, token: string): boolean {
 
 /** Tüm sözcükleri geçen rehberler; başlıkta geçen öne gelir. */
 export function searchGuides(guides: readonly GuideCard[], query: string): GuideCard[] {
-  const tokens = tokenizeQuery(query).filter((t) => !STOP_WORDS.has(t));
+  const { tokens: parsed } = parseNaturalQuery(query);
+  const tokens = parsed.filter((t) => !STOP_WORDS.has(t));
   if (tokens.length === 0) return [...guides];
   return guides
     .map((guide) => {

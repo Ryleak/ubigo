@@ -74,7 +74,7 @@ interface NormalizedIndex {
 
 /**
  * Türkçe/İngilizce eş anlamlı ve sık yazım hatası grupları.
- * "cafe" -> "kafe"/"kahve", "worksop"/"workshop" -> "atölye", "çalışma"/"laptop" -> "ders"/"sessiz".
+ * "cafe" -> "kafe"/"kahve", "worksop"/"workshop" -> "atölye", "brunc"/"brunch" -> "kahvaltı".
  */
 const SYNONYM_GROUPS: readonly (readonly string[])[] = [
   ['cafe', 'kafe', 'coffee', 'kahve', 'kahveci', 'roastery', 'espresso'],
@@ -93,7 +93,7 @@ const SYNONYM_GROUPS: readonly (readonly string[])[] = [
   ['bar', 'pub', 'bira', 'kokteyl', 'cocktail'],
   ['meyhane', 'fasil', 'meze', 'raki'],
   ['yemek', 'restoran', 'restaurant', 'lokanta'],
-  ['kahvalti', 'brunch', 'serpme'],
+  ['kahvalti', 'brunch', 'brunc', 'serpme', 'kahvaltilik', 'yumurta'],
   ['tatli', 'pastane', 'pasta', 'dessert', 'cheesecake', 'baklava'],
   ['sinema', 'film', 'movie', 'vizyon'],
   ['tiyatro', 'oyun', 'sahne', 'temsil'],
@@ -107,6 +107,9 @@ const SYNONYM_GROUPS: readonly (readonly string[])[] = [
   ['kutu', 'board', 'frp'],
   ['gece', 'kulup', 'club', 'parti', 'dans'],
   ['kitap', 'kitapci', 'sahaf'],
+  ['burger', 'hamburger'],
+  ['pizza', 'italyan', 'makarna'],
+  ['kebap', 'ocakbasi', 'ciger', 'doner', 'iskender'],
 ];
 
 const SYNONYM_MAP = new Map<string, readonly string[]>();
@@ -115,10 +118,52 @@ for (const group of SYNONYM_GROUPS) {
     SYNONYM_MAP.set(word, group);
   }
 }
+const SYNONYM_KEYS = [...SYNONYM_MAP.keys()];
 
 const TR_SUFFIX_RE = /(?:leri|lari|ler|lar|ci|cu|si|su|yi|yu|de|da|te|ta|li|lu)$/;
 
-/** Sorgu kelimesini eş anlamlıları ve Türkçe gövdesiyle genişletir; ilk öğe daima orijinal kelimedir. */
+/** En fazla 1 harf farkı (ekleme, silme, değiştirme veya komşu yer değiştirme) var mı? */
+function isWithinOneEdit(a: string, b: string): boolean {
+  const la = a.length;
+  const lb = b.length;
+  if (Math.abs(la - lb) > 1) return false;
+  if (a === b) return true;
+  if (la === lb) {
+    let diff = 0;
+    for (let i = 0; i < la; i += 1) {
+      if (a[i] !== b[i]) {
+        if (i + 1 < la && a[i] === b[i + 1] && a[i + 1] === b[i]) {
+          i += 1;
+          diff += 1;
+        } else {
+          diff += 1;
+        }
+        if (diff > 1) return false;
+      }
+    }
+    return diff === 1;
+  }
+  const [shorter, longer] = la < lb ? [a, b] : [b, a];
+  let i = 0;
+  let j = 0;
+  let skipped = false;
+  while (i < shorter.length && j < longer.length) {
+    if (shorter[i] === longer[j]) {
+      i += 1;
+      j += 1;
+    } else if (skipped) {
+      return false;
+    } else {
+      skipped = true;
+      j += 1;
+    }
+  }
+  return true;
+}
+
+const fuzzySynonymCache = new Map<string, readonly string[]>();
+
+/** Sorgu kelimesini eş anlamlıları, Türkçe gövdesi ve 1-harf yazım düzeltmesiyle genişletir. */
 export function expandTokenSynonyms(token: string): readonly string[] {
   const exact = SYNONYM_MAP.get(token);
   if (exact) {
@@ -134,7 +179,119 @@ export function expandTokenSynonyms(token: string): readonly string[] {
       return [token, stem];
     }
   }
+  // 5+ harfli sözcüklerde tek harf yazım hatasını (brunc, cofee, konsre, worksop...) yakala
+  if (token.length >= 5) {
+    const cached = fuzzySynonymCache.get(token);
+    if (cached) return cached;
+    for (const key of SYNONYM_KEYS) {
+      if (key.length >= 5 && isWithinOneEdit(token, key)) {
+        const group = SYNONYM_MAP.get(key) ?? [key];
+        const expanded = [token, key, ...group.filter((w) => w !== token && w !== key)];
+        fuzzySynonymCache.set(token, expanded);
+        return expanded;
+      }
+    }
+    fuzzySynonymCache.set(token, [token]);
+  }
   return [token];
+}
+
+export type NaturalTimeIntent = 'today' | 'tonight' | 'tomorrow' | 'weekend';
+
+export const NATURAL_TIME_LABELS: Record<NaturalTimeIntent, string> = {
+  today: 'Bugün',
+  tonight: 'Bu akşam',
+  tomorrow: 'Yarın',
+  weekend: 'Hafta sonu',
+};
+
+const INTENT_FILLER_WORDS = new Set([
+  'istiyorum',
+  'ariyorum',
+  'nerede',
+  'nereye',
+  'gideyim',
+  'gidelim',
+  'yapalim',
+  'yapsak',
+  'var',
+  'mi',
+  'mu',
+  'icin',
+  'ankarada',
+  'ankara',
+  'guzel',
+  'iyi',
+  'en',
+  'bir',
+  'yer',
+  'yerler',
+  'yerleri',
+  'mekan',
+  'mekanlar',
+  'mekanlari',
+]);
+
+export interface ParsedNaturalQuery {
+  /** Temizlenmiş anlamlı arama kelimeleri. */
+  tokens: string[];
+  /** "yarın", "bugün", "bu akşam", "hafta sonu" gibi algılanan zaman niyeti. */
+  timeIntent: NaturalTimeIntent | null;
+  /** Temizlenmiş arama metni (URL'e aktarmak için). */
+  cleanQuery: string;
+}
+
+/**
+ * Doğal Türkçe sorguları ("yarın brunc istiyorum", "bu akşam konser", "hafta sonu workshop")
+ * zaman niyeti + çekirdek arama kelimelerine ayırır.
+ */
+export function parseNaturalQuery(query: string): ParsedNaturalQuery {
+  const rawTokens = tokenizeQuery(query);
+  if (rawTokens.length === 0) return { tokens: [], timeIntent: null, cleanQuery: '' };
+
+  let timeIntent: NaturalTimeIntent | null = null;
+  const remaining: string[] = [];
+
+  for (let i = 0; i < rawTokens.length; i += 1) {
+    const t = rawTokens[i] ?? '';
+    const next = rawTokens[i + 1] ?? '';
+
+    if (t === 'bu' && next === 'aksam') {
+      timeIntent = 'tonight';
+      i += 1;
+      continue;
+    }
+    if (t === 'hafta' && (next === 'sonu' || next === 'sonunda')) {
+      timeIntent = 'weekend';
+      i += 1;
+      continue;
+    }
+    if (t === 'yarin' || t === 'yarinki') {
+      timeIntent = 'tomorrow';
+      continue;
+    }
+    if (t === 'bugun' || t === 'bugunku') {
+      if (!timeIntent) timeIntent = 'today';
+      continue;
+    }
+    if (t === 'haftasonu' || t === 'cumartesi' || t === 'pazar') {
+      if (!timeIntent) timeIntent = 'weekend';
+      continue;
+    }
+    if (t === 'aksam' || t === 'aksami') {
+      if (!timeIntent) timeIntent = 'tonight';
+      continue;
+    }
+    remaining.push(t);
+  }
+
+  const meaningful = remaining.filter((t) => !INTENT_FILLER_WORDS.has(t));
+  const tokens = meaningful.length > 0 ? meaningful : remaining;
+  return {
+    tokens,
+    timeIntent,
+    cleanQuery: tokens.join(' '),
+  };
 }
 
 const indexCache = new WeakMap<SearchableFields, NormalizedIndex>();
@@ -209,7 +366,7 @@ export function scoreSearchMatch(item: SearchableFields, tokens: string[]): numb
  * (Türkçe harf ve büyük/küçük harf duyarsız). Boş sorgu her kaydı geçirir.
  */
 export function matchesQuery(query: string, fields: readonly (string | undefined)[]): boolean {
-  const tokens = tokenizeQuery(query);
+  const { tokens } = parseNaturalQuery(query);
   if (tokens.length === 0) return true;
   const hay = normalizeTurkish(fields.filter(Boolean).join(' '));
   return tokens.every((t) => expandTokenSynonyms(t).some((variant) => hay.includes(variant)));

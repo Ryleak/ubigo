@@ -17,7 +17,7 @@ import { BADGE_LABELS, CATEGORY_LABELS, formatPriceLevel } from '../lib/labels';
 import { placeToMapItem } from '../lib/map-items';
 import { formatFixMenuFrom } from '../lib/offers';
 import { searchableForPlace } from '../lib/places-filter';
-import { scoreSearchMatch, tokenizeQuery } from '../lib/search';
+import { parseNaturalQuery, scoreSearchMatch } from '../lib/search';
 import { matchesNeighborhood, parseNeighborhoodParam } from '../lib/semt';
 
 export interface FilterGroupOption {
@@ -180,7 +180,7 @@ export default function PlaceGridFilterApp({
   }, [filterBy, validOptionKeys, neighborhoods]);
 
   const filtered = useMemo(() => {
-    const tokens = tokenizeQuery(query);
+    const { tokens } = parseNaturalQuery(query);
     const searchScore = new Map<ExplorePlace, number>();
     return [...places]
       .filter((place) => {

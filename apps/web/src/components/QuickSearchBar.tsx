@@ -5,6 +5,7 @@ import {
   searchGlobalIndex,
   type GlobalSearchEntry,
 } from '../lib/global-search';
+import { NATURAL_TIME_LABELS, parseNaturalQuery } from '../lib/search';
 
 export interface QuickSearchBarProps {
   neighborhoods: readonly NeighborhoodItem[];
@@ -52,6 +53,7 @@ export default function QuickSearchBar({
   }, [open]);
 
   const cleaned = query.replace(/[<>]/g, '').trim().slice(0, 80);
+  const parsed = useMemo(() => parseNaturalQuery(cleaned), [cleaned]);
 
   const groups = useMemo(() => {
     if (!entries || cleaned.length < 2) return [];
@@ -63,7 +65,8 @@ export default function QuickSearchBar({
 
   function exploreHref(): string {
     const params = new URLSearchParams();
-    if (cleaned) params.set('q', cleaned);
+    const targetQ = parsed.cleanQuery || cleaned;
+    if (targetQ) params.set('q', targetQ);
     if (neighborhood !== 'tumu') params.set('semt', neighborhood);
     const qs = params.toString();
     return qs ? `${base}/${city}/kesfet/?${qs}` : `${base}/${city}/kesfet/`;
@@ -71,7 +74,8 @@ export default function QuickSearchBar({
 
   function eventsHref(): string {
     const params = new URLSearchParams();
-    if (cleaned) params.set('q', cleaned);
+    if (parsed.cleanQuery) params.set('q', parsed.cleanQuery);
+    if (parsed.timeIntent) params.set('zaman', parsed.timeIntent);
     if (neighborhood !== 'tumu') params.set('semt', neighborhood);
     const qs = params.toString();
     return qs ? `${base}/${city}/etkinlik/?${qs}` : `${base}/${city}/etkinlik/`;
@@ -183,6 +187,19 @@ export default function QuickSearchBar({
             </div>
           ) : (
             <div class="space-y-3">
+              {parsed.timeIntent && (
+                <div class="flex items-center justify-between gap-2 rounded-xl bg-[var(--color-surface-alt)] px-3 py-2 text-xs">
+                  <span class="font-medium text-[var(--color-ink)]">
+                    {NATURAL_TIME_LABELS[parsed.timeIntent]} için sonuçlar
+                  </span>
+                  <a
+                    href={`${base}/${city}/plan/`}
+                    class="font-semibold text-[var(--color-accent-ink)] hover:underline"
+                  >
+                    {NATURAL_TIME_LABELS[parsed.timeIntent]} planı yap
+                  </a>
+                </div>
+              )}
               {groups.map((group) => (
                 <div key={group.kind}>
                   <div class="flex items-center justify-between px-3 pt-1 pb-1">

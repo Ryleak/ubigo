@@ -1,5 +1,5 @@
 import { haversineKm, type Geo } from './geo';
-import { expandTokenSynonyms, normalizeTurkish, tokenizeQuery } from './search';
+import { expandTokenSynonyms, normalizeTurkish, parseNaturalQuery } from './search';
 import { matchesNeighborhood } from './semt';
 
 export type EventType =
@@ -586,10 +586,13 @@ export function filterAndSortEvents(
   userGeo: Geo | null,
   now = new Date(),
 ): EventWithDistance[] {
-  const tokens = tokenizeQuery(filters.query);
+  const parsed = parseNaturalQuery(filters.query);
+  const tokens = parsed.tokens;
+  const effectiveWindow: TimeWindowFilter =
+    filters.timeWindow === 'all' && parsed.timeIntent ? parsed.timeIntent : filters.timeWindow;
 
   const matched: EventWithDistance[] = [];
-  for (const ev of events.flatMap((item) => eventDays(item, filters.timeWindow, now))) {
+  for (const ev of events.flatMap((item) => eventDays(item, effectiveWindow, now))) {
     if (!matchesEventType(filters.eventType, ev)) continue;
     if (filters.freeOnly && !ev.isFree) continue;
     if (filters.newlyAnnouncedOnly && !isEventNewlyAnnounced(ev, now)) continue;
@@ -605,7 +608,7 @@ export function filterAndSortEvents(
     }
 
     const distanceKm = userGeo && ev.venue.geo ? haversineKm(userGeo, ev.venue.geo) : undefined;
-    const displayDayKey = allDayDisplayKey(ev, filters.timeWindow, now);
+    const displayDayKey = allDayDisplayKey(ev, effectiveWindow, now);
     matched.push({
       event: ev,
       ...(distanceKm !== undefined ? { distanceKm } : {}),

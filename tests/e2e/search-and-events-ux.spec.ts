@@ -17,6 +17,11 @@ test('ana sayfa anlık birleşik arama: worksop ve calisma cafe sonuç getirir',
   await expect(panel).toContainText('Mekanlar & Kafeler');
   await expect(panel).toContainText(/çalışma|çalışılacak/i);
 
+  await input.fill('yarın brunc istiyorum');
+  await expect(panel).toContainText('Yarın için sonuçlar');
+  await expect(panel).toContainText('Mekanlar & Kafeler');
+  await expect(panel).toContainText(/kahvaltı|brunch/i);
+
   const axe = await new AxeBuilder({ page }).withTags(WCAG_TAGS).analyze();
   expect(axe.violations).toEqual([]);
 });
