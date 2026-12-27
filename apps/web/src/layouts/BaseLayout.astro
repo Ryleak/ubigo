@@ -379,8 +379,37 @@ const suggestFormUrl = getSuggestFormUrl();
       </nav>
       <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-xs text-[var(--color-muted)] sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <p>Ubigo · {cityName} · Reklamsız, üyeliksiz, çerezsiz.</p>
-        <div class="flex flex-wrap items-center gap-4">
-          <a href={`${base}/rss.xml`} class="hover:text-[var(--color-ink)]">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span class="font-medium text-[var(--color-ink)]">Muhammed AK</span>
+          <a
+            href="https://www.instagram.com/muhammmedak"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex min-h-8 items-center hover:text-[var(--color-ink)]"
+          >
+            Instagram ↗
+          </a>
+          <a
+            href="https://www.linkedin.com/in/muhammed-ak"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex min-h-8 items-center hover:text-[var(--color-ink)]"
+          >
+            LinkedIn ↗
+          </a>
+          <a
+            href="https://github.com/Ryleak"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex min-h-8 items-center hover:text-[var(--color-ink)]"
+          >
+            GitHub ↗
+          </a>
+          <span aria-hidden="true">·</span>
+          <a
+            href={`${base}/rss.xml`}
+            class="inline-flex min-h-8 items-center hover:text-[var(--color-ink)]"
+          >
             RSS
           </a>
         </div>

@@ -45,7 +45,7 @@ test('Öneri kanalı Google Form: sayfa içi bağlantılar forma gider, alt bilg
   await guards.initCspListener();
 
   await page.goto('/ankara/', { waitUntil: 'networkidle' });
-  await expect(page.locator('a[href*="github.com"]')).toHaveCount(0);
+  await expect(page.locator('a[href*="github.com/"][href*="/issues"]')).toHaveCount(0);
   await expect(page.locator('footer').getByRole('link', { name: /Öner|Bildir|Katkı/ })).toHaveCount(
     0,
   );
