@@ -1,5 +1,648 @@
 [
   {
+    "id": "siyahli-kadin-bir-hayalet-oyunu-buyuk-tiyatro-599fae",
+    "city": "ankara",
+    "name": "SİYAHLI KADIN (BİR HAYALET OYUNU)",
+    "slug": "siyahli-kadin-bir-hayalet-oyunu-buyuk-tiyatro-599fae",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-3c1f9660",
+        "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
+        "fetchedAt": "2026-12-22T04:17:10.475Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-cd384783",
+        "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
+        "fetchedAt": "2026-12-25T09:32:01.662Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-3664b1e7",
+        "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
+        "fetchedAt": "2026-12-27T06:36:40.910Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-27T06:36:40.910Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "“Etraf Noel kokuyordu. Eve girince heyecanlı bir sohbeti böldüğümü fark ettim. ‘Hortlak hikâyeleri anlatıyorduk. Noel için biçilmiş kaftan! Şimdi sıra sende.’ dedi biri… Evet anlatıyorlardı. En korkunç, en tüyler ürpertici hikâyeyi anlatmak için birbirleriyle",
+    "startsAt": "2026-12-27T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-22T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu"
+        ],
+        "lastSeen": "2026-12-22T04:17:10.475Z"
+      },
+      {
+        "startsAt": "2026-12-25T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu"
+        ],
+        "lastSeen": "2026-12-25T09:32:01.662Z"
+      },
+      {
+        "startsAt": "2026-12-27T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu"
+        ],
+        "lastSeen": "2026-12-27T06:36:40.910Z"
+      }
+    ],
+    "venue": {
+      "name": "BÜYÜK TİYATRO",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9369,
+        "lng": 32.8535
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "istiklal-akarsu-stand-up-fade-sahne-403840",
+    "city": "ankara",
+    "name": "İstiklal Akarsu Stand Up",
+    "slug": "istiklal-akarsu-stand-up-fade-sahne-403840",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-9662",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/istiklal-akarsu-stand-up-",
+        "fetchedAt": "2026-12-26T11:20:19.871Z"
+      }
+    ],
+    "firstSeen": "2026-12-25T11:20:14.481Z",
+    "lastSeen": "2026-12-26T11:20:19.871Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-27T16:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-27T16:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T11:20:19.871Z"
+      }
+    ],
+    "venue": {
+      "name": "Fade Sahne",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 440,
+    "priceMax": 440,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/istiklal-akarsu-stand-up-",
+        "priceMin": 440,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "boxes-ingilizce-cocuk-tiyatrosu-ankara-mesafe-sahne-bc7ceb",
+    "city": "ankara",
+    "name": "Boxes - İngilizce Çocuk Tiyatrosu",
+    "slug": "boxes-ingilizce-cocuk-tiyatrosu-ankara-mesafe-sahne-bc7ceb",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-13620",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/the-boxes-ingilizce-cocuk-tiyatrosu",
+        "fetchedAt": "2026-12-26T05:20:13.486Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T11:20:32.568Z",
+    "lastSeen": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "status": "past",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "cocuk",
+    "startsAt": "2026-12-27T13:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-27T13:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T05:20:13.486Z"
+      }
+    ],
+    "venue": {
+      "name": "Ankara Mesafe Sahne",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 400,
+    "priceMax": 400,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/the-boxes-ingilizce-cocuk-tiyatrosu",
+        "priceMin": 400,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "vision-board-2027-atolyesi-alti-ustu-bar-a0ec40",
+    "city": "ankara",
+    "name": "Vision Board 2027 Atölyesi",
+    "slug": "vision-board-2027-atolyesi-alti-ustu-bar-a0ec40",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26482",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/vision-board-2027-atolyesi",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-25T17:20:13.493Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-27T13:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T05:20:13.486Z"
+      },
+      {
+        "startsAt": "2026-12-27T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Altı Üstü Bar",
+      "placeId": "alti-ustu-bar-d3f80c",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.917293,
+        "lng": 32.85645
+      }
+    },
+    "isFree": false,
+    "priceMin": 550,
+    "priceMax": 550,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/vision-board-2027-atolyesi",
+        "priceMin": 550,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "linol-baski-atolyesi-unite-ortak-mekan-3efac1",
+    "city": "ankara",
+    "name": "Linol Baskı Atölyesi",
+    "slug": "linol-baski-atolyesi-unite-ortak-mekan-3efac1",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-linol-baski-atolyesi-aralik-2026",
+        "url": "https://uniteankara.com/etkinlik/linol-baski-atolyesi-aralik-2026/",
+        "fetchedAt": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-27T16:00:00+03:00",
+    "endsAt": "2026-12-27T18:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T16:00:00+03:00",
+        "endsAt": "2026-12-13T18:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-20T16:00:00+03:00",
+        "endsAt": "2026-12-20T18:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-27T16:00:00+03:00",
+        "endsAt": "2026-12-27T18:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 750,
+    "priceMax": 750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/linol-baski-atolyesi-aralik-2026/",
+        "priceMin": 750,
+        "priceMax": 750,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "rapunzel-cocuk-oyunu-elya-center-avm-actor-studio-sahnesi-a81a76",
+    "city": "ankara",
+    "name": "Rapunzel Çocuk Oyunu",
+    "slug": "rapunzel-cocuk-oyunu-elya-center-avm-actor-studio-sahnesi-a81a76",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-15580",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/rapunzel",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "status": "past",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "cocuk",
+    "startsAt": "2026-12-27T13:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-27T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "venue": {
+      "name": "Elya Center Avm - Actor Studio Sahnesi",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 400,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/rapunzel",
+        "priceMin": 400,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "inatci-profesor-ile-bilim-show-tatbikat-sahnesi-f721dc",
+    "city": "ankara",
+    "name": "İnatçı Profesör ile Bilim Show",
+    "slug": "inatci-profesor-ile-bilim-show-tatbikat-sahnesi-f721dc",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27074",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/inatci-profesor-ile-bilim-show",
+        "fetchedAt": "2026-12-26T05:20:13.486Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T05:20:13.486Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "status": "past",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "cocuk",
+    "startsAt": "2026-12-27T12:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-27T10:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T05:20:13.486Z"
+      },
+      {
+        "startsAt": "2026-12-27T12:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T05:20:13.486Z"
+      }
+    ],
+    "venue": {
+      "name": "Tatbikat Sahnesi",
+      "placeId": "tatbikat-sahnesi-9d4a6b",
+      "district": "Çankaya",
+      "neighborhood": "ayranci",
+      "geo": {
+        "lat": 39.898576,
+        "lng": 32.857901
+      }
+    },
+    "isFree": false,
+    "priceMin": 652,
+    "priceMax": 652,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/inatci-profesor-ile-bilim-show",
+        "priceMin": 652,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yilbasi-temali-cupcake-atolyesi-ve-sahne-panora-aaeea7",
+    "city": "ankara",
+    "name": "Yılbaşı Temalı Cupcake Atölyesi",
+    "slug": "yilbasi-temali-cupcake-atolyesi-ve-sahne-panora-aaeea7",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27036",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yilbasi-temali-cupcake-atolyesi",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-27T12:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T12:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T11:20:19.871Z"
+      },
+      {
+        "startsAt": "2026-12-27T12:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Ve Sahne Panora",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 822,
+    "priceMax": 822,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yilbasi-temali-cupcake-atolyesi",
+        "priceMin": 822,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cikolata-atolyesi-ve-sahne-panora-13cf26",
+    "city": "ankara",
+    "name": "Çikolata Atölyesi",
+    "slug": "cikolata-atolyesi-ve-sahne-panora-13cf26",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-11666",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/cikolata-atolyesi",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-27T12:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T12:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T11:20:19.871Z"
+      },
+      {
+        "startsAt": "2026-12-27T12:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Ve Sahne Panora",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 986,
+    "priceMax": 986,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/cikolata-atolyesi",
+        "priceMin": 986,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "isikli-yilbasi-agaci-boyama-atolyesi-panna-bfdfd6",
+    "city": "ankara",
+    "name": "Işıklı Yılbaşı Ağacı Boyama Atölyesi",
+    "slug": "isikli-yilbasi-agaci-boyama-atolyesi-panna-bfdfd6",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27282",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/isikli-yilbasi-agaci-boyama-atolyesi",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-22T17:20:14.253Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-27T12:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-27T12:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "startsAt": "2026-12-27T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      }
+    ],
+    "venue": {
+      "name": "Panna",
+      "placeId": "panna-c998a5",
+      "district": "Keçiören",
+      "neighborhood": "kecioren",
+      "geo": {
+        "lat": 39.986524,
+        "lng": 32.875159
+      }
+    },
+    "isFree": false,
+    "priceMin": 850,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/isikli-yilbasi-agaci-boyama-atolyesi",
+        "priceMin": 850,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "evcil-hayvan-portresi-atolyesi-unite-ortak-mekan-8ba318",
+    "city": "ankara",
+    "name": "Evcil Hayvan Portresi Atölyesi",
+    "slug": "evcil-hayvan-portresi-atolyesi-unite-ortak-mekan-8ba318",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-evcil-hayvan-portresi-atolyesi",
+        "url": "https://uniteankara.com/etkinlik/evcil-hayvan-portresi-atolyesi/",
+        "fetchedAt": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-27T14:15:00+03:00",
+    "endsAt": "2026-12-27T15:45:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-27T14:15:00+03:00",
+        "endsAt": "2026-12-27T15:45:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 935,
+    "priceMax": 935,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/evcil-hayvan-portresi-atolyesi/",
+        "priceMin": 935,
+        "priceMax": 935,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "ankara-cocuk-sirki-cukurambar-kultur-sanat-merkezi-c4dd20",
     "city": "ankara",
     "name": "Ankara Çocuk Sirki",
@@ -95,6 +738,76 @@
         "provider": "Bubilet",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/buz-devri",
         "priceMin": 400,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cyanotype-photogram-baski-unite-ortak-mekan-f5e6b9",
+    "city": "ankara",
+    "name": "Cyanotype Photogram Baskı",
+    "slug": "cyanotype-photogram-baski-unite-ortak-mekan-f5e6b9",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-cyanotype-photogram-baski",
+        "url": "https://uniteankara.com/etkinlik/cyanotype-photogram-baski/",
+        "fetchedAt": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-27T13:00:00+03:00",
+    "endsAt": "2026-12-27T15:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T13:00:00+03:00",
+        "endsAt": "2026-12-13T15:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-20T13:00:00+03:00",
+        "endsAt": "2026-12-20T15:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-27T13:00:00+03:00",
+        "endsAt": "2026-12-27T15:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 1650,
+    "priceMax": 1650,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/cyanotype-photogram-baski/",
+        "priceMin": 1650,
+        "priceMax": 1650,
         "soldOut": false
       }
     ]
@@ -296,7 +1009,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T11:20:20.228Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -2941,7 +3654,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-27T11:20:20.228Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -6168,7 +6881,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T11:20:20.228Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6625,7 +7338,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-27T11:20:20.228Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -7658,7 +8371,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-27T11:20:20.228Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -7781,7 +8494,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-27T11:20:20.228Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -7845,7 +8558,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-27T11:20:20.228Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -7899,7 +8612,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T11:20:20.228Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -9244,7 +9957,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-27T11:20:20.228Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -10700,7 +11413,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T11:20:20.228Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -10760,7 +11473,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T11:20:20.228Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -11633,7 +12346,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T11:20:20.228Z",
+    "updatedAt": "2026-12-27T17:20:19.561Z",
     "status": "past",
     "tags": [
       "gece-acik",
