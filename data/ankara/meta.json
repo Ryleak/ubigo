@@ -1,14 +1,14 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-26T20:38:52.625Z",
+  "updatedAt": "2026-12-27T05:21:08.518Z",
   "counts": {
     "places": 5154,
     "activities": 270,
     "totalVenues": 5424,
     "hiddenGems": 78,
     "events": 428,
-    "movies": 68,
+    "movies": 64,
     "routes": 34,
     "daytrips": 91,
     "sights": 1832,
@@ -38,14 +38,14 @@
     {
       "name": "csoada",
       "status": "ok",
-      "lastFetchedAt": "2026-12-26T17:20:17.401Z",
+      "lastFetchedAt": "2026-12-27T05:20:19.824Z",
       "itemCount": 60,
-      "typicalItemCount": 61
+      "typicalItemCount": 60
     },
     {
       "name": "abb-kultur",
       "status": "ok",
-      "lastFetchedAt": "2026-12-26T17:20:17.401Z",
+      "lastFetchedAt": "2026-12-27T05:20:19.824Z",
       "itemCount": 1,
       "typicalItemCount": 1
     },
@@ -66,17 +66,17 @@
     {
       "name": "ifturquie",
       "status": "ok",
-      "lastFetchedAt": "2026-12-26T17:20:17.401Z",
-      "itemCount": 4,
+      "lastFetchedAt": "2026-12-27T05:20:19.824Z",
+      "itemCount": 3,
       "lastModified": "Fri, 18 Dec 2026 14:05:40 GMT",
-      "typicalItemCount": 4
+      "typicalItemCount": 3
     },
     {
       "name": "dansara",
       "status": "ok",
-      "lastFetchedAt": "2026-12-26T17:20:17.401Z",
-      "itemCount": 4,
-      "typicalItemCount": 4
+      "lastFetchedAt": "2026-12-27T05:20:19.824Z",
+      "itemCount": 5,
+      "typicalItemCount": 5
     },
     {
       "name": "bachatahub",
@@ -95,9 +95,10 @@
     },
     {
       "name": "bubilet",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-26T17:20:17.401Z",
       "itemCount": 109,
+      "error": "Sunucu bu ağdan erişimi reddetti (robots.txt HTTP 403)",
       "typicalItemCount": 109
     },
     {
@@ -147,7 +148,7 @@
     {
       "name": "cinemapink",
       "status": "ok",
-      "lastFetchedAt": "2026-12-26T17:21:20.172Z",
+      "lastFetchedAt": "2026-12-27T05:21:08.518Z",
       "itemCount": 4,
       "typicalItemCount": 4
     },
@@ -196,9 +197,9 @@
     {
       "name": "ifperformance",
       "status": "ok",
-      "lastFetchedAt": "2026-12-26T17:20:17.401Z",
-      "itemCount": 69,
-      "typicalItemCount": 69
+      "lastFetchedAt": "2026-12-27T05:20:19.824Z",
+      "itemCount": 68,
+      "typicalItemCount": 68
     },
     {
       "name": "erimtan",
@@ -231,7 +232,7 @@
     {
       "name": "biletiva",
       "status": "ok",
-      "lastFetchedAt": "2026-12-26T17:21:20.172Z",
+      "lastFetchedAt": "2026-12-27T05:21:08.518Z",
       "itemCount": 7,
       "typicalItemCount": 7
     },

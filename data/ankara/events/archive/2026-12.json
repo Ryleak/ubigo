@@ -1,5 +1,75 @@
 [
   {
+    "id": "pixel-jayron-2026-12-26",
+    "city": "ankara",
+    "name": "Jayron Ankara",
+    "slug": "pixel-jayron-2026-12-26",
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "jayron-ankara-12-26-26--244285e4",
+        "url": "https://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4",
+        "fetchedAt": "2026-12-26T20:29:06.502Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-26T20:29:06.502Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
+    "status": "past",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "alkollu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "parti",
+    "summary": "Konuk DJ ve yerel destek setleriyle yılın son cumartesisine denk gelen techno gecesi.",
+    "startsAt": "2026-12-26T23:00:00+03:00",
+    "endsAt": "2026-12-27T01:00:00.000Z",
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T23:00:00+03:00",
+        "endsAt": "2026-12-27T04:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T20:39:40.417Z"
+      },
+      {
+        "startsAt": "2026-12-26T20:00:00.000Z",
+        "endsAt": "2026-12-27T01:00:00.000Z",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4"
+        ],
+        "lastSeen": "2026-12-26T20:29:06.502Z"
+      }
+    ],
+    "venue": {
+      "name": "Pixel Ankara",
+      "placeId": "pixel-ankara-teras-club",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9061,
+        "lng": 32.857
+      }
+    },
+    "isFree": false,
+    "priceMin": 650,
+    "priceMax": 1150,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/jayron-ankara-12-26-26--244285e4",
+        "priceMin": 650,
+        "priceMax": 1150,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "yuzyuzeyken-konusuruz-jolly-joker-ankara-a43b5a",
     "city": "ankara",
     "name": "Yüzyüzeyken Konuşuruz",
@@ -2599,7 +2669,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5826,7 +5896,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -6283,7 +6353,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -7316,7 +7386,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -7439,7 +7509,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -7503,7 +7573,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -7557,7 +7627,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -8902,7 +8972,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -10358,7 +10428,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -10418,7 +10488,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -11291,7 +11361,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-26T20:29:06.502Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -13067,6 +13137,58 @@
       {
         "provider": "Institut français",
         "url": "https://www.ifturquie.org/etkinlik/sergi-bir-bakistan-digerine-fotografin-icadinin-200-yili/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "sergi-ayline-olukman-bana-ucsuz-bucaksiz-denizi-anlat-ka-df8d5d",
+    "city": "ankara",
+    "name": "SERGİ | Ayline Olukman: “Bana Uçsuz Bucaksız Denizi Anlat”",
+    "slug": "sergi-ayline-olukman-bana-ucsuz-bucaksiz-denizi-anlat-ka-df8d5d",
+    "sources": [
+      {
+        "source": "ifturquie",
+        "externalId": "ifturquie-sergi-ayline-olukman-bana-ucsuz-bucaksiz-denizi-anlat",
+        "url": "https://www.ifturquie.org/etkinlik/sergi-ayline-olukman-bana-ucsuz-bucaksiz-denizi-anlat/",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:31:02.540Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-27T05:20:19.824Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "sergi",
+    "startsAt": "2026-11-06T00:00:00+03:00",
+    "endsAt": "2026-12-26T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-11-06T00:00:00+03:00",
+        "endsAt": "2026-12-26T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifturquie.org/etkinlik/sergi-ayline-olukman-bana-ucsuz-bucaksiz-denizi-anlat/"
+        ],
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Ka",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Institut français",
+        "url": "https://www.ifturquie.org/etkinlik/sergi-ayline-olukman-bana-ucsuz-bucaksiz-denizi-anlat/",
         "soldOut": false
       }
     ]
