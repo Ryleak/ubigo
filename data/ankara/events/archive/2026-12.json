@@ -1236,214 +1236,6 @@
     ]
   },
   {
-    "id": "capo-house-yilbasi-pazari-2026",
-    "city": "ankara",
-    "name": "Capo House Garden Yılbaşı Pazarı",
-    "slug": "capo-house-yilbasi-pazari-2026",
-    "sources": [
-      {
-        "source": "sonsoz-gazetesi",
-        "externalId": "capo-house-yilbasi-pazari-2026",
-        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
-        "fetchedAt": "2026-12-16T18:00:00Z"
-      },
-      {
-        "source": "guclu-anadolu-gazetesi",
-        "externalId": "capo-house-yilbasi-pazari-2026",
-        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
-        "fetchedAt": "2026-12-16T18:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T18:00:00Z",
-    "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T03:20:52.830Z",
-    "status": "past",
-    "tags": [
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "event",
-    "eventType": "festival",
-    "summary": "Üç günlük bahçe pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
-    "startsAt": "2026-12-27T00:00:00+03:00",
-    "endsAt": "2026-12-27T23:59:00+03:00",
-    "allDay": true,
-    "sessions": [
-      {
-        "startsAt": "2026-12-25T00:00:00+03:00",
-        "endsAt": "2026-12-25T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
-      },
-      {
-        "startsAt": "2026-12-26T00:00:00+03:00",
-        "endsAt": "2026-12-26T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
-      },
-      {
-        "startsAt": "2026-12-27T00:00:00+03:00",
-        "endsAt": "2026-12-27T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
-      }
-    ],
-    "venue": {
-      "name": "Capo House",
-      "district": "Çankaya"
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Duyuru",
-        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "eskiydi-yilbasi-pazari-2026",
-    "city": "ankara",
-    "name": "Eskiydi Yılbaşı Pazarı",
-    "slug": "eskiydi-yilbasi-pazari-2026",
-    "sources": [
-      {
-        "source": "guclu-anadolu-gazetesi",
-        "externalId": "eskiydi-yilbasi-pazari-2026",
-        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
-        "fetchedAt": "2026-12-16T18:00:00Z"
-      },
-      {
-        "source": "event312",
-        "externalId": "eskiydi-yilbasi-pazari-2026",
-        "url": "https://event312.com/blog/ankara-noel-pazarlari-2026",
-        "fetchedAt": "2026-12-16T18:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T18:00:00Z",
-    "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T03:20:52.830Z",
-    "status": "past",
-    "tags": [
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "event",
-    "eventType": "festival",
-    "summary": "Ankara Kalesi’nde aralık hafta sonlarında kurulan yılbaşı pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
-    "startsAt": "2026-12-27T00:00:00+03:00",
-    "endsAt": "2026-12-27T23:59:00+03:00",
-    "allDay": true,
-    "sessions": [
-      {
-        "startsAt": "2026-12-19T00:00:00+03:00",
-        "endsAt": "2026-12-19T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
-      },
-      {
-        "startsAt": "2026-12-20T00:00:00+03:00",
-        "endsAt": "2026-12-20T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
-      },
-      {
-        "startsAt": "2026-12-26T00:00:00+03:00",
-        "endsAt": "2026-12-26T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
-      },
-      {
-        "startsAt": "2026-12-27T00:00:00+03:00",
-        "endsAt": "2026-12-27T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
-      }
-    ],
-    "venue": {
-      "name": "Ankara Kalesi",
-      "district": "Altındağ",
-      "neighborhood": "ulus",
-      "geo": {
-        "lat": 39.9408,
-        "lng": 32.8644
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Duyuru",
-        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "sheraton-yilbasi-pazari-2026",
-    "city": "ankara",
-    "name": "Sheraton Ankara Yılbaşı Pazarı",
-    "slug": "sheraton-yilbasi-pazari-2026",
-    "sources": [
-      {
-        "source": "sonsoz-gazetesi",
-        "externalId": "sheraton-yilbasi-pazari-2026",
-        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
-        "fetchedAt": "2026-12-16T18:00:00Z"
-      },
-      {
-        "source": "guclu-anadolu-gazetesi",
-        "externalId": "sheraton-yilbasi-pazari-2026",
-        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
-        "fetchedAt": "2026-12-16T18:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T18:00:00Z",
-    "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T03:20:52.830Z",
-    "status": "past",
-    "tags": [
-      "yagmurlu-gun",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "event",
-    "eventType": "festival",
-    "summary": "Otelde hafta sonu süren yılbaşı pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
-    "startsAt": "2026-12-27T00:00:00+03:00",
-    "endsAt": "2026-12-27T23:59:00+03:00",
-    "allDay": true,
-    "sessions": [
-      {
-        "startsAt": "2026-12-26T00:00:00+03:00",
-        "endsAt": "2026-12-26T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
-      },
-      {
-        "startsAt": "2026-12-27T00:00:00+03:00",
-        "endsAt": "2026-12-27T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
-      }
-    ],
-    "venue": {
-      "name": "Sheraton Ankara",
-      "district": "Çankaya",
-      "neighborhood": "tunali-kavaklidere"
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Duyuru",
-        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
-        "soldOut": false
-      }
-    ]
-  },
-  {
     "id": "entrikali-dolap-komedyasi-cermodern-abcbc5",
     "city": "ankara",
     "name": "Entrikalı Dolap Komedyası",
@@ -1523,7 +1315,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T03:20:52.830Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -1540,8 +1332,7 @@
       {
         "startsAt": "2026-12-27T00:00:00+03:00",
         "endsAt": "2026-12-27T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -1573,7 +1364,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3290,6 +3081,67 @@
     ]
   },
   {
+    "id": "sheraton-yilbasi-pazari-2026",
+    "city": "ankara",
+    "name": "Sheraton Ankara Yılbaşı Pazarı",
+    "slug": "sheraton-yilbasi-pazari-2026",
+    "sources": [
+      {
+        "source": "sonsoz-gazetesi",
+        "externalId": "sheraton-yilbasi-pazari-2026",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "sheraton-yilbasi-pazari-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
+    "status": "past",
+    "tags": [
+      "yagmurlu-gun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Otelde hafta sonu süren yılbaşı pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-26T00:00:00+03:00",
+    "endsAt": "2026-12-27T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-12-26T00:00:00+03:00",
+        "endsAt": "2026-12-26T23:59:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-27T00:00:00+03:00",
+        "endsAt": "2026-12-27T23:59:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Sheraton Ankara",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "popstop-if-performance-hall-tunus-9db22a",
     "city": "ankara",
     "name": "PopStop",
@@ -4218,7 +4070,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -4383,6 +4235,70 @@
       {
         "provider": "Devlet Tiyatroları",
         "url": "https://devtiyatro.gov.tr/oyunlar/hayal-dukkani",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "capo-house-yilbasi-pazari-2026",
+    "city": "ankara",
+    "name": "Capo House Garden Yılbaşı Pazarı",
+    "slug": "capo-house-yilbasi-pazari-2026",
+    "sources": [
+      {
+        "source": "sonsoz-gazetesi",
+        "externalId": "capo-house-yilbasi-pazari-2026",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "capo-house-yilbasi-pazari-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
+    "status": "past",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Üç günlük bahçe pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-25T00:00:00+03:00",
+    "endsAt": "2026-12-27T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T00:00:00+03:00",
+        "endsAt": "2026-12-25T23:59:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-26T00:00:00+03:00",
+        "endsAt": "2026-12-26T23:59:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-27T00:00:00+03:00",
+        "endsAt": "2026-12-27T23:59:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Capo House",
+      "district": "Çankaya"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
         "soldOut": false
       }
     ]
@@ -7445,7 +7361,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -7902,7 +7818,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -8935,7 +8851,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -8975,6 +8891,80 @@
       {
         "provider": "Biletix",
         "url": "https://www.biletix.com/etkinlik-grup/5686592903/TURKIYE/tr/atakule-winter-garden",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "eskiydi-yilbasi-pazari-2026",
+    "city": "ankara",
+    "name": "Eskiydi Yılbaşı Pazarı",
+    "slug": "eskiydi-yilbasi-pazari-2026",
+    "sources": [
+      {
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "eskiydi-yilbasi-pazari-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "event312",
+        "externalId": "eskiydi-yilbasi-pazari-2026",
+        "url": "https://event312.com/blog/ankara-noel-pazarlari-2026",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
+    "status": "past",
+    "tags": [
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Ankara Kalesi’nde aralık hafta sonlarında kurulan yılbaşı pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-19T00:00:00+03:00",
+    "endsAt": "2026-12-27T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-12-19T00:00:00+03:00",
+        "endsAt": "2026-12-19T23:59:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-20T00:00:00+03:00",
+        "endsAt": "2026-12-20T23:59:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-26T00:00:00+03:00",
+        "endsAt": "2026-12-26T23:59:00+03:00",
+        "soldOut": false
+      },
+      {
+        "startsAt": "2026-12-27T00:00:00+03:00",
+        "endsAt": "2026-12-27T23:59:00+03:00",
+        "soldOut": false
+      }
+    ],
+    "venue": {
+      "name": "Ankara Kalesi",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9408,
+        "lng": 32.8644
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
         "soldOut": false
       }
     ]
@@ -9058,7 +9048,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -9122,7 +9112,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -9176,7 +9166,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T03:20:52.830Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -9192,8 +9182,7 @@
       {
         "startsAt": "2026-12-19T00:00:00+03:00",
         "endsAt": "2026-12-27T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -9230,7 +9219,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -9623,7 +9612,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -9640,62 +9629,52 @@
       {
         "startsAt": "2026-12-18T11:00:00+03:00",
         "endsAt": "2026-12-18T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-19T11:00:00+03:00",
         "endsAt": "2026-12-19T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-20T11:00:00+03:00",
         "endsAt": "2026-12-20T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-21T11:00:00+03:00",
         "endsAt": "2026-12-21T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-22T11:00:00+03:00",
         "endsAt": "2026-12-22T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-23T11:00:00+03:00",
         "endsAt": "2026-12-23T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-24T11:00:00+03:00",
         "endsAt": "2026-12-24T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-25T11:00:00+03:00",
         "endsAt": "2026-12-25T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-26T11:00:00+03:00",
         "endsAt": "2026-12-26T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-27T11:00:00+03:00",
         "endsAt": "2026-12-27T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -9727,12 +9706,12 @@
         "source": "ankarakisfestivali",
         "externalId": "ankara-kis-festivali-2026",
         "url": "https://ankarakisfestivali.com/",
-        "fetchedAt": "2026-12-27T19:10:52.103Z"
+        "fetchedAt": "2026-12-16T18:00:00Z"
       }
     ],
-    "firstSeen": "2026-12-16T16:28:07.113Z",
-    "lastSeen": "2026-12-27T19:10:52.103Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -9748,62 +9727,52 @@
       {
         "startsAt": "2026-12-18T11:00:00+03:00",
         "endsAt": "2026-12-18T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-19T11:00:00+03:00",
         "endsAt": "2026-12-19T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-20T11:00:00+03:00",
         "endsAt": "2026-12-20T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-21T11:00:00+03:00",
         "endsAt": "2026-12-21T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-22T11:00:00+03:00",
         "endsAt": "2026-12-22T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-23T11:00:00+03:00",
         "endsAt": "2026-12-23T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-24T11:00:00+03:00",
         "endsAt": "2026-12-24T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-25T11:00:00+03:00",
         "endsAt": "2026-12-25T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-26T11:00:00+03:00",
         "endsAt": "2026-12-26T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       },
       {
         "startsAt": "2026-12-27T11:00:00+03:00",
         "endsAt": "2026-12-27T22:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -9817,17 +9786,11 @@
     },
     "isFree": false,
     "priceMin": 750,
-    "priceMax": 750,
     "currency": "TRY",
     "tickets": [
       {
         "provider": "Ankara Kış Festivali",
         "url": "https://bilet.ankarakisfestivali.com/",
-        "soldOut": false
-      },
-      {
-        "provider": "Ankara Kış Festivali",
-        "url": "https://ankarakisfestivali.com/",
         "soldOut": false
       }
     ]
@@ -10799,7 +10762,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -12255,7 +12218,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -12315,7 +12278,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -13188,7 +13151,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-27T19:10:52.103Z",
+    "updatedAt": "2026-12-28T05:20:23.513Z",
     "status": "past",
     "tags": [
       "gece-acik",
