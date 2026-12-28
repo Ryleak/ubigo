@@ -1,5 +1,178 @@
 [
   {
+    "id": "monday-bliss-if-performance-hall-tunus-d135d3",
+    "city": "ankara",
+    "name": "Monday Bliss",
+    "slug": "monday-bliss-if-performance-hall-tunus-d135d3",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4381",
+        "url": "https://www.ifperformance.com/etkinlik/1120/monday-bliss/4381",
+        "fetchedAt": "2026-12-28T17:20:21.855Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T06:18:31.109Z",
+    "lastSeen": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-28T23:59:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-28T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1120/monday-bliss/4381"
+        ],
+        "lastSeen": "2026-12-28T17:20:21.855Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1120/monday-bliss/4381",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "red-christmas-6-if-performance-hall-tunus-06ebd1",
+    "city": "ankara",
+    "name": "Red Christmas 6",
+    "slug": "red-christmas-6-if-performance-hall-tunus-06ebd1",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4264",
+        "url": "https://www.ifperformance.com/etkinlik/1618/red-christmas-6/4264",
+        "fetchedAt": "2026-12-28T17:20:21.855Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "status": "past",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-28T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-28T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1618/red-christmas-6/4264"
+        ],
+        "lastSeen": "2026-12-28T17:20:21.855Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1618/red-christmas-6/4264",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "lords-of-the-sound-the-music-of-hans-zimmer-meb-sura-salonu-8587c8",
+    "city": "ankara",
+    "name": "LORDS OF THE SOUND — THE MUSIC OF HANS ZIMMER",
+    "slug": "lords-of-the-sound-the-music-of-hans-zimmer-meb-sura-salonu-8587c8",
+    "sources": [
+      {
+        "source": "u-concert",
+        "externalId": "u-concert-4f8a8f92",
+        "url": "https://u-concert.com/lords-of-the-sound-the-music-of-hans-zimmer_ankara/",
+        "fetchedAt": "2026-12-28T12:30:44.023Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-28T12:30:44.023Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "summary": "LORDS OF THE SOUND — THE MUSIC OF HANS ZIMMERSİNEMANIN UNUTULMAZ MÜZİKLERİ CANLI SENFONİ ORKESTRASIY..",
+    "startsAt": "2026-12-28T20:00:00+03:00",
+    "endsAt": "2026-12-28T23:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-28T20:00:00+03:00",
+        "endsAt": "2026-12-28T23:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://u-concert.com/lords-of-the-sound-the-music-of-hans-zimmer_ankara/"
+        ],
+        "lastSeen": "2026-12-28T12:30:44.023Z"
+      }
+    ],
+    "venue": {
+      "name": "MEB Şura Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.9311,
+        "lng": 32.8258
+      }
+    },
+    "isFree": false,
+    "priceMin": 990,
+    "priceMax": 990,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "u-concert",
+        "url": "https://u-concert.com/lords-of-the-sound-the-music-of-hans-zimmer_ankara/",
+        "priceMin": 990,
+        "priceMax": 990,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "2000-ler-kulubu-if-performance-hall-tunus-5fefea",
     "city": "ankara",
     "name": "2000'ler Kulubü",
@@ -1315,7 +1488,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -1364,7 +1537,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3101,7 +3274,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -4070,7 +4243,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -4260,7 +4433,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -7361,7 +7534,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -7818,7 +7991,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -8851,7 +9024,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -8916,7 +9089,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -9048,7 +9221,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -9112,7 +9285,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -9166,7 +9339,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -9219,7 +9392,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -9612,7 +9785,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -9711,7 +9884,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -10762,7 +10935,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -12218,7 +12391,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -12278,7 +12451,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -13151,7 +13324,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-28T17:20:21.855Z",
+    "updatedAt": "2026-12-28T23:00:52.073Z",
     "status": "past",
     "tags": [
       "gece-acik",
