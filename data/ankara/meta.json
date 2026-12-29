@@ -1,13 +1,13 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-29T14:05:42.267Z",
+  "updatedAt": "2026-12-29T17:23:10.409Z",
   "counts": {
     "places": 5154,
     "activities": 270,
     "totalVenues": 5424,
     "hiddenGems": 78,
-    "events": 401,
+    "events": 398,
     "movies": 65,
     "routes": 34,
     "daytrips": 91,
@@ -37,17 +37,18 @@
     },
     {
       "name": "csoada",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-29T05:20:17.837Z",
       "itemCount": 60,
+      "error": "Ağ hatası: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
       "typicalItemCount": 60
     },
     {
       "name": "abb-kultur",
       "status": "ok",
-      "lastFetchedAt": "2026-12-29T05:20:17.837Z",
-      "itemCount": 1,
-      "typicalItemCount": 1
+      "lastFetchedAt": "2026-12-29T17:20:14.592Z",
+      "itemCount": 0,
+      "typicalItemCount": 0
     },
     {
       "name": "cankaya-kultur",
@@ -65,18 +66,18 @@
     },
     {
       "name": "ifturquie",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-29T05:20:17.837Z",
       "itemCount": 3,
-      "lastModified": "Fri, 18 Dec 2026 14:05:40 GMT",
+      "error": "HTTP 403 yanıtı alındı: https://www.ifturquie.org/ankara/",
       "typicalItemCount": 3
     },
     {
       "name": "dansara",
       "status": "ok",
-      "lastFetchedAt": "2026-12-29T05:20:17.837Z",
-      "itemCount": 5,
-      "typicalItemCount": 5
+      "lastFetchedAt": "2026-12-29T17:20:14.592Z",
+      "itemCount": 6,
+      "typicalItemCount": 6
     },
     {
       "name": "bachatahub",
@@ -148,7 +149,7 @@
     {
       "name": "cinemapink",
       "status": "ok",
-      "lastFetchedAt": "2026-12-29T05:21:07.429Z",
+      "lastFetchedAt": "2026-12-29T17:23:10.409Z",
       "itemCount": 4,
       "typicalItemCount": 4
     },
@@ -197,7 +198,7 @@
     {
       "name": "ifperformance",
       "status": "ok",
-      "lastFetchedAt": "2026-12-29T05:20:17.837Z",
+      "lastFetchedAt": "2026-12-29T17:20:14.592Z",
       "itemCount": 64,
       "typicalItemCount": 64
     },
@@ -232,7 +233,7 @@
     {
       "name": "biletiva",
       "status": "ok",
-      "lastFetchedAt": "2026-12-29T05:21:07.429Z",
+      "lastFetchedAt": "2026-12-29T17:23:10.409Z",
       "itemCount": 7,
       "typicalItemCount": 7
     },

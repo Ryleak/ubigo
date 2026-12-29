@@ -1,5 +1,249 @@
 [
   {
+    "id": "new-year-s-concerts-december-28-bilkent-concert-hall-da18d8",
+    "city": "ankara",
+    "name": "New Year's Concerts- December 28",
+    "slug": "new-year-s-concerts-december-28-bilkent-concert-hall-da18d8",
+    "sources": [
+      {
+        "source": "bilkent-ticket",
+        "externalId": "bilet-3375",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3375",
+        "fetchedAt": "2026-12-28T12:30:44.023Z"
+      },
+      {
+        "source": "bilkent-ticket",
+        "externalId": "bilet-3376",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3376",
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-29T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-28T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://ticket.bilkent.edu.tr/bilet/3375"
+        ],
+        "lastSeen": "2026-12-28T12:30:44.023Z"
+      },
+      {
+        "startsAt": "2026-12-29T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://ticket.bilkent.edu.tr/bilet/3376"
+        ],
+        "lastSeen": "2026-12-29T13:59:36.423Z"
+      }
+    ],
+    "venue": {
+      "name": "Bilkent Concert Hall",
+      "district": "Çankaya",
+      "neighborhood": "bilkent",
+      "geo": {
+        "lat": 39.8682,
+        "lng": 32.7488
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bilkent Bilet",
+        "url": "https://ticket.bilkent.edu.tr/bilet/3376",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "asik-veysel-buyuk-tiyatro-981159",
+    "city": "ankara",
+    "name": "AŞIK VEYSEL",
+    "slug": "asik-veysel-buyuk-tiyatro-981159",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-9eacc7fa",
+        "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
+        "fetchedAt": "2026-12-13T13:54:39.436Z"
+      },
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-bec1bfff",
+        "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "Oyun; Aşık Veysel’in küçük yaşta gözlerini kaybetmesinden dolayı yaşadığı zorluğa rağmen hayata tutunmasını, karşılaştığı zorlukları aşmak için verdiği mücadeleyi, yaşama olan bağlılığını, içindeki sevgiyi ve hoşgörüyü, karşısındakine duyduğu anlayış ve saygıy",
+    "startsAt": "2026-12-29T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-13T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/asik-veysel"
+        ],
+        "lastSeen": "2026-12-13T13:54:39.436Z"
+      },
+      {
+        "startsAt": "2026-12-29T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/asik-veysel"
+        ],
+        "lastSeen": "2026-12-29T13:59:36.423Z"
+      }
+    ],
+    "venue": {
+      "name": "BÜYÜK TİYATRO",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9369,
+        "lng": 32.8535
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "musa-gocmen-senfoni-orkestrasi-yeni-yil-konseri-yilin-en-eglenceli-finali-cso-ad-c08dae",
+    "city": "ankara",
+    "name": "Musa Göçmen Senfoni Orkestrası Yeni Yıl Konseri - Yılın En Eğlenceli Finali",
+    "slug": "musa-gocmen-senfoni-orkestrasi-yeni-yil-konseri-yilin-en-eglenceli-finali-cso-ad-c08dae",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16143-2026-12-29",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16128/16143/musa-gocmen-senfoni-orkestrasi-yeni-yil-konseri-yilin-en-eglenceli-finali",
+        "fetchedAt": "2026-12-29T05:20:17.837Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "startsAt": "2026-12-29T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-29T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16128/16143/musa-gocmen-senfoni-orkestrasi-yeni-yil-konseri-yilin-en-eglenceli-finali"
+        ],
+        "lastSeen": "2026-12-29T05:20:17.837Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16128/16143/musa-gocmen-senfoni-orkestrasi-yeni-yil-konseri-yilin-en-eglenceli-finali",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "cocuklarla-yeni-yil-sarkilari-kultur-ve-sanat-merkezi-dff432",
+    "city": "ankara",
+    "name": "Çocuklarla Yeni Yıl Şarkıları",
+    "slug": "cocuklarla-yeni-yil-sarkilari-kultur-ve-sanat-merkezi-dff432",
+    "sources": [
+      {
+        "source": "abb-kultur",
+        "externalId": "abb-cocuklarla-yeni-yil-sarkilari",
+        "url": "https://kultursanat.ankara.bel.tr/event/cocuklarla-yeni-yil-sarkilari",
+        "fetchedAt": "2026-12-29T05:20:17.837Z"
+      }
+    ],
+    "firstSeen": "2026-12-25T11:20:14.481Z",
+    "lastSeen": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
+    "status": "past",
+    "tags": [
+      "ekonomik",
+      "aile-dostu"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "cocuk",
+    "startsAt": "2026-12-29T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-29T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://kultursanat.ankara.bel.tr/event/cocuklarla-yeni-yil-sarkilari"
+        ],
+        "lastSeen": "2026-12-29T05:20:17.837Z"
+      }
+    ],
+    "venue": {
+      "name": "Kültür ve Sanat Merkezi",
+      "district": "Ankara"
+    },
+    "isFree": true,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "ABB Kültür Sanat",
+        "url": "https://kultursanat.ankara.bel.tr/event/cocuklarla-yeni-yil-sarkilari",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "muze-konseri-anadolu-medeniyetleri-muzesi-ab96e7",
     "city": "ankara",
     "name": "MÜZE KONSERİ",
@@ -1540,7 +1784,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -1589,7 +1833,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3326,7 +3570,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -4295,7 +4539,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -4485,7 +4729,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -7586,7 +7830,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -8043,7 +8287,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -9076,7 +9320,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -9141,7 +9385,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -9273,7 +9517,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -9337,7 +9581,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -9391,7 +9635,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -9444,7 +9688,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -9837,7 +10081,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -9936,7 +10180,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -10987,7 +11231,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -12443,7 +12687,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -12503,7 +12747,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -13376,7 +13620,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "past",
     "tags": [
       "gece-acik",

@@ -244,7 +244,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -395,6 +395,452 @@
     ]
   },
   {
+    "id": "temel-karanlik-oda-egitimi-aralik-2026-unite-ortak-mekan-c99c0d",
+    "city": "ankara",
+    "name": "Temel Karanlık Oda Eğitimi — Aralık 2026",
+    "slug": "temel-karanlik-oda-egitimi-aralik-2026-unite-ortak-mekan-c99c0d",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-temel-karanlik-oda-egitimi-aralik-2026",
+        "url": "https://uniteankara.com/etkinlik/temel-karanlik-oda-egitimi-aralik-2026/",
+        "fetchedAt": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-23T06:34:52.630Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-29T18:30:00+03:00",
+    "endsAt": "2026-12-29T21:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-05T16:00:00+03:00",
+        "endsAt": "2026-12-05T19:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-08T18:30:00+03:00",
+        "endsAt": "2026-12-08T21:30:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-12T16:00:00+03:00",
+        "endsAt": "2026-12-12T19:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-15T18:30:00+03:00",
+        "endsAt": "2026-12-15T21:30:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-19T16:00:00+03:00",
+        "endsAt": "2026-12-19T19:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-22T18:30:00+03:00",
+        "endsAt": "2026-12-22T21:30:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-29T18:30:00+03:00",
+        "endsAt": "2026-12-29T21:30:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": false,
+    "priceMin": 4400,
+    "priceMax": 4400,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/temel-karanlik-oda-egitimi-aralik-2026/",
+        "priceMin": 4400,
+        "priceMax": 4400,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "bilkent-yeni-yil-konserleri-2026",
+    "city": "ankara",
+    "name": "Bilkent Yeni Yıl Konserleri",
+    "slug": "bilkent-yeni-yil-konserleri-2026",
+    "sources": [
+      {
+        "source": "bilkent-ticket",
+        "externalId": "live",
+        "url": "https://ticket.bilkent.edu.tr/live",
+        "fetchedAt": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:00:00Z",
+    "lastSeen": "2026-12-09T12:00:00Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "misafir-icin",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "klasik-muzik",
+    "summary": "Bilkent Konser Salonu’nun iki akşam üst üste düzenlediği geleneksel yeni yıl konserleri; program salonun sitesinde duyuruluyor.",
+    "startsAt": "2026-12-29T20:00:00+03:00",
+    "endsAt": "2026-12-29T22:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-28T20:00:00+03:00",
+        "endsAt": "2026-12-28T22:00:00+03:00",
+        "hall": "Ana Salon",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      },
+      {
+        "startsAt": "2026-12-29T20:00:00+03:00",
+        "endsAt": "2026-12-29T22:00:00+03:00",
+        "hall": "Ana Salon",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T12:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "Bilkent Konser Salonu",
+      "district": "Çankaya",
+      "neighborhood": "bilkent",
+      "geo": {
+        "lat": 39.8682,
+        "lng": 32.7488
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bilkent Bilet",
+        "url": "https://ticket.bilkent.edu.tr/live",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "lafazans-stand-up-berlin-cafe-bar-59c803",
+    "city": "ankara",
+    "name": "Lafazans Stand Up",
+    "slug": "lafazans-stand-up-berlin-cafe-bar-59c803",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-13768",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/lafazans--stand-up-gecesi",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-29T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-22T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "startsAt": "2026-12-25T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      },
+      {
+        "startsAt": "2026-12-26T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-29T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Berlin Cafe & Bar",
+      "placeId": "berlin-cafe-bar-286dcf",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.916232,
+        "lng": 32.858401
+      }
+    },
+    "isFree": false,
+    "priceMin": 250,
+    "priceMax": 250,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/lafazans--stand-up-gecesi",
+        "priceMin": 250,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "romeo-juliet-baskent-sanat-merkezi-nata-vega-3a369c",
+    "city": "ankara",
+    "name": "Romeo & Juliet",
+    "slug": "romeo-juliet-baskent-sanat-merkezi-nata-vega-3a369c",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-14027",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/romeo-juliet",
+        "fetchedAt": "2026-12-25T05:20:13.122Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T05:20:13.152Z",
+    "lastSeen": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T05:20:13.122Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2026-12-29T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-29T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T05:20:13.122Z"
+      }
+    ],
+    "venue": {
+      "name": "Başkent Sanat Merkezi Nata Vega",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 770,
+    "priceMax": 770,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/romeo-juliet",
+        "priceMin": 770,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "deneme-ficisi-stand-up-alti-ustu-bar-86891f",
+    "city": "ankara",
+    "name": "Deneme Fıçısı Stand Up",
+    "slug": "deneme-ficisi-stand-up-alti-ustu-bar-86891f",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-20466",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/deneme-ficisi-stand-up",
+        "fetchedAt": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "firstSeen": "2026-12-25T05:20:13.122Z",
+    "lastSeen": "2026-12-25T11:20:14.481Z",
+    "updatedAt": "2026-12-25T11:20:14.481Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-29T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-29T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      }
+    ],
+    "venue": {
+      "name": "Altı Üstü Bar",
+      "placeId": "alti-ustu-bar-d3f80c",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.917293,
+        "lng": 32.85645
+      }
+    },
+    "isFree": false,
+    "priceMin": 350,
+    "priceMax": 350,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/deneme-ficisi-stand-up",
+        "priceMin": 350,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "inakot-yeni-yil-partisi-w-portreler-if-performance-hall-tunus-cc343e",
+    "city": "ankara",
+    "name": "İNAKÖT Yeni Yıl Partisi w/ Portreler",
+    "slug": "inakot-yeni-yil-partisi-w-portreler-if-performance-hall-tunus-cc343e",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4287",
+        "url": "https://www.ifperformance.com/etkinlik/1625/inakot-yeni-yil-partisi-w-portreler/4287",
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-29T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-29T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1625/inakot-yeni-yil-partisi-w-portreler/4287"
+        ],
+        "lastSeen": "2026-12-29T17:20:14.592Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1625/inakot-yeni-yil-partisi-w-portreler/4287",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "discomisco-if-performance-hall-tunus-516a87",
+    "city": "ankara",
+    "name": "DiscoMisco",
+    "slug": "discomisco-if-performance-hall-tunus-516a87",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4386",
+        "url": "https://www.ifperformance.com/etkinlik/1235/disco-misco/4386",
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T05:20:13.152Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
+    "status": "active",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-29T23:59:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-29T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1235/disco-misco/4386"
+        ],
+        "lastSeen": "2026-12-29T17:20:14.592Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1235/disco-misco/4386",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "unite-aralik-market-2026",
     "city": "ankara",
     "name": "UNITE Aralık Market",
@@ -415,7 +861,7 @@
     ],
     "firstSeen": "2026-12-16T16:28:07.113Z",
     "lastSeen": "2026-12-23T06:34:52.630Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "yagmurlu-gun",
@@ -425,7 +871,7 @@
     "kind": "event",
     "eventType": "festival",
     "summary": "Cinnah Caddesi’ndeki UNITE Ortak Mekan’da tasarım ve el işi pazarı. Giriş ücretsiz, pazartesi günleri kapalı.",
-    "startsAt": "2026-12-29T12:00:00+03:00",
+    "startsAt": "2026-12-30T12:00:00+03:00",
     "endsAt": "2026-12-30T20:00:00+03:00",
     "sessions": [
       {
@@ -574,7 +1020,7 @@
     "verified": false,
     "kind": "event",
     "eventType": "atolye",
-    "startsAt": "2026-12-29T14:00:00+00:00",
+    "startsAt": "2026-12-30T09:00:00+00:00",
     "sessions": [
       {
         "startsAt": "2026-12-23T09:00:00+00:00",
@@ -917,7 +1363,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-26T17:20:17.401Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -929,7 +1375,7 @@
     "kind": "event",
     "eventType": "festival",
     "summary": "Cepa AVM’de yılbaşı köyü; 3 Ocak’a kadar sürüyor. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
-    "startsAt": "2026-12-29T14:00:00+00:00",
+    "startsAt": "2026-12-30T14:00:00+00:00",
     "sessions": [
       {
         "startsAt": "2026-12-05T09:00:00+00:00",
@@ -1025,179 +1471,6 @@
     ]
   },
   {
-    "id": "fabrikada-cinayet-oyunu-akm-sahne-kizilay-fcb26a",
-    "city": "ankara",
-    "name": "Fabrikada Cinayet Oyunu",
-    "slug": "fabrikada-cinayet-oyunu-akm-sahne-kizilay-fcb26a",
-    "sources": [
-      {
-        "source": "bubilet",
-        "externalId": "bubilet-4238",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/fabrikada-cinayet-oyunu",
-        "fetchedAt": "2026-12-25T05:20:13.122Z"
-      }
-    ],
-    "firstSeen": "2026-12-25T05:20:13.122Z",
-    "lastSeen": "2026-12-25T05:20:13.122Z",
-    "updatedAt": "2026-12-25T05:20:13.122Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "grup-uygun",
-      "yagmurlu-gun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "tiyatro",
-    "startsAt": "2026-12-29T15:00:00+00:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-29T15:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T05:20:13.122Z"
-      },
-      {
-        "startsAt": "2027-01-03T12:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T05:20:13.122Z"
-      },
-      {
-        "startsAt": "2027-01-09T13:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T05:20:13.122Z"
-      },
-      {
-        "startsAt": "2027-01-15T15:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T05:20:13.122Z"
-      },
-      {
-        "startsAt": "2027-01-24T17:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T05:20:13.122Z"
-      },
-      {
-        "startsAt": "2027-01-29T17:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T05:20:13.122Z"
-      }
-    ],
-    "venue": {
-      "name": "AKM Sahne Kızılay",
-      "district": "Çankaya",
-      "neighborhood": "kizilay",
-      "geo": {
-        "lat": 39.9208,
-        "lng": 32.8541
-      }
-    },
-    "isFree": false,
-    "priceMin": 289.25,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Bubilet",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/fabrikada-cinayet-oyunu",
-        "priceMin": 289.25,
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "temel-karanlik-oda-egitimi-aralik-2026-unite-ortak-mekan-c99c0d",
-    "city": "ankara",
-    "name": "Temel Karanlık Oda Eğitimi — Aralık 2026",
-    "slug": "temel-karanlik-oda-egitimi-aralik-2026-unite-ortak-mekan-c99c0d",
-    "sources": [
-      {
-        "source": "uniteankara",
-        "externalId": "unite-temel-karanlik-oda-egitimi-aralik-2026",
-        "url": "https://uniteankara.com/etkinlik/temel-karanlik-oda-egitimi-aralik-2026/",
-        "fetchedAt": "2026-12-23T06:34:52.630Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T16:28:07.113Z",
-    "lastSeen": "2026-12-23T06:34:52.630Z",
-    "updatedAt": "2026-12-23T06:34:52.630Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "yagmurlu-gun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "atolye",
-    "startsAt": "2026-12-29T18:30:00+03:00",
-    "endsAt": "2026-12-29T21:30:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-05T16:00:00+03:00",
-        "endsAt": "2026-12-05T19:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-08T18:30:00+03:00",
-        "endsAt": "2026-12-08T21:30:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-12T16:00:00+03:00",
-        "endsAt": "2026-12-12T19:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-15T18:30:00+03:00",
-        "endsAt": "2026-12-15T21:30:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-19T16:00:00+03:00",
-        "endsAt": "2026-12-19T19:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-22T18:30:00+03:00",
-        "endsAt": "2026-12-22T21:30:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-29T18:30:00+03:00",
-        "endsAt": "2026-12-29T21:30:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      }
-    ],
-    "venue": {
-      "name": "UNITE Ortak Mekan",
-      "placeId": "unite-ortak-mekan-cinnah",
-      "district": "Çankaya",
-      "neighborhood": "tunali-kavaklidere",
-      "geo": {
-        "lat": 39.899337,
-        "lng": 32.859167
-      }
-    },
-    "isFree": false,
-    "priceMin": 4400,
-    "priceMax": 4400,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "UNITE Ortak Mekan",
-        "url": "https://uniteankara.com/etkinlik/temel-karanlik-oda-egitimi-aralik-2026/",
-        "priceMin": 4400,
-        "priceMax": 4400,
-        "soldOut": false
-      }
-    ]
-  },
-  {
     "id": "gise-oda-tiyatrosu-31b908",
     "city": "ankara",
     "name": "GİŞE",
@@ -1235,7 +1508,7 @@
     "kind": "event",
     "eventType": "tiyatro",
     "summary": "Oyunda, çağdaş yaşamın yalnızlığı ve monotonluğu ile düş dünyalarında bir arayış içinde olan insanlar var. Duyarlılığını yitirmiş diyaloglar, insan ilişkilerinin kopukluğunu ve kimliksizliklerini gözler önüne seriyor. Bu absürt hikâyede, tren saatini sormak iç",
-    "startsAt": "2026-12-29T18:30:00+03:00",
+    "startsAt": "2026-12-30T18:30:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-29T18:30:00+03:00",
@@ -1300,7 +1573,7 @@
     "verified": false,
     "kind": "event",
     "eventType": "cocuk",
-    "startsAt": "2026-12-29T16:00:00+00:00",
+    "startsAt": "2026-12-30T16:00:00+00:00",
     "sessions": [
       {
         "startsAt": "2026-12-29T16:00:00+00:00",
@@ -1331,192 +1604,6 @@
         "provider": "Bubilet",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/yeni-yil-macerasi--ho-ho-ho-",
         "priceMin": 822,
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "gyoza-workshop-golden-chef-mutfak-akademisi-2f5d1a",
-    "city": "ankara",
-    "name": "Gyoza Workshop",
-    "slug": "gyoza-workshop-golden-chef-mutfak-akademisi-2f5d1a",
-    "sources": [
-      {
-        "source": "bubilet",
-        "externalId": "bubilet-18839",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/gyoza-workshop",
-        "fetchedAt": "2026-12-26T17:20:17.401Z"
-      }
-    ],
-    "firstSeen": "2026-12-22T17:20:14.253Z",
-    "lastSeen": "2026-12-26T17:20:17.401Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "yagmurlu-gun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "atolye",
-    "startsAt": "2026-12-29T16:30:00+00:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-29T16:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-26T17:20:17.401Z"
-      },
-      {
-        "startsAt": "2027-01-27T16:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-26T17:20:17.401Z"
-      }
-    ],
-    "venue": {
-      "name": "Golden Chef Mutfak Akademisi",
-      "district": "Ankara"
-    },
-    "isFree": false,
-    "priceMin": 2899,
-    "priceMax": 2899,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Bubilet",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/gyoza-workshop",
-        "priceMin": 2899,
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "bilkent-yeni-yil-konserleri-2026",
-    "city": "ankara",
-    "name": "Bilkent Yeni Yıl Konserleri",
-    "slug": "bilkent-yeni-yil-konserleri-2026",
-    "sources": [
-      {
-        "source": "bilkent-ticket",
-        "externalId": "live",
-        "url": "https://ticket.bilkent.edu.tr/live",
-        "fetchedAt": "2026-12-09T12:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:00:00Z",
-    "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "misafir-icin",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "event",
-    "eventType": "klasik-muzik",
-    "summary": "Bilkent Konser Salonu’nun iki akşam üst üste düzenlediği geleneksel yeni yıl konserleri; program salonun sitesinde duyuruluyor.",
-    "startsAt": "2026-12-29T20:00:00+03:00",
-    "endsAt": "2026-12-29T22:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-28T20:00:00+03:00",
-        "endsAt": "2026-12-28T22:00:00+03:00",
-        "hall": "Ana Salon",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
-      },
-      {
-        "startsAt": "2026-12-29T20:00:00+03:00",
-        "endsAt": "2026-12-29T22:00:00+03:00",
-        "hall": "Ana Salon",
-        "soldOut": false,
-        "lastSeen": "2026-12-09T12:00:00Z"
-      }
-    ],
-    "venue": {
-      "name": "Bilkent Konser Salonu",
-      "district": "Çankaya",
-      "neighborhood": "bilkent",
-      "geo": {
-        "lat": 39.8682,
-        "lng": 32.7488
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Bilkent Bilet",
-        "url": "https://ticket.bilkent.edu.tr/live",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "new-year-s-concerts-december-28-bilkent-concert-hall-da18d8",
-    "city": "ankara",
-    "name": "New Year's Concerts- December 28",
-    "slug": "new-year-s-concerts-december-28-bilkent-concert-hall-da18d8",
-    "sources": [
-      {
-        "source": "bilkent-ticket",
-        "externalId": "bilet-3375",
-        "url": "https://ticket.bilkent.edu.tr/bilet/3375",
-        "fetchedAt": "2026-12-28T12:30:44.023Z"
-      },
-      {
-        "source": "bilkent-ticket",
-        "externalId": "bilet-3376",
-        "url": "https://ticket.bilkent.edu.tr/bilet/3376",
-        "fetchedAt": "2026-12-29T13:59:36.423Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-29T13:59:36.423Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
-    "status": "active",
-    "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "klasik-muzik",
-    "startsAt": "2026-12-29T20:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-28T20:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://ticket.bilkent.edu.tr/bilet/3375"
-        ],
-        "lastSeen": "2026-12-28T12:30:44.023Z"
-      },
-      {
-        "startsAt": "2026-12-29T20:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://ticket.bilkent.edu.tr/bilet/3376"
-        ],
-        "lastSeen": "2026-12-29T13:59:36.423Z"
-      }
-    ],
-    "venue": {
-      "name": "Bilkent Concert Hall",
-      "district": "Çankaya",
-      "neighborhood": "bilkent",
-      "geo": {
-        "lat": 39.8682,
-        "lng": 32.7488
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Bilkent Bilet",
-        "url": "https://ticket.bilkent.edu.tr/bilet/3376",
         "soldOut": false
       }
     ]
@@ -1589,7 +1676,7 @@
     "kind": "event",
     "eventType": "tiyatro",
     "summary": "Dosya: Kelebek, Alzheimer’ı dramatize etmek yerine, onun yarattığı gündelik kırılmaları, aile içi çatlakları, mesleki kimliğin sarsılışını ve sevmenin yeni biçimlerini incelikle ele alır. Seyirciye şu soruyu sorar: Hatırlamak kimliğimizse, unuttuğumuzda biz ki",
-    "startsAt": "2026-12-29T20:00:00+03:00",
+    "startsAt": "2026-12-30T20:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-15T20:00:00+03:00",
@@ -1676,76 +1763,6 @@
     ]
   },
   {
-    "id": "asik-veysel-buyuk-tiyatro-981159",
-    "city": "ankara",
-    "name": "AŞIK VEYSEL",
-    "slug": "asik-veysel-buyuk-tiyatro-981159",
-    "sources": [
-      {
-        "source": "devtiyatro",
-        "externalId": "devtiyatro-9eacc7fa",
-        "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
-        "fetchedAt": "2026-12-13T13:54:39.436Z"
-      },
-      {
-        "source": "devtiyatro",
-        "externalId": "devtiyatro-bec1bfff",
-        "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
-        "fetchedAt": "2026-12-29T13:59:36.423Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-29T13:59:36.423Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "grup-uygun",
-      "yagmurlu-gun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "tiyatro",
-    "summary": "Oyun; Aşık Veysel’in küçük yaşta gözlerini kaybetmesinden dolayı yaşadığı zorluğa rağmen hayata tutunmasını, karşılaştığı zorlukları aşmak için verdiği mücadeleyi, yaşama olan bağlılığını, içindeki sevgiyi ve hoşgörüyü, karşısındakine duyduğu anlayış ve saygıy",
-    "startsAt": "2026-12-29T20:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-13T20:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://devtiyatro.gov.tr/oyunlar/asik-veysel"
-        ],
-        "lastSeen": "2026-12-13T13:54:39.436Z"
-      },
-      {
-        "startsAt": "2026-12-29T20:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://devtiyatro.gov.tr/oyunlar/asik-veysel"
-        ],
-        "lastSeen": "2026-12-29T13:59:36.423Z"
-      }
-    ],
-    "venue": {
-      "name": "BÜYÜK TİYATRO",
-      "district": "Altındağ",
-      "neighborhood": "ulus",
-      "geo": {
-        "lat": 39.9369,
-        "lng": 32.8535
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Devlet Tiyatroları",
-        "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
-        "soldOut": false
-      }
-    ]
-  },
-  {
     "id": "eyvah-nadir-etimesgut-ckm-sahnesi-526336",
     "city": "ankara",
     "name": "EYVAH NADİR",
@@ -1789,7 +1806,7 @@
     "kind": "event",
     "eventType": "tiyatro",
     "summary": "Eyvah Nadir, dünden bugüne insanoğlunun bir mücadelesinin öyküsü elbette. Yaşamda değişmeden, bükülmeden, en önemlisi de dik durarak ayakta kalanların trajikomik öyküsü. Eyvah demenin bir zaaf, ötesinde bir yenilgi olduğuna inanan Nadir’in yine bu sözcükten ha",
-    "startsAt": "2026-12-29T20:00:00+03:00",
+    "startsAt": "2026-12-30T20:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-29T20:00:00+03:00",
@@ -1881,7 +1898,7 @@
     "kind": "event",
     "eventType": "tiyatro",
     "summary": "Genç gazeteci Margaret Harding, Albert Einstein’la söyleşi yapmanın bir yolunu bulup onu ziyaret eder. Ancak Margaret bilinen klişe soruların aksine söyleşiyi derinleştirip Einstein’ın hayatının bilinmeyenleri ile devam etmek istemektedir… Oyunumuzda, Einstein",
-    "startsAt": "2026-12-29T20:00:00+03:00",
+    "startsAt": "2026-12-30T20:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-29T20:00:00+03:00",
@@ -1995,7 +2012,7 @@
     "kind": "event",
     "eventType": "tiyatro",
     "summary": "Tarihin kapısını aralamaya hazır mısınız? Hakan’ın kardeşi Mert için tasarladığı bir bilgisayar oyunu, bir anda tarihin derinliklerine açılan bir yolculuğa dönüşür. VR gözlüğüyle başlayan bu yolculukta, seyirci genç yaşta Anadolu Selçuklu tahtına çıkan I. Kılı",
-    "startsAt": "2026-12-29T20:00:00+03:00",
+    "startsAt": "2026-12-30T20:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-29T20:00:00+03:00",
@@ -2082,196 +2099,6 @@
     ]
   },
   {
-    "id": "yeni-yil-konseri-cso-ada-ankara-09993e",
-    "city": "ankara",
-    "name": "Yeni Yıl Konseri",
-    "slug": "yeni-yil-konseri-cso-ada-ankara-09993e",
-    "sources": [
-      {
-        "source": "csoada",
-        "externalId": "csoada-16126-2026-12-29",
-        "url": "https://csoadaankara.gov.tr/tr/event/detail/16111/16126/yeni-yil-konseri",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
-      },
-      {
-        "source": "csoada",
-        "externalId": "csoada-16147-2027-01-04",
-        "url": "https://csoadaankara.gov.tr/tr/event/detail/16132/16147/yeni-yil-konseri-ankara-dob",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
-      },
-      {
-        "source": "operabale",
-        "externalId": "dob-yeni-yil-konseri-538-2027-01-04",
-        "url": "https://biletinial.com/opera-bale/yeni-yil-konseri-adob",
-        "fetchedAt": "2026-12-29T13:59:36.423Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-29T13:59:36.423Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
-    "status": "active",
-    "tags": [
-      "canli-muzik",
-      "date-uygun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "konser",
-    "startsAt": "2026-12-29T20:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-29T20:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://csoadaankara.gov.tr/tr/event/detail/16111/16126/yeni-yil-konseri"
-        ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
-      },
-      {
-        "startsAt": "2027-01-04T20:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://csoadaankara.gov.tr/tr/event/detail/16132/16147/yeni-yil-konseri-ankara-dob"
-        ],
-        "lastSeen": "2026-12-29T13:59:36.423Z"
-      }
-    ],
-    "venue": {
-      "name": "CSO Ada Ankara",
-      "placeId": "cso-ada-ankara",
-      "district": "Altındağ",
-      "neighborhood": "ulus",
-      "geo": {
-        "lat": 39.9355,
-        "lng": 32.8498
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "CSO Ada Ankara",
-        "url": "https://csoadaankara.gov.tr/tr/event/detail/16111/16126/yeni-yil-konseri",
-        "soldOut": false
-      },
-      {
-        "provider": "CSO Ada Ankara",
-        "url": "https://csoadaankara.gov.tr/tr/event/detail/16132/16147/yeni-yil-konseri-ankara-dob",
-        "soldOut": false
-      },
-      {
-        "provider": "Devlet Opera ve Balesi",
-        "url": "https://biletinial.com/opera-bale/yeni-yil-konseri-adob",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "musa-gocmen-senfoni-orkestrasi-yeni-yil-konseri-yilin-en-eglenceli-finali-cso-ad-c08dae",
-    "city": "ankara",
-    "name": "Musa Göçmen Senfoni Orkestrası Yeni Yıl Konseri - Yılın En Eğlenceli Finali",
-    "slug": "musa-gocmen-senfoni-orkestrasi-yeni-yil-konseri-yilin-en-eglenceli-finali-cso-ad-c08dae",
-    "sources": [
-      {
-        "source": "csoada",
-        "externalId": "csoada-16143-2026-12-29",
-        "url": "https://csoadaankara.gov.tr/tr/event/detail/16128/16143/musa-gocmen-senfoni-orkestrasi-yeni-yil-konseri-yilin-en-eglenceli-finali",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
-    "status": "active",
-    "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "misafir-icin"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "klasik-muzik",
-    "startsAt": "2026-12-29T20:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-29T20:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://csoadaankara.gov.tr/tr/event/detail/16128/16143/musa-gocmen-senfoni-orkestrasi-yeni-yil-konseri-yilin-en-eglenceli-finali"
-        ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
-      }
-    ],
-    "venue": {
-      "name": "CSO Ada Ankara",
-      "placeId": "cso-ada-ankara",
-      "district": "Altındağ",
-      "neighborhood": "ulus",
-      "geo": {
-        "lat": 39.9355,
-        "lng": 32.8498
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "CSO Ada Ankara",
-        "url": "https://csoadaankara.gov.tr/tr/event/detail/16128/16143/musa-gocmen-senfoni-orkestrasi-yeni-yil-konseri-yilin-en-eglenceli-finali",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "cocuklarla-yeni-yil-sarkilari-kultur-ve-sanat-merkezi-dff432",
-    "city": "ankara",
-    "name": "Çocuklarla Yeni Yıl Şarkıları",
-    "slug": "cocuklarla-yeni-yil-sarkilari-kultur-ve-sanat-merkezi-dff432",
-    "sources": [
-      {
-        "source": "abb-kultur",
-        "externalId": "abb-cocuklarla-yeni-yil-sarkilari",
-        "url": "https://kultursanat.ankara.bel.tr/event/cocuklarla-yeni-yil-sarkilari",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
-      }
-    ],
-    "firstSeen": "2026-12-25T11:20:14.481Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "aile-dostu"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "cocuk",
-    "startsAt": "2026-12-29T20:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-29T20:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://kultursanat.ankara.bel.tr/event/cocuklarla-yeni-yil-sarkilari"
-        ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
-      }
-    ],
-    "venue": {
-      "name": "Kültür ve Sanat Merkezi",
-      "district": "Ankara"
-    },
-    "isFree": true,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "ABB Kültür Sanat",
-        "url": "https://kultursanat.ankara.bel.tr/event/cocuklarla-yeni-yil-sarkilari",
-        "soldOut": false
-      }
-    ]
-  },
-  {
     "id": "haybeden-gercekustu-ask-oyunu-berguzar-sahne-4fe201",
     "city": "ankara",
     "name": "Haybeden Gerçeküstü Aşk Oyunu",
@@ -2296,7 +2123,7 @@
     "verified": false,
     "kind": "event",
     "eventType": "tiyatro",
-    "startsAt": "2026-12-29T17:00:00+00:00",
+    "startsAt": "2026-12-30T17:00:00+00:00",
     "sessions": [
       {
         "startsAt": "2026-12-29T17:00:00+00:00",
@@ -2398,7 +2225,7 @@
     "kind": "event",
     "eventType": "tiyatro",
     "summary": "Giyindim Üst üste Bir ben vardı içimde Matruşka bebekler gibi… Bir bedenin içine kaç ruh, kaç dünya sığar? Kaç kadın içinde yaşadığı kimlik karmaşasını sağlıkla atlatır? Yaşadığımız coğrafyanın etkin baskılarını göz önünde bulundurduğumuzda; hayır demekle diye",
-    "startsAt": "2026-12-29T20:00:00+03:00",
+    "startsAt": "2026-12-30T20:00:00+03:00",
     "sessions": [
       {
         "startsAt": "2026-12-29T20:00:00+03:00",
@@ -2440,295 +2267,6 @@
       {
         "provider": "Devlet Tiyatroları",
         "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "lafazans-stand-up-berlin-cafe-bar-59c803",
-    "city": "ankara",
-    "name": "Lafazans Stand Up",
-    "slug": "lafazans-stand-up-berlin-cafe-bar-59c803",
-    "sources": [
-      {
-        "source": "bubilet",
-        "externalId": "bubilet-13768",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/lafazans--stand-up-gecesi",
-        "fetchedAt": "2026-12-26T17:20:17.401Z"
-      }
-    ],
-    "firstSeen": "2026-12-22T17:20:14.253Z",
-    "lastSeen": "2026-12-26T17:20:17.401Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "grup-uygun",
-      "yagmurlu-gun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "stand-up",
-    "startsAt": "2026-12-29T17:30:00+00:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-22T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-22T17:20:14.253Z"
-      },
-      {
-        "startsAt": "2026-12-25T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T17:20:13.493Z"
-      },
-      {
-        "startsAt": "2026-12-26T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-26T17:20:17.401Z"
-      },
-      {
-        "startsAt": "2026-12-29T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-26T17:20:17.401Z"
-      }
-    ],
-    "venue": {
-      "name": "Berlin Cafe & Bar",
-      "placeId": "berlin-cafe-bar-286dcf",
-      "district": "Çankaya",
-      "neighborhood": "kizilay",
-      "geo": {
-        "lat": 39.916232,
-        "lng": 32.858401
-      }
-    },
-    "isFree": false,
-    "priceMin": 250,
-    "priceMax": 250,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Bubilet",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/lafazans--stand-up-gecesi",
-        "priceMin": 250,
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "romeo-juliet-baskent-sanat-merkezi-nata-vega-3a369c",
-    "city": "ankara",
-    "name": "Romeo & Juliet",
-    "slug": "romeo-juliet-baskent-sanat-merkezi-nata-vega-3a369c",
-    "sources": [
-      {
-        "source": "bubilet",
-        "externalId": "bubilet-14027",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/romeo-juliet",
-        "fetchedAt": "2026-12-25T05:20:13.122Z"
-      }
-    ],
-    "firstSeen": "2026-12-24T05:20:13.152Z",
-    "lastSeen": "2026-12-25T05:20:13.122Z",
-    "updatedAt": "2026-12-25T05:20:13.122Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "grup-uygun",
-      "yagmurlu-gun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "tiyatro",
-    "startsAt": "2026-12-29T17:30:00+00:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-29T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T05:20:13.122Z"
-      }
-    ],
-    "venue": {
-      "name": "Başkent Sanat Merkezi Nata Vega",
-      "district": "Ankara"
-    },
-    "isFree": false,
-    "priceMin": 770,
-    "priceMax": 770,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Bubilet",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/romeo-juliet",
-        "priceMin": 770,
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "deneme-ficisi-stand-up-alti-ustu-bar-86891f",
-    "city": "ankara",
-    "name": "Deneme Fıçısı Stand Up",
-    "slug": "deneme-ficisi-stand-up-alti-ustu-bar-86891f",
-    "sources": [
-      {
-        "source": "bubilet",
-        "externalId": "bubilet-20466",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/deneme-ficisi-stand-up",
-        "fetchedAt": "2026-12-25T11:20:14.481Z"
-      }
-    ],
-    "firstSeen": "2026-12-25T05:20:13.122Z",
-    "lastSeen": "2026-12-25T11:20:14.481Z",
-    "updatedAt": "2026-12-25T11:20:14.481Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "grup-uygun",
-      "yagmurlu-gun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "stand-up",
-    "startsAt": "2026-12-29T17:30:00+00:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-29T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T11:20:14.481Z"
-      }
-    ],
-    "venue": {
-      "name": "Altı Üstü Bar",
-      "placeId": "alti-ustu-bar-d3f80c",
-      "district": "Çankaya",
-      "neighborhood": "kizilay",
-      "geo": {
-        "lat": 39.917293,
-        "lng": 32.85645
-      }
-    },
-    "isFree": false,
-    "priceMin": 350,
-    "priceMax": 350,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Bubilet",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/deneme-ficisi-stand-up",
-        "priceMin": 350,
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "inakot-yeni-yil-partisi-w-portreler-if-performance-hall-tunus-cc343e",
-    "city": "ankara",
-    "name": "İNAKÖT Yeni Yıl Partisi w/ Portreler",
-    "slug": "inakot-yeni-yil-partisi-w-portreler-if-performance-hall-tunus-cc343e",
-    "sources": [
-      {
-        "source": "ifperformance",
-        "externalId": "ifperformance-4287",
-        "url": "https://www.ifperformance.com/etkinlik/1625/inakot-yeni-yil-partisi-w-portreler/4287",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
-    "status": "active",
-    "tags": [
-      "gece-acik",
-      "dans",
-      "grup-uygun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "parti",
-    "startsAt": "2026-12-29T21:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-29T21:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://www.ifperformance.com/etkinlik/1625/inakot-yeni-yil-partisi-w-portreler/4287"
-        ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
-      }
-    ],
-    "venue": {
-      "name": "IF Performance Hall Tunus",
-      "placeId": "if-performance-hall-tunus",
-      "district": "Çankaya",
-      "neighborhood": "tunus-bestekar",
-      "geo": {
-        "lat": 39.9102,
-        "lng": 32.8584
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "IF Performance",
-        "url": "https://www.ifperformance.com/etkinlik/1625/inakot-yeni-yil-partisi-w-portreler/4287",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "discomisco-if-performance-hall-tunus-516a87",
-    "city": "ankara",
-    "name": "DiscoMisco",
-    "slug": "discomisco-if-performance-hall-tunus-516a87",
-    "sources": [
-      {
-        "source": "ifperformance",
-        "externalId": "ifperformance-4386",
-        "url": "https://www.ifperformance.com/etkinlik/1235/disco-misco/4386",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
-      }
-    ],
-    "firstSeen": "2026-12-24T05:20:13.152Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
-    "status": "active",
-    "tags": [
-      "canli-muzik",
-      "date-uygun",
-      "gece-acik"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "konser",
-    "startsAt": "2026-12-29T23:59:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-29T23:59:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://www.ifperformance.com/etkinlik/1235/disco-misco/4386"
-        ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
-      }
-    ],
-    "venue": {
-      "name": "IF Performance Hall Tunus",
-      "placeId": "if-performance-hall-tunus",
-      "district": "Çankaya",
-      "neighborhood": "tunus-bestekar",
-      "geo": {
-        "lat": 39.9102,
-        "lng": 32.8584
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "IF Performance",
-        "url": "https://www.ifperformance.com/etkinlik/1235/disco-misco/4386",
         "soldOut": false
       }
     ]
@@ -3049,12 +2587,12 @@
         "source": "dansara",
         "externalId": "dansara-49de5ca3",
         "url": "https://dansara.app/gece/eterno-dance-night-pixel-teras",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "dans",
@@ -3084,7 +2622,7 @@
         "ticketUrls": [
           "https://dansara.app/gece/eterno-dance-night-pixel-teras"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -3654,7 +3192,7 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4230",
         "url": "https://www.ifperformance.com/etkinlik/363/yilbasi-partisi-ankara/4230",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "bubilet",
@@ -3664,8 +3202,8 @@
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "dans",
@@ -3688,7 +3226,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/363/yilbasi-partisi-ankara/4230"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -3833,12 +3371,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4231",
         "url": "https://www.ifperformance.com/etkinlik/330/yilbasi-partisi-tepe-prime/4231",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-10T01:09:03.275Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "dans",
@@ -3856,7 +3394,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/330/yilbasi-partisi-tepe-prime/4231"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -4458,7 +3996,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-29T13:59:36.423Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -4870,12 +4408,12 @@
         "source": "dansara",
         "externalId": "dansara-0cddc276",
         "url": "https://dansara.app/gece/la-dans-christmas-party-eda-aslan-konseri-la-dans-akademi-2026-12-31",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-27T05:20:19.824Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "dans",
@@ -4894,7 +4432,7 @@
         "ticketUrls": [
           "https://dansara.app/gece/la-dans-christmas-party-eda-aslan-konseri-la-dans-akademi-2026-12-31"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -4971,6 +4509,64 @@
         "provider": "Bubilet",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/ah-geceler-yilbasi-",
         "priceMin": 750,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yeni-yil-milongasi-shine-dance-143aa1",
+    "city": "ankara",
+    "name": "Yeni Yıl Milongası",
+    "slug": "yeni-yil-milongasi-shine-dance-143aa1",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-5b4484c6",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
+      }
+    ],
+    "firstSeen": "2026-12-29T17:20:14.592Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
+    "status": "active",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Ön rezervasyon gereklidir. · DJ: Mehmet Akçakoca",
+    "startsAt": "2026-12-31T22:30:00+03:00",
+    "endsAt": "2027-01-01T04:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T22:30:00+03:00",
+        "endsAt": "2027-01-01T04:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://dansara.app/dans-gecesi/ankara"
+        ],
+        "lastSeen": "2026-12-29T17:20:14.592Z"
+      }
+    ],
+    "venue": {
+      "name": "Shine Dance",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9079987,
+        "lng": 32.8582857
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/dans-gecesi/ankara",
         "soldOut": false
       }
     ]
@@ -5105,24 +4701,24 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4311",
         "url": "https://www.ifperformance.com/etkinlik/1639/2000-ler-turkce-pop-partisi-1-ocak/4311",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "ifperformance",
         "externalId": "ifperformance-4312",
         "url": "https://www.ifperformance.com/etkinlik/1640/2000-ler-turkce-pop-partisi-15-ocak/4312",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "ifperformance",
         "externalId": "ifperformance-4313",
         "url": "https://www.ifperformance.com/etkinlik/1641/2000-ler-turkce-pop-partisi-29-ocak/4313",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-10T01:09:03.275Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -5148,7 +4744,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1639/2000-ler-turkce-pop-partisi-1-ocak/4311"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       },
       {
         "startsAt": "2027-01-15T21:00:00+03:00",
@@ -5156,7 +4752,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1640/2000-ler-turkce-pop-partisi-15-ocak/4312"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       },
       {
         "startsAt": "2027-01-29T21:00:00+03:00",
@@ -5164,7 +4760,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1641/2000-ler-turkce-pop-partisi-29-ocak/4313"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -5207,12 +4803,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4144",
         "url": "https://www.ifperformance.com/etkinlik/776/retro-turkce-pop-partisi/4144",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -5230,7 +4826,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/776/retro-turkce-pop-partisi/4144"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -5263,12 +4859,12 @@
         "source": "dansara",
         "externalId": "dansara-ee602421",
         "url": "https://dansara.app/dans-gecesi/ankara",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-26T05:20:13.486Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "dans",
@@ -5289,7 +4885,7 @@
         "ticketUrls": [
           "https://dansara.app/dans-gecesi/ankara"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -5321,12 +4917,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4387",
         "url": "https://www.ifperformance.com/etkinlik/1592/pop-stop/4387",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-27T05:20:19.824Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -5344,7 +4940,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1592/pop-stop/4387"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -5952,12 +5548,12 @@
         "source": "dansara",
         "externalId": "dansara-78de6217",
         "url": "https://dansara.app/dans-gecesi/ankara",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "dans",
@@ -5987,7 +5583,7 @@
         "ticketUrls": [
           "https://dansara.app/dans-gecesi/ankara"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -6107,12 +5703,12 @@
         "source": "dansara",
         "externalId": "dansara-eb52e4d8",
         "url": "https://dansara.app/dans-gecesi/ankara",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "dans",
@@ -6142,7 +5738,7 @@
         "ticketUrls": [
           "https://dansara.app/dans-gecesi/ankara"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -6192,36 +5788,36 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4306",
         "url": "https://www.ifperformance.com/etkinlik/1634/90-lar-turkce-pop-partisi-2-ocak-cumartesi/4306",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "ifperformance",
         "externalId": "ifperformance-4307",
         "url": "https://www.ifperformance.com/etkinlik/1635/90-lar-turkce-pop-partisi-9-ocak-cumartesi/4307",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "ifperformance",
         "externalId": "ifperformance-4308",
         "url": "https://www.ifperformance.com/etkinlik/1636/90-lar-turkce-pop-partisi-16-ocak-cumartesi/4308",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "ifperformance",
         "externalId": "ifperformance-4309",
         "url": "https://www.ifperformance.com/etkinlik/1637/90-lar-turkce-pop-partisi-23-ocak-cumartesi/4309",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "ifperformance",
         "externalId": "ifperformance-4310",
         "url": "https://www.ifperformance.com/etkinlik/1638/90-lar-turkce-pop-partisi-30-ocak-cumartesi/4310",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-10T01:09:03.275Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -6263,7 +5859,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1634/90-lar-turkce-pop-partisi-2-ocak-cumartesi/4306"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       },
       {
         "startsAt": "2027-01-09T21:00:00+03:00",
@@ -6271,7 +5867,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1635/90-lar-turkce-pop-partisi-9-ocak-cumartesi/4307"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       },
       {
         "startsAt": "2027-01-16T21:00:00+03:00",
@@ -6279,7 +5875,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1636/90-lar-turkce-pop-partisi-16-ocak-cumartesi/4308"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       },
       {
         "startsAt": "2027-01-23T21:00:00+03:00",
@@ -6287,7 +5883,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1637/90-lar-turkce-pop-partisi-23-ocak-cumartesi/4309"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       },
       {
         "startsAt": "2027-01-30T21:00:00+03:00",
@@ -6295,7 +5891,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1638/90-lar-turkce-pop-partisi-30-ocak-cumartesi/4310"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -6366,7 +5962,7 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4316",
         "url": "https://www.ifperformance.com/etkinlik/1644/turkce-pop-partisi-2-ocak/4316",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "ifperformance",
@@ -6378,24 +5974,24 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4319",
         "url": "https://www.ifperformance.com/etkinlik/1646/turkce-pop-partisi-16-ocak/4319",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "ifperformance",
         "externalId": "ifperformance-4320",
         "url": "https://www.ifperformance.com/etkinlik/1647/turkce-pop-partisi-23-ocak/4320",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "ifperformance",
         "externalId": "ifperformance-4321",
         "url": "https://www.ifperformance.com/etkinlik/1648/turkce-pop-partisi-30-ocak/4321",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-10T01:09:03.275Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -6437,7 +6033,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1644/turkce-pop-partisi-2-ocak/4316"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       },
       {
         "startsAt": "2027-01-09T21:00:00+03:00",
@@ -6453,7 +6049,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1646/turkce-pop-partisi-16-ocak/4319"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       },
       {
         "startsAt": "2027-01-23T21:00:00+03:00",
@@ -6461,7 +6057,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1647/turkce-pop-partisi-23-ocak/4320"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       },
       {
         "startsAt": "2027-01-30T21:00:00+03:00",
@@ -6469,7 +6065,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1648/turkce-pop-partisi-30-ocak/4321"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -6603,12 +6199,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4388",
         "url": "https://www.ifperformance.com/etkinlik/12/fresh/4388",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -6634,7 +6230,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/12/fresh/4388"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -6776,6 +6372,85 @@
         "provider": "Bubilet",
         "url": "https://www.bubilet.com.tr/ankara/etkinlik/agustos-bocegi-ile-karinca",
         "priceMin": 300,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "fabrikada-cinayet-oyunu-akm-sahne-kizilay-fcb26a",
+    "city": "ankara",
+    "name": "Fabrikada Cinayet Oyunu",
+    "slug": "fabrikada-cinayet-oyunu-akm-sahne-kizilay-fcb26a",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-4238",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/fabrikada-cinayet-oyunu",
+        "fetchedAt": "2026-12-25T05:20:13.122Z"
+      }
+    ],
+    "firstSeen": "2026-12-25T05:20:13.122Z",
+    "lastSeen": "2026-12-25T05:20:13.122Z",
+    "updatedAt": "2026-12-25T05:20:13.122Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2027-01-03T12:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-29T15:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T05:20:13.122Z"
+      },
+      {
+        "startsAt": "2027-01-03T12:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T05:20:13.122Z"
+      },
+      {
+        "startsAt": "2027-01-09T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T05:20:13.122Z"
+      },
+      {
+        "startsAt": "2027-01-15T15:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T05:20:13.122Z"
+      },
+      {
+        "startsAt": "2027-01-24T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T05:20:13.122Z"
+      },
+      {
+        "startsAt": "2027-01-29T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T05:20:13.122Z"
+      }
+    ],
+    "venue": {
+      "name": "AKM Sahne Kızılay",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.9208,
+        "lng": 32.8541
+      }
+    },
+    "isFree": false,
+    "priceMin": 289.25,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/fabrikada-cinayet-oyunu",
+        "priceMin": 289.25,
         "soldOut": false
       }
     ]
@@ -7033,12 +6708,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4383",
         "url": "https://www.ifperformance.com/etkinlik/1664/massaoke-ankara/4383",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -7056,7 +6731,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1664/massaoke-ankara/4383"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -7089,12 +6764,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4389",
         "url": "https://www.ifperformance.com/etkinlik/1650/2000-ler-kulubu/4389",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-29T05:20:17.837Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -7112,7 +6787,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1650/2000-ler-kulubu/4389"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -7131,6 +6806,91 @@
       {
         "provider": "IF Performance",
         "url": "https://www.ifperformance.com/etkinlik/1650/2000-ler-kulubu/4389",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yeni-yil-konseri-cso-ada-ankara-09993e",
+    "city": "ankara",
+    "name": "Yeni Yıl Konseri",
+    "slug": "yeni-yil-konseri-cso-ada-ankara-09993e",
+    "sources": [
+      {
+        "source": "csoada",
+        "externalId": "csoada-16126-2026-12-29",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16111/16126/yeni-yil-konseri",
+        "fetchedAt": "2026-12-29T05:20:17.837Z"
+      },
+      {
+        "source": "csoada",
+        "externalId": "csoada-16147-2027-01-04",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16132/16147/yeni-yil-konseri-ankara-dob",
+        "fetchedAt": "2026-12-29T05:20:17.837Z"
+      },
+      {
+        "source": "operabale",
+        "externalId": "dob-yeni-yil-konseri-538-2027-01-04",
+        "url": "https://biletinial.com/opera-bale/yeni-yil-konseri-adob",
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "status": "active",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2027-01-04T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-29T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16111/16126/yeni-yil-konseri"
+        ],
+        "lastSeen": "2026-12-29T05:20:17.837Z"
+      },
+      {
+        "startsAt": "2027-01-04T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://csoadaankara.gov.tr/tr/event/detail/16132/16147/yeni-yil-konseri-ankara-dob"
+        ],
+        "lastSeen": "2026-12-29T13:59:36.423Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO Ada Ankara",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16111/16126/yeni-yil-konseri",
+        "soldOut": false
+      },
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/16132/16147/yeni-yil-konseri-ankara-dob",
+        "soldOut": false
+      },
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/yeni-yil-konseri-adob",
         "soldOut": false
       }
     ]
@@ -8733,12 +8493,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4257",
         "url": "https://www.ifperformance.com/etkinlik/1612/mert-codur/4257",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -8756,7 +8516,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1612/mert-codur/4257"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -8789,12 +8549,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4279",
         "url": "https://www.ifperformance.com/etkinlik/348/berkay-akalin/4279",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -8812,7 +8572,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/348/berkay-akalin/4279"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -8845,12 +8605,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4390",
         "url": "https://www.ifperformance.com/etkinlik/18/gecmise-donus-90-s-00-s/4390",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-29T05:20:17.837Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -8868,7 +8628,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/18/gecmise-donus-90-s-00-s/4390"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -9290,13 +9050,13 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4314",
         "url": "https://www.ifperformance.com/etkinlik/1642/90-lar-turkce-pop-partisi-8-ocak/4314",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "ifperformance",
         "externalId": "ifperformance-4315",
         "url": "https://www.ifperformance.com/etkinlik/1643/90-lar-turkce-pop-partisi-22-ocak/4315",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "ifperformance",
@@ -9306,8 +9066,8 @@
       }
     ],
     "firstSeen": "2026-12-10T01:09:03.275Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -9341,7 +9101,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1642/90-lar-turkce-pop-partisi-8-ocak/4314"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       },
       {
         "startsAt": "2027-01-22T21:00:00+03:00",
@@ -9349,7 +9109,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1643/90-lar-turkce-pop-partisi-22-ocak/4315"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -9441,12 +9201,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4276",
         "url": "https://www.ifperformance.com/etkinlik/384/badem/4276",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -9464,7 +9224,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/384/badem/4276"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -10743,12 +10503,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4382",
         "url": "https://www.ifperformance.com/etkinlik/1663/23-te-evdeyim/4382",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -10765,7 +10525,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1663/23-te-evdeyim/4382"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -11017,12 +10777,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4322",
         "url": "https://www.ifperformance.com/etkinlik/1649/huda-toprak/4322",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -11040,7 +10800,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1649/huda-toprak/4322"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -11876,12 +11636,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4360",
         "url": "https://www.ifperformance.com/etkinlik/1374/rap-night/4360",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -11899,7 +11659,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1374/rap-night/4360"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -12239,12 +11999,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4280",
         "url": "https://www.ifperformance.com/etkinlik/657/vurgun/4280",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -12262,7 +12022,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/657/vurgun/4280"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -12639,12 +12399,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4248",
         "url": "https://www.ifperformance.com/etkinlik/40/the-five-horsemen-metallica-tribute/4248",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -12662,7 +12422,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/40/the-five-horsemen-metallica-tribute/4248"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -12695,12 +12455,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4292",
         "url": "https://www.ifperformance.com/etkinlik/1628/umut-aksoy-sextet/4292",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -12718,7 +12478,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1628/umut-aksoy-sextet/4292"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -13210,12 +12970,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4348",
         "url": "https://www.ifperformance.com/etkinlik/1655/kiz-kiza-gecesi-turkce-pop-101/4348",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -13233,7 +12993,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1655/kiz-kiza-gecesi-turkce-pop-101/4348"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -13277,7 +13037,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-29T13:59:36.423Z",
-    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -14662,12 +14422,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4268",
         "url": "https://www.ifperformance.com/etkinlik/1489/kino-tribute/4268",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -14685,7 +14445,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1489/kino-tribute/4268"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -14718,12 +14478,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4236",
         "url": "https://www.ifperformance.com/etkinlik/1500/floydian-night-a-tribute-to-pink-floyd/4236",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -14741,7 +14501,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1500/floydian-night-a-tribute-to-pink-floyd/4236"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -15285,12 +15045,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4149",
         "url": "https://www.ifperformance.com/etkinlik/1548/90-lardan-bugune-unutulmayan-sarkilar/4149",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -15308,7 +15068,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1548/90-lardan-bugune-unutulmayan-sarkilar/4149"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -15614,12 +15374,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4339",
         "url": "https://www.ifperformance.com/etkinlik/1651/tom-and-crash/4339",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -15637,7 +15397,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1651/tom-and-crash/4339"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -15777,12 +15537,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4290",
         "url": "https://www.ifperformance.com/etkinlik/1626/negativespace/4290",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -15800,7 +15560,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1626/negativespace/4290"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -15833,12 +15593,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4293",
         "url": "https://www.ifperformance.com/etkinlik/1629/echoes-of-anatolia/4293",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -15856,7 +15616,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1629/echoes-of-anatolia/4293"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -16370,12 +16130,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4232",
         "url": "https://www.ifperformance.com/etkinlik/1595/ayyuka/4232",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -16393,7 +16153,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1595/ayyuka/4232"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -17824,12 +17584,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4347",
         "url": "https://www.ifperformance.com/etkinlik/1654/rock-night-livezone-miras-ecenaz-geles-ihtimal/4347",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -17846,7 +17606,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1654/rock-night-livezone-miras-ecenaz-geles-ihtimal/4347"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -17879,12 +17639,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4249",
         "url": "https://www.ifperformance.com/etkinlik/1608/insanlik-hali/4249",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -17902,7 +17662,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1608/insanlik-hali/4249"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -18609,6 +18369,60 @@
     ]
   },
   {
+    "id": "gyoza-workshop-golden-chef-mutfak-akademisi-2f5d1a",
+    "city": "ankara",
+    "name": "Gyoza Workshop",
+    "slug": "gyoza-workshop-golden-chef-mutfak-akademisi-2f5d1a",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-18839",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/gyoza-workshop",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-26T17:20:17.401Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2027-01-27T16:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-29T16:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2027-01-27T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Golden Chef Mutfak Akademisi",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 2899,
+    "priceMax": 2899,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/gyoza-workshop",
+        "priceMin": 2899,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "kuslar-cso-ada-ankara-ziraat-bankasi-ana-salon-e42395",
     "city": "ankara",
     "name": "KUŞLAR",
@@ -18687,12 +18501,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4281",
         "url": "https://www.ifperformance.com/etkinlik/1206/terapi-stand-up-spesiyal/4281",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -18710,7 +18524,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1206/terapi-stand-up-spesiyal/4281"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -19304,12 +19118,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4345",
         "url": "https://www.ifperformance.com/etkinlik/291/reckol/4345",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -19327,7 +19141,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/291/reckol/4345"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -19360,12 +19174,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4346",
         "url": "https://www.ifperformance.com/etkinlik/1653/halil-dikmen-ile-arabesk-gecesi/4346",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -19383,7 +19197,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1653/halil-dikmen-ile-arabesk-gecesi/4346"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -19642,12 +19456,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4361",
         "url": "https://www.ifperformance.com/etkinlik/236/pyjamas-party/4361",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "dans",
@@ -19665,7 +19479,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/236/pyjamas-party/4361"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -20423,18 +20237,18 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4357",
         "url": "https://www.ifperformance.com/etkinlik/1555/girls-night-kiz-kiza/4357",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       },
       {
         "source": "ifperformance",
         "externalId": "ifperformance-4358",
         "url": "https://www.ifperformance.com/etkinlik/1555/girls-night-kiz-kiza/4358",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -20452,7 +20266,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1555/girls-night-kiz-kiza/4357"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       },
       {
         "startsAt": "2027-02-28T21:00:00+03:00",
@@ -20460,7 +20274,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1555/girls-night-kiz-kiza/4358"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -20681,12 +20495,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4202",
         "url": "https://www.ifperformance.com/etkinlik/1277/sezer-sarigoz/4202",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -20704,7 +20518,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1277/sezer-sarigoz/4202"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -20737,12 +20551,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4359",
         "url": "https://www.ifperformance.com/etkinlik/1587/soz-muzigin/4359",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -20760,7 +20574,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1587/soz-muzigin/4359"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -21019,12 +20833,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4300",
         "url": "https://www.ifperformance.com/etkinlik/239/can-kazaz/4300",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -21042,7 +20856,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/239/can-kazaz/4300"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -21353,12 +21167,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4269",
         "url": "https://www.ifperformance.com/etkinlik/1619/onurr-methiyeler-konseri/4269",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -21376,7 +21190,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1619/onurr-methiyeler-konseri/4269"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -22001,12 +21815,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4194",
         "url": "https://www.ifperformance.com/etkinlik/1574/house-girls-night/4194",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -22024,7 +21838,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1574/house-girls-night/4194"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -22169,12 +21983,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4305",
         "url": "https://www.ifperformance.com/etkinlik/1309/brazzaville/4305",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -22192,7 +22006,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1309/brazzaville/4305"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -22885,12 +22699,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4369",
         "url": "https://www.ifperformance.com/etkinlik/292/jefe/4369",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -22908,7 +22722,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/292/jefe/4369"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -22995,12 +22809,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4344",
         "url": "https://www.ifperformance.com/etkinlik/1542/hybrit-platonik/4344",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23018,7 +22832,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1542/hybrit-platonik/4344"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -23809,12 +23623,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4385",
         "url": "https://www.ifperformance.com/etkinlik/1134/emircan-dayioglu/4385",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-24T05:20:13.152Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23832,7 +23646,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1134/emircan-dayioglu/4385"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -23865,12 +23679,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4370",
         "url": "https://www.ifperformance.com/etkinlik/1558/bora-duran/4370",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23888,7 +23702,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1558/bora-duran/4370"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -23921,12 +23735,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4323",
         "url": "https://www.ifperformance.com/etkinlik/1279/rut-a-tribute-to-radiohead/4323",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23944,7 +23758,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1279/rut-a-tribute-to-radiohead/4323"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -24283,12 +24097,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4338",
         "url": "https://www.ifperformance.com/etkinlik/1219/ilhan-ersahins-istanbul-sessions/4338",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -24306,7 +24120,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1219/ilhan-ersahins-istanbul-sessions/4338"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -24611,12 +24425,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4384",
         "url": "https://www.ifperformance.com/etkinlik/171/guncel-gursel-artiktay/4384",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-24T05:20:13.152Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -24634,7 +24448,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/171/guncel-gursel-artiktay/4384"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -24667,12 +24481,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4366",
         "url": "https://www.ifperformance.com/etkinlik/1657/ulak/4366",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -24690,7 +24504,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/1657/ulak/4366"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
@@ -25210,12 +25024,12 @@
         "source": "ifperformance",
         "externalId": "ifperformance-4365",
         "url": "https://www.ifperformance.com/etkinlik/47/ayna/4365",
-        "fetchedAt": "2026-12-29T05:20:17.837Z"
+        "fetchedAt": "2026-12-29T17:20:14.592Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T17:20:14.592Z",
+    "updatedAt": "2026-12-29T17:20:14.592Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -25233,7 +25047,7 @@
         "ticketUrls": [
           "https://www.ifperformance.com/etkinlik/47/ayna/4365"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T17:20:14.592Z"
       }
     ],
     "venue": {
