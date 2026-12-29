@@ -114,12 +114,12 @@
         "source": "erimtan-sergi",
         "externalId": "erimtan-sergi-2026-09-26-BOTANICA: Anadolu'nun Bitkileri",
         "url": "https://erimtanmuseum.org/tr/sureli-sergiler",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -139,7 +139,7 @@
         "ticketUrls": [
           "https://erimtanmuseum.org/tr/sureli-sergiler"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -167,12 +167,12 @@
         "source": "cermodern",
         "externalId": "cermodern-cercocuk-aralik-atolyeleri",
         "url": "https://www.cermodern.org/cercocuk-aralik-atolyeleri",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "aile-dostu"
@@ -181,7 +181,7 @@
     "kind": "event",
     "eventType": "cocuk",
     "startsAt": "2026-12-05T00:00:00+03:00",
-    "endsAt": "2026-12-29T23:59:00+03:00",
+    "endsAt": "2027-01-17T23:59:00+03:00",
     "allDay": true,
     "sessions": [
       {
@@ -192,6 +192,15 @@
           "https://www.cermodern.org/cercocuk-aralik-atolyeleri"
         ],
         "lastSeen": "2026-12-28T23:00:52.073Z"
+      },
+      {
+        "startsAt": "2027-01-02T00:00:00+03:00",
+        "endsAt": "2027-01-17T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.cermodern.org/cercocuk-aralik-atolyeleri"
+        ],
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -235,7 +244,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -285,12 +294,12 @@
         "source": "cermodern",
         "externalId": "cermodern-cermodern-yilbasi-pazari",
         "url": "https://www.cermodern.org/cermodern-yilbasi-pazari",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [],
     "verified": false,
@@ -307,7 +316,7 @@
         "ticketUrls": [
           "https://www.cermodern.org/cermodern-yilbasi-pazari"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -386,6 +395,162 @@
     ]
   },
   {
+    "id": "unite-aralik-market-2026",
+    "city": "ankara",
+    "name": "UNITE Aralık Market",
+    "slug": "unite-aralik-market-2026",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-aralik-market-2026",
+        "url": "https://uniteankara.com/program/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "uniteankara",
+        "externalId": "unite-aralik-market",
+        "url": "https://uniteankara.com/etkinlik/aralik-market/",
+        "fetchedAt": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "status": "active",
+    "tags": [
+      "yagmurlu-gun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Cinnah Caddesi’ndeki UNITE Ortak Mekan’da tasarım ve el işi pazarı. Giriş ücretsiz, pazartesi günleri kapalı.",
+    "startsAt": "2026-12-29T12:00:00+03:00",
+    "endsAt": "2026-12-30T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T12:00:00+03:00",
+        "endsAt": "2026-12-12T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-13T12:00:00+03:00",
+        "endsAt": "2026-12-13T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-15T12:00:00+03:00",
+        "endsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-16T12:00:00+03:00",
+        "endsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-17T12:00:00+03:00",
+        "endsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-18T12:00:00+03:00",
+        "endsAt": "2026-12-18T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-19T12:00:00+03:00",
+        "endsAt": "2026-12-19T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-20T12:00:00+03:00",
+        "endsAt": "2026-12-20T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-22T12:00:00+03:00",
+        "endsAt": "2026-12-22T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-23T12:00:00+03:00",
+        "endsAt": "2026-12-23T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-24T12:00:00+03:00",
+        "endsAt": "2026-12-24T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-25T12:00:00+03:00",
+        "endsAt": "2026-12-25T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-26T12:00:00+03:00",
+        "endsAt": "2026-12-26T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-27T12:00:00+03:00",
+        "endsAt": "2026-12-27T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-29T12:00:00+03:00",
+        "endsAt": "2026-12-29T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-30T12:00:00+03:00",
+        "endsAt": "2026-12-30T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": true,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://uniteankara.com/program/",
+        "soldOut": false
+      },
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/aralik-market/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "terra-point-art-workshop-terra-point-art-studio-a1f159",
     "city": "ankara",
     "name": "Terra Point Art - Workshop",
@@ -409,7 +574,7 @@
     "verified": false,
     "kind": "event",
     "eventType": "atolye",
-    "startsAt": "2026-12-29T09:00:00+00:00",
+    "startsAt": "2026-12-29T14:00:00+00:00",
     "sessions": [
       {
         "startsAt": "2026-12-23T09:00:00+00:00",
@@ -726,214 +891,6 @@
     ]
   },
   {
-    "id": "unite-aralik-market-2026",
-    "city": "ankara",
-    "name": "UNITE Aralık Market",
-    "slug": "unite-aralik-market-2026",
-    "sources": [
-      {
-        "source": "uniteankara",
-        "externalId": "unite-aralik-market-2026",
-        "url": "https://uniteankara.com/program/",
-        "fetchedAt": "2026-12-16T18:00:00Z"
-      },
-      {
-        "source": "uniteankara",
-        "externalId": "unite-aralik-market",
-        "url": "https://uniteankara.com/etkinlik/aralik-market/",
-        "fetchedAt": "2026-12-23T06:34:52.630Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T16:28:07.113Z",
-    "lastSeen": "2026-12-23T06:34:52.630Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
-    "status": "active",
-    "tags": [
-      "yagmurlu-gun",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "event",
-    "eventType": "festival",
-    "summary": "Cinnah Caddesi’ndeki UNITE Ortak Mekan’da tasarım ve el işi pazarı. Giriş ücretsiz, pazartesi günleri kapalı.",
-    "startsAt": "2026-12-29T12:00:00+03:00",
-    "endsAt": "2026-12-30T20:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-12T12:00:00+03:00",
-        "endsAt": "2026-12-12T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-13T12:00:00+03:00",
-        "endsAt": "2026-12-13T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-15T12:00:00+03:00",
-        "endsAt": "2026-12-15T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-16T12:00:00+03:00",
-        "endsAt": "2026-12-16T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-17T12:00:00+03:00",
-        "endsAt": "2026-12-17T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-18T12:00:00+03:00",
-        "endsAt": "2026-12-18T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-19T12:00:00+03:00",
-        "endsAt": "2026-12-19T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-20T12:00:00+03:00",
-        "endsAt": "2026-12-20T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-22T12:00:00+03:00",
-        "endsAt": "2026-12-22T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-23T12:00:00+03:00",
-        "endsAt": "2026-12-23T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-24T12:00:00+03:00",
-        "endsAt": "2026-12-24T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-25T12:00:00+03:00",
-        "endsAt": "2026-12-25T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-26T12:00:00+03:00",
-        "endsAt": "2026-12-26T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-27T12:00:00+03:00",
-        "endsAt": "2026-12-27T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-29T12:00:00+03:00",
-        "endsAt": "2026-12-29T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      },
-      {
-        "startsAt": "2026-12-30T12:00:00+03:00",
-        "endsAt": "2026-12-30T20:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-23T06:34:52.630Z"
-      }
-    ],
-    "venue": {
-      "name": "UNITE Ortak Mekan",
-      "placeId": "unite-ortak-mekan-cinnah",
-      "district": "Çankaya",
-      "neighborhood": "tunali-kavaklidere",
-      "geo": {
-        "lat": 39.899337,
-        "lng": 32.859167
-      }
-    },
-    "isFree": true,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Duyuru",
-        "url": "https://uniteankara.com/program/",
-        "soldOut": false
-      },
-      {
-        "provider": "UNITE Ortak Mekan",
-        "url": "https://uniteankara.com/etkinlik/aralik-market/",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "muze-konseri-anadolu-medeniyetleri-muzesi-ab96e7",
-    "city": "ankara",
-    "name": "MÜZE KONSERİ",
-    "slug": "muze-konseri-anadolu-medeniyetleri-muzesi-ab96e7",
-    "sources": [
-      {
-        "source": "operabale",
-        "externalId": "dob-muze-konseri-2245-2026-12-29",
-        "url": "https://biletinial.com/opera-bale/9-ekim-konseri-ankara-dob",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
-      }
-    ],
-    "firstSeen": "2026-12-22T19:39:52.551Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
-    "status": "active",
-    "tags": [
-      "canli-muzik",
-      "date-uygun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "konser",
-    "startsAt": "2026-12-29T14:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-29T14:00:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-28T23:00:52.073Z"
-      }
-    ],
-    "venue": {
-      "name": "Anadolu Medeniyetleri Müzesi",
-      "placeId": "anadolu-medeniyetleri-muzesi",
-      "district": "Altındağ",
-      "neighborhood": "ulus",
-      "geo": {
-        "lat": 39.9382,
-        "lng": 32.8619
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Devlet Opera ve Balesi",
-        "url": "https://biletinial.com/opera-bale/9-ekim-konseri-ankara-dob",
-        "soldOut": false
-      }
-    ]
-  },
-  {
     "id": "wonderluma-yilbasi-koyu-2026",
     "city": "ankara",
     "name": "Wonderluma Yılbaşı Köyü",
@@ -960,7 +917,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-26T17:20:17.401Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1250,24 +1207,24 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-c354ac94",
         "url": "https://devtiyatro.gov.tr/oyunlar/gise",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-b97ef927",
         "url": "https://devtiyatro.gov.tr/oyunlar/gise",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-19614af3",
         "url": "https://devtiyatro.gov.tr/oyunlar/gise",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1286,7 +1243,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/gise"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2026-12-30T18:30:00+03:00",
@@ -1294,7 +1251,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/gise"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-02T18:30:00+03:00",
@@ -1302,7 +1259,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/gise"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -1447,7 +1404,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1511,12 +1468,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3376",
         "url": "https://ticket.bilkent.edu.tr/bilet/3376",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -1542,7 +1499,7 @@
         "ticketUrls": [
           "https://ticket.bilkent.edu.tr/bilet/3376"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -1734,12 +1691,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-bec1bfff",
         "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1766,7 +1723,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/asik-veysel"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -1798,30 +1755,30 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-3ecc014b",
         "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-258383e9",
         "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-d2f1a196",
         "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-296bd086",
         "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1840,7 +1797,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2026-12-30T20:00:00+03:00",
@@ -1848,7 +1805,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-05T20:00:00+03:00",
@@ -1856,7 +1813,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-06T20:00:00+03:00",
@@ -1864,7 +1821,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -1896,24 +1853,24 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-073e6327",
         "url": "https://devtiyatro.gov.tr/oyunlar/izafiyet",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-a86bf94b",
         "url": "https://devtiyatro.gov.tr/oyunlar/izafiyet",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-24c0f935",
         "url": "https://devtiyatro.gov.tr/oyunlar/izafiyet",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1932,7 +1889,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/izafiyet"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2026-12-30T20:00:00+03:00",
@@ -1940,7 +1897,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/izafiyet"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-02T15:00:00+03:00",
@@ -1948,7 +1905,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/izafiyet"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -1980,54 +1937,54 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-63470bbb",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-1e42d2be",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-32694c2d",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-09b52cc4",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-00e42b56",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-935b10f6",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-e25bb4e3",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-25f2dc51",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -2046,7 +2003,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kilicarslan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2026-12-30T20:00:00+03:00",
@@ -2054,7 +2011,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kilicarslan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-02T15:00:00+03:00",
@@ -2062,7 +2019,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kilicarslan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-12T20:00:00+03:00",
@@ -2070,7 +2027,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kilicarslan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-13T20:00:00+03:00",
@@ -2078,7 +2035,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kilicarslan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-14T20:00:00+03:00",
@@ -2086,7 +2043,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kilicarslan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-15T20:00:00+03:00",
@@ -2094,7 +2051,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kilicarslan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-16T15:00:00+03:00",
@@ -2102,7 +2059,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kilicarslan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -2146,12 +2103,12 @@
         "source": "operabale",
         "externalId": "dob-yeni-yil-konseri-538-2027-01-04",
         "url": "https://biletinial.com/opera-bale/yeni-yil-konseri-adob",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -2176,7 +2133,7 @@
         "ticketUrls": [
           "https://csoadaankara.gov.tr/tr/event/detail/16132/16147/yeni-yil-konseri-ankara-dob"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -2413,24 +2370,24 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-f03dda8b",
         "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-c26e9bd5",
         "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-ed7802ef",
         "url": "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-28T23:00:52.073Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -2449,7 +2406,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2026-12-30T20:00:00+03:00",
@@ -2457,7 +2414,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-02T15:00:00+03:00",
@@ -2465,7 +2422,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/lena-leyla-ve-digerleri"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -2786,7 +2743,7 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-d6c666e3",
         "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "csoada",
@@ -2796,8 +2753,8 @@
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -2817,7 +2774,7 @@
           "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
           "https://csoadaankara.gov.tr/tr/event/detail/12541/12556/sen-de-gitme-triyandafilis-ankara-dt"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -2855,12 +2812,12 @@
         "source": "operabale",
         "externalId": "dob-yeni-yil-konseri-538-2026-12-30",
         "url": "https://biletinial.com/opera-bale/yeni-yil-konseri-adob",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-23T20:13:24.347Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -2874,7 +2831,7 @@
       {
         "startsAt": "2026-12-30T20:00:00+03:00",
         "soldOut": false,
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -3932,7 +3889,7 @@
         "source": "bugece",
         "externalId": "ankara-new-years-eve-festivity-12-31-26--a0669ba4",
         "url": "https://bugece.co/tr/event/ankara-new-years-eve-festivity-12-31-26--a0669ba4",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "bubilet",
@@ -3942,8 +3899,8 @@
       }
     ],
     "firstSeen": "2026-12-22T04:17:10.475Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -3962,7 +3919,7 @@
         "ticketUrls": [
           "https://bugece.co/tr/event/ankara-new-years-eve-festivity-12-31-26--a0669ba4"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -4496,12 +4453,12 @@
         "source": "bugece",
         "externalId": "undercatt-new-years-eve-12-31-26--63b5622e",
         "url": "https://bugece.co/tr/event/undercatt-new-years-eve-12-31-26--63b5622e",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -4529,7 +4486,7 @@
         "ticketUrls": [
           "https://bugece.co/tr/event/undercatt-new-years-eve-12-31-26--63b5622e"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -4565,7 +4522,7 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-FG65B-2026-12-31",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/FG65B/redd-yilbasi-ozel/2026-12-31",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "bubilet",
@@ -4575,8 +4532,8 @@
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -4599,7 +4556,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/FG65B/redd-yilbasi-ozel/2026-12-31"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -4844,12 +4801,12 @@
         "source": "bugece",
         "externalId": "last-dance-of-2026-pixel-12-31-26--e215d509",
         "url": "https://bugece.co/tr/event/last-dance-of-2026-pixel-12-31-26--e215d509",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-22T17:20:14.253Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -4871,7 +4828,7 @@
         "ticketUrls": [
           "https://bugece.co/tr/event/last-dance-of-2026-pixel-12-31-26--e215d509"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -6565,7 +6522,7 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-HU91S-2027-01-02",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/HU91S/kerimcan-durmaz/2027-01-02",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "bubilet",
@@ -6575,8 +6532,8 @@
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -6599,7 +6556,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/HU91S/kerimcan-durmaz/2027-01-02"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -7339,24 +7296,24 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-f9746570",
         "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-d9c26163",
         "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-75d1c70a",
         "url": "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-14T23:30:04.455Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -7375,7 +7332,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-06T11:00:00+03:00",
@@ -7383,7 +7340,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-07T11:00:00+03:00",
@@ -7391,7 +7348,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/yasam-dongusu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -7424,12 +7381,12 @@
         "source": "operabale",
         "externalId": "dob-muze-konseri-cocuklar-icin-muzik-ve-opera-2812-2027-01-05",
         "url": "https://biletinial.com/opera-bale/cocuklar-icin-muzik-ve-opera",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-25T22:12:40.266Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "aile-dostu"
@@ -7442,7 +7399,7 @@
       {
         "startsAt": "2027-01-05T13:00:00+03:00",
         "soldOut": false,
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -7500,36 +7457,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-008fa98e",
         "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-2a75dc74",
         "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-a0095815",
         "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-df04a4ff",
         "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-e51add90",
         "url": "https://devtiyatro.gov.tr/oyunlar/cephede-piknik",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -7572,7 +7529,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/cephede-piknik"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-06T18:30:00+03:00",
@@ -7580,7 +7537,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/cephede-piknik"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-07T18:30:00+03:00",
@@ -7588,7 +7545,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/cephede-piknik"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-08T18:30:00+03:00",
@@ -7596,7 +7553,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/cephede-piknik"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-09T18:30:00+03:00",
@@ -7604,7 +7561,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/cephede-piknik"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -7650,24 +7607,24 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-99cdd6b4",
         "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-6292b5e9",
         "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-0c26bc1c",
         "url": "https://devtiyatro.gov.tr/oyunlar/sefiller",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -7710,7 +7667,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/sefiller"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-08T20:00:00+03:00",
@@ -7718,7 +7675,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/sefiller"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-10T20:00:00+03:00",
@@ -7726,7 +7683,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/sefiller"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -7758,18 +7715,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-ca433850",
         "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-19cddad8",
         "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-14T23:30:04.455Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -7788,7 +7745,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/asik-veysel"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-06T20:00:00+03:00",
@@ -7796,7 +7753,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/asik-veysel"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -7828,36 +7785,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-0625782a",
         "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-76c5f407",
         "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-c9136044",
         "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-e49bf71a",
         "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-a0754f52",
         "url": "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-14T23:30:04.455Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -7876,7 +7833,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-06T20:00:00+03:00",
@@ -7884,7 +7841,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-07T20:00:00+03:00",
@@ -7892,7 +7849,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-08T20:00:00+03:00",
@@ -7900,7 +7857,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-09T15:00:00+03:00",
@@ -7908,7 +7865,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kadinlar-filler-ve-saireler"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -7940,36 +7897,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-f531ae70",
         "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-66bad84a",
         "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-3a66c454",
         "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-6e3c34a7",
         "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-d782cb41",
         "url": "https://devtiyatro.gov.tr/oyunlar/edmond",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-14T23:30:04.455Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -7988,7 +7945,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/edmond"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-06T20:00:00+03:00",
@@ -7996,7 +7953,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/edmond"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-07T20:00:00+03:00",
@@ -8004,7 +7961,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/edmond"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-08T20:00:00+03:00",
@@ -8012,7 +7969,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/edmond"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-09T15:00:00+03:00",
@@ -8020,7 +7977,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/edmond"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -8052,30 +8009,30 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-8acab486",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-d4d4cb6b",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-c7b44bd6",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-e306c9c4",
         "url": "https://devtiyatro.gov.tr/oyunlar/kilicarslan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-14T23:30:04.455Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -8094,7 +8051,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kilicarslan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-06T20:00:00+03:00",
@@ -8102,7 +8059,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kilicarslan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-07T20:00:00+03:00",
@@ -8110,7 +8067,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kilicarslan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-08T20:00:00+03:00",
@@ -8118,7 +8075,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kilicarslan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -8282,12 +8239,12 @@
         "source": "operabale",
         "externalId": "dob-le-nozze-di-figaro-figaronun-dugunu-3373-2027-01-06",
         "url": "https://www.operabale.gov.tr/eser/le-nozze-di-figaro-figaronun-dugunu-3373",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-22T04:17:10.475Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -8307,7 +8264,7 @@
       {
         "startsAt": "2027-01-06T20:00:00+03:00",
         "soldOut": false,
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -8339,7 +8296,7 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-7cb43c18",
         "url": "https://devtiyatro.gov.tr/oyunlar/12-ofkeli",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "csoada",
@@ -8349,8 +8306,8 @@
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -8370,7 +8327,7 @@
           "https://devtiyatro.gov.tr/oyunlar/12-ofkeli",
           "https://csoadaankara.gov.tr/tr/event/detail/16042/16057/12-ofkeli.-ankara-dt"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -8408,7 +8365,7 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-028b876d",
         "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "csoada",
@@ -8418,8 +8375,8 @@
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -8439,7 +8396,7 @@
           "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
           "https://csoadaankara.gov.tr/tr/event/detail/16043/16058/komsu-koyun-delisi"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -8477,12 +8434,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-1680a205",
         "url": "https://devtiyatro.gov.tr/oyunlar/asik-veysel",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-17T19:21:20.386Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -8501,7 +8458,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/asik-veysel"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -8664,12 +8621,12 @@
         "source": "operabale",
         "externalId": "dob-frekans-3288-2027-01-07",
         "url": "https://biletinial.com/opera-bale/frekans-ankara-dob",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-26T20:29:06.502Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -8684,7 +8641,7 @@
       {
         "startsAt": "2027-01-07T20:00:00+03:00",
         "soldOut": false,
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -9059,18 +9016,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-e99ca315",
         "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-0285e025",
         "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-14T23:30:04.455Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -9089,7 +9046,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-09T15:00:00+03:00",
@@ -9097,7 +9054,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -9129,18 +9086,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-2bc9d3da",
         "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-50e11dbc",
         "url": "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-17T19:21:20.386Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -9159,7 +9116,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-09T15:00:00+03:00",
@@ -9167,7 +9124,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/komsu-koyun-delisi"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -9205,12 +9162,12 @@
         "source": "operabale",
         "externalId": "dob-operalardanoperetlere-3435-2027-01-08",
         "url": "https://biletinial.com/opera-bale/8-ocak-konseri-ankara-dob",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-22T06:18:31.109Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -9228,7 +9185,7 @@
         "ticketUrls": [
           "https://csoadaankara.gov.tr/tr/event/detail/16150/16165/operalardan-operetlere-ankara-dob"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -9540,12 +9497,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-RW19Z-2027-01-08",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/RW19Z/90lar-kafasi-nihat-sirdar/2027-01-08",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -9563,7 +9520,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/RW19Z/90lar-kafasi-nihat-sirdar/2027-01-08"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -10000,12 +9957,12 @@
         "source": "operabale",
         "externalId": "dob-findikkiran-114-2027-01-09",
         "url": "https://biletinial.com/opera-bale/findikkiran-adob",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-28T23:00:52.073Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -10020,7 +9977,7 @@
       {
         "startsAt": "2027-01-09T20:00:00+03:00",
         "soldOut": false,
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -10175,12 +10132,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-XG32R-2027-01-09",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/XG32R/ersay-uner/2027-01-09",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -10198,7 +10155,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/XG32R/ersay-uner/2027-01-09"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -10217,6 +10174,65 @@
       {
         "provider": "Jolly Joker",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/XG32R/ersay-uner/2027-01-09",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "entrikali-dolap-komedyasi-cermodern-9bdc51",
+    "city": "ankara",
+    "name": "Entrikalı Dolap Komedyası",
+    "slug": "entrikali-dolap-komedyasi-cermodern-9bdc51",
+    "sources": [
+      {
+        "source": "cermodern",
+        "externalId": "cermodern-etkinlikler-entrikali-dolap-komedyasi",
+        "url": "https://www.cermodern.org/etkinlikler-entrikali-dolap-komedyasi",
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
+      }
+    ],
+    "firstSeen": "2026-12-29T13:59:36.423Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2027-01-10T00:00:00+03:00",
+    "endsAt": "2027-01-10T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2027-01-10T00:00:00+03:00",
+        "endsAt": "2027-01-10T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.cermodern.org/etkinlikler-entrikali-dolap-komedyasi"
+        ],
+        "lastSeen": "2026-12-29T13:59:36.423Z"
+      }
+    ],
+    "venue": {
+      "name": "CerModern",
+      "placeId": "cermodern-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9329,
+        "lng": 32.8492
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CerModern",
+        "url": "https://www.cermodern.org/etkinlikler-entrikali-dolap-komedyasi",
         "soldOut": false
       }
     ]
@@ -10285,18 +10301,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-490f6911",
         "url": "https://devtiyatro.gov.tr/oyunlar/karga-ile-ayi-ya-da-gunes-herkes-icin-parlar",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-b0b0aa48",
         "url": "https://devtiyatro.gov.tr/oyunlar/karga-ile-ayi-ya-da-gunes-herkes-icin-parlar",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-14T23:30:04.455Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -10315,7 +10331,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/karga-ile-ayi-ya-da-gunes-herkes-icin-parlar"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-11T11:00:00+03:00",
@@ -10323,7 +10339,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/karga-ile-ayi-ya-da-gunes-herkes-icin-parlar"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -11048,6 +11064,58 @@
     ]
   },
   {
+    "id": "carmen-opera-sahnesi-8fa596",
+    "city": "ankara",
+    "name": "CARMEN",
+    "slug": "carmen-opera-sahnesi-8fa596",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-carmen-1356-2027-01-11",
+        "url": "https://biletinial.com/opera-bale/carmen-ankara-dob",
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
+      }
+    ],
+    "firstSeen": "2026-12-29T13:59:36.423Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "status": "active",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "misafir-icin"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "opera-bale",
+    "startsAt": "2027-01-11T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-11T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-29T13:59:36.423Z"
+      }
+    ],
+    "venue": {
+      "name": "OPERA SAHNESİ",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9369,
+        "lng": 32.8535
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/carmen-ankara-dob",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "ogulcan-bektas-stand-up-route-bb84b1",
     "city": "ankara",
     "name": "Oğulcan Bektaş - Stand Up",
@@ -11212,30 +11280,30 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-1f202264",
         "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-0c28ab8b",
         "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-0d4af45e",
         "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-bd9ce595",
         "url": "https://devtiyatro.gov.tr/oyunlar/kontrabas",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-21T16:16:39.962Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -11294,7 +11362,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kontrabas"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-13T20:00:00+03:00",
@@ -11302,7 +11370,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kontrabas"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-14T20:00:00+03:00",
@@ -11310,7 +11378,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kontrabas"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-15T20:00:00+03:00",
@@ -11318,7 +11386,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/kontrabas"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -11402,18 +11470,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-1936e58c",
         "url": "https://devtiyatro.gov.tr/oyunlar/12-ofkeli",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-0f639555",
         "url": "https://devtiyatro.gov.tr/oyunlar/12-ofkeli",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-21T16:16:39.962Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -11432,7 +11500,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/12-ofkeli"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-13T20:00:00+03:00",
@@ -11440,7 +11508,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/12-ofkeli"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -11472,36 +11540,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-73496941",
         "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-cebbdbc9",
         "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-bc8ab29d",
         "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-eb935721",
         "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-104efd93",
         "url": "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-21T16:16:39.962Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -11520,7 +11588,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-13T20:00:00+03:00",
@@ -11528,7 +11596,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-14T20:00:00+03:00",
@@ -11536,7 +11604,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-15T20:00:00+03:00",
@@ -11544,7 +11612,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-16T15:00:00+03:00",
@@ -11552,7 +11620,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/siyahli-kadin-bir-hayalet-oyunu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -11584,36 +11652,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-20a145a9",
         "url": "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-e9396f10",
         "url": "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-18996fc3",
         "url": "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-3d57c239",
         "url": "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-6c541e0a",
         "url": "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-21T16:16:39.962Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -11632,7 +11700,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-13T20:00:00+03:00",
@@ -11640,7 +11708,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-14T20:00:00+03:00",
@@ -11648,7 +11716,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-15T20:00:00+03:00",
@@ -11656,7 +11724,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-16T15:00:00+03:00",
@@ -11664,7 +11732,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/bu-da-gecer-ya-hu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -11696,36 +11764,36 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-c65e70af",
         "url": "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-c81834a7",
         "url": "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-24a81d09",
         "url": "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-cff4fed9",
         "url": "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-28ed236f",
         "url": "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-21T16:16:39.962Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -11744,7 +11812,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-13T20:00:00+03:00",
@@ -11752,7 +11820,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-14T20:00:00+03:00",
@@ -11760,7 +11828,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-15T20:00:00+03:00",
@@ -11768,7 +11836,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-16T15:00:00+03:00",
@@ -11776,7 +11844,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/tavsan-tavsanoglu-lapin-lapin"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -11935,7 +12003,7 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-6764f9a4",
         "url": "https://devtiyatro.gov.tr/oyunlar/oteki-ankara-muzikali",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "csoada",
@@ -11945,8 +12013,8 @@
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -11966,7 +12034,7 @@
           "https://devtiyatro.gov.tr/oyunlar/oteki-ankara-muzikali",
           "https://csoadaankara.gov.tr/tr/event/detail/16046/16061/oteki-ankara-muzikali-ankara-dt"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -12227,12 +12295,12 @@
         "source": "cermodern",
         "externalId": "cermodern-cimri",
         "url": "https://www.cermodern.org/cimri",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -12250,7 +12318,7 @@
         "ticketUrls": [
           "https://www.cermodern.org/cimri"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -12283,12 +12351,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-1e26a03e",
         "url": "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -12307,7 +12375,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/eyvah-nadir"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -12737,12 +12805,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-ZS23B-2027-01-14",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/ZS23B/kid-francescoli/2027-01-14",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -12760,7 +12828,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/ZS23B/kid-francescoli/2027-01-14"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -12841,18 +12909,18 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-bc81b036",
         "url": "https://devtiyatro.gov.tr/oyunlar/oteki-ankara-muzikali",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "devtiyatro",
         "externalId": "devtiyatro-8cec03a5",
         "url": "https://devtiyatro.gov.tr/oyunlar/oteki-ankara-muzikali",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-21T16:16:39.962Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -12871,7 +12939,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/oteki-ankara-muzikali"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-17T20:00:00+03:00",
@@ -12879,7 +12947,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/oteki-ankara-muzikali"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -13204,12 +13272,12 @@
         "source": "bugece",
         "externalId": "rift-and-crow-present-kaai-01-15-27--352d657e",
         "url": "https://bugece.co/tr/event/rift-and-crow-present-kaai-01-15-27--352d657e",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -13238,7 +13306,7 @@
           "https://bugece.co/tr/event/afterphase-and-crow-present-kaai-01-15-27--352d657e",
           "https://bugece.co/tr/event/rift-and-crow-present-kaai-01-15-27--352d657e"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -13281,12 +13349,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-HI69Z-2027-01-15",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/HI69Z/adamlar/2027-01-15",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -13304,7 +13372,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/HI69Z/adamlar/2027-01-15"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -13390,12 +13458,12 @@
         "source": "cermodern",
         "externalId": "cermodern-ne-romeo-ne-juliet",
         "url": "https://www.cermodern.org/ne-romeo-ne-juliet",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-21T16:16:39.962Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -13415,7 +13483,7 @@
         "ticketUrls": [
           "https://www.cermodern.org/ne-romeo-ne-juliet"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -13799,7 +13867,7 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-AB35S-2027-01-16",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/AB35S/yasar/2027-01-16",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "bubilet",
@@ -13809,8 +13877,8 @@
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -13833,7 +13901,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/AB35S/yasar/2027-01-16"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -13929,12 +13997,12 @@
         "source": "cermodern",
         "externalId": "cermodern-ceza-kanunu",
         "url": "https://www.cermodern.org/ceza-kanunu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -13955,7 +14023,7 @@
         "ticketUrls": [
           "https://www.cermodern.org/ceza-kanunu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -14483,12 +14551,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-TJ69W-2027-01-17",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/TJ69W/jungledak/2027-01-17",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-25T22:12:40.266Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -14505,7 +14573,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/TJ69W/jungledak/2027-01-17"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -14985,12 +15053,12 @@
         "source": "cermodern",
         "externalId": "cermodern-palto",
         "url": "https://www.cermodern.org/palto",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-21T16:16:39.962Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -15008,7 +15076,7 @@
         "ticketUrls": [
           "https://www.cermodern.org/palto"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -15273,12 +15341,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-e84cdb6a",
         "url": "https://devtiyatro.gov.tr/oyunlar/anne-boleyn",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -15297,7 +15365,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/anne-boleyn"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -15386,12 +15454,12 @@
         "source": "cermodern",
         "externalId": "cermodern-piraye",
         "url": "https://www.cermodern.org/piraye",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-21T16:16:39.962Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -15409,7 +15477,7 @@
         "ticketUrls": [
           "https://www.cermodern.org/piraye"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -15602,12 +15670,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-007ae80e",
         "url": "https://devtiyatro.gov.tr/oyunlar/sen-istanbuldan-daha-guzelsin",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -15626,7 +15694,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/sen-istanbuldan-daha-guzelsin"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -15807,6 +15875,65 @@
       {
         "provider": "IF Performance",
         "url": "https://www.ifperformance.com/etkinlik/1629/echoes-of-anatolia/4293",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "pasa-konagina-kac-talip-sigar-cermodern-57a7fe",
+    "city": "ankara",
+    "name": "Paşa Konağına Kaç Talip Sığar?",
+    "slug": "pasa-konagina-kac-talip-sigar-cermodern-57a7fe",
+    "sources": [
+      {
+        "source": "cermodern",
+        "externalId": "cermodern-pasa-konagina-kac-talip-sigar",
+        "url": "https://www.cermodern.org/pasa-konagina-kac-talip-sigar",
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
+      }
+    ],
+    "firstSeen": "2026-12-29T13:59:36.423Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "startsAt": "2027-01-22T00:00:00+03:00",
+    "endsAt": "2027-01-22T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2027-01-22T00:00:00+03:00",
+        "endsAt": "2027-01-22T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.cermodern.org/pasa-konagina-kac-talip-sigar"
+        ],
+        "lastSeen": "2026-12-29T13:59:36.423Z"
+      }
+    ],
+    "venue": {
+      "name": "CerModern",
+      "placeId": "cermodern-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9329,
+        "lng": 32.8492
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "CerModern",
+        "url": "https://www.cermodern.org/pasa-konagina-kac-talip-sigar",
         "soldOut": false
       }
     ]
@@ -16402,12 +16529,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-UP68I-2027-01-22",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/UP68I/oguzhan-koc/2027-01-22",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -16425,7 +16552,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/UP68I/oguzhan-koc/2027-01-22"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -16458,12 +16585,12 @@
         "source": "cermodern",
         "externalId": "cermodern-ceredebiyat-kitap-kulubu",
         "url": "https://www.cermodern.org/ceredebiyat-kitap-kulubu",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-21T16:16:39.962Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -16483,7 +16610,7 @@
         "ticketUrls": [
           "https://www.cermodern.org/ceredebiyat-kitap-kulubu"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -16854,12 +16981,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3627",
         "url": "https://ticket.bilkent.edu.tr/bilet/3627",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -16877,7 +17004,7 @@
         "ticketUrls": [
           "https://ticket.bilkent.edu.tr/bilet/3627"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -16909,12 +17036,12 @@
         "source": "cermodern",
         "externalId": "cermodern-gozbagci",
         "url": "https://www.cermodern.org/gozbagci",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-21T16:16:39.962Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -16932,7 +17059,7 @@
         "ticketUrls": [
           "https://www.cermodern.org/gozbagci"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -17241,7 +17368,7 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-GU64Y-2027-01-23",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/GU64Y/emir-can-igrek/2027-01-23",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "bubilet",
@@ -17251,8 +17378,8 @@
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -17275,7 +17402,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/GU64Y/emir-can-igrek/2027-01-23"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -17377,12 +17504,12 @@
         "source": "bugece",
         "externalId": "voyid-order-oni-blvck-and-kasta-01-23-27--fba3f7d2",
         "url": "https://bugece.co/tr/event/voyid-order-oni-blvck-and-kasta-01-23-27--fba3f7d2",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-25T22:12:40.266Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "dans",
@@ -17402,7 +17529,7 @@
         "ticketUrls": [
           "https://bugece.co/tr/event/voyid-order-oni-blvck-and-kasta-01-23-27--fba3f7d2"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -17438,12 +17565,12 @@
         "source": "cermodern",
         "externalId": "cermodern-esikler-turkcenin-yazarlari-suat-dervis-okumalari",
         "url": "https://www.cermodern.org/esikler-turkcenin-yazarlari-suat-dervis-okumalari",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-23T20:13:24.347Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -17463,7 +17590,7 @@
         "ticketUrls": [
           "https://www.cermodern.org/esikler-turkcenin-yazarlari-suat-dervis-okumalari"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -17942,12 +18069,12 @@
         "source": "u-concert",
         "externalId": "u-concert-5454dedb",
         "url": "https://u-concert.com/magnifique_concert_ludovico_zonguldak/",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -17967,7 +18094,7 @@
         "ticketUrls": [
           "https://u-concert.com/magnifique_concert_ludovico_zonguldak/"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -18133,12 +18260,12 @@
         "source": "u-concert",
         "externalId": "u-concert-60fbdf41",
         "url": "https://u-concert.com/magnifique_karagece_ankara/",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -18158,7 +18285,7 @@
         "ticketUrls": [
           "https://u-concert.com/magnifique_karagece_ankara/"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -18491,7 +18618,7 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-a665d887",
         "url": "https://devtiyatro.gov.tr/oyunlar/kuslar",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "csoada",
@@ -18501,8 +18628,8 @@
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-29T05:20:17.837Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -18522,7 +18649,7 @@
           "https://devtiyatro.gov.tr/oyunlar/kuslar",
           "https://csoadaankara.gov.tr/tr/event/detail/16045/16060/kuslar-antalya-dt"
         ],
-        "lastSeen": "2026-12-29T05:20:17.837Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -18616,12 +18743,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3666",
         "url": "https://ticket.bilkent.edu.tr/bilet/3666",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-22T19:39:52.551Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -18639,7 +18766,7 @@
         "ticketUrls": [
           "https://ticket.bilkent.edu.tr/bilet/3666"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -18953,12 +19080,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-VO88G-2027-01-27",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/VO88G/ugur-bakir-ile-karisik-mp3/2027-01-27",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-17T19:21:20.386Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -18976,7 +19103,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/VO88G/ugur-bakir-ile-karisik-mp3/2027-01-27"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -19009,12 +19136,12 @@
         "source": "devtiyatro",
         "externalId": "devtiyatro-bc840334",
         "url": "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -19033,7 +19160,7 @@
         "ticketUrls": [
           "https://devtiyatro.gov.tr/oyunlar/rustemoglu-cemalin-tuhaf-hikayesi"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -19571,12 +19698,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-EA31P-2027-01-29",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/EA31P/koray-avci/2027-01-29",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -19594,7 +19721,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/EA31P/koray-avci/2027-01-29"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -19627,12 +19754,12 @@
         "source": "bugece",
         "externalId": "pixel-presents-gio-01-29-27--647cc9ba",
         "url": "https://bugece.co/tr/event/pixel-presents-gio-01-29-27--647cc9ba",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-17T19:21:20.386Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "dans",
@@ -19652,7 +19779,7 @@
         "ticketUrls": [
           "https://bugece.co/tr/event/pixel-presents-gio-01-29-27--647cc9ba"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -20040,12 +20167,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-QV71K-2027-01-30",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/QV71K/soner-arica/2027-01-30",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -20063,7 +20190,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/QV71K/soner-arica/2027-01-30"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -20152,7 +20279,7 @@
         "source": "u-concert",
         "externalId": "u-concert-fbe760b6",
         "url": "https://u-concert.com/sergio-cortes-the-michael-jackson-experience_ankara/",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "bubilet",
@@ -20162,8 +20289,8 @@
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -20183,7 +20310,7 @@
         "ticketUrls": [
           "https://u-concert.com/sergio-cortes-the-michael-jackson-experience_ankara/"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       },
       {
         "startsAt": "2027-01-31T17:00:00+00:00",
@@ -20371,7 +20498,7 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-NK99M-2027-01-31",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/NK99M/sagopa-kajmer/2027-01-31",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "bubilet",
@@ -20381,8 +20508,8 @@
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -20405,7 +20532,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/NK99M/sagopa-kajmer/2027-01-31"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -20720,12 +20847,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-LM33Z-2027-02-03",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/LM33Z/kibariye-husnu-senlendirici/2027-02-03",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -20743,7 +20870,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/LM33Z/kibariye-husnu-senlendirici/2027-02-03"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -20776,12 +20903,12 @@
         "source": "u-concert",
         "externalId": "u-concert-7363515d",
         "url": "https://u-concert.com/rock-sympho-show-prime-orchestra_ankara/",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -20801,7 +20928,7 @@
         "ticketUrls": [
           "https://u-concert.com/rock-sympho-show-prime-orchestra_ankara/"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -20948,12 +21075,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-JR04M-2027-02-04",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/JR04M/elif-buse-dogan/2027-02-04",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-17T19:21:20.386Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -20971,7 +21098,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/JR04M/elif-buse-dogan/2027-02-04"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -21282,7 +21409,7 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-HT56B-2027-02-05",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/HT56B/kalben/2027-02-05",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       },
       {
         "source": "bubilet",
@@ -21292,8 +21419,8 @@
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -21316,7 +21443,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/HT56B/kalben/2027-02-05"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -21412,12 +21539,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3526",
         "url": "https://ticket.bilkent.edu.tr/bilet/3526",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -21435,7 +21562,7 @@
         "ticketUrls": [
           "https://ticket.bilkent.edu.tr/bilet/3526"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -21577,12 +21704,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-MT55D-2027-02-06",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/MT55D/derya-bedavaci/2027-02-06",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -21600,7 +21727,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/MT55D/derya-bedavaci/2027-02-06"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -21930,12 +22057,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-GC53S-2027-02-07",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/GC53S/gokhan-turkmen/2027-02-07",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -21953,7 +22080,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/GC53S/gokhan-turkmen/2027-02-07"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -22152,12 +22279,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-GK16W-2027-02-12",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/GK16W/yuksek-sadakat/2027-02-12",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -22175,7 +22302,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/GK16W/yuksek-sadakat/2027-02-12"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -22315,12 +22442,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3527",
         "url": "https://ticket.bilkent.edu.tr/bilet/3527",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -22338,7 +22465,7 @@
         "ticketUrls": [
           "https://ticket.bilkent.edu.tr/bilet/3527"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -22425,12 +22552,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-YR86W-2027-02-13",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/YR86W/ceylan-ertem--sezen-aksu-tribute/2027-02-13",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -22448,7 +22575,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/YR86W/ceylan-ertem--sezen-aksu-tribute/2027-02-13"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -22590,12 +22717,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-XK01A-2027-02-14",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/XK01A/redd-sevgililer-gunu-ozel/2027-02-14",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-24T21:34:26.320Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -22613,7 +22740,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/XK01A/redd-sevgililer-gunu-ozel/2027-02-14"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -22702,12 +22829,12 @@
         "source": "cermodern",
         "externalId": "cermodern-icimizdeki-seytan",
         "url": "https://www.cermodern.org/icimizdeki-seytan",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-22T19:39:52.551Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -22725,7 +22852,7 @@
         "ticketUrls": [
           "https://www.cermodern.org/icimizdeki-seytan"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -22924,12 +23051,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-RP57G-2027-02-19",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/RP57G/basar-keklik/2027-02-19",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-21T16:16:39.962Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -22947,7 +23074,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/RP57G/basar-keklik/2027-02-19"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -22980,12 +23107,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-KJ66K-2027-02-20",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/KJ66K/rafet-el-roman/2027-02-20",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23003,7 +23130,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/KJ66K/rafet-el-roman/2027-02-20"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -23092,12 +23219,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3528",
         "url": "https://ticket.bilkent.edu.tr/bilet/3528",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-18T08:51:36.076Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23115,7 +23242,7 @@
         "ticketUrls": [
           "https://ticket.bilkent.edu.tr/bilet/3528"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -23262,12 +23389,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-UX68T-2027-02-26",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/UX68T/aysegul-aldinc/2027-02-26",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-14T23:30:04.455Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23285,7 +23412,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/UX68T/aysegul-aldinc/2027-02-26"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -23318,12 +23445,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-DF97E-2027-02-27",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/DF97E/ceren-sagu/2027-02-27",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-17T19:21:20.386Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23341,7 +23468,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/DF97E/ceren-sagu/2027-02-27"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -23374,12 +23501,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-LR33R-2027-03-06",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/LR33R/dedubluman/2027-03-06",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23397,7 +23524,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/LR33R/dedubluman/2027-03-06"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -23544,12 +23671,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-ZQ06Z-2027-03-12",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/ZQ06Z/celik/2027-03-12",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23585,7 +23712,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/ZQ06Z/celik/2027-03-12"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -23626,12 +23753,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-FA87Z-2027-03-13",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/FA87Z/ayna/2027-03-13",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23649,7 +23776,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/FA87Z/ayna/2027-03-13"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -23850,12 +23977,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-ZD57Z-2027-03-19",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/ZD57Z/hande-yener/2027-03-19",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23873,7 +24000,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/ZD57Z/hande-yener/2027-03-19"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -23906,12 +24033,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3529",
         "url": "https://ticket.bilkent.edu.tr/bilet/3529",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23929,7 +24056,7 @@
         "ticketUrls": [
           "https://ticket.bilkent.edu.tr/bilet/3529"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -23961,12 +24088,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-UN20Q-2027-03-22",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/UN20Q/tarja/2027-03-22",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-18T20:49:47.292Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -23984,7 +24111,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/UN20Q/tarja/2027-03-22"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -24212,12 +24339,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-UV90Y-2027-03-26",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/UV90Y/cem-adrian/2027-03-26",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-24T21:34:26.320Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -24235,7 +24362,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/UV90Y/cem-adrian/2027-03-26"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -24315,12 +24442,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3530",
         "url": "https://ticket.bilkent.edu.tr/bilet/3530",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -24338,7 +24465,7 @@
         "ticketUrls": [
           "https://ticket.bilkent.edu.tr/bilet/3530"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -24650,12 +24777,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-DA12C-2027-04-09",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/DA12C/ayta-sozeri/2027-04-09",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-17T19:21:20.386Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -24673,7 +24800,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/DA12C/ayta-sozeri/2027-04-09"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -24706,12 +24833,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3546",
         "url": "https://ticket.bilkent.edu.tr/bilet/3546",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -24729,7 +24856,7 @@
         "ticketUrls": [
           "https://ticket.bilkent.edu.tr/bilet/3546"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -24862,12 +24989,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3532",
         "url": "https://ticket.bilkent.edu.tr/bilet/3532",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -24885,7 +25012,7 @@
         "ticketUrls": [
           "https://ticket.bilkent.edu.tr/bilet/3532"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -24917,12 +25044,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-PB62K-2027-04-22",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/PB62K/lin-pesto/2027-04-22",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-18T20:49:47.292Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -24940,7 +25067,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/PB62K/lin-pesto/2027-04-22"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -25027,12 +25154,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-HR75W-2027-04-23",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/HR75W/berkay/2027-04-23",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-24T21:34:26.320Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -25050,7 +25177,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/HR75W/berkay/2027-04-23"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -25192,12 +25319,12 @@
         "source": "bilkent-ticket",
         "externalId": "bilet-3533",
         "url": "https://ticket.bilkent.edu.tr/bilet/3533",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T12:23:38.610Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -25215,7 +25342,7 @@
         "ticketUrls": [
           "https://ticket.bilkent.edu.tr/bilet/3533"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {
@@ -25301,12 +25428,12 @@
         "source": "jollyjoker",
         "externalId": "jollyjoker-KO02A-2027-05-06",
         "url": "https://ankara.jollyjoker.com.tr/etkinlik/KO02A/camp-claude/2027-05-06",
-        "fetchedAt": "2026-12-28T23:00:52.073Z"
+        "fetchedAt": "2026-12-29T13:59:36.423Z"
       }
     ],
     "firstSeen": "2026-12-09T13:40:05.711Z",
-    "lastSeen": "2026-12-28T23:00:52.073Z",
-    "updatedAt": "2026-12-28T23:00:52.073Z",
+    "lastSeen": "2026-12-29T13:59:36.423Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -25324,7 +25451,7 @@
         "ticketUrls": [
           "https://ankara.jollyjoker.com.tr/etkinlik/KO02A/camp-claude/2027-05-06"
         ],
-        "lastSeen": "2026-12-28T23:00:52.073Z"
+        "lastSeen": "2026-12-29T13:59:36.423Z"
       }
     ],
     "venue": {

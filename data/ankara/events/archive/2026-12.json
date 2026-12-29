@@ -1,5 +1,57 @@
 [
   {
+    "id": "muze-konseri-anadolu-medeniyetleri-muzesi-ab96e7",
+    "city": "ankara",
+    "name": "MÜZE KONSERİ",
+    "slug": "muze-konseri-anadolu-medeniyetleri-muzesi-ab96e7",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-muze-konseri-2245-2026-12-29",
+        "url": "https://biletinial.com/opera-bale/9-ekim-konseri-ankara-dob",
+        "fetchedAt": "2026-12-28T23:00:52.073Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T19:39:52.551Z",
+    "lastSeen": "2026-12-28T23:00:52.073Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-29T14:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-29T14:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-28T23:00:52.073Z"
+      }
+    ],
+    "venue": {
+      "name": "Anadolu Medeniyetleri Müzesi",
+      "placeId": "anadolu-medeniyetleri-muzesi",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9382,
+        "lng": 32.8619
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/9-ekim-konseri-ankara-dob",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "monday-bliss-if-performance-hall-tunus-d135d3",
     "city": "ankara",
     "name": "Monday Bliss",
@@ -1488,7 +1540,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -1537,7 +1589,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -3274,7 +3326,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -4243,7 +4295,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -4433,7 +4485,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -7534,7 +7586,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -7991,7 +8043,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -9024,7 +9076,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -9089,7 +9141,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -9221,7 +9273,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -9285,7 +9337,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -9339,7 +9391,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -9392,7 +9444,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -9785,7 +9837,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -9884,7 +9936,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -10935,7 +10987,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -12391,7 +12443,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -12451,7 +12503,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -13324,7 +13376,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-29T13:59:36.423Z",
     "status": "past",
     "tags": [
       "gece-acik",
