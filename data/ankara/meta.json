@@ -1,7 +1,7 @@
 {
   "city": "ankara",
   "displayName": "Ankara",
-  "updatedAt": "2026-12-30T17:23:11.162Z",
+  "updatedAt": "2026-12-30T18:10:39.696Z",
   "counts": {
     "places": 5195,
     "activities": 270,
@@ -23,16 +23,18 @@
     },
     {
       "name": "devtiyatro",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-30T02:16:47.649Z",
       "itemCount": 82,
+      "error": "Ağ hatası: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
       "typicalItemCount": 83
     },
     {
       "name": "operabale",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-30T02:16:47.649Z",
       "itemCount": 8,
+      "error": "Ağ hatası: fetch failed (UND_ERR_CONNECT_TIMEOUT)",
       "typicalItemCount": 8
     },
     {
@@ -53,15 +55,16 @@
     {
       "name": "cankaya-kultur",
       "status": "ok",
-      "lastFetchedAt": "2026-12-30T02:16:47.649Z",
+      "lastFetchedAt": "2026-12-30T18:05:32.048Z",
       "itemCount": 0,
       "typicalItemCount": 0
     },
     {
       "name": "cermodern",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-30T02:16:47.649Z",
       "itemCount": 12,
+      "error": "HTTP 403 yanıtı alındı: https://www.cermodern.org/etkinlikler",
       "typicalItemCount": 12
     },
     {
@@ -82,7 +85,7 @@
     {
       "name": "bachatahub",
       "status": "not-modified",
-      "lastFetchedAt": "2026-12-30T02:16:47.649Z",
+      "lastFetchedAt": "2026-12-30T18:05:32.048Z",
       "itemCount": 0,
       "etag": "\"nko594gw161l59\"",
       "typicalItemCount": 0
@@ -90,7 +93,7 @@
     {
       "name": "u-concert",
       "status": "ok",
-      "lastFetchedAt": "2026-12-30T02:16:47.649Z",
+      "lastFetchedAt": "2026-12-30T18:05:32.048Z",
       "itemCount": 4,
       "typicalItemCount": 4
     },
@@ -105,7 +108,7 @@
     {
       "name": "biletmio",
       "status": "ok",
-      "lastFetchedAt": "2026-12-30T02:16:47.649Z",
+      "lastFetchedAt": "2026-12-30T18:05:32.048Z",
       "itemCount": 0,
       "typicalItemCount": 0
     },
@@ -182,17 +185,18 @@
     },
     {
       "name": "cermodern-sergi",
-      "status": "ok",
+      "status": "error",
       "lastFetchedAt": "2026-12-30T02:16:47.649Z",
       "itemCount": 0,
+      "error": "HTTP 403 yanıtı alındı: https://www.cermodern.org/sergiler?filter=current",
       "typicalItemCount": 0
     },
     {
       "name": "jollyjoker",
       "status": "ok",
-      "lastFetchedAt": "2026-12-30T02:16:47.649Z",
+      "lastFetchedAt": "2026-12-30T18:05:32.048Z",
       "itemCount": 36,
-      "etag": "\"qmkv8inhjg3a0m\"",
+      "etag": "\"r5y7uciqhd3a18\"",
       "typicalItemCount": 36
     },
     {
@@ -205,28 +209,28 @@
     {
       "name": "erimtan",
       "status": "ok",
-      "lastFetchedAt": "2026-12-30T02:16:47.649Z",
+      "lastFetchedAt": "2026-12-30T18:05:32.048Z",
       "itemCount": 0,
       "typicalItemCount": 0
     },
     {
       "name": "erimtan-sergi",
       "status": "ok",
-      "lastFetchedAt": "2026-12-30T02:16:47.649Z",
+      "lastFetchedAt": "2026-12-30T18:05:32.048Z",
       "itemCount": 1,
       "typicalItemCount": 1
     },
     {
       "name": "bugece",
       "status": "ok",
-      "lastFetchedAt": "2026-12-30T02:16:47.649Z",
+      "lastFetchedAt": "2026-12-30T18:05:32.048Z",
       "itemCount": 6,
       "typicalItemCount": 6
     },
     {
       "name": "bilkent-ticket",
       "status": "ok",
-      "lastFetchedAt": "2026-12-30T02:16:47.649Z",
+      "lastFetchedAt": "2026-12-30T18:05:32.048Z",
       "itemCount": 10,
       "typicalItemCount": 10
     },
@@ -255,14 +259,14 @@
     {
       "name": "ankarakisfestivali",
       "status": "ok",
-      "lastFetchedAt": "2026-12-30T02:16:47.649Z",
+      "lastFetchedAt": "2026-12-30T18:05:32.048Z",
       "itemCount": 0,
       "typicalItemCount": 0
     },
     {
       "name": "met-norway",
       "status": "ok",
-      "lastFetchedAt": "2026-12-30T09:58:28.556Z",
+      "lastFetchedAt": "2026-12-30T18:10:39.696Z",
       "itemCount": 200
     }
   ]
