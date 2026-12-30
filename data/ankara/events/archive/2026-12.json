@@ -1,5 +1,125 @@
 [
   {
+    "id": "sen-de-gitme-triyandafilis-cso-ada-ankara-ziraat-bankasi-ana-salon-6e2f91",
+    "city": "ankara",
+    "name": "SEN DE GİTME TRİYANDAFİLİS",
+    "slug": "sen-de-gitme-triyandafilis-cso-ada-ankara-ziraat-bankasi-ana-salon-6e2f91",
+    "sources": [
+      {
+        "source": "devtiyatro",
+        "externalId": "devtiyatro-d6c666e3",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
+        "fetchedAt": "2026-12-30T02:16:47.649Z"
+      },
+      {
+        "source": "csoada",
+        "externalId": "csoada-12556-2026-12-30",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/12541/12556/sen-de-gitme-triyandafilis-ankara-dt",
+        "fetchedAt": "2026-12-29T05:20:17.837Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-30T02:16:47.649Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "tiyatro",
+    "summary": "…Gidenlerin, kalanların ve bekleyenlerin hikayesi … Kilitli kapılara vurulan yumrukların, büyümüş bedenlere hapsolan çocuk ruhların hikayesi… Ayla Kutlu’nun aynı adlı eserinden yola çıkılan bu müzikli oyun, Emre Basalak’ın oyunlaştırması ile büyüklere anlatıla",
+    "startsAt": "2026-12-30T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-30T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
+          "https://csoadaankara.gov.tr/tr/event/detail/12541/12556/sen-de-gitme-triyandafilis-ankara-dt"
+        ],
+        "lastSeen": "2026-12-30T02:16:47.649Z"
+      }
+    ],
+    "venue": {
+      "name": "CSO ADA ANKARA ZİRAAT BANKASI ANA SALON",
+      "placeId": "cso-ada-ankara",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9355,
+        "lng": 32.8498
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Tiyatroları",
+        "url": "https://devtiyatro.gov.tr/oyunlar/sen-de-gitme-triyandafilis",
+        "soldOut": false
+      },
+      {
+        "provider": "CSO Ada Ankara",
+        "url": "https://csoadaankara.gov.tr/tr/event/detail/12541/12556/sen-de-gitme-triyandafilis-ankara-dt",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yeni-yil-konseri-opera-sahnesi-a4c6c2",
+    "city": "ankara",
+    "name": "YENİ YIL KONSERİ",
+    "slug": "yeni-yil-konseri-opera-sahnesi-a4c6c2",
+    "sources": [
+      {
+        "source": "operabale",
+        "externalId": "dob-yeni-yil-konseri-538-2026-12-30",
+        "url": "https://biletinial.com/opera-bale/yeni-yil-konseri-adob",
+        "fetchedAt": "2026-12-30T02:16:47.649Z"
+      }
+    ],
+    "firstSeen": "2026-12-23T20:13:24.347Z",
+    "lastSeen": "2026-12-30T02:16:47.649Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-30T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-30T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-30T02:16:47.649Z"
+      }
+    ],
+    "venue": {
+      "name": "OPERA SAHNESİ",
+      "district": "Altındağ",
+      "neighborhood": "ulus",
+      "geo": {
+        "lat": 39.9369,
+        "lng": 32.8535
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Devlet Opera ve Balesi",
+        "url": "https://biletinial.com/opera-bale/yeni-yil-konseri-adob",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "discomisco-if-performance-hall-tunus-516a87",
     "city": "ankara",
     "name": "DiscoMisco",
@@ -866,7 +986,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -2228,7 +2348,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -2277,7 +2397,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -4014,7 +4134,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -4983,7 +5103,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5173,7 +5293,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -8384,7 +8504,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -8841,7 +8961,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -9874,7 +9994,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -9939,7 +10059,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -10071,7 +10191,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -10135,7 +10255,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -10189,7 +10309,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -10242,7 +10362,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -10635,7 +10755,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -10734,7 +10854,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -11785,7 +11905,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -13241,7 +13361,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -13301,7 +13421,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -14104,6 +14224,162 @@
     ]
   },
   {
+    "id": "unite-aralik-market-2026",
+    "city": "ankara",
+    "name": "UNITE Aralık Market",
+    "slug": "unite-aralik-market-2026",
+    "sources": [
+      {
+        "source": "uniteankara",
+        "externalId": "unite-aralik-market-2026",
+        "url": "https://uniteankara.com/program/",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "uniteankara",
+        "externalId": "unite-aralik-market",
+        "url": "https://uniteankara.com/etkinlik/aralik-market/",
+        "fetchedAt": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T16:28:07.113Z",
+    "lastSeen": "2026-12-23T06:34:52.630Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
+    "status": "past",
+    "tags": [
+      "yagmurlu-gun",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Cinnah Caddesi’ndeki UNITE Ortak Mekan’da tasarım ve el işi pazarı. Giriş ücretsiz, pazartesi günleri kapalı.",
+    "startsAt": "2026-12-12T12:00:00+03:00",
+    "endsAt": "2026-12-30T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-12T12:00:00+03:00",
+        "endsAt": "2026-12-12T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-13T12:00:00+03:00",
+        "endsAt": "2026-12-13T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-15T12:00:00+03:00",
+        "endsAt": "2026-12-15T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-16T12:00:00+03:00",
+        "endsAt": "2026-12-16T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-17T12:00:00+03:00",
+        "endsAt": "2026-12-17T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-18T12:00:00+03:00",
+        "endsAt": "2026-12-18T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-19T12:00:00+03:00",
+        "endsAt": "2026-12-19T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-20T12:00:00+03:00",
+        "endsAt": "2026-12-20T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-22T12:00:00+03:00",
+        "endsAt": "2026-12-22T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-23T12:00:00+03:00",
+        "endsAt": "2026-12-23T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-24T12:00:00+03:00",
+        "endsAt": "2026-12-24T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-25T12:00:00+03:00",
+        "endsAt": "2026-12-25T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-26T12:00:00+03:00",
+        "endsAt": "2026-12-26T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-27T12:00:00+03:00",
+        "endsAt": "2026-12-27T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-29T12:00:00+03:00",
+        "endsAt": "2026-12-29T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      },
+      {
+        "startsAt": "2026-12-30T12:00:00+03:00",
+        "endsAt": "2026-12-30T20:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-23T06:34:52.630Z"
+      }
+    ],
+    "venue": {
+      "name": "UNITE Ortak Mekan",
+      "placeId": "unite-ortak-mekan-cinnah",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.899337,
+        "lng": 32.859167
+      }
+    },
+    "isFree": true,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://uniteankara.com/program/",
+        "soldOut": false
+      },
+      {
+        "provider": "UNITE Ortak Mekan",
+        "url": "https://uniteankara.com/etkinlik/aralik-market/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "popstop-if-performance-hall-tunus-af6e1a",
     "city": "ankara",
     "name": "PopStop",
@@ -14174,7 +14450,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-30T11:20:19.622Z",
+    "updatedAt": "2026-12-30T17:20:09.845Z",
     "status": "past",
     "tags": [
       "gece-acik",
