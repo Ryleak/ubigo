@@ -32,7 +32,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -55,7 +55,7 @@
       "lng": 32.87141
     },
     "priceLevel": 3,
-    "score": 97,
+    "score": 95,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -73,83 +73,6 @@
       "sourceName": "Instagram gönderisi",
       "sourceUrl": "https://www.instagram.com/p/Dbx9iVnMa1q/",
       "date": "2026-08-08"
-    }
-  },
-  {
-    "id": "sarvizan-tahran",
-    "city": "ankara",
-    "name": "Sarvizan",
-    "slug": "sarvizan-tahran",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "sarvizann",
-        "url": "https://www.instagram.com/sarvizann/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DGXuZT4OKoJ:sarvizan-tahran",
-        "url": "https://www.instagram.com/p/DGXuZT4OKoJ/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DExR5spoI6d:sarvizan-tahran",
-        "url": "https://www.instagram.com/p/DExR5spoI6d/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:sarvizan-tahran",
-        "url": "https://www.openstreetmap.org/?mlat=39.90394&mlon=32.86539",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "grup-uygun"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Serpme Kahvaltı",
-      "Mıhlama",
-      "Karadeniz Mutfağı"
-    ],
-    "summary": "Karadeniz usulü kahvaltı ve kuymak. Salı günleri kapalı, rezervasyon alıyor.",
-    "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Tahran Caddesi No:21/B, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.90394,
-      "lng": 32.86539
-    },
-    "priceLevel": 2,
-    "score": 97,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sarvizan%20Tahran%20Caddesi%20No%3A21%2FB%2C%20%C3%87ankaya%2FAnkara",
-      "instagram": "https://www.instagram.com/sarvizann/"
-    },
-    "highlights": {
-      "dishes": [
-        "Mıhlama",
-        "Serpme kahvaltı"
-      ],
-      "why": "Tunalı’da yayla usulü kahvaltı; önceden arayıp yer ayırtın, salı kapalı.",
-      "sourceName": "İşletme profili",
-      "sourceUrl": "https://www.instagram.com/sarvizann/",
-      "date": "2026-12-16"
     }
   },
   {
@@ -186,12 +109,12 @@
         "source": "osm-overpass",
         "externalId": "node/4081598561",
         "url": "https://www.openstreetmap.org/node/4081598561",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -230,73 +153,79 @@
     }
   },
   {
-    "id": "niki-restaurant-gop",
+    "id": "sarvizan-tahran",
     "city": "ankara",
-    "name": "Niki Restaurant & Bar",
-    "slug": "niki-restaurant-gop",
+    "name": "Sarvizan",
+    "slug": "sarvizan-tahran",
     "sources": [
       {
         "source": "isletme-profili",
-        "externalId": "nikirestaurant",
-        "url": "https://www.instagram.com/nikirestaurant/",
+        "externalId": "sarvizann",
+        "url": "https://www.instagram.com/sarvizann/",
         "fetchedAt": "2026-12-16T09:00:00Z"
       },
       {
         "source": "instagram-listesi",
-        "externalId": "DOYw8QljJ7b:niki-restaurant-gop",
-        "url": "https://www.instagram.com/p/DOYw8QljJ7b/",
+        "externalId": "DGXuZT4OKoJ:sarvizan-tahran",
+        "url": "https://www.instagram.com/p/DGXuZT4OKoJ/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DExR5spoI6d:sarvizan-tahran",
+        "url": "https://www.instagram.com/p/DExR5spoI6d/",
         "fetchedAt": "2026-12-16T09:00:00Z"
       },
       {
         "source": "openstreetmap-cadde",
-        "externalId": "konum:niki-restaurant-gop",
-        "url": "https://www.openstreetmap.org/?mlat=39.89646&mlon=32.87138",
+        "externalId": "konum:sarvizan-tahran",
+        "url": "https://www.openstreetmap.org/?mlat=39.90394&mlon=32.86539",
         "fetchedAt": "2026-12-16T09:00:00Z"
       }
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
-      "date-uygun",
-      "romantik",
-      "alkollu"
+      "aile-dostu",
+      "grup-uygun"
     ],
     "verified": true,
     "kind": "place",
     "category": "yemek",
     "subcategories": [
-      "Modern Mutfak",
-      "Restoran"
+      "Serpme Kahvaltı",
+      "Mıhlama",
+      "Karadeniz Mutfağı"
     ],
-    "summary": "Gaziosmanpaşa’da akşam yemeği ve kokteyl. Pazar günleri kapalı.",
+    "summary": "Karadeniz usulü kahvaltı ve kuymak. Salı günleri kapalı, rezervasyon alıyor.",
     "district": "Çankaya",
     "neighborhood": "gop-filistin",
     "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Hafta Sokak No:16, Kazım Özalp Mahallesi, Çankaya/Ankara",
+    "address": "Tahran Caddesi No:21/B, Çankaya/Ankara",
     "geo": {
-      "lat": 39.89646,
-      "lng": 32.87138
+      "lat": 39.90394,
+      "lng": 32.86539
     },
-    "priceLevel": 3,
+    "priceLevel": 2,
     "score": 95,
     "badges": [
       "topluluk-onerisi"
     ],
     "features": {},
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Niki%20Restaurant%20%26%20Bar%20Hafta%20Sokak%20No%3A16%2C%20Kaz%C4%B1m%20%C3%96zalp%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
-      "instagram": "https://www.instagram.com/nikirestaurant/"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Sarvizan%20Tahran%20Caddesi%20No%3A21%2FB%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/sarvizann/"
     },
     "highlights": {
       "dishes": [
-        "Modern mutfak",
-        "Kokteyl"
+        "Mıhlama",
+        "Serpme kahvaltı"
       ],
-      "why": "Yemekten sonra bar tarafında kalınabilen bir akşam için; pazar kapalı.",
+      "why": "Tunalı’da yayla usulü kahvaltı; önceden arayıp yer ayırtın, salı kapalı.",
       "sourceName": "İşletme profili",
-      "sourceUrl": "https://www.instagram.com/nikirestaurant/",
+      "sourceUrl": "https://www.instagram.com/sarvizann/",
       "date": "2026-12-16"
     }
   },
@@ -316,7 +245,7 @@
         "source": "osm-overpass",
         "externalId": "node/112585692",
         "url": "https://www.openstreetmap.org/node/112585692",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       },
       {
         "source": "michelin",
@@ -326,8 +255,8 @@
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -397,12 +326,12 @@
         "source": "osm-overpass",
         "externalId": "node/4773895921",
         "url": "https://www.openstreetmap.org/node/4773895921",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "canli-muzik",
@@ -453,7 +382,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -493,6 +422,77 @@
     }
   },
   {
+    "id": "niki-restaurant-gop",
+    "city": "ankara",
+    "name": "Niki Restaurant & Bar",
+    "slug": "niki-restaurant-gop",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "nikirestaurant",
+        "url": "https://www.instagram.com/nikirestaurant/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DOYw8QljJ7b:niki-restaurant-gop",
+        "url": "https://www.instagram.com/p/DOYw8QljJ7b/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:niki-restaurant-gop",
+        "url": "https://www.openstreetmap.org/?mlat=39.89646&mlon=32.87138",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "romantik",
+      "alkollu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Modern Mutfak",
+      "Restoran"
+    ],
+    "summary": "Gaziosmanpaşa’da akşam yemeği ve kokteyl. Pazar günleri kapalı.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Hafta Sokak No:16, Kazım Özalp Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89646,
+      "lng": 32.87138
+    },
+    "priceLevel": 3,
+    "score": 93,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Niki%20Restaurant%20%26%20Bar%20Hafta%20Sokak%20No%3A16%2C%20Kaz%C4%B1m%20%C3%96zalp%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/nikirestaurant/"
+    },
+    "highlights": {
+      "dishes": [
+        "Modern mutfak",
+        "Kokteyl"
+      ],
+      "why": "Yemekten sonra bar tarafında kalınabilen bir akşam için; pazar kapalı.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/nikirestaurant/",
+      "date": "2026-12-16"
+    }
+  },
+  {
     "id": "peras-pera-filistin",
     "city": "ankara",
     "name": "Peras Pera",
@@ -507,7 +507,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -552,73 +552,6 @@
     }
   },
   {
-    "id": "vento-italiano-ristorante-gop",
-    "city": "ankara",
-    "name": "Vento Italiano Ristorante",
-    "slug": "vento-italiano-ristorante-gop",
-    "sources": [
-      {
-        "source": "openstreetmap",
-        "externalId": "way/10267349",
-        "url": "https://www.openstreetmap.org/way/10267349",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "yemek.com",
-        "externalId": "ankara-makarna",
-        "url": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
-    "status": "active",
-    "tags": [
-      "romantik",
-      "date-uygun",
-      "misafir-icin"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "İtalyan",
-      "Makarna",
-      "Risotto"
-    ],
-    "summary": "Gaziosmanpaşa’da şömineli salonuyla özel akşam yemeklerine yönelik, el yapımı makarna ve risotto sunan İtalyan restoranı.",
-    "district": "Çankaya",
-    "neighborhood": "gop-filistin",
-    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Attar Sok. No:10, Gaziosmanpaşa, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89671,
-      "lng": 32.86557
-    },
-    "priceLevel": 4,
-    "score": 92,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vento%20Italiano%20Ristorante%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
-    },
-    "highlights": {
-      "dishes": [
-        "Patlıcanlı ravioli",
-        "Çilek carpaccio"
-      ],
-      "why": "Patlıcanlı ravioli gibi sık rastlanmayan makarnalar için.",
-      "sourceName": "Oggusto",
-      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
-      "date": "2026-11-18"
-    }
-  },
-  {
     "id": "botanik-parki-atakule",
     "city": "ankara",
     "name": "Botanik Parkı & Atakule Terası",
@@ -634,12 +567,12 @@
         "source": "osm-overpass",
         "externalId": "way/10132501",
         "url": "https://www.openstreetmap.org/way/10132501",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "romantik",
@@ -698,7 +631,7 @@
         "source": "osm-overpass",
         "externalId": "node/310402861",
         "url": "https://www.openstreetmap.org/node/310402861",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       },
       {
         "source": "yemek-com",
@@ -708,8 +641,8 @@
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -777,12 +710,12 @@
         "source": "osm-overpass",
         "externalId": "node/11262892676",
         "url": "https://www.openstreetmap.org/node/11262892676",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -841,7 +774,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "closed",
     "tags": [
       "date-uygun",
@@ -880,69 +813,70 @@
     }
   },
   {
-    "id": "hatun-pastanesi-gop-filistin",
+    "id": "vento-italiano-ristorante-gop",
     "city": "ankara",
-    "name": "Hatun Pastanesi",
-    "slug": "hatun-pastanesi-gop-filistin",
+    "name": "Vento Italiano Ristorante",
+    "slug": "vento-italiano-ristorante-gop",
     "sources": [
       {
-        "source": "blog-listesi",
-        "externalId": "y-tatli#hatun-pastanesi-gop-filistin",
-        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+        "source": "openstreetmap",
+        "externalId": "way/10267349",
+        "url": "https://www.openstreetmap.org/way/10267349",
         "fetchedAt": "2026-12-09T15:00:00Z"
       },
       {
-        "source": "blog-listesi",
-        "externalId": "y-tatli2#hatun-pastanesi-gop-filistin",
-        "url": "https://yemek.com/ankara-tatlicilari/",
+        "source": "yemek.com",
+        "externalId": "ankara-makarna",
+        "url": "https://yemek.com/ankarada-en-iyi-makarna-nerede-yenir/",
         "fetchedAt": "2026-12-09T15:00:00Z"
       }
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
-      "aile-dostu",
-      "alkolsuz"
+      "romantik",
+      "date-uygun",
+      "misafir-icin"
     ],
     "verified": true,
     "kind": "place",
-    "category": "kahve",
+    "category": "yemek",
     "subcategories": [
-      "Pastane",
-      "Dondurma"
+      "İtalyan",
+      "Makarna",
+      "Risotto"
     ],
-    "summary": "Gaziosmanpaşa’da Alman pastası, sütlaç ve dondurmasıyla köklü mahalle pastanesi.",
+    "summary": "Gaziosmanpaşa’da şömineli salonuyla özel akşam yemeklerine yönelik, el yapımı makarna ve risotto sunan İtalyan restoranı.",
     "district": "Çankaya",
     "neighborhood": "gop-filistin",
     "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
-    "address": "Nenehatun Caddesi No:28, Çankaya/Ankara",
+    "address": "Attar Sok. No:10, Gaziosmanpaşa, Çankaya/Ankara",
     "geo": {
-      "lat": 39.8988,
-      "lng": 32.868
+      "lat": 39.89671,
+      "lng": 32.86557
     },
-    "priceLevel": 2,
+    "priceLevel": 4,
     "score": 90,
     "badges": [
       "topluluk-onerisi"
     ],
     "features": {
-      "alcohol": false
+      "alcohol": true
     },
     "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hatun%20Pastanesi%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vento%20Italiano%20Ristorante%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
     },
     "highlights": {
       "dishes": [
-        "Alman pastası",
-        "Ankara sarması",
-        "Sütlaç"
+        "Patlıcanlı ravioli",
+        "Çilek carpaccio"
       ],
-      "why": "Çocukluğunuzun pastane tatlarını özlediyseniz.",
-      "sourceName": "yemek.com",
-      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-pastaneleri/",
-      "date": "2026-11-19"
+      "why": "Patlıcanlı ravioli gibi sık rastlanmayan makarnalar için.",
+      "sourceName": "Oggusto",
+      "sourceUrl": "https://www.oggusto.com/gastronomi/ankaranin-en-iyi-restoranlari",
+      "date": "2026-11-18"
     }
   },
   {
@@ -960,7 +894,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "closed",
     "tags": [
       "date-uygun",
@@ -1013,7 +947,7 @@
         "source": "osm-overpass",
         "externalId": "node/60582768",
         "url": "https://www.openstreetmap.org/node/60582768",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       },
       {
         "source": "oggusto",
@@ -1023,8 +957,8 @@
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1075,6 +1009,72 @@
     }
   },
   {
+    "id": "hatun-pastanesi-gop-filistin",
+    "city": "ankara",
+    "name": "Hatun Pastanesi",
+    "slug": "hatun-pastanesi-gop-filistin",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tatli#hatun-pastanesi-gop-filistin",
+        "url": "https://yemek.com/ankaranin-iyi-tatlicilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-tatli2#hatun-pastanesi-gop-filistin",
+        "url": "https://yemek.com/ankara-tatlicilari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Pastane",
+      "Dondurma"
+    ],
+    "summary": "Gaziosmanpaşa’da Alman pastası, sütlaç ve dondurmasıyla köklü mahalle pastanesi.",
+    "district": "Çankaya",
+    "neighborhood": "gop-filistin",
+    "neighborhoodLabel": "Gaziosmanpaşa / Filistin",
+    "address": "Nenehatun Caddesi No:28, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.8988,
+      "lng": 32.868
+    },
+    "priceLevel": 2,
+    "score": 88,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Hatun%20Pastanesi%20Gaziosmanpa%C5%9Fa%20%2F%20Filistin%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Alman pastası",
+        "Ankara sarması",
+        "Sütlaç"
+      ],
+      "why": "Çocukluğunuzun pastane tatlarını özlediyseniz.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-pastaneleri/",
+      "date": "2026-11-19"
+    }
+  },
+  {
     "id": "amarillo-gop-filistin",
     "city": "ankara",
     "name": "Amarillo",
@@ -1096,12 +1096,12 @@
         "source": "osm-overpass",
         "externalId": "node/122487904",
         "url": "https://www.openstreetmap.org/node/122487904",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1160,12 +1160,12 @@
         "source": "osm-overpass",
         "externalId": "node/4619031443",
         "url": "https://www.openstreetmap.org/node/4619031443",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1222,12 +1222,12 @@
         "source": "osm-overpass",
         "externalId": "node/321719294",
         "url": "https://www.openstreetmap.org/node/321719294",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1286,12 +1286,12 @@
         "source": "osm-overpass",
         "externalId": "node/4999877121",
         "url": "https://www.openstreetmap.org/node/4999877121",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -1352,12 +1352,12 @@
         "source": "osm-overpass",
         "externalId": "node/813136269",
         "url": "https://www.openstreetmap.org/node/813136269",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -1416,12 +1416,12 @@
         "source": "osm-overpass",
         "externalId": "way/228487007",
         "url": "https://www.openstreetmap.org/way/228487007",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1491,12 +1491,12 @@
         "source": "osm-overpass",
         "externalId": "node/12435281567",
         "url": "https://www.openstreetmap.org/node/12435281567",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1558,7 +1558,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -1603,7 +1603,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "grup-uygun"
@@ -1658,7 +1658,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1706,7 +1706,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1758,7 +1758,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1808,7 +1808,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "closed",
     "tags": [
       "bahce-teras",
@@ -1864,7 +1864,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "gece-acik"
@@ -1926,7 +1926,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun"
@@ -1987,7 +1987,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -2047,7 +2047,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "aile-dostu"
@@ -2108,7 +2108,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun"
@@ -2169,7 +2169,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "bahce-teras",
@@ -2232,7 +2232,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -2292,7 +2292,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "manzarali"
@@ -2343,7 +2343,7 @@
         "source": "osm-overpass",
         "externalId": "node/12402616199",
         "url": "https://www.openstreetmap.org/node/12402616199",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       },
       {
         "source": "yemek-rehberi",
@@ -2353,8 +2353,8 @@
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -2417,7 +2417,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [],
     "verified": true,

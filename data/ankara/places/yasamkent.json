@@ -1,74 +1,5 @@
 [
   {
-    "id": "flora-yasamkent",
-    "city": "ankara",
-    "name": "Flora",
-    "slug": "flora-yasamkent",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "floraankara",
-        "url": "https://www.instagram.com/floraankara/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DUJMqgQijhL:flora-yasamkent",
-        "url": "https://www.instagram.com/p/DUJMqgQijhL/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:flora-yasamkent",
-        "url": "https://www.openstreetmap.org/?mlat=39.86314&mlon=32.65553",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "romantik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "İtalyan",
-      "Restoran"
-    ],
-    "summary": "Yaşamkent’te buluşma ve kutlama için seçilen İtalyan restoranı. Rezervasyonla gitmek iyi olur.",
-    "district": "Çankaya",
-    "neighborhood": "yasamkent",
-    "neighborhoodLabel": "Yaşamkent",
-    "address": "3144. Sokak, Yaşamkent, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.86314,
-      "lng": 32.65553
-    },
-    "priceLevel": 3,
-    "score": 95,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Flora%203144.%20Sokak%2C%20Ya%C5%9Famkent%2C%20%C3%87ankaya%2FAnkara",
-      "instagram": "https://www.instagram.com/floraankara/"
-    },
-    "highlights": {
-      "dishes": [
-        "İtalyan mutfağı"
-      ],
-      "why": "Bahçesi ve ferah salonuyla Yaşamkent’te sakin akşam yemeği için; yer ayırtın.",
-      "sourceName": "İşletme profili",
-      "sourceUrl": "https://www.instagram.com/floraankara/",
-      "date": "2026-12-16"
-    }
-  },
-  {
     "id": "double-zero-4e2e02",
     "city": "ankara",
     "name": "Double Zero",
@@ -78,7 +9,7 @@
         "source": "osm-overpass",
         "externalId": "node/11169230802",
         "url": "https://www.openstreetmap.org/node/11169230802",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       },
       {
         "source": "instagram-listesi",
@@ -88,8 +19,8 @@
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -148,12 +79,12 @@
         "source": "osm-overpass",
         "externalId": "node/3915906864",
         "url": "https://www.openstreetmap.org/node/3915906864",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -190,6 +121,75 @@
     }
   },
   {
+    "id": "flora-yasamkent",
+    "city": "ankara",
+    "name": "Flora",
+    "slug": "flora-yasamkent",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "floraankara",
+        "url": "https://www.instagram.com/floraankara/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DUJMqgQijhL:flora-yasamkent",
+        "url": "https://www.instagram.com/p/DUJMqgQijhL/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:flora-yasamkent",
+        "url": "https://www.openstreetmap.org/?mlat=39.86314&mlon=32.65553",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "romantik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "İtalyan",
+      "Restoran"
+    ],
+    "summary": "Yaşamkent’te buluşma ve kutlama için seçilen İtalyan restoranı. Rezervasyonla gitmek iyi olur.",
+    "district": "Çankaya",
+    "neighborhood": "yasamkent",
+    "neighborhoodLabel": "Yaşamkent",
+    "address": "3144. Sokak, Yaşamkent, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.86314,
+      "lng": 32.65553
+    },
+    "priceLevel": 3,
+    "score": 93,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Flora%203144.%20Sokak%2C%20Ya%C5%9Famkent%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/floraankara/"
+    },
+    "highlights": {
+      "dishes": [
+        "İtalyan mutfağı"
+      ],
+      "why": "Bahçesi ve ferah salonuyla Yaşamkent’te sakin akşam yemeği için; yer ayırtın.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/floraankara/",
+      "date": "2026-12-16"
+    }
+  },
+  {
     "id": "oz-urfalim-030380",
     "city": "ankara",
     "name": "Öz Urfalım Kebap",
@@ -199,7 +199,7 @@
         "source": "osm-overpass",
         "externalId": "node/11169230798",
         "url": "https://www.openstreetmap.org/node/11169230798",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       },
       {
         "source": "instagram-listesi",
@@ -209,8 +209,8 @@
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -273,7 +273,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -337,7 +337,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -360,7 +360,7 @@
       "lng": 32.6851
     },
     "priceLevel": 2,
-    "score": 90,
+    "score": 88,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -404,12 +404,12 @@
         "source": "osm-overpass",
         "externalId": "node/11169230800",
         "url": "https://www.openstreetmap.org/node/11169230800",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -463,12 +463,12 @@
         "source": "osm-overpass",
         "externalId": "node/8393932801",
         "url": "https://www.openstreetmap.org/node/8393932801",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -533,12 +533,12 @@
         "source": "osm-overpass",
         "externalId": "node/2317659962",
         "url": "https://www.openstreetmap.org/node/2317659962",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -602,7 +602,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun"
@@ -655,7 +655,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -678,7 +678,7 @@
       "lng": 32.68917
     },
     "priceLevel": 2,
-    "score": 83,
+    "score": 81,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -704,7 +704,7 @@
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
     "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -730,7 +730,7 @@
       "lng": 32.6854
     },
     "priceLevel": 3,
-    "score": 83,
+    "score": 81,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -763,7 +763,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -823,7 +823,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -886,7 +886,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina"

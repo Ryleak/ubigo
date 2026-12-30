@@ -38,7 +38,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -62,7 +62,7 @@
       "lng": 32.86612
     },
     "priceLevel": 2,
-    "score": 99,
+    "score": 97,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -96,7 +96,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -140,76 +140,6 @@
     }
   },
   {
-    "id": "karagedik-lokantasi-hamamonu",
-    "city": "ankara",
-    "name": "Tarihi Karagedik Lokantası",
-    "slug": "karagedik-lokantasi-hamamonu",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "karagedik_lokantas06",
-        "url": "https://www.instagram.com/karagedik_lokantas06/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DJ1c544smOo:karagedik-lokantasi-hamamonu",
-        "url": "https://www.instagram.com/p/DJ1c544smOo/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:karagedik-lokantasi-hamamonu",
-        "url": "https://www.openstreetmap.org/?mlat=39.9326&mlon=32.8592",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "tek-basina",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Döner",
-      "Esnaf Lokantası"
-    ],
-    "summary": "Samanpazarı girişinde, döneriyle önerilen esnaf lokantası. Pazar günleri kapalı.",
-    "district": "Altındağ",
-    "neighborhood": "hamamonu",
-    "neighborhoodLabel": "Hamamönü",
-    "address": "Talatpaşa Bulvarı No:7, Altındağ/Ankara",
-    "geo": {
-      "lat": 39.9326,
-      "lng": 32.8592
-    },
-    "priceLevel": 1,
-    "score": 95,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Karagedik%20Lokantas%C4%B1%20Talatpa%C5%9Fa%20Bulvar%C4%B1%20No%3A7%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
-      "instagram": "https://www.instagram.com/karagedik_lokantas06/"
-    },
-    "highlights": {
-      "dishes": [
-        "Döner"
-      ],
-      "why": "Hamamönü yakınında, ilk kesim dönerini öğlen yakalamak isteyenlere; pazar kapalı.",
-      "sourceName": "İşletme profili",
-      "sourceUrl": "https://www.instagram.com/karagedik_lokantas06/",
-      "date": "2026-12-16"
-    }
-  },
-  {
     "id": "tahtakale-kahvecisi-hamamonu",
     "city": "ankara",
     "name": "Tahtakale Kahvecisi",
@@ -231,12 +161,12 @@
         "source": "osm-overpass",
         "externalId": "node/5327387722",
         "url": "https://www.openstreetmap.org/node/5327387722",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina",
@@ -275,6 +205,76 @@
     }
   },
   {
+    "id": "karagedik-lokantasi-hamamonu",
+    "city": "ankara",
+    "name": "Tarihi Karagedik Lokantası",
+    "slug": "karagedik-lokantasi-hamamonu",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "karagedik_lokantas06",
+        "url": "https://www.instagram.com/karagedik_lokantas06/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DJ1c544smOo:karagedik-lokantasi-hamamonu",
+        "url": "https://www.instagram.com/p/DJ1c544smOo/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:karagedik-lokantasi-hamamonu",
+        "url": "https://www.openstreetmap.org/?mlat=39.9326&mlon=32.8592",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner",
+      "Esnaf Lokantası"
+    ],
+    "summary": "Samanpazarı girişinde, döneriyle önerilen esnaf lokantası. Pazar günleri kapalı.",
+    "district": "Altındağ",
+    "neighborhood": "hamamonu",
+    "neighborhoodLabel": "Hamamönü",
+    "address": "Talatpaşa Bulvarı No:7, Altındağ/Ankara",
+    "geo": {
+      "lat": 39.9326,
+      "lng": 32.8592
+    },
+    "priceLevel": 1,
+    "score": 93,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Tarihi%20Karagedik%20Lokantas%C4%B1%20Talatpa%C5%9Fa%20Bulvar%C4%B1%20No%3A7%2C%20Alt%C4%B1nda%C4%9F%2FAnkara",
+      "instagram": "https://www.instagram.com/karagedik_lokantas06/"
+    },
+    "highlights": {
+      "dishes": [
+        "Döner"
+      ],
+      "why": "Hamamönü yakınında, ilk kesim dönerini öğlen yakalamak isteyenlere; pazar kapalı.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/karagedik_lokantas06/",
+      "date": "2026-12-16"
+    }
+  },
+  {
     "id": "ceritoglu-konagi-hamamonu",
     "city": "ankara",
     "name": "Ceritoğlu Konağı",
@@ -290,12 +290,12 @@
         "source": "osm-overpass",
         "externalId": "way/871099142",
         "url": "https://www.openstreetmap.org/way/871099142",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "gizli-cevher",
@@ -358,12 +358,12 @@
         "source": "osm-overpass",
         "externalId": "way/420319692",
         "url": "https://www.openstreetmap.org/way/420319692",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -414,7 +414,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -469,7 +469,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "closed",
     "tags": [
       "misafir-icin",
@@ -528,12 +528,12 @@
         "source": "osm-overpass",
         "externalId": "node/11111952610",
         "url": "https://www.openstreetmap.org/node/11111952610",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "ekonomik",
@@ -591,7 +591,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "closed",
     "tags": [
       "misafir-icin",
@@ -651,7 +651,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [],
     "verified": true,

@@ -9,7 +9,7 @@
         "source": "osm-overpass",
         "externalId": "node/12271185542",
         "url": "https://www.openstreetmap.org/node/12271185542",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       },
       {
         "source": "instagram-listesi",
@@ -25,8 +25,8 @@
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -61,144 +61,6 @@
     }
   },
   {
-    "id": "brand-burger-cayyolu",
-    "city": "ankara",
-    "name": "Brand Burger Çayyolu",
-    "slug": "brand-burger-cayyolu",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "brandburgercayyolu",
-        "url": "https://www.instagram.com/brandburgercayyolu/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DguxQe4sd6y:brand-burger-cayyolu",
-        "url": "https://www.instagram.com/p/DguxQe4sd6y/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:brand-burger-cayyolu",
-        "url": "https://www.openstreetmap.org/?mlat=39.86885&mlon=32.68999",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "aile-dostu"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Burger"
-    ],
-    "summary": "Çayyolu tarafında mahalle burgercisi.",
-    "district": "Çankaya",
-    "neighborhood": "cayyolu-umitkoy",
-    "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "2841. Sokak No:3, Prof. Dr. Ahmet Taner Kışlalı Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.86885,
-      "lng": 32.68999
-    },
-    "priceLevel": 2,
-    "score": 95,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Brand%20Burger%20%C3%87ayyolu%202841.%20Sokak%20No%3A3%2C%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
-      "instagram": "https://www.instagram.com/brandburgercayyolu/"
-    },
-    "highlights": {
-      "dishes": [
-        "Burger"
-      ],
-      "why": "Reklamsız bir burger sıralamasında Ankara’nın ilk onuna girdi.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DguxQe4sd6y/",
-      "date": "2026-12-09"
-    }
-  },
-  {
-    "id": "qrabiye-koru",
-    "city": "ankara",
-    "name": "Qrabiye Boutique Patisserie",
-    "slug": "qrabiye-koru",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "qrabiye_boutique_patisserie",
-        "url": "https://www.instagram.com/qrabiye_boutique_patisserie/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DGXuZT4OKoJ:qrabiye-koru",
-        "url": "https://www.instagram.com/p/DGXuZT4OKoJ/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:qrabiye-koru",
-        "url": "https://www.openstreetmap.org/?mlat=39.88961&mlon=32.68211",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "misafir-icin"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Serpme Kahvaltı",
-      "Pastane"
-    ],
-    "summary": "Koru Mahallesi’nde kahvaltısıyla öne çıkan butik pastane. Rezervasyon isteniyor.",
-    "district": "Çankaya",
-    "neighborhood": "cayyolu-umitkoy",
-    "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "Ihlamur Caddesi No:2, Mesa Koru Ticaret Merkezi, Koru Mahallesi, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.88961,
-      "lng": 32.68211
-    },
-    "priceLevel": 3,
-    "score": 95,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Qrabiye%20Boutique%20Patisserie%20Ihlamur%20Caddesi%20No%3A2%2C%20Mesa%20Koru%20Ticaret%20Merkezi%2C%20Koru%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
-      "instagram": "https://www.instagram.com/qrabiye_boutique_patisserie/"
-    },
-    "highlights": {
-      "dishes": [
-        "Serpme kahvaltı",
-        "Butik pasta"
-      ],
-      "why": "Koru’da kahvaltı ve pastayı birleştiren mahalle pastanesi; yer ayırtın.",
-      "sourceName": "İşletme profili",
-      "sourceUrl": "https://www.instagram.com/qrabiye_boutique_patisserie/",
-      "date": "2026-12-16"
-    }
-  },
-  {
     "id": "beykoz-umitkoy",
     "city": "ankara",
     "name": "Beykoz Ümitköy",
@@ -208,7 +70,7 @@
         "source": "osm-overpass",
         "externalId": "way/1097804247",
         "url": "https://www.openstreetmap.org/way/1097804247",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       },
       {
         "source": "michelin",
@@ -218,8 +80,8 @@
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "gece-acik",
@@ -265,6 +127,144 @@
     }
   },
   {
+    "id": "brand-burger-cayyolu",
+    "city": "ankara",
+    "name": "Brand Burger Çayyolu",
+    "slug": "brand-burger-cayyolu",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "brandburgercayyolu",
+        "url": "https://www.instagram.com/brandburgercayyolu/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DguxQe4sd6y:brand-burger-cayyolu",
+        "url": "https://www.instagram.com/p/DguxQe4sd6y/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:brand-burger-cayyolu",
+        "url": "https://www.openstreetmap.org/?mlat=39.86885&mlon=32.68999",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "aile-dostu"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Burger"
+    ],
+    "summary": "Çayyolu tarafında mahalle burgercisi.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "2841. Sokak No:3, Prof. Dr. Ahmet Taner Kışlalı Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.86885,
+      "lng": 32.68999
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Brand%20Burger%20%C3%87ayyolu%202841.%20Sokak%20No%3A3%2C%20Prof.%20Dr.%20Ahmet%20Taner%20K%C4%B1%C5%9Flal%C4%B1%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/brandburgercayyolu/"
+    },
+    "highlights": {
+      "dishes": [
+        "Burger"
+      ],
+      "why": "Reklamsız bir burger sıralamasında Ankara’nın ilk onuna girdi.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DguxQe4sd6y/",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "qrabiye-koru",
+    "city": "ankara",
+    "name": "Qrabiye Boutique Patisserie",
+    "slug": "qrabiye-koru",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "qrabiye_boutique_patisserie",
+        "url": "https://www.instagram.com/qrabiye_boutique_patisserie/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DGXuZT4OKoJ:qrabiye-koru",
+        "url": "https://www.instagram.com/p/DGXuZT4OKoJ/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:qrabiye-koru",
+        "url": "https://www.openstreetmap.org/?mlat=39.88961&mlon=32.68211",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Serpme Kahvaltı",
+      "Pastane"
+    ],
+    "summary": "Koru Mahallesi’nde kahvaltısıyla öne çıkan butik pastane. Rezervasyon isteniyor.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "Ihlamur Caddesi No:2, Mesa Koru Ticaret Merkezi, Koru Mahallesi, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.88961,
+      "lng": 32.68211
+    },
+    "priceLevel": 3,
+    "score": 93,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Qrabiye%20Boutique%20Patisserie%20Ihlamur%20Caddesi%20No%3A2%2C%20Mesa%20Koru%20Ticaret%20Merkezi%2C%20Koru%20Mahallesi%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/qrabiye_boutique_patisserie/"
+    },
+    "highlights": {
+      "dishes": [
+        "Serpme kahvaltı",
+        "Butik pasta"
+      ],
+      "why": "Koru’da kahvaltı ve pastayı birleştiren mahalle pastanesi; yer ayırtın.",
+      "sourceName": "İşletme profili",
+      "sourceUrl": "https://www.instagram.com/qrabiye_boutique_patisserie/",
+      "date": "2026-12-16"
+    }
+  },
+  {
     "id": "mahalle-zeyrek-cayyolu-umitkoy",
     "city": "ankara",
     "name": "Mahalle Zeyrek",
@@ -285,7 +285,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -341,7 +341,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -405,12 +405,12 @@
         "source": "osm-overpass",
         "externalId": "node/4808300322",
         "url": "https://www.openstreetmap.org/node/4808300322",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -452,74 +452,6 @@
     }
   },
   {
-    "id": "koy-cayyolu-cayyolu-umitkoy",
-    "city": "ankara",
-    "name": "Köy Çayyolu",
-    "slug": "koy-cayyolu-cayyolu-umitkoy",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kahvalti#koy-cayyolu-cayyolu-umitkoy",
-        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "blog-listesi",
-        "externalId": "y-umitkoy-k#koy-cayyolu-cayyolu-umitkoy",
-        "url": "https://yemek.com/umitkoy-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
-    "status": "active",
-    "tags": [
-      "aile-dostu",
-      "bahce-teras",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Köy Kahvaltısı",
-      "Gözleme"
-    ],
-    "summary": "Çayyolu’nda sac gözlemesi ve pişiyle köy usulü serpme kahvaltı.",
-    "district": "Çankaya",
-    "neighborhood": "cayyolu-umitkoy",
-    "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "2432. Cadde No:55, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89535,
-      "lng": 32.70391
-    },
-    "priceLevel": 2,
-    "score": 90,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "outdoor": true,
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=K%C3%B6y%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
-    },
-    "highlights": {
-      "dishes": [
-        "Sac gözlemesi",
-        "Menemen",
-        "Peynirli pişi"
-      ],
-      "why": "Şehirden çıkmadan köy kahvaltısı; açık alanı ve şöminesi var.",
-      "sourceName": "yemek.com",
-      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-      "date": "2026-11-05"
-    }
-  },
-  {
     "id": "cayyolu-park-caddesi-roastery",
     "city": "ankara",
     "name": "Çayyolu Bahçeli Roastery",
@@ -534,7 +466,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "closed",
     "tags": [
       "sessiz-calisma",
@@ -577,66 +509,6 @@
     }
   },
   {
-    "id": "kruvasante-umitkoy",
-    "city": "ankara",
-    "name": "Kruvasante",
-    "slug": "kruvasante-umitkoy",
-    "sources": [
-      {
-        "source": "yemek.com",
-        "externalId": "ankara-kahvalti#kruvasante-umitkoy",
-        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "tek-basina",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Kruvasan",
-      "Kahvaltı",
-      "Pankek"
-    ],
-    "summary": "Ümitköy’de yumurtalı kruvasanları ve paylaşmalık kahvaltı tabağıyla öğleden sonraya kadar kahvaltı veren fırın-kafe.",
-    "district": "Çankaya",
-    "neighborhood": "cayyolu-umitkoy",
-    "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "1948. Sok., Mutluköy Sitesi No:8/6, Ümitköy, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89482,
-      "lng": 32.7045
-    },
-    "priceLevel": 2,
-    "score": 89,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kruvasante%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
-    },
-    "highlights": {
-      "dishes": [
-        "Croi Breakfast",
-        "Yumurtalı kruvasan",
-        "Pankek"
-      ],
-      "why": "Geç kalkanlara: kruvasanlı kahvaltı 14.00’e kadar.",
-      "sourceName": "yemek.com",
-      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
-      "date": "2026-11-05"
-    }
-  },
-  {
     "id": "cayyolu-teras-pub-lounge",
     "city": "ankara",
     "name": "Çayyolu Pub & Canlı Akustik",
@@ -651,7 +523,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "closed",
     "tags": [
       "grup-uygun",
@@ -691,6 +563,74 @@
     }
   },
   {
+    "id": "koy-cayyolu-cayyolu-umitkoy",
+    "city": "ankara",
+    "name": "Köy Çayyolu",
+    "slug": "koy-cayyolu-cayyolu-umitkoy",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kahvalti#koy-cayyolu-cayyolu-umitkoy",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "blog-listesi",
+        "externalId": "y-umitkoy-k#koy-cayyolu-cayyolu-umitkoy",
+        "url": "https://yemek.com/umitkoy-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
+    "status": "active",
+    "tags": [
+      "aile-dostu",
+      "bahce-teras",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Köy Kahvaltısı",
+      "Gözleme"
+    ],
+    "summary": "Çayyolu’nda sac gözlemesi ve pişiyle köy usulü serpme kahvaltı.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "2432. Cadde No:55, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89535,
+      "lng": 32.70391
+    },
+    "priceLevel": 2,
+    "score": 88,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "outdoor": true,
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=K%C3%B6y%20%C3%87ayyolu%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Sac gözlemesi",
+        "Menemen",
+        "Peynirli pişi"
+      ],
+      "why": "Şehirden çıkmadan köy kahvaltısı; açık alanı ve şöminesi var.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-05"
+    }
+  },
+  {
     "id": "balikcikoy-fahri-cayyolu-umitkoy",
     "city": "ankara",
     "name": "Balıkçıköy Fahri",
@@ -712,12 +652,12 @@
         "source": "osm-overpass",
         "externalId": "node/112648435",
         "url": "https://www.openstreetmap.org/node/112648435",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -785,12 +725,12 @@
         "source": "osm-overpass",
         "externalId": "node/6556991486",
         "url": "https://www.openstreetmap.org/node/6556991486",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "sessiz-calisma",
@@ -848,12 +788,12 @@
         "source": "osm-overpass",
         "externalId": "node/6556991488",
         "url": "https://www.openstreetmap.org/node/6556991488",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -916,12 +856,12 @@
         "source": "osm-overpass",
         "externalId": "node/1034323145",
         "url": "https://www.openstreetmap.org/node/1034323145",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -956,6 +896,66 @@
     }
   },
   {
+    "id": "kruvasante-umitkoy",
+    "city": "ankara",
+    "name": "Kruvasante",
+    "slug": "kruvasante-umitkoy",
+    "sources": [
+      {
+        "source": "yemek.com",
+        "externalId": "ankara-kahvalti#kruvasante-umitkoy",
+        "url": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Kruvasan",
+      "Kahvaltı",
+      "Pankek"
+    ],
+    "summary": "Ümitköy’de yumurtalı kruvasanları ve paylaşmalık kahvaltı tabağıyla öğleden sonraya kadar kahvaltı veren fırın-kafe.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "1948. Sok., Mutluköy Sitesi No:8/6, Ümitköy, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89482,
+      "lng": 32.7045
+    },
+    "priceLevel": 2,
+    "score": 87,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kruvasante%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Croi Breakfast",
+        "Yumurtalı kruvasan",
+        "Pankek"
+      ],
+      "why": "Geç kalkanlara: kruvasanlı kahvaltı 14.00’e kadar.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankaranin-en-iyi-kahvalti-mekanlari/",
+      "date": "2026-11-05"
+    }
+  },
+  {
     "id": "liva-pastanesi-cayyolu",
     "city": "ankara",
     "name": "Liva Pastanesi Ümitköy",
@@ -971,12 +971,12 @@
         "source": "osm-overpass",
         "externalId": "node/2387214815",
         "url": "https://www.openstreetmap.org/node/2387214815",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -1029,7 +1029,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -1085,7 +1085,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1126,112 +1126,6 @@
     }
   },
   {
-    "id": "kuyu-kokorec-recep-usta-umitkoy-cayyolu-umitkoy",
-    "city": "ankara",
-    "name": "Kuyu Kokoreç Recep Usta Ümitköy",
-    "slug": "kuyu-kokorec-recep-usta-umitkoy-cayyolu-umitkoy",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kokorec#kuyu-kokorec-recep-usta-umitkoy-cayyolu-umitkoy",
-        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
-    "status": "active",
-    "tags": [
-      "gece-acik",
-      "ekonomik"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kokoreç"
-    ],
-    "summary": "Ümitköy’de akşamdan sabaha kadar açık kokoreççi.",
-    "district": "Çankaya",
-    "neighborhood": "cayyolu-umitkoy",
-    "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "Doğan Taşdelen Bulvarı No:49, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89184,
-      "lng": 32.70229
-    },
-    "priceLevel": 1,
-    "score": 83,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "lateNight": true
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kuyu%20Kokore%C3%A7%20Recep%20Usta%20%C3%9Cmitk%C3%B6y%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
-    },
-    "highlights": {
-      "dishes": [
-        "Yarım ekmek kokoreç"
-      ],
-      "why": "Yalnız kokoreç yapan küçük dükkân; 04.00’e kadar açık.",
-      "sourceName": "yemek.com",
-      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
-      "date": "2026-11-23"
-    }
-  },
-  {
-    "id": "nil-s-artisan-bakery-cayyolu-umitkoy",
-    "city": "ankara",
-    "name": "Nil’s Artisan Bakery",
-    "slug": "nil-s-artisan-bakery-cayyolu-umitkoy",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-umitkoy-k#nil-s-artisan-bakery-cayyolu-umitkoy",
-        "url": "https://yemek.com/umitkoy-en-iyi-kahvalti-mekanlari/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
-    "status": "active",
-    "tags": [
-      "tek-basina",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "kahve",
-    "subcategories": [
-      "Fırın",
-      "Kahvaltı"
-    ],
-    "summary": "Ümitköy’de kendi ekmekleriyle tost ve kruvasan kahvaltısı.",
-    "district": "Çankaya",
-    "neighborhood": "cayyolu-umitkoy",
-    "neighborhoodLabel": "Çayyolu / Ümitköy",
-    "address": "1943. Cadde No:3, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89462,
-      "lng": 32.7035
-    },
-    "priceLevel": 2,
-    "score": 83,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {
-      "alcohol": false
-    },
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nil%E2%80%99s%20Artisan%20Bakery%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
-    }
-  },
-  {
     "id": "botka-meyhane-beytepe",
     "city": "ankara",
     "name": "Botka Meyhane",
@@ -1246,7 +1140,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1308,7 +1202,7 @@
     ],
     "firstSeen": "2026-12-10T10:00:00Z",
     "lastSeen": "2026-12-10T10:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -1344,6 +1238,112 @@
     }
   },
   {
+    "id": "kuyu-kokorec-recep-usta-umitkoy-cayyolu-umitkoy",
+    "city": "ankara",
+    "name": "Kuyu Kokoreç Recep Usta Ümitköy",
+    "slug": "kuyu-kokorec-recep-usta-umitkoy-cayyolu-umitkoy",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kokorec#kuyu-kokorec-recep-usta-umitkoy-cayyolu-umitkoy",
+        "url": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "ekonomik"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kokoreç"
+    ],
+    "summary": "Ümitköy’de akşamdan sabaha kadar açık kokoreççi.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "Doğan Taşdelen Bulvarı No:49, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89184,
+      "lng": 32.70229
+    },
+    "priceLevel": 1,
+    "score": 81,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "lateNight": true
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kuyu%20Kokore%C3%A7%20Recep%20Usta%20%C3%9Cmitk%C3%B6y%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Yarım ekmek kokoreç"
+      ],
+      "why": "Yalnız kokoreç yapan küçük dükkân; 04.00’e kadar açık.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankarada-en-iyi-kokorec-nerede-yenir/",
+      "date": "2026-11-23"
+    }
+  },
+  {
+    "id": "nil-s-artisan-bakery-cayyolu-umitkoy",
+    "city": "ankara",
+    "name": "Nil’s Artisan Bakery",
+    "slug": "nil-s-artisan-bakery-cayyolu-umitkoy",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-umitkoy-k#nil-s-artisan-bakery-cayyolu-umitkoy",
+        "url": "https://yemek.com/umitkoy-en-iyi-kahvalti-mekanlari/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
+    "status": "active",
+    "tags": [
+      "tek-basina",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "kahve",
+    "subcategories": [
+      "Fırın",
+      "Kahvaltı"
+    ],
+    "summary": "Ümitköy’de kendi ekmekleriyle tost ve kruvasan kahvaltısı.",
+    "district": "Çankaya",
+    "neighborhood": "cayyolu-umitkoy",
+    "neighborhoodLabel": "Çayyolu / Ümitköy",
+    "address": "1943. Cadde No:3, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89462,
+      "lng": 32.7035
+    },
+    "priceLevel": 2,
+    "score": 81,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {
+      "alcohol": false
+    },
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Nil%E2%80%99s%20Artisan%20Bakery%20%C3%87ayyolu%20%2F%20%C3%9Cmitk%C3%B6y%20Ankara"
+    }
+  },
+  {
     "id": "lagetom-coffee-roasters-umitkoy",
     "city": "ankara",
     "name": "Lagetom Coffee Roasters Ümitköy",
@@ -1364,7 +1364,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "sessiz-calisma"
@@ -1425,7 +1425,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun"
@@ -1486,7 +1486,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "bahce-teras",
@@ -1540,7 +1540,7 @@
         "source": "osm-overpass",
         "externalId": "node/12783536476",
         "url": "https://www.openstreetmap.org/node/12783536476",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       },
       {
         "source": "instagram-listesi",
@@ -1550,8 +1550,8 @@
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1612,7 +1612,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun"
@@ -1669,7 +1669,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -1724,12 +1724,12 @@
         "source": "osm-overpass",
         "externalId": "node/13809407007",
         "url": "https://www.openstreetmap.org/node/13809407007",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -1786,7 +1786,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1848,7 +1848,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "bahce-teras"
@@ -1909,7 +1909,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -1971,7 +1971,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun"
@@ -2033,7 +2033,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "aile-dostu"
@@ -2095,7 +2095,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -2156,7 +2156,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -2217,7 +2217,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [],
     "verified": true,
@@ -2276,7 +2276,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -2335,7 +2335,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "sessiz-calisma"
@@ -2395,7 +2395,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "bahce-teras"
@@ -2456,7 +2456,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun"
@@ -2516,7 +2516,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -2577,7 +2577,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -2637,7 +2637,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "aile-dostu"
@@ -2697,7 +2697,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "bahce-teras"
@@ -2757,7 +2757,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -2811,12 +2811,12 @@
         "source": "osm-overpass",
         "externalId": "node/1034258000",
         "url": "https://www.openstreetmap.org/node/1034258000",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -2872,7 +2872,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "aile-dostu"

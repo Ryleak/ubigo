@@ -32,7 +32,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "aile-dostu",
@@ -56,7 +56,7 @@
       "lng": 32.79946
     },
     "priceLevel": 2,
-    "score": 97,
+    "score": 95,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -78,79 +78,6 @@
     }
   },
   {
-    "id": "kavas-usta-isci-bloklari",
-    "city": "ankara",
-    "name": "Kavas Usta",
-    "slug": "kavas-usta-isci-bloklari",
-    "sources": [
-      {
-        "source": "isletme-profili",
-        "externalId": "kavasusta",
-        "url": "https://www.instagram.com/kavasusta/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "instagram-listesi",
-        "externalId": "DJ1c544smOo:kavas-usta-isci-bloklari",
-        "url": "https://www.instagram.com/p/DJ1c544smOo/",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      },
-      {
-        "source": "openstreetmap-cadde",
-        "externalId": "konum:kavas-usta-isci-bloklari",
-        "url": "https://www.openstreetmap.org/?mlat=39.89752&mlon=32.79981",
-        "fetchedAt": "2026-12-16T09:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-16T09:00:00Z",
-    "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
-    "status": "active",
-    "tags": [
-      "ekonomik",
-      "aile-dostu",
-      "alkolsuz"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Döner",
-      "Pide",
-      "Kebap"
-    ],
-    "summary": "İşçi Blokları’nda Ankara döneri, pide ve lahmacun; haftanın her günü açık.",
-    "district": "Çankaya",
-    "neighborhood": "yuzuncuyil",
-    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
-    "address": "1526. Sokak No:6/B, İşçi Blokları, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.89752,
-      "lng": 32.79981
-    },
-    "priceLevel": 2,
-    "score": 95,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kavas%20Usta%201526.%20Sokak%20No%3A6%2FB%2C%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%2C%20%C3%87ankaya%2FAnkara",
-      "instagram": "https://www.instagram.com/kavasusta/"
-    },
-    "highlights": {
-      "dishes": [
-        "Ankara döneri",
-        "Kıymalı pide",
-        "Lahmacun"
-      ],
-      "why": "Mahalle arasında döneriyle övülen, haftanın her günü açık adres.",
-      "sourceName": "Instagram gönderisi",
-      "sourceUrl": "https://www.instagram.com/p/DaTAnEmKQtm/",
-      "date": "2026-07-02"
-    }
-  },
-  {
     "id": "sarimsak-izgara-durum-restaurant-d4b258",
     "city": "ankara",
     "name": "Sarımsak Izgara Dürüm Restaurant",
@@ -160,7 +87,7 @@
         "source": "osm-overpass",
         "externalId": "node/13946188235",
         "url": "https://www.openstreetmap.org/node/13946188235",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       },
       {
         "source": "instagram-listesi",
@@ -170,8 +97,8 @@
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "grup-uygun"
@@ -212,6 +139,79 @@
     }
   },
   {
+    "id": "kavas-usta-isci-bloklari",
+    "city": "ankara",
+    "name": "Kavas Usta",
+    "slug": "kavas-usta-isci-bloklari",
+    "sources": [
+      {
+        "source": "isletme-profili",
+        "externalId": "kavasusta",
+        "url": "https://www.instagram.com/kavasusta/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "instagram-listesi",
+        "externalId": "DJ1c544smOo:kavas-usta-isci-bloklari",
+        "url": "https://www.instagram.com/p/DJ1c544smOo/",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      },
+      {
+        "source": "openstreetmap-cadde",
+        "externalId": "konum:kavas-usta-isci-bloklari",
+        "url": "https://www.openstreetmap.org/?mlat=39.89752&mlon=32.79981",
+        "fetchedAt": "2026-12-16T09:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T09:00:00Z",
+    "lastSeen": "2026-12-16T09:00:00Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
+    "status": "active",
+    "tags": [
+      "ekonomik",
+      "aile-dostu",
+      "alkolsuz"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Döner",
+      "Pide",
+      "Kebap"
+    ],
+    "summary": "İşçi Blokları’nda Ankara döneri, pide ve lahmacun; haftanın her günü açık.",
+    "district": "Çankaya",
+    "neighborhood": "yuzuncuyil",
+    "neighborhoodLabel": "Yüzüncüyıl / Balgat Güneyi",
+    "address": "1526. Sokak No:6/B, İşçi Blokları, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.89752,
+      "lng": 32.79981
+    },
+    "priceLevel": 2,
+    "score": 93,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=Kavas%20Usta%201526.%20Sokak%20No%3A6%2FB%2C%20%C4%B0%C5%9F%C3%A7i%20Bloklar%C4%B1%2C%20%C3%87ankaya%2FAnkara",
+      "instagram": "https://www.instagram.com/kavasusta/"
+    },
+    "highlights": {
+      "dishes": [
+        "Ankara döneri",
+        "Kıymalı pide",
+        "Lahmacun"
+      ],
+      "why": "Mahalle arasında döneriyle övülen, haftanın her günü açık adres.",
+      "sourceName": "Instagram gönderisi",
+      "sourceUrl": "https://www.instagram.com/p/DaTAnEmKQtm/",
+      "date": "2026-07-02"
+    }
+  },
+  {
     "id": "baklavaci-hacibaba-yuzuncuyil",
     "city": "ankara",
     "name": "Baklavacı Hacıbaba",
@@ -239,12 +239,12 @@
         "source": "osm-overpass",
         "externalId": "node/4652805870",
         "url": "https://www.openstreetmap.org/node/4652805870",
-        "fetchedAt": "2026-12-23T14:23:41.578Z"
+        "fetchedAt": "2026-12-30T09:54:47.548Z"
       }
     ],
     "firstSeen": "2026-12-09T02:28:08.660Z",
-    "lastSeen": "2026-12-23T14:23:41.578Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "lastSeen": "2026-12-30T09:54:47.548Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -304,7 +304,7 @@
     ],
     "firstSeen": "2026-12-15T20:28:38Z",
     "lastSeen": "2026-12-15T20:28:38Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "grup-uygun"

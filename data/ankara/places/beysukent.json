@@ -38,7 +38,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "misafir-icin",
@@ -62,7 +62,7 @@
       "lng": 32.71188
     },
     "priceLevel": 3,
-    "score": 99,
+    "score": 97,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -108,7 +108,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -132,7 +132,7 @@
       "lng": 32.70546
     },
     "priceLevel": 3,
-    "score": 95,
+    "score": 93,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -181,7 +181,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina"
@@ -203,7 +203,7 @@
       "lng": 32.70289
     },
     "priceLevel": 2,
-    "score": 95,
+    "score": 93,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -245,7 +245,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "grup-uygun",
@@ -268,7 +268,7 @@
       "lng": 32.70609
     },
     "priceLevel": 3,
-    "score": 92,
+    "score": 90,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -310,7 +310,7 @@
     ],
     "firstSeen": "2026-12-16T09:00:00Z",
     "lastSeen": "2026-12-16T09:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "date-uygun",
@@ -333,7 +333,7 @@
       "lng": 32.7234
     },
     "priceLevel": 3,
-    "score": 92,
+    "score": 90,
     "badges": [
       "topluluk-onerisi"
     ],
@@ -354,67 +354,6 @@
     }
   },
   {
-    "id": "sehir-kebapcisi-beysukent",
-    "city": "ankara",
-    "name": "Şehir Kebapçısı",
-    "slug": "sehir-kebapcisi-beysukent",
-    "sources": [
-      {
-        "source": "blog-listesi",
-        "externalId": "y-kebap#sehir-kebapcisi-beysukent",
-        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      },
-      {
-        "source": "forum-eksisozluk",
-        "externalId": "e-kebap#sehir-kebapcisi-beysukent",
-        "url": "https://eksisozluk.com/ankaradaki-en-iyi-kebapci--5309154",
-        "fetchedAt": "2026-12-09T15:00:00Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T15:00:00Z",
-    "lastSeen": "2026-12-09T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
-    "status": "active",
-    "tags": [
-      "grup-uygun",
-      "misafir-icin"
-    ],
-    "verified": true,
-    "kind": "place",
-    "category": "yemek",
-    "subcategories": [
-      "Kebap"
-    ],
-    "summary": "Klasik kebapları modern sunumla buluşturan, forumlarda da adı geçen kebapçı.",
-    "district": "Çankaya",
-    "neighborhood": "beysukent",
-    "neighborhoodLabel": "Beysukent",
-    "address": "2079. Sokak No:2, Çankaya/Ankara",
-    "geo": {
-      "lat": 39.9098,
-      "lng": 32.7433
-    },
-    "priceLevel": 3,
-    "score": 90,
-    "badges": [
-      "topluluk-onerisi"
-    ],
-    "features": {},
-    "links": {
-      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C5%9Eehir%20Kebap%C3%A7%C4%B1s%C4%B1%20Beysukent%20Ankara"
-    },
-    "highlights": {
-      "dishes": [
-        "Kebap"
-      ],
-      "why": "Beysukent çevresinde şehir içine inmeden kebap yemek için.",
-      "sourceName": "yemek.com",
-      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
-      "date": "2026-02-05"
-    }
-  },
-  {
     "id": "beysukent-butik-kruvasan",
     "city": "ankara",
     "name": "Beysukent Artizan Fırın & Kruvasan",
@@ -429,7 +368,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "closed",
     "tags": [
       "date-uygun",
@@ -482,7 +421,7 @@
     ],
     "firstSeen": "2026-12-07T17:00:00Z",
     "lastSeen": "2026-12-07T17:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "closed",
     "tags": [
       "sessiz-calisma",
@@ -520,6 +459,67 @@
     }
   },
   {
+    "id": "sehir-kebapcisi-beysukent",
+    "city": "ankara",
+    "name": "Şehir Kebapçısı",
+    "slug": "sehir-kebapcisi-beysukent",
+    "sources": [
+      {
+        "source": "blog-listesi",
+        "externalId": "y-kebap#sehir-kebapcisi-beysukent",
+        "url": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      },
+      {
+        "source": "forum-eksisozluk",
+        "externalId": "e-kebap#sehir-kebapcisi-beysukent",
+        "url": "https://eksisozluk.com/ankaradaki-en-iyi-kebapci--5309154",
+        "fetchedAt": "2026-12-09T15:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T15:00:00Z",
+    "lastSeen": "2026-12-09T15:00:00Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
+    "status": "active",
+    "tags": [
+      "grup-uygun",
+      "misafir-icin"
+    ],
+    "verified": true,
+    "kind": "place",
+    "category": "yemek",
+    "subcategories": [
+      "Kebap"
+    ],
+    "summary": "Klasik kebapları modern sunumla buluşturan, forumlarda da adı geçen kebapçı.",
+    "district": "Çankaya",
+    "neighborhood": "beysukent",
+    "neighborhoodLabel": "Beysukent",
+    "address": "2079. Sokak No:2, Çankaya/Ankara",
+    "geo": {
+      "lat": 39.9098,
+      "lng": 32.7433
+    },
+    "priceLevel": 3,
+    "score": 88,
+    "badges": [
+      "topluluk-onerisi"
+    ],
+    "features": {},
+    "links": {
+      "googleMaps": "https://www.google.com/maps/search/?api=1&query=%C5%9Eehir%20Kebap%C3%A7%C4%B1s%C4%B1%20Beysukent%20Ankara"
+    },
+    "highlights": {
+      "dishes": [
+        "Kebap"
+      ],
+      "why": "Beysukent çevresinde şehir içine inmeden kebap yemek için.",
+      "sourceName": "yemek.com",
+      "sourceUrl": "https://yemek.com/ankara-en-iyi-kebapcilar/",
+      "date": "2026-02-05"
+    }
+  },
+  {
     "id": "mio-coffee",
     "city": "ankara",
     "name": "Mio Coffee",
@@ -540,7 +540,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "sessiz-calisma"
@@ -602,7 +602,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "alkollu",
@@ -665,7 +665,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "ekonomik"
@@ -725,7 +725,7 @@
     ],
     "firstSeen": "2026-12-16T15:00:00Z",
     "lastSeen": "2026-12-16T15:00:00Z",
-    "updatedAt": "2026-12-23T14:23:41.578Z",
+    "updatedAt": "2026-12-30T09:54:47.548Z",
     "status": "active",
     "tags": [
       "tek-basina"
