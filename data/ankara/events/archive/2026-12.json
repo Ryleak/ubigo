@@ -1,5 +1,552 @@
 [
   {
+    "id": "mmbr-new-year-s-eve-2027-mmbr-ba78dd",
+    "city": "ankara",
+    "name": "MMBR NEW YEAR’S EVE 2027",
+    "slug": "mmbr-new-year-s-eve-2027-mmbr-ba78dd",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26738",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/mmbr-new-years-eve-2027",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T20:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T20:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "mmbr",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 1500,
+    "priceMax": 1500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/mmbr-new-years-eve-2027",
+        "priceMin": 1500,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ah-geceler-yilbasi-soldout-performance-hall-ankara-4d306a",
+    "city": "ankara",
+    "name": "Ah Geceler Yılbaşı",
+    "slug": "ah-geceler-yilbasi-soldout-performance-hall-ankara-4d306a",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-4692",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ah-geceler-yilbasi-",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T19:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T19:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "SoldOut Performance Hall Ankara",
+      "placeId": "soldout-performance-hall-ankara",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9066,
+        "lng": 32.8591
+      }
+    },
+    "isFree": false,
+    "priceMin": 750,
+    "priceMax": 750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ah-geceler-yilbasi-",
+        "priceMin": 750,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "la-dans-christmas-party-eda-aslan-konseri-la-dans-akademi-377cba",
+    "city": "ankara",
+    "name": "LA Dans Christmas Party (Eda Aslan Konseri)",
+    "slug": "la-dans-christmas-party-eda-aslan-konseri-la-dans-akademi-377cba",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-0cddc276",
+        "url": "https://dansara.app/gece/la-dans-christmas-party-eda-aslan-konseri-la-dans-akademi-2026-12-31",
+        "fetchedAt": "2026-12-31T17:20:15.005Z"
+      }
+    ],
+    "firstSeen": "2026-12-27T05:20:19.824Z",
+    "lastSeen": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Yılbaşı öncesi Christmas Party. Konuk sanatçı Eda Aslan konseri, sıcak şarap ikramı, dans, oyunlar ve sürpriz çekilişler var. Detaylar daha sonra açıklanacak. · DJ: DJ Alper",
+    "startsAt": "2026-12-31T21:30:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T21:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://dansara.app/gece/la-dans-christmas-party-eda-aslan-konseri-la-dans-akademi-2026-12-31"
+        ],
+        "lastSeen": "2026-12-31T17:20:15.005Z"
+      }
+    ],
+    "venue": {
+      "name": "LA Dans Akademi",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9080017,
+        "lng": 32.8582955
+      }
+    },
+    "isFree": false,
+    "priceMin": 1.5,
+    "priceMax": 1.5,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/gece/la-dans-christmas-party-eda-aslan-konseri-la-dans-akademi-2026-12-31",
+        "priceMin": 1.5,
+        "priceMax": 1.5,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "redd-yilbasi-ozel-jolly-joker-ankara-512f06",
+    "city": "ankara",
+    "name": "Redd-Yılbaşı Özel",
+    "slug": "redd-yilbasi-ozel-jolly-joker-ankara-512f06",
+    "sources": [
+      {
+        "source": "jollyjoker",
+        "externalId": "jollyjoker-FG65B-2026-12-31",
+        "url": "https://ankara.jollyjoker.com.tr/etkinlik/FG65B/redd-yilbasi-ozel/2026-12-31",
+        "fetchedAt": "2026-12-31T07:25:04.595Z"
+      },
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-15452",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/redd-yilbasi-ozel",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T13:40:05.711Z",
+    "lastSeen": "2026-12-31T07:25:04.595Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-31T22:30:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://ankara.jollyjoker.com.tr/etkinlik/FG65B/redd-yilbasi-ozel/2026-12-31"
+        ],
+        "lastSeen": "2026-12-31T07:25:04.595Z"
+      }
+    ],
+    "venue": {
+      "name": "Jolly Joker Ankara",
+      "placeId": "jolly-joker-ankara",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.9146,
+        "lng": 32.8562
+      }
+    },
+    "isFree": false,
+    "priceMin": 5700,
+    "priceMax": 5700,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Jolly Joker",
+        "url": "https://ankara.jollyjoker.com.tr/etkinlik/FG65B/redd-yilbasi-ozel/2026-12-31",
+        "soldOut": false
+      },
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/redd-yilbasi-ozel",
+        "priceMin": 5700,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "le-porte-new-year-s-celebration-2027-leporte-restaurant-cocktail-b3ebab",
+    "city": "ankara",
+    "name": "LE PORTE NEW YEAR’S CELEBRATION 2027",
+    "slug": "le-porte-new-year-s-celebration-2027-leporte-restaurant-cocktail-b3ebab",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26747",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/le-porte-new-years-celebration-2027",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "LePorte Restaurant & Cocktail",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 1500,
+    "priceMax": 1500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/le-porte-new-years-celebration-2027",
+        "priceMin": 1500,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "new-year-s-eve-2027-backyard-secrets-7ad642",
+    "city": "ankara",
+    "name": "New Year's Eve 2027",
+    "slug": "new-year-s-eve-2027-backyard-secrets-7ad642",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27421",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/new-years-eve-2027",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-31T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Backyard Secrets",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 700,
+    "priceMax": 700,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/new-years-eve-2027",
+        "priceMin": 700,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "santa-s-village-new-year-party-capo-garden-f05ae6",
+    "city": "ankara",
+    "name": "Santa's Village New Year Party",
+    "slug": "santa-s-village-new-year-party-capo-garden-f05ae6",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27318",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/santas-village-new-year-party",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-31T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Capo Garden",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 750,
+    "priceMax": 750,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/santas-village-new-year-party",
+        "priceMin": 750,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "social-street-2027-yilbasi-ozel-social-street-0f50b4",
+    "city": "ankara",
+    "name": "Social Street 2027 Yılbaşı Özel",
+    "slug": "social-street-2027-yilbasi-ozel-social-street-0f50b4",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27529",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/social-street-2027-yilbasi-ozel",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-25T17:20:13.493Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T18:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Social Street",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 650,
+    "priceMax": 650,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/social-street-2027-yilbasi-ozel",
+        "priceMin": 650,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yani-stand-up-4lu-sov-fade-sahne-613615",
+    "city": "ankara",
+    "name": "Yani Stand Up 4lü Şov",
+    "slug": "yani-stand-up-4lu-sov-fade-sahne-613615",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-2679",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yani-stand-up-4lu-sov",
+        "fetchedAt": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-24T17:20:12.636Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-31T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-24T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T17:20:12.636Z"
+      },
+      {
+        "startsAt": "2026-12-31T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T17:20:12.636Z"
+      }
+    ],
+    "venue": {
+      "name": "Fade Sahne",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 100,
+    "priceMax": 100,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yani-stand-up-4lu-sov",
+        "priceMin": 100,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "umut-kaya-ankara-yilbasi-konseri-kafka-bar-bistro-030f0b",
+    "city": "ankara",
+    "name": "Umut Kaya Ankara Yılbaşı Konseri",
+    "slug": "umut-kaya-ankara-yilbasi-konseri-kafka-bar-bistro-030f0b",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-1309",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/umut-kaya-konseri",
+        "fetchedAt": "2026-12-26T11:20:19.871Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T11:20:19.871Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T11:20:19.871Z"
+      }
+    ],
+    "venue": {
+      "name": "Kafka Bar & Bistro",
+      "placeId": "kafka-bar-bistro-tunus-bestekar",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.91517,
+        "lng": 32.85736
+      }
+    },
+    "isFree": false,
+    "priceMin": 1000,
+    "priceMax": 1000,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/umut-kaya-konseri",
+        "priceMin": 1000,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "yilbasi-partisi-tepe-prime-if-performance-tepe-prime-f8d0f7",
     "city": "ankara",
     "name": "Yılbaşı Partisi - Tepe Prime",
@@ -2171,7 +2718,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -3533,7 +4080,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -3582,7 +4129,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -5319,7 +5866,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -6288,7 +6835,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -6478,7 +7025,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -9689,7 +10236,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -10146,7 +10693,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -11179,7 +11726,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -11244,7 +11791,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -11376,7 +11923,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -11440,7 +11987,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -11494,7 +12041,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -11547,7 +12094,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -11940,7 +12487,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -12039,7 +12586,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -13090,7 +13637,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -13742,6 +14289,67 @@
       {
         "provider": "Devlet Opera ve Balesi",
         "url": "https://biletinial.com/opera-bale/cocuklar-icin-muzik-ve-opera",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "gordion-yilbasi-pazari-2026",
+    "city": "ankara",
+    "name": "Gordion Yılbaşı Pazarı",
+    "slug": "gordion-yilbasi-pazari-2026",
+    "sources": [
+      {
+        "source": "sonsoz-gazetesi",
+        "externalId": "gordion-yilbasi-pazari-2026",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      },
+      {
+        "source": "guclu-anadolu-gazetesi",
+        "externalId": "gordion-yilbasi-pazari-2026",
+        "url": "https://www.gucluanadolugazetesi.com/ankara-noel-pazarlari-2026-yilbasi-pazarlari-nerede-hangi-tarihlerde",
+        "fetchedAt": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "firstSeen": "2026-12-16T18:00:00Z",
+    "lastSeen": "2026-12-16T18:00:00Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "aile-dostu",
+      "yagmurlu-gun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "festival",
+    "summary": "Ümitköy’de alışveriş merkezinde yılbaşı pazarı. Saat ve giriş koşulu için düzenleyenin duyurusuna bak.",
+    "startsAt": "2026-12-15T00:00:00+03:00",
+    "endsAt": "2026-12-31T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-12-15T00:00:00+03:00",
+        "endsAt": "2026-12-31T23:59:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-16T18:00:00Z"
+      }
+    ],
+    "venue": {
+      "name": "Forum Gordion AVM",
+      "district": "Çankaya",
+      "neighborhood": "cayyolu-umitkoy",
+      "geo": {
+        "lat": 39.900306,
+        "lng": 32.691115
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Duyuru",
+        "url": "https://sonsoz.com.tr/ankarada-yilbasi-pazarlari-ne-zaman-kurulacak-iste-2026-yilbasi-etkinlikleri-takvimi",
         "soldOut": false
       }
     ]
@@ -14546,7 +15154,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -14606,7 +15214,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -15423,7 +16031,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -15607,7 +16215,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -17435,6 +18043,111 @@
       {
         "provider": "Institut français",
         "url": "https://www.ifturquie.org/etkinlik/sergi-ayline-olukman-bana-ucsuz-bucaksiz-denizi-anlat/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "micro-folie-dijital-muze-yeniden-sizlerle-institut-francais-ankara-2e6694",
+    "city": "ankara",
+    "name": "MICRO-FOLIE ǀ DİJİTAL MÜZE YENİDEN SİZLERLE!",
+    "slug": "micro-folie-dijital-muze-yeniden-sizlerle-institut-francais-ankara-2e6694",
+    "sources": [
+      {
+        "source": "ifturquie",
+        "externalId": "ifturquie-micro-folie-%c7%80-dijital-muze-yeniden-sizlerle",
+        "url": "https://www.ifturquie.org/etkinlik/micro-folie-%c7%80-dijital-muze-yeniden-sizlerle/",
+        "fetchedAt": "2026-12-29T05:20:17.837Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:31:02.540Z",
+    "lastSeen": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "sergi",
+    "startsAt": "2026-04-08T00:00:00+03:00",
+    "endsAt": "2026-12-31T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-04-08T00:00:00+03:00",
+        "endsAt": "2026-12-31T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifturquie.org/etkinlik/micro-folie-%c7%80-dijital-muze-yeniden-sizlerle/"
+        ],
+        "lastSeen": "2026-12-29T05:20:17.837Z"
+      }
+    ],
+    "venue": {
+      "name": "Institut français Ankara",
+      "district": "Çankaya",
+      "neighborhood": "cankaya-yildiz"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Institut français",
+        "url": "https://www.ifturquie.org/etkinlik/micro-folie-%c7%80-dijital-muze-yeniden-sizlerle/",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "kent-sanati-ememem-ankara-da-ankara-6e787c",
+    "city": "ankara",
+    "name": "Kent Sanatı ǀ Ememem Ankara’da",
+    "slug": "kent-sanati-ememem-ankara-da-ankara-6e787c",
+    "sources": [
+      {
+        "source": "ifturquie",
+        "externalId": "ifturquie-kent-sanati-%c7%80-ememem-ankarada",
+        "url": "https://www.ifturquie.org/etkinlik/kent-sanati-%c7%80-ememem-ankarada/",
+        "fetchedAt": "2026-12-29T05:20:17.837Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T20:31:02.540Z",
+    "lastSeen": "2026-12-29T05:20:17.837Z",
+    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "sergi",
+    "startsAt": "2026-01-19T00:00:00+03:00",
+    "endsAt": "2026-12-31T23:59:00+03:00",
+    "allDay": true,
+    "sessions": [
+      {
+        "startsAt": "2026-01-19T00:00:00+03:00",
+        "endsAt": "2026-12-31T23:59:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifturquie.org/etkinlik/kent-sanati-%c7%80-ememem-ankarada/"
+        ],
+        "lastSeen": "2026-12-29T05:20:17.837Z"
+      }
+    ],
+    "venue": {
+      "name": "Ankara",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Institut français",
+        "url": "https://www.ifturquie.org/etkinlik/kent-sanati-%c7%80-ememem-ankarada/",
         "soldOut": false
       }
     ]
