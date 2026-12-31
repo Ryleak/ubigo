@@ -1,5 +1,83 @@
 [
   {
+    "id": "eterno-dance-night-pixel-teras-0b942f",
+    "city": "ankara",
+    "name": "Eterno Dance Night",
+    "slug": "eterno-dance-night-pixel-teras-0b942f",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-6534b36c",
+        "url": "https://dansara.app/gece/eterno-dance-night-pixel-teras",
+        "fetchedAt": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "source": "dansara",
+        "externalId": "dansara-49de5ca3",
+        "url": "https://dansara.app/gece/eterno-dance-night-pixel-teras",
+        "fetchedAt": "2026-12-30T17:20:09.845Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T06:18:31.109Z",
+    "lastSeen": "2026-12-30T17:20:09.845Z",
+    "updatedAt": "2026-12-31T00:04:19.463Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Her Çarşamba Ankara'da dans gecesi. Ücretsiz workshop 20:30–21:15.",
+    "startsAt": "2026-12-30T20:30:00+03:00",
+    "endsAt": "2026-12-31T01:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-23T20:30:00+03:00",
+        "endsAt": "2026-12-24T01:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://dansara.app/gece/eterno-dance-night-pixel-teras"
+        ],
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "startsAt": "2026-12-30T20:30:00+03:00",
+        "endsAt": "2026-12-31T01:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://dansara.app/gece/eterno-dance-night-pixel-teras"
+        ],
+        "lastSeen": "2026-12-30T17:20:09.845Z"
+      }
+    ],
+    "venue": {
+      "name": "Pixel Teras",
+      "placeId": "pixel-ankara-teras-club",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9059722,
+        "lng": 32.8591329
+      }
+    },
+    "isFree": false,
+    "priceMin": 250,
+    "priceMax": 250,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/gece/eterno-dance-night-pixel-teras",
+        "priceMin": 250,
+        "priceMax": 250,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "sen-de-gitme-triyandafilis-cso-ada-ankara-ziraat-bankasi-ana-salon-6e2f91",
     "city": "ankara",
     "name": "SEN DE GİTME TRİYANDAFİLİS",
