@@ -1,5 +1,1112 @@
 [
   {
+    "id": "yilbasi-partisi-tepe-prime-if-performance-tepe-prime-f8d0f7",
+    "city": "ankara",
+    "name": "Yılbaşı Partisi - Tepe Prime",
+    "slug": "yilbasi-partisi-tepe-prime-if-performance-tepe-prime-f8d0f7",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4231",
+        "url": "https://www.ifperformance.com/etkinlik/330/yilbasi-partisi-tepe-prime/4231",
+        "fetchedAt": "2026-12-31T11:20:11.050Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T01:09:03.275Z",
+    "lastSeen": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-31T20:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/330/yilbasi-partisi-tepe-prime/4231"
+        ],
+        "lastSeen": "2026-12-31T11:20:11.050Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Tepe Prime",
+      "placeId": "if-performance-hall-tepe-prime",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9086,
+        "lng": 32.7552
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/330/yilbasi-partisi-tepe-prime/4231",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "new-year-manifest-jw-marriott-ankara-a23467",
+    "city": "ankara",
+    "name": "New Year Manifest",
+    "slug": "new-year-manifest-jw-marriott-ankara-a23467",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27109",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/new-year-manifest",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "JW Marriott Ankara",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 990,
+    "priceMax": 990,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/new-year-manifest",
+        "priceMin": 990,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yilbasi-partisi-new-year-party-route-43298e",
+    "city": "ankara",
+    "name": "Yılbaşı Partisi - New Year Party",
+    "slug": "yilbasi-partisi-new-year-party-route-43298e",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26380",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yilbasi-partisi-new-year-party",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-31T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Route",
+      "placeId": "route-8ec63e",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.902929,
+        "lng": 32.860215
+      }
+    },
+    "isFree": false,
+    "priceMin": 800,
+    "priceMax": 800,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yilbasi-partisi-new-year-party",
+        "priceMin": 800,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "terapi-stand-up-6-li-sov-yilbasi-ozel-route-95f408",
+    "city": "ankara",
+    "name": "Terapi Stand Up 6’lı Şov - Yılbaşı Özel",
+    "slug": "terapi-stand-up-6-li-sov-yilbasi-ozel-route-95f408",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26381",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/terapi-stand-up-6li-sov-yilbasi-ozel",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-31T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Route",
+      "placeId": "route-8ec63e",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.902929,
+        "lng": 32.860215
+      }
+    },
+    "isFree": false,
+    "priceMin": 350,
+    "priceMax": 350,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/terapi-stand-up-6li-sov-yilbasi-ozel",
+        "priceMin": 350,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "bunu-giyecek-yerim-yok-yilbasi-ozel-rabarba-4b760e",
+    "city": "ankara",
+    "name": "Bunu Giyecek Yerim Yok | Yılbaşı Özel",
+    "slug": "bunu-giyecek-yerim-yok-yilbasi-ozel-rabarba-4b760e",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-16581",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/bunu-giyecek-yerim-yok-yilbasi-ozel",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "RABARBA",
+      "placeId": "rabarba-f3b455",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.907615,
+        "lng": 32.858375
+      }
+    },
+    "isFree": false,
+    "priceMin": 600,
+    "priceMax": 600,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/bunu-giyecek-yerim-yok-yilbasi-ozel",
+        "priceMin": 600,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "onyx-new-year-s-eve-2027-onyx-afro-club-84aefc",
+    "city": "ankara",
+    "name": "ONYX | NEW YEAR’S EVE 2027",
+    "slug": "onyx-new-year-s-eve-2027-onyx-afro-club-84aefc",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27841",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/onyx-new-years-eve-2027",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T17:20:12.636Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "ONYX Afro Club",
+      "placeId": "onyx-afro-club-9c2652",
+      "district": "Çankaya",
+      "neighborhood": "yasamkent",
+      "geo": {
+        "lat": 39.870688,
+        "lng": 32.687954
+      }
+    },
+    "isFree": false,
+    "priceMin": 1250,
+    "priceMax": 1250,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/onyx-new-years-eve-2027",
+        "priceMin": 1250,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yilbasi-ozel-stand-up-after-party-route-424a1c",
+    "city": "ankara",
+    "name": "Yılbaşı Özel Stand Up & After Party",
+    "slug": "yilbasi-ozel-stand-up-after-party-route-424a1c",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26912",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yilbasi-ozel-stand-up-after-party",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T17:20:12.636Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2026-12-31T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Route",
+      "placeId": "route-8ec63e",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.902929,
+        "lng": 32.860215
+      }
+    },
+    "isFree": false,
+    "priceMin": 600,
+    "priceMax": 600,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yilbasi-ozel-stand-up-after-party",
+        "priceMin": 600,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "koi-new-year-s-eve-persona-f3f4fd",
+    "city": "ankara",
+    "name": "KOI New Year's Eve",
+    "slug": "koi-new-year-s-eve-persona-f3f4fd",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27847",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/koi-new-years-eve",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T17:20:12.636Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T17:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Persona",
+      "placeId": "persona-0e8bc6",
+      "district": "Çankaya",
+      "neighborhood": "dikmen",
+      "geo": {
+        "lat": 39.884768,
+        "lng": 32.855003
+      }
+    },
+    "isFree": false,
+    "priceMin": 1200,
+    "priceMax": 1200,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/koi-new-years-eve",
+        "priceMin": 1200,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "jw-marriott-ta-yeni-yil-jw-marriott-ankara-cd3290",
+    "city": "ankara",
+    "name": "JW Marriott'ta Yeni Yıl",
+    "slug": "jw-marriott-ta-yeni-yil-jw-marriott-ankara-cd3290",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27077",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/jw-marriottta-yeni-yil",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T12:23:38.610Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T16:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T16:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "JW Marriott Ankara",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 20000,
+    "priceMax": 20000,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/jw-marriottta-yeni-yil",
+        "priceMin": 20000,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "el-paso-new-year-s-eve-2027-el-paso-1ac61b",
+    "city": "ankara",
+    "name": "EL PASO NEW YEAR’S EVE 2027",
+    "slug": "el-paso-new-year-s-eve-2027-el-paso-1ac61b",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27437",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/el-paso-new-years-eve-2027",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T16:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T16:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "El Paso",
+      "placeId": "el-paso-daec46",
+      "district": "Çankaya",
+      "neighborhood": "yuzuncuyil",
+      "geo": {
+        "lat": 39.888894,
+        "lng": 32.810698
+      }
+    },
+    "isFree": false,
+    "priceMin": 300,
+    "priceMax": 300,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/el-paso-new-years-eve-2027",
+        "priceMin": 300,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "ankara-yilbasi-festivali-club-mirador-daa298",
+    "city": "ankara",
+    "name": "Ankara Yılbaşı Festivali",
+    "slug": "ankara-yilbasi-festivali-club-mirador-daa298",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26824",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ankara-yilbasi-festivali",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [],
+    "verified": false,
+    "kind": "event",
+    "eventType": "festival",
+    "startsAt": "2026-12-31T16:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Club Mirador",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 900,
+    "priceMax": 900,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ankara-yilbasi-festivali",
+        "priceMin": 900,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "visnelik-nye-2027-yilbasi-edition-odtu-md-visnelik-887d62",
+    "city": "ankara",
+    "name": "Vişnelik NYE 2027 - Yılbaşı Edition",
+    "slug": "visnelik-nye-2027-yilbasi-edition-odtu-md-visnelik-887d62",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26974",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/visnelik-nye-2027-yilbasi-edition",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T16:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "ODTÜ MD Vişnelik",
+      "district": "Çankaya",
+      "neighborhood": "odtu",
+      "geo": {
+        "lat": 39.891,
+        "lng": 32.779
+      }
+    },
+    "isFree": false,
+    "priceMin": 900,
+    "priceMax": 900,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/visnelik-nye-2027-yilbasi-edition",
+        "priceMin": 900,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "the-last-night-buyuk-yilbasi-partisi-hilton-garden-inn-ankara-2d5f26",
+    "city": "ankara",
+    "name": "The Last Night - Büyük Yılbaşı Partisi",
+    "slug": "the-last-night-buyuk-yilbasi-partisi-hilton-garden-inn-ankara-2d5f26",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27439",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/the-last-night-buyuk-yilbasi-partisi",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-31T16:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Hilton Garden Inn Ankara",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 590,
+    "priceMax": 590,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/the-last-night-buyuk-yilbasi-partisi",
+        "priceMin": 590,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "yilbasi-partisi-if-performance-hall-tunus-f0d31a",
+    "city": "ankara",
+    "name": "Yılbaşı Partisi",
+    "slug": "yilbasi-partisi-if-performance-hall-tunus-f0d31a",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4230",
+        "url": "https://www.ifperformance.com/etkinlik/363/yilbasi-partisi-ankara/4230",
+        "fetchedAt": "2026-12-31T11:20:11.050Z"
+      },
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27514",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yilbasi-partisi-if-tepe-prime",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2026-12-31T16:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-31T20:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/363/yilbasi-partisi-ankara/4230"
+        ],
+        "lastSeen": "2026-12-31T11:20:11.050Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "priceMin": 800,
+    "priceMax": 800,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/363/yilbasi-partisi-ankara/4230",
+        "soldOut": false
+      },
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/yilbasi-partisi-if-tepe-prime",
+        "priceMin": 800,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "terra-point-art-workshop-terra-point-art-studio-a1f159",
+    "city": "ankara",
+    "name": "Terra Point Art - Workshop",
+    "slug": "terra-point-art-workshop-terra-point-art-studio-a1f159",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-4399",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/terra-point-art-workshop",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
+    "status": "past",
+    "tags": [
+      "tek-basina",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "atolye",
+    "startsAt": "2026-12-31T13:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-23T09:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "startsAt": "2026-12-23T11:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "startsAt": "2026-12-23T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "startsAt": "2026-12-23T14:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "startsAt": "2026-12-23T15:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "startsAt": "2026-12-23T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "startsAt": "2026-12-23T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-22T17:20:14.253Z"
+      },
+      {
+        "startsAt": "2026-12-24T09:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T05:20:13.152Z"
+      },
+      {
+        "startsAt": "2026-12-24T11:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T05:20:13.152Z"
+      },
+      {
+        "startsAt": "2026-12-24T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T11:20:32.568Z"
+      },
+      {
+        "startsAt": "2026-12-24T14:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T11:20:32.568Z"
+      },
+      {
+        "startsAt": "2026-12-24T15:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T11:20:32.568Z"
+      },
+      {
+        "startsAt": "2026-12-24T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T11:20:32.568Z"
+      },
+      {
+        "startsAt": "2026-12-24T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-24T11:20:32.568Z"
+      },
+      {
+        "startsAt": "2026-12-25T09:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T05:20:13.122Z"
+      },
+      {
+        "startsAt": "2026-12-25T11:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T05:20:13.122Z"
+      },
+      {
+        "startsAt": "2026-12-25T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      },
+      {
+        "startsAt": "2026-12-25T14:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      },
+      {
+        "startsAt": "2026-12-25T15:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      },
+      {
+        "startsAt": "2026-12-25T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      },
+      {
+        "startsAt": "2026-12-25T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T11:20:14.481Z"
+      },
+      {
+        "startsAt": "2026-12-26T09:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T05:20:13.486Z"
+      },
+      {
+        "startsAt": "2026-12-26T11:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T05:20:13.486Z"
+      },
+      {
+        "startsAt": "2026-12-26T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T11:20:19.871Z"
+      },
+      {
+        "startsAt": "2026-12-26T14:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T11:20:19.871Z"
+      },
+      {
+        "startsAt": "2026-12-26T15:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T11:20:19.871Z"
+      },
+      {
+        "startsAt": "2026-12-26T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T11:20:19.871Z"
+      },
+      {
+        "startsAt": "2026-12-27T09:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-27T11:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-27T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-27T14:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-27T15:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-27T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-28T09:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-28T11:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-28T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-28T14:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-28T15:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-28T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-28T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-29T09:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-29T11:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-29T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-29T14:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-29T15:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-29T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-29T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-30T09:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-30T11:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-30T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-30T14:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-30T15:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-30T16:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-30T17:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-31T11:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-31T13:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-31T14:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2026-12-31T15:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Terra Point Art Studio",
+      "placeId": "terra-point-art-studio-470cb1",
+      "district": "Çankaya",
+      "neighborhood": "bahcelievler",
+      "geo": {
+        "lat": 39.923591,
+        "lng": 32.828393
+      }
+    },
+    "isFree": false,
+    "priceMin": 500,
+    "priceMax": 500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/terra-point-art-workshop",
+        "priceMin": 500,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "eterno-dance-night-pixel-teras-0b942f",
     "city": "ankara",
     "name": "Eterno Dance Night",
@@ -1064,7 +2171,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -2426,7 +3533,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -2475,7 +3582,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -4212,7 +5319,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -5181,7 +6288,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -5371,7 +6478,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -8582,7 +9689,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -9039,7 +10146,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -10072,7 +11179,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -10137,7 +11244,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -10269,7 +11376,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -10333,7 +11440,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -10387,7 +11494,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -10440,7 +11547,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -10833,7 +11940,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -10932,7 +12039,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -11983,7 +13090,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -13439,7 +14546,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -13499,7 +14606,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -14316,7 +15423,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -14500,7 +15607,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T11:20:11.050Z",
+    "updatedAt": "2026-12-31T17:20:15.005Z",
     "status": "past",
     "tags": [
       "gece-acik",
