@@ -337,6 +337,127 @@
     ]
   },
   {
+    "id": "retro-turkce-pop-partisi-if-performance-hall-tunus-c14307",
+    "city": "ankara",
+    "name": "Retro Türkçe Pop Partisi",
+    "slug": "retro-turkce-pop-partisi-if-performance-hall-tunus-c14307",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4144",
+        "url": "https://www.ifperformance.com/etkinlik/776/retro-turkce-pop-partisi/4144",
+        "fetchedAt": "2027-01-01T17:20:15.636Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T21:35:10.485Z",
+    "lastSeen": "2027-01-01T17:20:15.636Z",
+    "updatedAt": "2027-01-01T18:40:47.676Z",
+    "status": "past",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2027-01-01T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-01T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/776/retro-turkce-pop-partisi/4144"
+        ],
+        "lastSeen": "2027-01-01T17:20:15.636Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Hall Tunus",
+      "placeId": "if-performance-hall-tunus",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9102,
+        "lng": 32.8584
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/776/retro-turkce-pop-partisi/4144",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "trivia-night-genel-kultur-yarismasi-coffee-bus-1c9708",
+    "city": "ankara",
+    "name": "Trivia Night Genel Kültür Yarışması",
+    "slug": "trivia-night-genel-kultur-yarismasi-coffee-bus-1c9708",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-26958",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/trivia-night-genel-kultur-yarismasi",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T05:20:13.152Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2027-01-01T18:40:47.676Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2027-01-01T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      },
+      {
+        "startsAt": "2026-12-27T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "startsAt": "2027-01-01T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Coffee Bus",
+      "placeId": "coffee-bus-2f6ab0",
+      "district": "Çankaya",
+      "neighborhood": "gop-filistin",
+      "geo": {
+        "lat": 39.89925,
+        "lng": 32.86805
+      }
+    },
+    "isFree": false,
+    "priceMin": 300,
+    "priceMax": 300,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/trivia-night-genel-kultur-yarismasi",
+        "priceMin": 300,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "yeni-yil-macerasi-ho-ho-ho-ve-sahne-panora-a26216",
     "city": "ankara",
     "name": "YENİ YIL MACERASI – HO HO HO!",

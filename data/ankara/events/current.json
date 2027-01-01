@@ -53,336 +53,6 @@
     ]
   },
   {
-    "id": "trivia-night-genel-kultur-yarismasi-coffee-bus-1c9708",
-    "city": "ankara",
-    "name": "Trivia Night Genel Kültür Yarışması",
-    "slug": "trivia-night-genel-kultur-yarismasi-coffee-bus-1c9708",
-    "sources": [
-      {
-        "source": "bubilet",
-        "externalId": "bubilet-26958",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/trivia-night-genel-kultur-yarismasi",
-        "fetchedAt": "2026-12-26T17:20:17.401Z"
-      }
-    ],
-    "firstSeen": "2026-12-24T05:20:13.152Z",
-    "lastSeen": "2026-12-26T17:20:17.401Z",
-    "updatedAt": "2026-12-26T17:20:17.401Z",
-    "status": "active",
-    "tags": [
-      "canli-muzik",
-      "date-uygun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "konser",
-    "startsAt": "2027-01-01T17:30:00+00:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-25T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T17:20:13.493Z"
-      },
-      {
-        "startsAt": "2026-12-27T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-26T17:20:17.401Z"
-      },
-      {
-        "startsAt": "2027-01-01T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-26T17:20:17.401Z"
-      }
-    ],
-    "venue": {
-      "name": "Coffee Bus",
-      "placeId": "coffee-bus-2f6ab0",
-      "district": "Çankaya",
-      "neighborhood": "gop-filistin",
-      "geo": {
-        "lat": 39.89925,
-        "lng": 32.86805
-      }
-    },
-    "isFree": false,
-    "priceMin": 300,
-    "priceMax": 300,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Bubilet",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/trivia-night-genel-kultur-yarismasi",
-        "priceMin": 300,
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "alti-ustu-stand-up-gecesi-alti-ustu-bar-aa3601",
-    "city": "ankara",
-    "name": "Altı Üstü Stand Up Gecesi",
-    "slug": "alti-ustu-stand-up-gecesi-alti-ustu-bar-aa3601",
-    "sources": [
-      {
-        "source": "bubilet",
-        "externalId": "bubilet-8813",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/alti-ustu-stand-up-gecesi-",
-        "fetchedAt": "2026-12-25T17:20:13.493Z"
-      }
-    ],
-    "firstSeen": "2026-12-24T05:20:13.152Z",
-    "lastSeen": "2026-12-25T17:20:13.493Z",
-    "updatedAt": "2026-12-25T17:20:13.493Z",
-    "status": "active",
-    "tags": [
-      "date-uygun",
-      "grup-uygun",
-      "yagmurlu-gun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "stand-up",
-    "startsAt": "2027-01-01T18:00:00+00:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-25T18:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T17:20:13.493Z"
-      },
-      {
-        "startsAt": "2026-12-30T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T17:20:13.493Z"
-      },
-      {
-        "startsAt": "2027-01-01T18:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T17:20:13.493Z"
-      },
-      {
-        "startsAt": "2027-01-06T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T17:20:13.493Z"
-      },
-      {
-        "startsAt": "2027-01-08T18:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T17:20:13.493Z"
-      },
-      {
-        "startsAt": "2027-01-13T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T17:20:13.493Z"
-      },
-      {
-        "startsAt": "2027-01-15T18:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T17:20:13.493Z"
-      },
-      {
-        "startsAt": "2027-01-20T17:30:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T17:20:13.493Z"
-      },
-      {
-        "startsAt": "2027-01-22T18:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T17:20:13.493Z"
-      },
-      {
-        "startsAt": "2027-01-29T18:00:00+00:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-25T17:20:13.493Z"
-      }
-    ],
-    "venue": {
-      "name": "Altı Üstü Bar",
-      "placeId": "alti-ustu-bar-d3f80c",
-      "district": "Çankaya",
-      "neighborhood": "kizilay",
-      "geo": {
-        "lat": 39.917293,
-        "lng": 32.85645
-      }
-    },
-    "isFree": false,
-    "priceMin": 250,
-    "priceMax": 250,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "Bubilet",
-        "url": "https://www.bubilet.com.tr/ankara/etkinlik/alti-ustu-stand-up-gecesi-",
-        "priceMin": 250,
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "2000-ler-turkce-pop-partisi-if-performance-tepe-prime-a059f4",
-    "city": "ankara",
-    "name": "2000'ler Türkçe Pop Partisi",
-    "slug": "2000-ler-turkce-pop-partisi-if-performance-tepe-prime-a059f4",
-    "sources": [
-      {
-        "source": "ifperformance",
-        "externalId": "ifperformance-4241",
-        "url": "https://www.ifperformance.com/etkinlik/1601/2000-ler-turkce-pop-partisi-18-aralik/4241",
-        "fetchedAt": "2026-12-10T01:09:03.275Z"
-      },
-      {
-        "source": "ifperformance",
-        "externalId": "ifperformance-4311",
-        "url": "https://www.ifperformance.com/etkinlik/1639/2000-ler-turkce-pop-partisi-1-ocak/4311",
-        "fetchedAt": "2027-01-01T17:20:15.636Z"
-      },
-      {
-        "source": "ifperformance",
-        "externalId": "ifperformance-4312",
-        "url": "https://www.ifperformance.com/etkinlik/1640/2000-ler-turkce-pop-partisi-15-ocak/4312",
-        "fetchedAt": "2027-01-01T17:20:15.636Z"
-      },
-      {
-        "source": "ifperformance",
-        "externalId": "ifperformance-4313",
-        "url": "https://www.ifperformance.com/etkinlik/1641/2000-ler-turkce-pop-partisi-29-ocak/4313",
-        "fetchedAt": "2027-01-01T17:20:15.636Z"
-      }
-    ],
-    "firstSeen": "2026-12-10T01:09:03.275Z",
-    "lastSeen": "2027-01-01T17:20:15.636Z",
-    "updatedAt": "2027-01-01T17:20:15.636Z",
-    "status": "active",
-    "tags": [
-      "gece-acik",
-      "dans",
-      "grup-uygun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "parti",
-    "startsAt": "2027-01-01T21:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2026-12-18T21:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://www.ifperformance.com/etkinlik/1601/2000-ler-turkce-pop-partisi-18-aralik/4241"
-        ],
-        "lastSeen": "2026-12-10T01:09:03.275Z"
-      },
-      {
-        "startsAt": "2027-01-01T21:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://www.ifperformance.com/etkinlik/1639/2000-ler-turkce-pop-partisi-1-ocak/4311"
-        ],
-        "lastSeen": "2027-01-01T17:20:15.636Z"
-      },
-      {
-        "startsAt": "2027-01-15T21:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://www.ifperformance.com/etkinlik/1640/2000-ler-turkce-pop-partisi-15-ocak/4312"
-        ],
-        "lastSeen": "2027-01-01T17:20:15.636Z"
-      },
-      {
-        "startsAt": "2027-01-29T21:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://www.ifperformance.com/etkinlik/1641/2000-ler-turkce-pop-partisi-29-ocak/4313"
-        ],
-        "lastSeen": "2027-01-01T17:20:15.636Z"
-      }
-    ],
-    "venue": {
-      "name": "IF Performance Tepe Prime",
-      "placeId": "if-performance-hall-tepe-prime",
-      "district": "Çankaya",
-      "neighborhood": "sogutozu",
-      "geo": {
-        "lat": 39.9086,
-        "lng": 32.7552
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "IF Performance",
-        "url": "https://www.ifperformance.com/etkinlik/1639/2000-ler-turkce-pop-partisi-1-ocak/4311",
-        "soldOut": false
-      },
-      {
-        "provider": "IF Performance",
-        "url": "https://www.ifperformance.com/etkinlik/1640/2000-ler-turkce-pop-partisi-15-ocak/4312",
-        "soldOut": false
-      },
-      {
-        "provider": "IF Performance",
-        "url": "https://www.ifperformance.com/etkinlik/1641/2000-ler-turkce-pop-partisi-29-ocak/4313",
-        "soldOut": false
-      }
-    ]
-  },
-  {
-    "id": "retro-turkce-pop-partisi-if-performance-hall-tunus-c14307",
-    "city": "ankara",
-    "name": "Retro Türkçe Pop Partisi",
-    "slug": "retro-turkce-pop-partisi-if-performance-hall-tunus-c14307",
-    "sources": [
-      {
-        "source": "ifperformance",
-        "externalId": "ifperformance-4144",
-        "url": "https://www.ifperformance.com/etkinlik/776/retro-turkce-pop-partisi/4144",
-        "fetchedAt": "2027-01-01T17:20:15.636Z"
-      }
-    ],
-    "firstSeen": "2026-12-09T21:35:10.485Z",
-    "lastSeen": "2027-01-01T17:20:15.636Z",
-    "updatedAt": "2027-01-01T17:20:15.636Z",
-    "status": "active",
-    "tags": [
-      "gece-acik",
-      "dans",
-      "grup-uygun"
-    ],
-    "verified": false,
-    "kind": "event",
-    "eventType": "parti",
-    "startsAt": "2027-01-01T21:00:00+03:00",
-    "sessions": [
-      {
-        "startsAt": "2027-01-01T21:00:00+03:00",
-        "soldOut": false,
-        "ticketUrls": [
-          "https://www.ifperformance.com/etkinlik/776/retro-turkce-pop-partisi/4144"
-        ],
-        "lastSeen": "2027-01-01T17:20:15.636Z"
-      }
-    ],
-    "venue": {
-      "name": "IF Performance Hall Tunus",
-      "placeId": "if-performance-hall-tunus",
-      "district": "Çankaya",
-      "neighborhood": "tunus-bestekar",
-      "geo": {
-        "lat": 39.9102,
-        "lng": 32.8584
-      }
-    },
-    "isFree": false,
-    "currency": "TRY",
-    "tickets": [
-      {
-        "provider": "IF Performance",
-        "url": "https://www.ifperformance.com/etkinlik/776/retro-turkce-pop-partisi/4144",
-        "soldOut": false
-      }
-    ]
-  },
-  {
     "id": "la-milonga-shine-shine-dans-studyosu-f9ef61",
     "city": "ankara",
     "name": "La Milonga Shine",
@@ -4711,6 +4381,107 @@
       {
         "provider": "CSO Ada Ankara",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16042/16057/12-ofkeli.-ankara-dt",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "alti-ustu-stand-up-gecesi-alti-ustu-bar-aa3601",
+    "city": "ankara",
+    "name": "Altı Üstü Stand Up Gecesi",
+    "slug": "alti-ustu-stand-up-gecesi-alti-ustu-bar-aa3601",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-8813",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/alti-ustu-stand-up-gecesi-",
+        "fetchedAt": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T05:20:13.152Z",
+    "lastSeen": "2026-12-25T17:20:13.493Z",
+    "updatedAt": "2026-12-25T17:20:13.493Z",
+    "status": "active",
+    "tags": [
+      "date-uygun",
+      "grup-uygun",
+      "yagmurlu-gun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "stand-up",
+    "startsAt": "2027-01-06T17:30:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-25T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      },
+      {
+        "startsAt": "2026-12-30T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      },
+      {
+        "startsAt": "2027-01-01T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      },
+      {
+        "startsAt": "2027-01-06T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      },
+      {
+        "startsAt": "2027-01-08T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      },
+      {
+        "startsAt": "2027-01-13T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      },
+      {
+        "startsAt": "2027-01-15T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      },
+      {
+        "startsAt": "2027-01-20T17:30:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      },
+      {
+        "startsAt": "2027-01-22T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      },
+      {
+        "startsAt": "2027-01-29T18:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "venue": {
+      "name": "Altı Üstü Bar",
+      "placeId": "alti-ustu-bar-d3f80c",
+      "district": "Çankaya",
+      "neighborhood": "kizilay",
+      "geo": {
+        "lat": 39.917293,
+        "lng": 32.85645
+      }
+    },
+    "isFree": false,
+    "priceMin": 250,
+    "priceMax": 250,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/alti-ustu-stand-up-gecesi-",
+        "priceMin": 250,
         "soldOut": false
       }
     ]
@@ -9837,6 +9608,114 @@
       {
         "provider": "CSO Ada Ankara",
         "url": "https://csoadaankara.gov.tr/tr/event/detail/16179/16194/cumhurbaskanligi-senfoni-orkestrasi-denizbank-konserleri-tavus-kusu",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "2000-ler-turkce-pop-partisi-if-performance-tepe-prime-a059f4",
+    "city": "ankara",
+    "name": "2000'ler Türkçe Pop Partisi",
+    "slug": "2000-ler-turkce-pop-partisi-if-performance-tepe-prime-a059f4",
+    "sources": [
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4241",
+        "url": "https://www.ifperformance.com/etkinlik/1601/2000-ler-turkce-pop-partisi-18-aralik/4241",
+        "fetchedAt": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4311",
+        "url": "https://www.ifperformance.com/etkinlik/1639/2000-ler-turkce-pop-partisi-1-ocak/4311",
+        "fetchedAt": "2027-01-01T17:20:15.636Z"
+      },
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4312",
+        "url": "https://www.ifperformance.com/etkinlik/1640/2000-ler-turkce-pop-partisi-15-ocak/4312",
+        "fetchedAt": "2027-01-01T17:20:15.636Z"
+      },
+      {
+        "source": "ifperformance",
+        "externalId": "ifperformance-4313",
+        "url": "https://www.ifperformance.com/etkinlik/1641/2000-ler-turkce-pop-partisi-29-ocak/4313",
+        "fetchedAt": "2027-01-01T17:20:15.636Z"
+      }
+    ],
+    "firstSeen": "2026-12-10T01:09:03.275Z",
+    "lastSeen": "2027-01-01T17:20:15.636Z",
+    "updatedAt": "2027-01-01T17:20:15.636Z",
+    "status": "active",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "grup-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "parti",
+    "startsAt": "2027-01-15T21:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-18T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1601/2000-ler-turkce-pop-partisi-18-aralik/4241"
+        ],
+        "lastSeen": "2026-12-10T01:09:03.275Z"
+      },
+      {
+        "startsAt": "2027-01-01T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1639/2000-ler-turkce-pop-partisi-1-ocak/4311"
+        ],
+        "lastSeen": "2027-01-01T17:20:15.636Z"
+      },
+      {
+        "startsAt": "2027-01-15T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1640/2000-ler-turkce-pop-partisi-15-ocak/4312"
+        ],
+        "lastSeen": "2027-01-01T17:20:15.636Z"
+      },
+      {
+        "startsAt": "2027-01-29T21:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://www.ifperformance.com/etkinlik/1641/2000-ler-turkce-pop-partisi-29-ocak/4313"
+        ],
+        "lastSeen": "2027-01-01T17:20:15.636Z"
+      }
+    ],
+    "venue": {
+      "name": "IF Performance Tepe Prime",
+      "placeId": "if-performance-hall-tepe-prime",
+      "district": "Çankaya",
+      "neighborhood": "sogutozu",
+      "geo": {
+        "lat": 39.9086,
+        "lng": 32.7552
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1639/2000-ler-turkce-pop-partisi-1-ocak/4311",
+        "soldOut": false
+      },
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1640/2000-ler-turkce-pop-partisi-15-ocak/4312",
+        "soldOut": false
+      },
+      {
+        "provider": "IF Performance",
+        "url": "https://www.ifperformance.com/etkinlik/1641/2000-ler-turkce-pop-partisi-29-ocak/4313",
         "soldOut": false
       }
     ]
