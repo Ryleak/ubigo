@@ -335,5 +335,207 @@
         "soldOut": false
       }
     ]
+  },
+  {
+    "id": "yeni-yil-milongasi-shine-dance-143aa1",
+    "city": "ankara",
+    "name": "Yeni Yıl Milongası",
+    "slug": "yeni-yil-milongasi-shine-dance-143aa1",
+    "sources": [
+      {
+        "source": "dansara",
+        "externalId": "dansara-5b4484c6",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "fetchedAt": "2026-12-31T17:20:15.005Z"
+      }
+    ],
+    "firstSeen": "2026-12-29T17:20:14.592Z",
+    "lastSeen": "2026-12-31T17:20:15.005Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
+    "status": "past",
+    "tags": [
+      "dans",
+      "date-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "dans-gecesi",
+    "summary": "Ön rezervasyon gereklidir. · DJ: Mehmet Akçakoca",
+    "startsAt": "2026-12-31T22:30:00+03:00",
+    "endsAt": "2027-01-01T04:00:00+03:00",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T22:30:00+03:00",
+        "endsAt": "2027-01-01T04:00:00+03:00",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://dansara.app/dans-gecesi/ankara"
+        ],
+        "lastSeen": "2026-12-31T17:20:15.005Z"
+      }
+    ],
+    "venue": {
+      "name": "Shine Dance",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9079987,
+        "lng": 32.8582857
+      }
+    },
+    "isFree": false,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Dansara",
+        "url": "https://dansara.app/dans-gecesi/ankara",
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "last-dance-of-2026-pixel-pixel-1ed287",
+    "city": "ankara",
+    "name": "Last Dance of 2026 @Pixel",
+    "slug": "last-dance-of-2026-pixel-pixel-1ed287",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27638",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/last-dance-of-2026-pixel",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      },
+      {
+        "source": "bugece",
+        "externalId": "last-dance-of-2026-pixel-12-31-26--e215d509",
+        "url": "https://bugece.co/tr/event/last-dance-of-2026-pixel-12-31-26--e215d509",
+        "fetchedAt": "2026-12-31T21:35:19.358Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T17:20:14.253Z",
+    "lastSeen": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun",
+      "dans",
+      "grup-uygun",
+      "gece-acik"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T18:30:00+00:00",
+    "endsAt": "2027-01-01T02:00:00.000Z",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T18:30:00+00:00",
+        "endsAt": "2027-01-01T02:00:00.000Z",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://bugece.co/tr/event/last-dance-of-2026-pixel-12-31-26--e215d509"
+        ],
+        "lastSeen": "2026-12-31T21:35:19.358Z"
+      }
+    ],
+    "venue": {
+      "name": "Pixel",
+      "placeId": "pixel-ankara-teras-club",
+      "district": "Çankaya",
+      "neighborhood": "tunus-bestekar",
+      "geo": {
+        "lat": 39.9091,
+        "lng": 32.8595
+      }
+    },
+    "isFree": false,
+    "priceMin": 650,
+    "priceMax": 650,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/last-dance-of-2026-pixel",
+        "priceMin": 650,
+        "soldOut": false
+      },
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/last-dance-of-2026-pixel-12-31-26--e215d509",
+        "priceMin": 650,
+        "soldOut": false
+      }
+    ]
+  },
+  {
+    "id": "backyard-secrets-undercatt-yilbasi-2026",
+    "city": "ankara",
+    "name": "Undercatt — Yılbaşı Gecesi",
+    "slug": "backyard-secrets-undercatt-yilbasi-2026",
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "undercatt-new-years-eve-12-31-26--63b5622e",
+        "url": "https://bugece.co/tr/event/undercatt-new-years-eve-12-31-26--63b5622e",
+        "fetchedAt": "2026-12-31T21:35:19.358Z"
+      }
+    ],
+    "firstSeen": "2026-12-09T09:00:00Z",
+    "lastSeen": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
+    "status": "past",
+    "tags": [
+      "gece-acik",
+      "dans",
+      "alkollu",
+      "grup-uygun"
+    ],
+    "verified": true,
+    "kind": "event",
+    "eventType": "parti",
+    "summary": "Melodik house ve indie elektronik setleriyle Kavaklıdere’de yeni yıla girilen kutlama gecesi.",
+    "startsAt": "2026-12-31T21:00:00+03:00",
+    "endsAt": "2027-01-01T02:00:00.000Z",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T21:00:00+03:00",
+        "endsAt": "2027-01-01T05:00:00+03:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-09T20:39:40.417Z"
+      },
+      {
+        "startsAt": "2026-12-31T18:00:00.000Z",
+        "endsAt": "2027-01-01T02:00:00.000Z",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://bugece.co/tr/event/undercatt-new-years-eve-12-31-26--63b5622e"
+        ],
+        "lastSeen": "2026-12-31T21:35:19.358Z"
+      }
+    ],
+    "venue": {
+      "name": "Backyard Secrets",
+      "district": "Çankaya",
+      "neighborhood": "tunali-kavaklidere",
+      "geo": {
+        "lat": 39.9075,
+        "lng": 32.8601
+      }
+    },
+    "isFree": false,
+    "priceMin": 700,
+    "priceMax": 950,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/undercatt-new-years-eve-12-31-26--63b5622e",
+        "priceMin": 700,
+        "priceMax": 950,
+        "soldOut": false
+      }
+    ]
   }
 ]

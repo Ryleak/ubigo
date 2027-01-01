@@ -985,6 +985,78 @@
     ]
   },
   {
+    "id": "ankara-new-year-s-eve-festivity-milyon-performance-hall-ankara-81ef53",
+    "city": "ankara",
+    "name": "Ankara New Year’s Eve Festivity",
+    "slug": "ankara-new-year-s-eve-festivity-milyon-performance-hall-ankara-81ef53",
+    "sources": [
+      {
+        "source": "bugece",
+        "externalId": "ankara-new-years-eve-festivity-12-31-26--a0669ba4",
+        "url": "https://bugece.co/tr/event/ankara-new-years-eve-festivity-12-31-26--a0669ba4",
+        "fetchedAt": "2026-12-31T21:35:19.358Z"
+      },
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27856",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ankara-new-years-eve-festivity",
+        "fetchedAt": "2026-12-25T17:20:13.493Z"
+      }
+    ],
+    "firstSeen": "2026-12-22T04:17:10.475Z",
+    "lastSeen": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
+    "status": "past",
+    "tags": [
+      "canli-muzik",
+      "date-uygun"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "konser",
+    "startsAt": "2026-12-31T17:00:00.000Z",
+    "endsAt": "2026-12-31T23:00:00.000Z",
+    "sessions": [
+      {
+        "startsAt": "2026-12-31T17:00:00.000Z",
+        "endsAt": "2026-12-31T23:00:00.000Z",
+        "soldOut": false,
+        "ticketUrls": [
+          "https://bugece.co/tr/event/ankara-new-years-eve-festivity-12-31-26--a0669ba4"
+        ],
+        "lastSeen": "2026-12-31T21:35:19.358Z"
+      }
+    ],
+    "venue": {
+      "name": "Milyon Performance Hall Ankara",
+      "placeId": "milyon-performance-hall-ankara",
+      "district": "Çankaya",
+      "neighborhood": "anittepe",
+      "geo": {
+        "lat": 39.927679,
+        "lng": 32.8246533
+      }
+    },
+    "isFree": false,
+    "priceMin": 500,
+    "priceMax": 500,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "BUGECE",
+        "url": "https://bugece.co/tr/event/ankara-new-years-eve-festivity-12-31-26--a0669ba4",
+        "priceMin": 500,
+        "soldOut": false
+      },
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/ankara-new-years-eve-festivity",
+        "priceMin": 560,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "jw-marriott-ta-yeni-yil-jw-marriott-ankara-cd3290",
     "city": "ankara",
     "name": "JW Marriott'ta Yeni Yıl",
@@ -2718,7 +2790,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -4080,7 +4152,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -4129,7 +4201,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -5866,7 +5938,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -6835,7 +6907,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -7025,7 +7097,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -10236,7 +10308,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -10693,7 +10765,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -11726,7 +11798,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -11791,7 +11863,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -11923,7 +11995,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -11987,7 +12059,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -12041,7 +12113,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "grup-uygun"
@@ -12094,7 +12166,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -12487,7 +12559,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -12586,7 +12658,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -13637,7 +13709,7 @@
     ],
     "firstSeen": "2026-12-09T12:00:00Z",
     "lastSeen": "2026-12-09T12:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "date-uygun",
@@ -14314,7 +14386,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "aile-dostu",
@@ -14331,8 +14403,7 @@
       {
         "startsAt": "2026-12-15T00:00:00+03:00",
         "endsAt": "2026-12-31T23:59:00+03:00",
-        "soldOut": false,
-        "lastSeen": "2026-12-16T18:00:00Z"
+        "soldOut": false
       }
     ],
     "venue": {
@@ -15154,7 +15225,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -15214,7 +15285,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "gece-acik",
@@ -16031,7 +16102,7 @@
     ],
     "firstSeen": "2026-12-16T18:00:00Z",
     "lastSeen": "2026-12-16T18:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "yagmurlu-gun",
@@ -16215,7 +16286,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2026-12-31T21:35:19.358Z",
+    "updatedAt": "2027-01-01T05:20:19.603Z",
     "status": "past",
     "tags": [
       "gece-acik",
