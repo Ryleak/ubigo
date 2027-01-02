@@ -491,6 +491,54 @@
     ]
   },
   {
+    "id": "adel-cocuk-operasi-cocuk-korosu-yeni-yil-konseri-ve-sahne-panora-b7bb7e",
+    "city": "ankara",
+    "name": "Adel Çocuk Operası Çocuk Korosu - Yeni Yıl Konseri",
+    "slug": "adel-cocuk-operasi-cocuk-korosu-yeni-yil-konseri-ve-sahne-panora-b7bb7e",
+    "sources": [
+      {
+        "source": "bubilet",
+        "externalId": "bubilet-27374",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/adel-cocuk-operasi-cocuk-korosu-yilbasi-konseri",
+        "fetchedAt": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "firstSeen": "2026-12-24T05:20:13.152Z",
+    "lastSeen": "2026-12-26T17:20:17.401Z",
+    "updatedAt": "2027-01-02T11:20:09.721Z",
+    "status": "past",
+    "tags": [
+      "aile-dostu"
+    ],
+    "verified": false,
+    "kind": "event",
+    "eventType": "cocuk",
+    "startsAt": "2027-01-02T11:00:00+00:00",
+    "sessions": [
+      {
+        "startsAt": "2027-01-02T11:00:00+00:00",
+        "soldOut": false,
+        "lastSeen": "2026-12-26T17:20:17.401Z"
+      }
+    ],
+    "venue": {
+      "name": "Ve Sahne Panora",
+      "district": "Ankara"
+    },
+    "isFree": false,
+    "priceMin": 900,
+    "priceMax": 900,
+    "currency": "TRY",
+    "tickets": [
+      {
+        "provider": "Bubilet",
+        "url": "https://www.bubilet.com.tr/ankara/etkinlik/adel-cocuk-operasi-cocuk-korosu-yilbasi-konseri",
+        "priceMin": 900,
+        "soldOut": false
+      }
+    ]
+  },
+  {
     "id": "popstop-if-performance-hall-tunus-78be45",
     "city": "ankara",
     "name": "PopStop",
@@ -1310,7 +1358,7 @@
     ],
     "firstSeen": "2026-12-09T09:00:00Z",
     "lastSeen": "2026-12-09T09:00:00Z",
-    "updatedAt": "2027-01-02T05:20:16.231Z",
+    "updatedAt": "2027-01-02T11:20:09.721Z",
     "status": "past",
     "tags": [
       "gece-acik",
